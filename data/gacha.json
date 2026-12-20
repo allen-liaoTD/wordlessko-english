@@ -31,8 +31,8 @@
       "cost": { "ticket": 1 },
       "multi": 10,
       "items": [
-        { "id": "n_hero_legend", "name": "整隻傳說角色", "icon": "👑", "rarity": "legend", "pct": 1, "give": { "type": "hero", "tier": "legend" }, "dup": { "frag_legend": 25 } },
-        { "id": "n_hero_epic", "name": "整隻史詩角色", "icon": "🦸", "rarity": "epic", "pct": 3, "give": { "type": "hero", "tier": "epic" }, "dup": { "frag_epic": 15 } },
+        { "id": "n_hero_legend", "name": "整隻傳說角色", "icon": "👑", "rarity": "legend", "pct": 1, "give": { "type": "hero", "tier": "legend" }, "dup": { "diamond": 200 } },
+        { "id": "n_hero_epic", "name": "整隻史詩角色", "icon": "🦸", "rarity": "epic", "pct": 3, "give": { "type": "hero", "tier": "epic" }, "dup": { "diamond": 80 } },
         { "id": "n_frag_legend5", "name": "傳說通用碎片 ×5", "icon": "🟨", "rarity": "epic", "pct": 6, "give": { "frag_legend": 5 } },
         { "id": "n_frag_epic5", "name": "史詩通用碎片 ×5", "icon": "🟪", "rarity": "rare", "pct": 15, "give": { "frag_epic": 5 } },
         { "id": "n_dia100", "name": "鑽石 ×100", "icon": "💎", "rarity": "epic", "pct": 2, "give": { "diamond": 100 } },
@@ -53,17 +53,17 @@
       "cost": { "ticket": 1 },
       "multi": 10,
       "items": [
-        { "id": "x_skin", "name": "聖誕永久造型（洛倫／火焰老爺）", "icon": "🎅", "rarity": "xmas", "pct": 1.5, "give": { "type": "skin", "from": ["xmas_h12", "xmas_h11"], "preferUnowned": true }, "dup": { "frag_xmas": 30 } },
+        { "id": "x_skin", "name": "聖誕永久造型（洛倫／火焰老爺）", "icon": "🎅", "rarity": "xmas", "pct": 1, "give": { "type": "skin", "from": ["xmas_h12", "xmas_h11"], "preferUnowned": true }, "dup": { "diamond": 250 } },
         { "id": "x_cosmetic", "name": "聖誕限定外觀", "icon": "🎁", "rarity": "epic", "pct": 8, "give": { "type": "cosmetic", "from": ["av_gingerbread", "av_snowman", "av_reindeer", "fr_lights", "fr_snowsilver", "fr_hollygold", "bg_xmas_snow"] }, "dup": { "diamond": 20 } },
         { "id": "x_frag10", "name": "聖誕造型碎片 ×10", "icon": "🎄", "rarity": "epic", "pct": 6, "give": { "frag_xmas": 10 } },
         { "id": "x_frag5", "name": "聖誕造型碎片 ×5", "icon": "🎄", "rarity": "rare", "pct": 15, "give": { "frag_xmas": 5 } },
         { "id": "x_fragGen5", "name": "史詩／傳說通用碎片 ×5", "icon": "🧩", "rarity": "rare", "pct": 14.5, "give": { "oneOf": [{ "frag_epic": 5 }, { "frag_legend": 5 }] } },
         { "id": "x_dia50", "name": "鑽石 ×50", "icon": "💎", "rarity": "rare", "pct": 3.5, "give": { "diamond": 50 } },
         { "id": "x_dia100", "name": "鑽石 ×100", "icon": "💎", "rarity": "epic", "pct": 1.5, "give": { "diamond": 100 } },
-        { "id": "x_dia10", "name": "鑽石 ×10", "icon": "💎", "rarity": "common", "pct": 30, "give": { "diamond": 10 } },
+        { "id": "x_dia10", "name": "鑽石 ×10", "icon": "💎", "rarity": "common", "pct": 30.5, "give": { "diamond": 10 } },
         { "id": "x_dia20", "name": "鑽石 ×20", "icon": "💎", "rarity": "common", "pct": 20, "give": { "diamond": 20 } }
       ],
-      "_split": "規格「鑽石 50／100：5%」拆成 50 顆 3.5%＋100 顆 1.5%；「鑽石 10／20：50%」拆成 10 顆 30%＋20 顆 20%，可再調整",
+      "_split": "規格「鑽石 50／100：5%」拆成 50 顆 3.5%＋100 顆 1.5%；「鑽石 10／20：50%」拆成 10 顆 30%＋20 顆 20%；聖誕永久造型 1.5% 調成 1%，多的 0.5% 補進 10 顆（變 30.5%）；重複角色／造型改成直接給鑽石（史詩 80、傳說 200、聖誕造型 250）",
       "pity": [
         { "every": 20, "kind": "soft", "minItems": ["x_frag5", "x_frag10", "x_cosmetic", "x_skin"], "fallback": "x_frag5", "note": "20 抽小保底：至少聖誕碎片 ×5" },
         { "every": 100, "kind": "hard", "item": "x_skin", "unownedOnly": true, "note": "100 抽大保底必出未擁有的聖誕永久造型" }

@@ -1,4 +1,4 @@
-/* 詞窮必敗・抽獎轉盤＋兌換商店（只在測試版 ?stage=1 啟用；正式版仍顯示「即將開放」）
+/* 詞窮必敗・抽獎轉盤＋兌換商店（v2.25 起正式版啟用；作者測試模式 ?stage=1 管理員每次打開鑽石補到 100000）
    - 設定：data/gacha.json（機率、保底、兌換、抽獎券規則）
    - 存檔：全部放在 st.gacha（抽獎券、碎片、保底計數、聖誕造型、聖誕外觀）；
      抽中角色寫進 st.own.h、常駐頭像／外框寫進 st.own.a／st.own.f、鑽石加減 st.dia，其他舊資料都不動
@@ -8,7 +8,6 @@
 'use strict';
 const API = () => window.HX_GAPI;
 const STG = /測試版/.test(document.title);
-if (!STG && !window.HX_GTEST) return;                             // 正式版完全不啟用（測試版 staging/ 或作者測試模式 ?stage=1 才啟用）
 const BASE = STG ? '../' : '';                                     // 測試版頁面在 staging/ 底下
 let CFG = null;
 try { const x = new XMLHttpRequest(); x.open('GET', BASE + 'data/gacha.json', false); x.send(); if (x.status === 200) CFG = JSON.parse(x.responseText); } catch (e) {}
