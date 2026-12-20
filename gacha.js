@@ -85,7 +85,7 @@ function regCos() { const a = API(); if (!a || !a.avbuy) return;
   for (const id of G().cos) { const c = CFG.cosmetics[id]; if (!c) continue;
     if (c.kind === 'avatar' && !a.avbuy[id]) { a.avbuy[id] = [c.name.replace(/頭像$/, ''), 9999, '聖誕抽獎限定', c.icon, c.bg || '#fee2e2,#fca5a5']; addOwn('a', id); }
     if (c.kind === 'frame' && !a.fr[id]) { a.fr[id] = [c.name.replace(/頭像框$/, ''), 9999]; addOwn('f', id); }
-    if (c.kind === 'background' && a.bgs && !a.bgs[id]) { a.bgs[id] = ['聖誕雪夜', 9999, '聖誕抽獎限定・永久擁有', xbgArt]; addOwn('b', id); } } }
+    if (c.kind === 'background' && a.bgs) { if (!a.bgs[id]) a.bgs[id] = ['聖誕雪夜', 0, '聖誕抽獎限定・永久擁有', xbgArt]; addOwn('b', id); } } }
 
 /* ---------- 音效（Web Audio，跟遊戲的靜音開關一起） ---------- */
 let AC = null;
