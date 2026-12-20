@@ -40,7 +40,7 @@ const fragName = k => k === 'frag_legend' ? '傳說通用碎片' : k === 'frag_e
 const itemIco = x => { const g = x.give || {}; if (g.frag_legend) return ICO.frag_legend; if (g.frag_epic) return ICO.frag_epic; if (g.oneOf) return `<span class="gc-duo">${ICO.frag_epic}${ICO.frag_legend}</span>`; return x.icon; };
 
 /* ---------- 存檔（st.gacha） ---------- */
-const TEST_DIA = 100000;                                           // 作者測試模式：一次補足大量鑽石，方便測轉盤與造型
+const TEST_DIA = 100000, TOPPED = new WeakSet();                                           // 作者測試模式：一次補足大量鑽石，方便測轉盤與造型
 const st = () => API().st();
 function G() {
   const s = st();
@@ -52,7 +52,7 @@ function G() {
   if (!Array.isArray(g.skins)) g.skins = [];
   if (!g.skinOn) g.skinOn = {};
   if (!Array.isArray(g.cos)) g.cos = [];
-  if (window.HX_GTEST && !g.testDia) { g.testDia = 1; s.dia = Math.max(s.dia || 0, TEST_DIA); }
+  if (window.HX_GTEST && !TOPPED.has(s)) { TOPPED.add(s); s.dia = Math.max(s.dia || 0, TEST_DIA); }   // 每次打開（每次載入存檔）都補滿
   return g;
 }
 const ownList = k => ((st().own || {})[k]) || [];
@@ -161,11 +161,19 @@ function skinsH() { const g = G(); if (!g.skins.length) return '';
 function shopH() { const s = st(), g = G(), tp = CFG.tickets.buy_with_diamond.price;
   if (pick) { const x = CFG.exchange.find(e => e.id === pick), un = CFG.heroTier[x.give.tier].filter(h => !owns(h));
     return `<p class="gc-sub" style="opacity:1">選 1 隻${x.give.tier === 'legend' ? '傳說' : '史詩'}角色</p><div class="gc-shop">${un.map(h => `<button type="button" class="gc-item" data-pickh="${h}"><span class="ic">${heroArt(h)}</span><span class="nm">${esc(heroName(h))}</span></button>`).join('') || '<p class="gc-sub">這一級的角色你都有了</p>'}</div><div class="gc-btns"><button type="button" class="gc-tg" data-pickh="">← 返回</button></div>`; }
-  return `<p class="gc-sub">用碎片或鑽石換獎品</p><div class="gc-shop">${CFG.exchange.map(x => { const [k, v] = Object.entries(x.cost)[0], have = k === 'diamond' ? (s.dia || 0) : g.frag[k.slice(5)], ok = have >= v,
+  return `<p class="gc-sub">用碎片或鑽石換獎品</p>${ticketBuyH()}<div class="gc-shop">${CFG.exchange.filter(x => !x.give.ticket).map(x => { const [k, v] = Object.entries(x.cost)[0], have = k === 'diamond' ? (s.dia || 0) : g.frag[k.slice(5)], ok = have >= v,
     done = x.give.type === 'skin' ? owns(x.give.id) : x.give.type === 'hero' ? !CFG.heroTier[x.give.tier].some(h => !owns(h)) : false,
     art = x.give.type === 'skin' ? skinArt(x.give.id) : x.give.ticket ? tIco() : x.give.type === 'hero' ? fragIco('frag_' + x.give.tier) : '';
     return `<button type="button" class="gc-item" data-ex="${x.id}"${ok && !done ? '' : ' disabled'}><span class="ic">${art || x.icon}</span><span class="nm">${esc(x.name)}</span><span class="pr${ok ? '' : ' no'}">${done ? '✓ 已擁有' : k === 'diamond' ? `💎 ${v} 換 1 張` : `${fragIco(k)} ${have}/${v}`}</span></button>`; }).join('')}</div>
   <div class="gc-note"><b>抽獎券怎麼拿</b><br>・每日任務每完成 1 項：必得 1 張<br>・對戰、測驗關卡、錯題關卡、背單字 10 個：每完成 1 場 20% 掉 1 張（沒有每日上限）<br>・💎 ${tp} 鑽石換 1 張</div>`; }
+// 抽獎券：×1／×10 一次買（鑽石不夠就反灰並顯示還差多少）
+function ticketBuyH() { const s = st(), tp = CFG.tickets.buy_with_diamond.price, d = s.dia || 0;
+  return `<div class="gc-tbuy"><span class="ic">${tIco()}</span><div class="gc-tbt"><b>抽獎券</b><small>擁有 ${G().ticket} 張・💎 ${d}</small></div>${[1, 10].map(n => { const c = tp * n, ok = d >= c;
+    return `<button type="button" class="gc-btn${n > 1 ? ' ten' : ''}" data-tbuy="${n}"${ok ? '' : ' disabled'} aria-label="用 ${c} 鑽石買 ${n} 張抽獎券">×${n}<small>💎 ${c}</small>${ok ? '' : `<em>還差 ${c - d}</em>`}</button>`; }).join('')}</div>`; }
+function buyTickets(n) { const s = st(), g = G(), c = CFG.tickets.buy_with_diamond.price * n;
+  if (!(n === 1 || n === 10) || (s.dia || 0) < c) { try { API().toast(`鑽石不夠，還差 ${c - (s.dia || 0)} 顆`); } catch (e) {} draw(); return; }
+  s.dia -= c; g.ticket += n;                                         // 扣鑽石和加券在同一步完成，再一起存檔
+  commit(); draw(); okBox('購買成功', tIco(), `抽獎券 ×${n}（💎 -${c}）`); }
 function view() { return `<div class="gc" id="gc"><div class="gc-snow" aria-hidden="true"></div><div id="gcBody"></div></div><div class="gc-modal" id="gcModal" hidden role="dialog" aria-modal="true" aria-label="抽獎結果"><div class="gc-box" id="gcBox"></div></div>`; }
 function draw() { const g = $('gc'); if (!g) return; g.classList.toggle('gc-xmas', tab === 'xmas'); g.classList.toggle('spinning', spinning);
   $('gcBody').innerHTML = `<div class="gc-tabs" role="tablist">${[['normal', '🎡 一般抽獎'], ['xmas', '🎄 聖誕限定'], ['shop', '🏪 兌換商店']].map(([k, t]) => `<button type="button" role="tab" class="gc-tab${tab === k ? ' on' : ''}" data-t="${k}" aria-selected="${tab === k}">${t}</button>`).join('')}</div>${barH()}${tab === 'shop' ? shopH() : poolH(tab)}`; }
@@ -211,6 +219,7 @@ document.addEventListener('click', e => { const t = e.target.closest && e.target
   if (t.dataset.t && !spinning) { tab = t.dataset.t; pick = ''; draw(); return; }
   if (t.dataset.pull) { pull(+t.dataset.pull); return; }
   if (t.dataset.ex) { exchange(t.dataset.ex); return; }
+  if (t.dataset.tbuy) { buyTickets(+t.dataset.tbuy); return; }
   if (t.dataset.pickh != null) { pickHero(t.dataset.pickh); return; }
   if (t.dataset.skin) { const h = t.dataset.skin.slice(5), g = G(); g.skinOn[h] = !g.skinOn[h]; commit(); draw(); return; }
   if (t.id === 'gcSkip') { try { localStorage.setItem('gcSkip', skip() ? '0' : '1'); } catch (er) {} draw(); return; }
@@ -232,10 +241,9 @@ function tick() { const a = API(); if (!a || !a.st()) return; const s = st(); if
   a.save(); }
 
 /* ---------- 聖誕造型套進角色圖：只換自己目前裝備的角色（對手、機器人不換） ---------- */
-const STATE = { atk: 'attack', def: 'hurt' };
 const A0 = window.HX_ART;
 if (A0 && window.HX_XSKIN) window.HX_ART = function (H, kind, mode, bot, hk, ov) {
-  try { const a = API(), s = a && a.st(); if (s && s.gacha && hk && !ov && kind === 'l' && s.eq && s.eq.h === hk && s.gacha.skinOn && s.gacha.skinOn[hk] && s.gacha.skins.includes('xmas_' + hk)) { const v = HX_XSKIN('xmas_' + hk, STATE[mode] || 'idle'); if (v) return v; } } catch (e) {}
+  try { const a = API(), s = a && a.st(); if (s && s.gacha && hk && !ov && kind === 'l' && s.eq && s.eq.h === hk && s.gacha.skinOn && s.gacha.skinOn[hk] && s.gacha.skins.includes('xmas_' + hk)) { const v = HX_XSKIN('xmas_' + hk, (a.anim && a.anim()) || 'idle'); if (v) return v; } } catch (e) {}
   return A0.apply(this, arguments); };
 
 window.HX_GACHA = { view, draw, tick, icon: k => k === 'ticket' ? tIco() : fragIco(k), regCos };

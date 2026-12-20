@@ -478,7 +478,7 @@
       <button class="btn btn-primary" id="btnTestTop" title="以新分頁開啟獨立測試模式（只有管理員可測試）">🧪 獨立測試此角色</button>
       <button class="btn" id="btnCloudLoad" title="從 Supabase 讀回最新存檔">☁️ 從雲端載入</button>
       <button class="btn" id="btnExport">匯出 heroes.json</button>
-      <button class="btn" id="btnExportGame" title="只含遊戲需要的 name／price／desc／style">匯出遊戲用 heroes.json</button>
+      <button class="btn" id="btnExportGame" title="只含遊戲需要的 name／price／desc／tags／difficulty／style">匯出遊戲用 heroes.json</button>
       <button class="btn btn-sm" id="btnReset" title="還原為預設範例資料">重設範例</button>
     </div>
   </header>
@@ -693,10 +693,11 @@ window.HS_MAIN=function () {
     };
   }
 
+  const HMETA_DEF = { h0: [["平衡型", "新手推薦"], 1], h1: [["防禦型"], 1], h2: [["攻擊型", "暴擊"], 2], h3: [["控制型", "輔助"], 3], h4: [["閃避型", "遠程"], 3], h5: [["控制型", "遠程"], 3], h6: [["控制型", "遠程"], 3], h7: [["控制型"], 4], h8: [["攻擊型", "斬殺"], 4], h9: [["續戰型", "近戰"], 4], h10: [["續戰型", "控制型"], 5], h11: [["攻擊型", "持續傷害"], 4], h12: [["攻擊型", "免控"], 3] };
   function normalizeHero(h) {
     const def = {
       id: "h_new", name: "未命名角色", enabled: true, stage_only: false, rarity: "common", price_diamonds: 100,
-      desc: "", tags: [],
+      desc: "", tags: [], difficulty: 0,
       theme: { primary: "#f59e0b", secondary: "#fde68a", weapon_key: "", hair: "", cape: "", em: "", acc: "", long: false, skirt: false, nocape: false, tail: false, bot: false, sk0: "", sk1: "" },
       assets: { cover: "", avatar: "", svg_id: "", actions: { idle: "", attack: "", hurt: "", win: "", lose: "" } },
       stats: { hp: 100, base_atk: 15, potions: 3, dmg_reduce_pct: 0, crit_chance_pct: 0, crit_mult: 1.5, bonus_time_sec: 0, easy_swap_count: 0 },
@@ -713,6 +714,11 @@ window.HS_MAIN=function () {
     out.lines = Object.assign({}, def.lines, (h && h.lines) || {});
     out.voice = Object.assign({}, def.voice, (h && h.voice) || {});
     out.tags = Array.isArray(out.tags) ? out.tags.filter(Boolean).map(String) : [];
+    /* 定位標籤／上手難度：既有角色沒填就補預設值（跟遊戲 index.html 的 HMETA_DEF 一樣） */
+    const md = HMETA_DEF[out.id];
+    if (md && !out.tags.some(t => /型$/.test(t))) out.tags = [...md[0].filter(t => !out.tags.includes(t)), ...out.tags];
+    const df = Math.round(Number(out.difficulty));
+    out.difficulty = df >= 1 && df <= 5 ? df : (md ? md[1] : 3);
     return out;
   }
 
@@ -803,6 +809,7 @@ window.HS_MAIN=function () {
     const sk = Array.isArray(st.sk) ? st.sk : [];
     return normalizeHero({
       id, name: String((g && g.name) || id), price_diamonds: Number((g && g.price) || 0), desc: String((g && g.desc) || ""),
+      tags: Array.isArray(g && g.tags) ? g.tags.map(String) : [], difficulty: Number(g && g.difficulty) || 0,
       rarity: "common",
       theme: { primary: hex(st.c1), secondary: hex(st.c2), weapon_key: "", hair: hex(st.hair), cape: hex(st.cape), em: hex(st.em),
         acc: st.acc || "", long: !!st.long, skirt: !!st.skirt, nocape: !!st.nocape, tail: !!st.tail, bot: !!st.bot,
@@ -924,7 +931,7 @@ window.HS_MAIN=function () {
   }
   function cloudBoot() { if (hadCloudCheck || !window.HS_SB) return; hadCloudCheck = true; cloudLoad(true); }
 
-  /* 匯出遊戲用 heroes.json（遊戲只讀 name／price／desc／style） */
+  /* 匯出遊戲用 heroes.json（遊戲只讀 name／price／desc／tags／difficulty／style） */
   function exportGame() {
     const bad = data.heroes.filter(h => !/^h\d{1,2}$/.test(h.id)).map(h => h.id);
     if (bad.length) { alert("以下角色 ID 不是 h＋數字（例如 h12），遊戲讀不到，請先修正：\n" + bad.join("、")); return; }
@@ -936,7 +943,7 @@ window.HS_MAIN=function () {
       if (t.acc) st.acc = t.acc;
       if (t.long) st.long = 1; if (t.skirt) st.skirt = 1; if (t.nocape) st.nocape = 1; if (t.tail) st.tail = 1; if (t.bot) st.bot = 1;
       if (hx(t.sk0) && hx(t.sk1)) st.sk = [t.sk0, t.sk1];
-      out[h.id] = { name: h.name, price: Number(h.price_diamonds) || 0, desc: h.desc || "", style: st };
+      out[h.id] = { name: h.name, price: Number(h.price_diamonds) || 0, desc: h.desc || "", tags: (h.tags || []).filter(t => t && !/^(對戰|測試中|預設角色)$/.test(t)), difficulty: Math.min(5, Math.max(1, Math.round(Number(h.difficulty)) || 3)), style: st };
     });
     const blob = new Blob([JSON.stringify(out, null, 2)], { type: "application/json;charset=utf-8" });
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "heroes.json";
@@ -1134,6 +1141,10 @@ window.HS_MAIN=function () {
               <label>商店價格（鑽石）</label>
               <input type="number" min="0" step="10" data-bind="price_diamonds" data-type="num" value="${esc(h.price_diamonds)}" />
             </div>
+            <div class="field">
+              <label>上手難度（difficulty，1～5 星）</label>
+              <select data-bind="difficulty" data-type="num">${[1, 2, 3, 4, 5].map(n => `<option value="${n}" ${h.difficulty === n ? "selected" : ""}>${"★".repeat(n)}${"☆".repeat(5 - n)}（${n}）</option>`).join("")}</select>
+            </div>
           </div>
           <div class="field" style="margin-top:12px;">
             <label>角色介紹</label>
@@ -1247,7 +1258,7 @@ window.HS_MAIN=function () {
               <div class="field" style="margin-top:8px;display:flex;flex-wrap:wrap;gap:10px;align-items:center">
                 <span style="font-size:12px;color:var(--muted);font-weight:600">外型開關：</span><label class="toggle" style="width:fit-content"><input type="checkbox" data-bind="theme.long" data-type="bool" ${h.theme.long ? "checked" : ""} /> 長髮</label><label class="toggle" style="width:fit-content"><input type="checkbox" data-bind="theme.skirt" data-type="bool" ${h.theme.skirt ? "checked" : ""} /> 裙子</label><label class="toggle" style="width:fit-content"><input type="checkbox" data-bind="theme.nocape" data-type="bool" ${h.theme.nocape ? "checked" : ""} /> 不畫披風</label><label class="toggle" style="width:fit-content"><input type="checkbox" data-bind="theme.tail" data-type="bool" ${h.theme.tail ? "checked" : ""} /> 尾巴</label><label class="toggle" style="width:fit-content"><input type="checkbox" data-bind="theme.bot" data-type="bool" ${h.theme.bot ? "checked" : ""} /> 機器人造型</label>
               </div>
-              <p style="font-size:11px;color:var(--muted);margin:6px 0 0">遊戲目前只讀取 name／price／desc／style（以上配色與外型開關）；下方 stats、skill、lines 是編輯器擴充欄位，遊戲尚未使用。改完按「匯出遊戲用 heroes.json」放到 data/heroes.json 並推送，玩家端才會看到。</p>
+              <p style="font-size:11px;color:var(--muted);margin:6px 0 0">遊戲目前只讀取 name／price／desc／tags（商店定位標籤，取第一個「…型」）／difficulty（上手難度星等）／style（以上配色與外型開關）；下方 stats、skill、lines 是編輯器擴充欄位，遊戲尚未使用。改完按「匯出遊戲用 heroes.json」放到 data/heroes.json 並推送，玩家端才會看到。</p>
               <div class="grid-2">
                 <div class="field">
                   <label>舊版 SVG 代號（assets.svg_id）</label>
