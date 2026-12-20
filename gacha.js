@@ -7,8 +7,9 @@
 (function () {
 'use strict';
 const API = () => window.HX_GAPI;
-if (!/測試版/.test(document.title)) return;                     // 正式版完全不啟用
-const BASE = '../';                                                // 測試版頁面在 staging/ 底下
+const STG = /測試版/.test(document.title);
+if (!STG && !window.HX_GTEST) return;                             // 正式版完全不啟用（測試版 staging/ 或作者測試模式 ?stage=1 才啟用）
+const BASE = STG ? '../' : '';                                     // 測試版頁面在 staging/ 底下
 let CFG = null;
 try { const x = new XMLHttpRequest(); x.open('GET', BASE + 'data/gacha.json', false); x.send(); if (x.status === 200) CFG = JSON.parse(x.responseText); } catch (e) {}
 if (!CFG || !CFG.pools) { console.warn('gacha.json 讀不到，抽獎不啟用'); return; }
@@ -39,6 +40,7 @@ const fragName = k => k === 'frag_legend' ? '傳說通用碎片' : k === 'frag_e
 const itemIco = x => { const g = x.give || {}; if (g.frag_legend) return ICO.frag_legend; if (g.frag_epic) return ICO.frag_epic; if (g.oneOf) return `<span class="gc-duo">${ICO.frag_epic}${ICO.frag_legend}</span>`; return x.icon; };
 
 /* ---------- 存檔（st.gacha） ---------- */
+const TEST_DIA = 100000;                                           // 作者測試模式：一次補足大量鑽石，方便測轉盤與造型
 const st = () => API().st();
 function G() {
   const s = st();
@@ -50,6 +52,7 @@ function G() {
   if (!Array.isArray(g.skins)) g.skins = [];
   if (!g.skinOn) g.skinOn = {};
   if (!Array.isArray(g.cos)) g.cos = [];
+  if (window.HX_GTEST && !g.testDia) { g.testDia = 1; s.dia = Math.max(s.dia || 0, TEST_DIA); }
   return g;
 }
 const ownList = k => ((st().own || {})[k]) || [];
@@ -71,6 +74,8 @@ function grant(id) {
   else if (/^av\d/.test(id)) addOwn('a', id);
   else if (/^fr\d/.test(id)) addOwn('f', id);
 }
+/* 聖誕節雪花背景：雪夜城堡（xmas-art.js 的 HX_XMAS.bg），包一層 .xbg 讓燈泡、聖誕老人動畫照常跑 */
+const xbgArt = () => { const X = window.HX_XMAS && HX_XMAS.bg; if (!X) return ''; return X.replace('<svg class="bg xbg"', '<svg class="bg" data-xs="1"').replace(/(<svg[^>]*>)/, '$1<g class="xbg">').replace(/<\/svg>\s*$/, '</g></svg>'); };
 // 常駐頭像／外框：商店裡要用鑽石買的那些
 function baseCos() { const A = API().shop('a'), F = API().shop('f'), L = [];
   for (const [k, v] of Object.entries(A)) if (/^av\d/.test(k) && v[1] > 0) L.push([k, v[0] + '頭像', v[3] || '🙂']);
@@ -80,7 +85,8 @@ function baseCos() { const A = API().shop('a'), F = API().shop('f'), L = [];
 function regCos() { const a = API(); if (!a || !a.avbuy) return;
   for (const id of G().cos) { const c = CFG.cosmetics[id]; if (!c) continue;
     if (c.kind === 'avatar' && !a.avbuy[id]) { a.avbuy[id] = [c.name.replace(/頭像$/, ''), 9999, '聖誕抽獎限定', c.icon, c.bg || '#fee2e2,#fca5a5']; addOwn('a', id); }
-    if (c.kind === 'frame' && !a.fr[id]) { a.fr[id] = [c.name.replace(/頭像框$/, ''), 9999]; addOwn('f', id); } } }
+    if (c.kind === 'frame' && !a.fr[id]) { a.fr[id] = [c.name.replace(/頭像框$/, ''), 9999]; addOwn('f', id); }
+    if (c.kind === 'background' && a.bgs && !a.bgs[id]) { a.bgs[id] = ['聖誕雪夜', 9999, '聖誕抽獎限定・永久擁有', xbgArt]; addOwn('b', id); } } }
 
 /* ---------- 音效（Web Audio，跟遊戲的靜音開關一起） ---------- */
 let AC = null;

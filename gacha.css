@@ -167,3 +167,9 @@
 .fr_snowsilver{background:conic-gradient(#f8fafc,#cbd5e1,#ffffff,#94a3b8,#f8fafc);box-shadow:0 0 12px rgba(203,213,225,.9)}
 .fr_hollygold{background:conic-gradient(#fbbf24,#15803d,#fde68a,#dc2626,#fbbf24,#16a34a,#fbbf24);box-shadow:0 0 12px rgba(251,191,36,.8)}
 @media (prefers-reduced-motion:reduce){.gc-hubT.go .gc-tico,.fr_lights{animation:none}}
+/* 聖誕節雪花背景（抽到後在個人造型選）：主畫面底色、飄雪、等級文字底 */
+.home:has(>#homeBg[data-xs]){background:linear-gradient(#0f1638 0,#2a2463 45%,#dbeafe 55%,#e2e8f0 100%)!important}
+.home:has(>#homeBg[data-xs])::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:radial-gradient(2px 2px at 20% 30%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 70% 10%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 45% 70%,#fff 50%,transparent 51%),radial-gradient(2px 2px at 85% 55%,#fff 50%,transparent 51%);background-size:160px 160px;animation:gcSnow 14s linear infinite;opacity:.8}
+@keyframes gcSnow{from{background-position:0 0,0 0,0 0,0 0}to{background-position:0 160px,0 160px,0 160px,0 160px}}
+.home:has(>#homeBg[data-xs]) .hl{display:block;width:fit-content;margin:4px auto 0;padding:2px 10px;border-radius:999px;background:rgba(15,23,42,.58);color:#fff;text-shadow:none}
+@media (prefers-reduced-motion:reduce){.home:has(>#homeBg[data-xs])::after{animation:none}}
