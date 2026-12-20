@@ -269,6 +269,8 @@ body.homev .home .tip{position:absolute;left:0;right:0;bottom:0;padding:8px 12px
 /* 商店 */
 .stabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:10px 0 4px;padding-bottom:2px}.stabs button{flex:none;min-height:42px;padding:6px 14px;border-radius:999px}.stabs button.on{background:var(--ai);border-color:var(--ai);color:#fff}
 .goods{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:10px}
+.pill.pf0{background:#f1f5f9;color:#475569}.pill.pf1{background:#fef9c3;color:#854d0e}.pill.pf2{background:#dcfce7;color:#166534}.pill.pf3{background:#dbeafe;color:#1e40af}
+.good.lock{filter:grayscale(1);opacity:.55;position:relative}.good.lock .pr{color:#475569}.good.lock:after{content:'🔒';position:absolute;top:6px;right:8px;font-size:18px}
 .good{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:8px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-align:center;min-height:0;font-weight:700}
 .good.on{outline:3px solid var(--shu);outline-offset:-3px}.good.arm{outline:3px solid var(--bad);outline-offset:-3px}
 .good .pv{position:relative;aspect-ratio:1/1;border-radius:10px;overflow:hidden;display:grid;place-items:center;background:var(--ai2)}
@@ -745,10 +747,14 @@ const level=x=>Math.floor(Math.sqrt(x/30))+1,lvXp=l=>30*(l-1)**2;
 const TITLES=[[1,'單字新手'],[3,'看得懂題目的人'],[5,'閱讀起步'],[8,'穩定得分者'],[12,'英文翻身者'],[18,'統測英文高手']];
 const titleOf=l=>TITLES.filter(t=>l>=t[0]).pop()[1];
 const MASTER=3,MCH=25,MQ=15,chance=(k,pct)=>{let h=2166136261;for(const ch of k+'|'+today())h=Math.imul(h^ch.charCodeAt(0),16777619);return ((h>>>0)%100)<pct},okOf=c=>c.ok!=null?c.ok:Math.max(0,(c.b||0)-1),isM=c=>!!c&&!!c.b&&okOf(c)>=MASTER;
+/* v2.22 熟練度：c.ok＝連對次數（答錯歸零），4 階段；c.rs＝最高已領獎階段，每個字每階段鑽石只發一次（不太熟 +1 沿用 st.mset） */
+const PFN=['陌生','不太熟','有點熟','穩穩拿下'],PFP=[100,70,50,30],PFD=[0,1,2,3],pfS=c=>{const o=c&&c.b?okOf(c):0;return o>=9?3:o>=6?2:o>=3?1:0},apr=(x,c,salt)=>chance(salt+x.w,PFP[pfS(c)]),
+  pfR=(w,c,M)=>Math.max(c&&c.rs||0,M&&M.has(w)?1:0,pfS(c));
 const stOf=w=>{const c=st.cards[w];return !c||!c.b?0:isM(c)?2:1};
-function okUp(w){const c=st.cards[w];if(!c||!c.b)return;const was=isM(c);c.ok=okOf(c)+1;if(!was&&isM(c)){const a=mastHit(w);pop('🏆',w+' 熟練了！'+(a?' 💎+'+a:''),'連續答對 '+MASTER+' 次，之後比較少出現在複習和關卡')}}
+function okUp(w){const c=st.cards[w];if(!c||!c.b)return;const was=isM(c),s0=pfS(c),r0=Math.max(c.rs||0,Array.isArray(st.mset)&&st.mset.includes(w)?1:0);c.ok=okOf(c)+1;const s=pfS(c);let a=0;if(!was&&isM(c))a+=mastHit(w);
+  for(let k=2;k<=s;k++)if(r0<k){a+=PFD[k];st.dia=(st.dia||0)+PFD[k]}c.rs=Math.max(r0,s);if(s>s0)pop(['','🌱','🌿','🌳'][s],`${w}：${PFN[s]}`+(a?` 💎+${a}`:''),`連續答對 ${c.ok} 次，之後出現機率變成原本的 ${PFP[s]}%`)}
 const STN=['未學','學習中','熟練'];
-const dueList=()=>all().filter(x=>{const c=st.cards[x.w];return c&&c.b>=1&&c.due<=today()&&(!isM(c)||chance(x.w,MCH))});
+const dueList=()=>all().filter(x=>{const c=st.cards[x.w];return c&&c.b>=1&&c.due<=today()&&apr(x,c,'')});
 const RG=['國小～國中','國中','高中','高中進階','大學'];
 const rng=()=>{const r=Array.isArray(st.rng)?st.rng.map(Number):[0,4];let [a,b]=r;a=Number.isInteger(a)&&a>=0&&a<=4?a:0;b=Number.isInteger(b)&&b>=0&&b<=4?b:4;return a<=b?[a,b]:[b,a]};
 const inRng=x=>{if(x.own)return true;const l=lvOf(x),[a,b]=rng();return l>=a&&l<=b};
@@ -761,9 +767,9 @@ const newList=()=>{const P=st.exPri||[],N=all().filter(x=>inTarget(x)&&(!st.card
 const wrongList=()=>Object.keys(st.wrong).map(byW).filter(Boolean);
 /* 到期數量：只數不建立陣列 */
 let dueC=null;
-function dueCount(){const t=today(),A=all(),k=[t,A.length,allC===A?1:0,Object.keys(st.cards).length];const kk=k.join('|');if(dueC&&dueC[0]===kk&&dueC[1]===allC)return dueC[2];let n=0;for(const x of A){const c=st.cards[x.w];if(c&&c.b>=1&&c.due<=t&&(!isM(c)||chance(x.w,MCH)))n++}dueC=[kk,allC,n];return n}
+function dueCount(){const t=today(),A=all(),k=[t,A.length,allC===A?1:0,Object.keys(st.cards).length];const kk=k.join('|');if(dueC&&dueC[0]===kk&&dueC[1]===allC)return dueC[2];let n=0;for(const x of A){const c=st.cards[x.w];if(c&&c.b>=1&&c.due<=t&&apr(x,c,''))n++}dueC=[kk,allC,n];return n}
 /* 背單字頁的數量：一次走完 all() 就算完（不要每次都排整份字庫） */
-function poolCounts(){let due=0,nw=0;const t=today();for(const x of all()){const c=st.cards[x.w];if(c&&c.b>=1){if(c.due<=t&&(!isM(c)||chance(x.w,MCH)))due++}else if(inTarget(x)&&(inRng(x)||(st.exPri||[]).includes(x.w)))nw++}return {due,nw}}
+function poolCounts(){let due=0,nw=0;const t=today();for(const x of all()){const c=st.cards[x.w];if(c&&c.b>=1){if(c.due<=t&&apr(x,c,''))due++}else if(inTarget(x)&&(inRng(x)||(st.exPri||[]).includes(x.w)))nw++}return {due,nw}}
 const WCAP0=100,WBUY=10,WADD=10;
 const wCap=()=>WCAP0+(st.wx||0)*WADD,wCnt=()=>wrongList().length+Object.keys(st.exW||{}).length,wFull=()=>wCnt()>=wCap();
 function wBlockH(what){return `<div class="banner err"><b>🔒 錯題本滿了（${wCnt()} / ${wCap()}）</b>，暫停${what}。<br>先去「錯題本」把錯題克服到 ${wCap()} 個以下（同一個字連續答對 2 次就會自動消失），或花 💎 ${WBUY} 擴充 ${WADD} 格。<div class="row" style="margin-top:8px"><button type="button" class="pri" data-go="wrong">去練錯題</button><button type="button" id="wbuy">${arm==='wbuy'?`確定花 ${WBUY} 💎？`:`💎 ${WBUY} 擴充 ${WADD} 格（目前 💎 ${st.dia||0}）`}</button></div></div>`}
@@ -890,7 +896,7 @@ function render(){if(STAGE&&!nick()){st.nick='我';if(!st.uid)st.uid=newUid();st
   if(!nick()){m.innerHTML=vWelcome();return}
   setTimeout(()=>paintMe($('pvPic')),0);
   document.body.classList.toggle('stg',true);$('homeBtn').hidden=false;document.querySelector('nav').hidden=!nick()||view==='home';document.body.classList.toggle('homev',view==='home');document.body.classList.toggle('float-home-hidden',view==='battle'||!nick());const fh=$('floatHome');if(fh)fh.hidden=view==='home'||view==='battle'||!nick();
-  m.innerHTML=view==='home'?vHome():view==='jpsync'&&STAGE?vJpSync():view==='admin'&&isOwner&&STAGE?vAdmin():view==='profile'?vProfile():view==='shop'?vShop():view==='friends'?vFriends():view==='world'?vWorld():view==='today'?vToday():view==='learn'?vLearn():view==='quiz'?vQuiz():view==='exam'?vExam():view==='wrong'?vWrong():view==='list'?vList():view==='add'?vAdd():view==='daily'?vDaily():view==='report'?vReport():view==='mail'?vMail():view==='battle'?vBattle():vMe()}
+  m.innerHTML=view==='home'?vHome():view==='jpsync'&&STAGE?vJpSync():view==='admin'&&isOwner&&STAGE?vAdmin():view==='profile'?vProfile():view==='ach'?vAch():view==='gacha'?vGacha():view==='shop'?vShop():view==='friends'?vFriends():view==='world'?vWorld():view==='today'?vToday():view==='learn'?vLearn():view==='quiz'?vQuiz():view==='exam'?vExam():view==='wrong'?vWrong():view==='list'?vList():view==='add'?vAdd():view==='daily'?vDaily():view==='report'?vReport():view==='mail'?vMail():view==='battle'?vBattle():vMe()}
 /* 電腦版左右捲動：會超出畫面的橫列（上方分頁列、考卷原圖）加上 ◀ ▶ 按鈕、滑鼠滾輪和拖曳 */
 const HS_SEL='#nav,.pimg,.hs';
 function hsUpd(el){const w=el.parentNode;if(!w||!w.classList.contains('hsw'))return;const m=el.scrollWidth-el.clientWidth;w.classList.toggle('cl',m>4&&el.scrollLeft>4);w.classList.toggle('cr',m>4&&el.scrollLeft<m-4)}
@@ -1026,7 +1032,7 @@ function applyHeroOverrides(rows){if(!Array.isArray(rows))return;let ch=0,seen=[
 async function heroOverridesLoad(){if(!cloudClient)return;try{const {data,error}=await cloudClient.from('hero_overrides').select('id,enabled,stage_only,data');if(error||!Array.isArray(data))return;applyHeroOverrides(data)}catch(e){}}
 function homeItems(){const n=id=>{const e=$(id);return e&&!e.hidden?e.textContent:''},q=quests(),qd=q.filter(x=>!x.done).length;
   const L=[['today','📋','今日任務',qd?String(qd):'',!qd],['battle','⚔️','對戰'],['learn','🃏','背單字',n('dueN')],['quiz','🎯','測驗關卡'],['wrong','📕','錯題本',n('wN')],['list','📚','單字本'],
-    ['shop','🛒','商店'],['friends','🤝','好友'],['world','🏆','排行榜'],['me','👤','我的資料'],['report','💬','回報建議',n('mN')]];if(STAGE)L.push(['jpsync','🔄','日語同步']);
+    ['shop','🛒','商店'],['ach','🏅','成就'],['gacha','🎰','抽獎'],['friends','🤝','好友'],['world','🏆','排行榜'],['me','👤','我的資料'],['report','💬','回報建議',n('mN')]];if(STAGE)L.push(['jpsync','🔄','日語同步']);
   if(isOwner&&STAGE)L.push(['admin','🛠️','作者後台',n('aN')]);
   if(isOwner&&!STAGE)L.push(['adminlink','🛠️','管理後台',n('aN')]);return L}
 function vHome(){const L=homeItems(),N=L.length,q=quests(),left=q.filter(x=>!x.done),hk=heroOK(st.eq.h);
@@ -1132,7 +1138,7 @@ function makeQ(x,pool){const right=x.zh,seen=new Set([right]),opts=[right];
   const same=shuffle(pool.filter(y=>y.w!==x.w&&y.pos===x.pos)),other=shuffle(pool.filter(y=>y.w!==x.w&&y.pos!==x.pos));
   for(const y of [...same,...other]){if(!y.zh||seen.has(y.zh))continue;seen.add(y.zh);opts.push(y.zh);if(opts.length===4)break}
   const o=shuffle(opts);return {w:x.w,opts:o,ans:o.indexOf(right)}}
-function levelWords(){const learning=shuffle(all().filter(x=>inTarget(x)&&!st.wrong[x.w]&&(stOf(x.w)===1||(stOf(x.w)===2&&chance('q'+x.w,MQ))))),fresh=newList();
+function levelWords(){const learning=shuffle(all().filter(x=>inTarget(x)&&!st.wrong[x.w]&&(stOf(x.w)>=1&&apr(x,st.cards[x.w],'q')))),fresh=newList();
   const a=learning.slice(0,5),b=fresh.slice(0,10-a.length),c=a.length+b.length<10?learning.slice(5,5+10-a.length-b.length):[];
   return shuffle([...a,...b,...c])}
 function startQuiz(mode){if(waitCloud())return;if(mode!=='wrong'&&wFull()){toast(`錯題本滿了（${wCnt()} / ${wCap()}），先克服錯題或擴充`);qz=null;view='quiz';render();return}const pool=all().filter(inTarget);const src=mode==='wrong'?shuffle(wrongList().filter(inTarget)).slice(0,10):levelWords();
@@ -1221,7 +1227,7 @@ function vList(){const q=listQ.trim().toLowerCase(),A=(listF==='daily'?all().sli
   <div class="seg" role="group" aria-label="篩選" style="margin-top:10px">${f('all','全部')}${f('0','未學')}${f('1','學習中')}${f('2','熟練')}${f('wrong','錯題')}${f('daily','每日新增')}${f('own','我加的')}${f('mine','我改的')}${EXD&&exMarkOn()?f('exam','歷屆考過'):''}</div>
   <div class="seg" role="group" aria-label="難度" style="margin-top:8px"><button type="button" data-ld="all"${listD==='all'?' class="on"':''}>全部難度</button>${LV.map((n,i)=>`<button type="button" data-ld="${i}"${listD===String(i)?' class="on"':''}>${n} <span class="note">${all().filter(x=>lvOf(x)===i).length}</span></button>`).join('')}</div>
   <p class="note">難度：簡單＝國中基礎・普通＝國中進階到高中初級・困難＝高中 Level 3–4（統測主力）・極難＝Level 5–6・地獄＝7000 字以外或艱澀片語。新單字和關卡題目都是隨機出，不照難度也不照字母。</p>
-  <div class="list">${A.slice(0,listN).map(x=>{const s=stOf(x.w);return `<div class="it"><div class="row" style="justify-content:space-between"><span><span class="t">${esc(x.w)}</span> <span class="note">${esc(x.pos)}</span> ${esc(x.zh)}</span><span class="row">${exTag(x)}${dlH(x,1)}<span class="pill s${s}">${STN[s]}</span>${st.wrong[x.w]?'<span class="pill s0">錯題</span>':''}<button type="button" data-edw="${esc(x.w)}">✏️ 修改</button>${x.ed?`<span class="pill exm" title="你改過這個字">${x.ed===2?'已採用':'我改的・待審'}</span>`:''}${x.own?`<button type="button" data-del="${esc(x.w)}"${arm==='d:'+x.w?' class="arm"':''}>${arm==='d:'+x.w?'確定刪除':'刪除'}</button>`:''}</span></div>${(()=>{const e=exOf(x);return `<div class="exl"><div class="row" style="gap:6px;margin:2px 0">${sayBtns(x.w,'發音')}</div>${e?(exOpen.has(x.w)?`<div class="en">${esc(e[0])}</div>${e[1]?`<div class="exz">${esc(e[1])}</div>`:''}<div class="row" style="gap:6px;margin-top:2px">${sayBtns(e[0],'例句')}${exBtn(x.w,true)}</div>`:`<div class="row" style="gap:6px;margin-top:2px">${exBtn(x.w,false)}</div>`):''}</div>`})()}${editW===x.w?editH(x):''}</div>`}).join('')}</div>
+  <div class="list">${A.slice(0,listN).map(x=>{const s=stOf(x.w);return `<div class="it"><div class="row" style="justify-content:space-between"><span><span class="t">${esc(x.w)}</span> <span class="note">${esc(x.pos)}</span> ${esc(x.zh)}</span><span class="row">${exTag(x)}${dlH(x,1)}<span class="pill s${s}">${STN[s]}</span>${s?(()=>{const c=st.cards[x.w],g=pfS(c);return `<span class="pill pf${g}" title="連對 ${okOf(c)} 次">${PFN[g]}・連對 ${okOf(c)}</span>`})():''}${st.wrong[x.w]?'<span class="pill s0">錯題</span>':''}<button type="button" data-edw="${esc(x.w)}">✏️ 修改</button>${x.ed?`<span class="pill exm" title="你改過這個字">${x.ed===2?'已採用':'我改的・待審'}</span>`:''}${x.own?`<button type="button" data-del="${esc(x.w)}"${arm==='d:'+x.w?' class="arm"':''}>${arm==='d:'+x.w?'確定刪除':'刪除'}</button>`:''}</span></div>${(()=>{const e=exOf(x);return `<div class="exl"><div class="row" style="gap:6px;margin:2px 0">${sayBtns(x.w,'發音')}</div>${e?(exOpen.has(x.w)?`<div class="en">${esc(e[0])}</div>${e[1]?`<div class="exz">${esc(e[1])}</div>`:''}<div class="row" style="gap:6px;margin-top:2px">${sayBtns(e[0],'例句')}${exBtn(x.w,true)}</div>`:`<div class="row" style="gap:6px;margin-top:2px">${exBtn(x.w,false)}</div>`):''}</div>`})()}${editW===x.w?editH(x):''}</div>`}).join('')}</div>
   ${A.length>listN?`<button type="button" data-lmore="1" style="width:100%;min-height:48px">顯示更多（還有 ${A.length-listN} 個）</button>`:A.length>120?'<p class="note">已顯示全部。</p>':''}`}
 /* 存修改：作者（測試版）直接改正式版；同學存在自己的進度，並排進「同學加的」等作者審核 */
 /* v2.19：單字覆寫寫入。以前作者改單字是「先 toast 成功、後才送 upsert」，而且沒有檢查寫回的資料列；
@@ -1660,19 +1666,24 @@ const TT={auto:['依等級自動',0],t1:['單字獵人',20],t2:['錯題終結者
 const frCls=f=>FR[f]?f:'fr0';
 /* 成就稱號（data/titles.json）：完成任務解鎖、不販售；銅 title-t1／銀 title-t2／金 title-t3。和商店稱號（TT）分開，st.achU 記錄已解鎖的 id */
 const ACHL=(()=>{const x=hxData('titles.json');return Array.isArray(x)?x.filter(t=>t&&t.id&&t.name&&t.req&&!TT[t.id]):[]})(),ACHT=Object.fromEntries(ACHL.map(t=>[t.id,t]));
-const ACHD={mastered:['📚 單字累積','熟練 {n} 個單字'],wrong_cleared:['📕 錯題克服','克服 {n} 個錯題'],login_streak:['🌙 作息堅持','連續學習 {n} 天（看最高紀錄）'],battle_wins:['⚔️ 對戰逆襲','對戰累計勝 {n} 場'],hard_clear:['🔥 難度挑戰','測驗關卡過關 {n} 次（一半以上是困難以上的字）'],hell_clear:['🔥 難度挑戰','測驗關卡過關 {n} 次（一半以上是地獄字）'],hell_perfect:['🔥 難度挑戰','測驗關卡全對 {n} 次（一半以上是地獄字）'],tag_pct:['🎯 檢定目標','「{t}」單字熟練 {n}%']};
+const ACHD={mastered:['📚 單字累積','熟練 {n} 個單字'],wrong_cleared:['📕 錯題克服','克服 {n} 個錯題'],login_streak:['🌙 作息堅持','連續學習 {n} 天（看最高紀錄）'],battle_wins:['⚔️ 對戰逆襲','對戰累計勝 {n} 場'],hard_clear:['🔥 難度挑戰','測驗關卡過關 {n} 次（一半以上是困難以上的字）'],hell_clear:['🔥 難度挑戰','測驗關卡過關 {n} 次（一半以上是地獄字）'],hell_perfect:['🔥 難度挑戰','測驗關卡全對 {n} 次（一半以上是地獄字）'],tag_pct:['🎯 檢定目標','「{t}」單字熟練 {n}%'],prof_stage:['🌱 熟練度','累計 {n} 個單字達到「{s}」']};
 const titleCss=t=>ACHT[t]&&/^title-t[123]$/.test(ACHT[t].css||'')?ACHT[t].css:'';
 function achStat(){const A=st.ach||{},W=all(),tg={};
-  return {mastered:W.filter(x=>stOf(x.w)===2).length,wrong_cleared:st.wfixed||0,login_streak:Math.max(A.bestSk||0,streak()),battle_wins:A.bw!=null?A.bw:(st.btHist||[]).filter(x=>x.r==='win').length,hard_clear:A.hard||0,hell_clear:A.hell||0,hell_perfect:A.hellP||0,
+  return {mastered:W.filter(x=>stOf(x.w)===2).length,wrong_cleared:st.wfixed||0,login_streak:Math.max(A.bestSk||0,streak()),battle_wins:A.bw!=null?A.bw:(st.btHist||[]).filter(x=>x.r==='win').length,hard_clear:A.hard||0,hell_clear:A.hell||0,hell_perfect:A.hellP||0,prof:(()=>{const M=new Set(Array.isArray(st.mset)?st.mset:[]),n=[0,0,0,0];for(const w in st.cards){const r=pfR(w,st.cards[w],M);for(let k=1;k<=r;k++)n[k]++}return n})(),
     tag:t=>{if(tg[t]==null){const T=W.filter(x=>Array.isArray(x.tags)&&x.tags.includes(t));tg[t]=T.length?Math.floor(T.filter(x=>stOf(x.w)===2).length*100/T.length):0}return tg[t]}}}
-const achVal=(S,t)=>t.req.type==='tag_pct'?S.tag(t.req.tag):(S[t.req.type]||0);
+const achVal=(S,t)=>t.req.type==='tag_pct'?S.tag(t.req.tag):t.req.type==='prof_stage'?(S.prof[Math.max(1,Math.min(3,+t.req.stage||1))]||0):(S[t.req.type]||0);
 function achCheck(quiet){if(!ACHL.length||!nick()||TESTQ)return;const S=achStat(),U=new Set(st.achU||[]),A={...(st.ach||{})},nw=[];A.bestSk=Math.max(A.bestSk||0,S.login_streak);
   for(const t of ACHL)if(!U.has(t.id)&&achVal(S,t)>=t.req.count){U.add(t.id);nw.push(t)}
   if(!nw.length&&A.bestSk===(st.ach||{}).bestSk)return;st.ach=A;st.achU=[...U];save();if(!quiet)for(const t of nw)toast(`🏅 解鎖稱號「${t.name}」！到「我的資料」換上`)}
 function achH(){if(!ACHL.length)return '';achCheck(true);const S=achStat(),U=new Set(st.achU||[]),G={};for(const t of ACHL){const g=(ACHD[t.req.type]||['🏅 其他'])[0];(G[g]=G[g]||[]).push(t)}
-  return `<h3>🏅 成就稱號 <span class="note">已解鎖 ${ACHL.filter(t=>U.has(t.id)).length} / ${ACHL.length}・完成任務解鎖，不能用鑽石買</span></h3>${Object.entries(G).map(([g,L])=>`<div class="it" style="margin-bottom:8px"><b>${esc(g)}</b>${L.map(t=>{const v=achVal(S,t),ok=U.has(t.id),on=st.eq.t===t.id,unit=t.req.type==='tag_pct'?'%':'',d=(ACHD[t.req.type]||['','{n}'])[1].replace('{n}',t.req.count).replace('{t}',t.req.tag||''),pct=Math.min(100,Math.round(v*100/t.req.count));
-    return `<div style="display:flex;align-items:center;gap:10px;justify-content:space-between;padding:6px 0;border-top:1px dashed rgba(0,0,0,.12)"><span style="min-width:0;flex:1"><span class="ttl ${titleCss(t.id)}"${ok?'':' style="filter:grayscale(1);opacity:.55"'}>${esc(t.name)}</span> <span class="note">${esc(d)}・${ok?'✅ 已解鎖':`${Math.min(v,t.req.count)}${unit} / ${t.req.count}${unit}`}</span>${ok?'':`<span style="display:block;height:5px;border-radius:3px;background:rgba(0,0,0,.1);margin-top:4px;overflow:hidden"><i style="display:block;height:100%;width:${pct}%;background:#f59e0b"></i></span>`}</span>${ok?`<button type="button" data-acht="${esc(t.id)}"${on?' disabled':''}>${on?'使用中':'換上'}</button>`:''}</div>`}).join('')}</div>`).join('')}`}
-document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-acht]');if(!b)return;const t=ACHT[b.dataset.acht];if(!t||!(st.achU||[]).includes(t.id))return;st.eq={...st.eq,t:t.id};save();render();toast(`已換上稱號「${t.name}」`)});
+  return `<h3>🏅 成就稱號 <span class="note">已解鎖 ${ACHL.filter(t=>U.has(t.id)).length} / ${ACHL.length}・完成任務解鎖，不能用鑽石買</span></h3>${Object.entries(G).map(([g,L])=>`<div class="it" style="margin-bottom:8px"><b>${esc(g)}</b>${L.map(t=>{const v=achVal(S,t),ok=U.has(t.id),on=st.eq.t===t.id,unit=t.req.type==='tag_pct'?'%':'',d=(ACHD[t.req.type]||['','{n}'])[1].replace('{n}',t.req.count).replace('{t}',t.req.tag||'').replace('{s}',PFN[+t.req.stage||1]||''),pct=Math.min(100,Math.round(v*100/t.req.count));
+    return `<div style="display:flex;align-items:center;gap:10px;justify-content:space-between;padding:6px 0;border-top:1px dashed rgba(0,0,0,.12)"><span style="min-width:0;flex:1"><span class="ttl ${titleCss(t.id)}"${ok?'':' style="filter:grayscale(1);opacity:.55"'}>${esc(t.name)}</span> <span class="note">${esc(d)}・${ok?'✅ 已解鎖':`${Math.min(v,t.req.count)}${unit} / ${t.req.count}${unit}`}</span>${ok?'':`<span style="display:block;height:5px;border-radius:3px;background:rgba(0,0,0,.1);margin-top:4px;overflow:hidden"><i style="display:block;height:100%;width:${pct}%;background:#f59e0b"></i></span>`}</span>${ok?`<button type="button" data-acht="${esc(t.id)}"${on?' class="on"':''}>${on?'卸下':'換上'}</button>`:''}</div>`}).join('')}</div>`).join('')}`}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-acht]');if(!b)return;const t=ACHT[b.dataset.acht];if(!t||!(st.achU||[]).includes(t.id))return;const off=st.eq.t===t.id;st.eq={...st.eq,t:off?'auto':t.id};save();render();toast(off?'已卸下稱號，改回依等級自動':`已換上稱號「${t.name}」`)});
+function vAch(){const old=ownK('t').filter(k=>k!=='auto'&&TT[k]);return `<h2>🏅 成就</h2><div class="row" style="align-items:center;gap:10px;margin:6px 0 10px"><span class="note">目前稱號</span><span class="ttl ${titleCss(st.eq.t)}">${esc(myTitle())}</span>${st.eq.t&&st.eq.t!=='auto'?'<button type="button" id="achOff">卸下</button>':''}</div>
+  ${achH()||'<p class="note">讀不到成就資料（data/titles.json）。</p>'}${old.length?`<h3>🛒 以前買的稱號 <span class="note">商店已不再賣稱號，買過的還是可以用</span></h3><div class="goods">${old.map(k=>goodH('t',k,true)).join('')}</div>`:''}`}
+document.addEventListener('click',e=>{if(!(e.target.closest&&e.target.closest('#achOff')))return;st.eq={...st.eq,t:'auto'};save();render();toast('已卸下稱號，改回依等級自動')});
+/* 抽獎：先做空殼，扣款與獎池等玩法和碎片經濟定案後再接 */
+function vGacha(){return `<h2>🎰 轉盤抽獎</h2><div class="mbox" style="text-align:center;padding:22px 12px"><div style="font-size:64px;line-height:1">🎡</div><h3 style="margin:10px 0 4px">即將開放</h3><p class="note">轉盤抽獎還在設計中，玩法和獎品確定後會在這裡開放。<br>目前不會扣任何鑽石。</p><button type="button" data-v="home" style="margin-top:10px">回主畫面</button></div>`}
 const titleName=(t,xp)=>t&&t!=='auto'&&TT[t]?TT[t][0]:t&&ACHT[t]?ACHT[t].name:titleOf(level(xp||0));
 const myTitle=()=>titleName(st.eq.t,st.xp);
 function weekStart(){const d=today(),w=new Date(d+'T00:00').getDay();return addD(d,-((w+6)%7))}
@@ -1698,19 +1709,24 @@ function goodPv(kind,k){if(kind==='a')return `<span class="pv"><span class="mini
 function goodH(kind,k,mine){const T=SHOPK[kind][1](),it=T[k],nm=kind==='t'&&k==='auto'?'依等級自動':it[0],pr=it[1],own=ownK(kind).includes(k),on=st.eq[kind]===k,ak='buy'+kind+k,arming=arm===ak;
   const ds=kind==='h'||kind==='b'||kind==='a'?it[2]:'',fr=kind==='h'&&FREEH()&&!own&&it[1]>0;
   return `<button type="button" class="good${on?' on':''}${arming?' arm':''}" data-buy="${kind}:${k}">${goodPv(kind,k)}<span class="nm">${esc(nm)}</span>${ds?`<span class="ds">${esc(ds)}</span>`:''}<span class="pr${own?' own':''}">${on||(kind==='a'&&k==='a0'&&!st.eq.a)?'✓ 使用中':own?(mine?'點一下換上':'已擁有・點一下換上'):kind==='a'&&k.startsWith('ah')?'🎁 買角色就送':fr?`🎁 限免拿走（原價 💎${pr}）`:arming?`確定花 💎${pr}？`:pr?`💎 ${pr}`:'免費'}</span></button>`}
-function vShop(){const T=shopTab==='v'?null:SHOPK[shopTab][1](),keys=T?Object.keys(T):[];
+function vShop(){if(shopTab==='t')shopTab='h';const T=shopTab==='v'?null:SHOPK[shopTab][1](),keys=T?Object.keys(T):[];
   const ownN=k=>k==='v'?voiceList().filter(x=>x.free||(st.ownV||[]).includes(x.id)).length:ownK(k).length,allN=k=>k==='v'?voiceList().length:Object.keys(SHOPK[k][1]()).length;
   return `<h2>🛒 鑽石商店</h2>
   <div class="diab"><span>我的鑽石 <b>💎 ${st.dia||0}</b></span><button type="button" data-go="profile" style="min-height:40px">看我擁有的東西</button></div>
-  ${FREEH()?`<div class="banner" style="margin-top:8px">🎉 <b>角色限時免費到 12/25！</b>這段期間點角色就能免費拿到，之後也會一直留著（還會送那個角色的頭像）。</div>`:''}<p class="note" style="margin:8px 0 0">用每天背單字、打關卡賺來的 💎 買角色、背景、外框、稱號和聲音。點一次看價錢，再點一次「確定」才會扣鑽石；買過的東西點一下就能換上。</p>
-  <div class="stabs" role="tablist" aria-label="商品種類">${Object.entries(SHOPK).map(([k,[l]])=>`<button type="button" role="tab" data-stab="${k}" aria-selected="${shopTab===k}"${shopTab===k?' class="on"':''}>${l} <small>${ownN(k)}/${allN(k)}</small></button>`).join('')}</div>
+  ${FREEH()?`<div class="banner" style="margin-top:8px">🎉 <b>角色限時免費到 12/25！</b>這段期間點角色就能免費拿到，之後也會一直留著（還會送那個角色的頭像）。</div>`:''}<p class="note" style="margin:8px 0 0">用每天背單字、打關卡賺來的 💎 買角色、背景、外框和聲音（稱號改成在「🏅 成就」完成任務解鎖）。點一次看價錢，再點一次「確定」才會扣鑽石；買過的東西點一下就能換上。</p>
+  <div class="stabs" role="tablist" aria-label="商品種類">${Object.entries(SHOPK).filter(([k])=>k!=='t').map(([k,[l]])=>`<button type="button" role="tab" data-stab="${k}" aria-selected="${shopTab===k}"${shopTab===k?' class="on"':''}>${l} <small>${ownN(k)}/${allN(k)}</small></button>`).join('')}</div>
   ${shopTab==='v'?voiceH(false):`<div class="goods">${keys.map(k=>goodH(shopTab,k,false)).join('')}</div>`}
   ${shopTab==='a'?'<p class="note">角色頭像不用買：買了角色就會自動送你那個角色的頭像。</p>':shopTab==='h'?'<p class="note">角色會站在主畫面中間，對戰時也會用這個角色。買角色會送那個角色的頭像。</p>':shopTab==='b'?'<p class="note">背景會鋪滿整個主畫面。</p>':''}
   <p class="note">鑽石怎麼拿：每日登入 +${DIA.login}（連續第 3、6 天 +${DIA.d3}、第 7 天 +${DIA.d7}）・完成每日任務每項 +${DIA.quest}・回報問題一天一次 +${DIA.rep}・每升一級 +${DIA.lv}・每熟練 1 個字 +${DIA.mast}。</p>`}
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#repSend'))sendFeedback();const a=e.target.closest&&e.target.closest('a[data-go]');if(!a)return;e.preventDefault();sess=null;wc=null;go(a.dataset.go)});
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-stab]');if(!b)return;shopTab=b.dataset.stab;arm='';render()});
+function lockH(kind,k){const T=SHOPK[kind][1](),it=T[k],pr=priceOf(kind,k,it[1]),c=kind==='a'&&k.startsWith('ah')?'🎁 買角色就送':kind==='h'&&FREEH()&&it[1]>0?'🎁 限免中，到商店拿':pr>0?`💎 ${pr}`:'活動限定';
+  return `<button type="button" class="good lock" data-lockgo="${kind==='a'&&k.startsWith('ah')?'h':kind}" aria-label="${esc(it[0])}（未擁有）">${goodPv(kind,k)}<span class="nm">${esc(it[0])}</span><span class="pr">${c}</span></button>`}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-lockgo],[data-shopgo]');if(!b)return;const k=b.dataset.lockgo||b.dataset.shopgo;if(SHOPK[k]&&k!=='t')shopTab=k;arm='';if(b.dataset.lockgo)toast('還沒擁有，帶你去商店看看');go('shop')});
+let pfTab='h';document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-pftab]');if(!b)return;pfTab=b.dataset.pftab;render()});
 function vProfile(){const l=level(st.xp),mineV=voiceList().filter(x=>x.free||(st.ownV||[]).includes(x.id));
-  const sec=(kind,title)=>`<h3>${title} <span class="note">已擁有 ${ownK(kind).filter(k=>SHOPK[kind][1]()[k]).length} / ${Object.keys(SHOPK[kind][1]()).length}</span></h3><div class="goods">${ownK(kind).filter(k=>SHOPK[kind][1]()[k]).map(k=>goodH(kind,k,true)).join('')}</div>`;
+  const sec=(kind,title)=>{const T=SHOPK[kind][1](),own=ownK(kind).filter(k=>T[k]),ks=Object.keys(T);return `<h3>${title} <span class="note">已擁有 ${own.length} / ${ks.length}</span></h3><div class="goods">${own.map(k=>goodH(kind,k,true)).join('')}${ks.filter(k=>!own.includes(k)).map(k=>lockH(kind,k)).join('')}</div>`};
+  const PT=[['h','🧙 角色'],['a','🙂 頭像'],['b','🏞️ 背景'],['f','🖼️ 外框'],['v','🔊 聲音']];if(!PT.some(x=>x[0]===pfTab))pfTab='h';
   return `<h2>個人造型</h2>
   <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:10px"><span class="ava big ${frCls(st.eq.f)}" role="img" aria-label="我的頭像"><span class="pic" id="pvPic"></span><span class="lvb">${l}</span></span>
    <div><div style="font-size:22px;font-weight:800">${esc(nick())}</div><span class="ttl ${titleCss(st.eq.t)}">${esc(myTitle())}</span><p class="note" style="margin:6px 0 0">💎 ${st.dia||0} 顆鑽石・Lv${l}</p></div></div>
@@ -1719,10 +1735,10 @@ function vProfile(){const l=level(st.xp),mineV=voiceList().filter(x=>x.free||(st
   <input type="file" id="avFile" accept="image/*" hidden>
   <p class="note">圖片會裁成正方形並縮小，只存在這台裝置，不會傳給好友或作者。要用照片當頭像，下面的頭像選「名字／照片」。</p>
   <h3>名稱</h3><div class="row" style="align-items:center"><input id="meN" maxlength="12" value="${esc(nick())}" style="flex:1 1 160px"><button type="button" id="meNs">改名</button></div>
-  <p class="note" style="margin-top:14px">下面只列出<b>你已經擁有</b>的東西，點一下就能換上。想買新的請到 <a href="#shop" data-go="shop">🛒 鑽石商店</a>。</p>
-  ${sec('a','🙂 頭像')}${sec('h','🧙 角色')}${sec('b','🏞️ 背景')}${sec('f','🖼️ 外框')}${sec('t','🏷️ 稱號')}${achH()}
-  ${voiceH(true)}
-  <a href="#shop" class="btn shoplink" data-go="shop" role="button">🛒 鑽石商店（角色・背景・外框・稱號・聲音）</a>`}
+  <p class="note" style="margin-top:14px">已擁有的點一下就能換上；灰色有 🔒 的還沒擁有，點一下會帶你去 <a href="#shop" data-go="shop">🛒 鑽石商店</a>。稱號請到主畫面的「🏅 成就」。</p>
+  <div class="stabs" role="tablist" aria-label="造型種類">${PT.map(([k,t])=>`<button type="button" role="tab" data-pftab="${k}" aria-selected="${pfTab===k}"${pfTab===k?' class="on"':''}>${t}</button>`).join('')}</div>
+  ${pfTab==='v'?voiceH(true):sec(pfTab,PT.find(x=>x[0]===pfTab)[1])}
+  <a href="#shop" class="btn shoplink" data-go="shop" role="button">🛒 鑽石商店（角色・背景・外框・聲音）</a>`}
 function buy(kind,k){const T=SHOPK[kind]&&SHOPK[kind][1]?SHOPK[kind][1]():null;if(!T||!T[k])return;
   if(kind==='a'&&(k==='a0'||k.startsWith('ah'))){if(ownK('a').includes(k)){st.eq={...st.eq,a:k};arm='';save();render();toast(`已換上「${T[k][0]}」`)}else{shopTab='h';toast(`先買「${HEROES[k.slice(2)][0]}」角色，就會送這個頭像`);render()}return}const nm=kind==='t'&&k==='auto'?'依等級自動':T[k][0],pr=priceOf(kind,k,T[k][1]);
   if(!st.own[kind])st.own={...st.own,[kind]:[]};
@@ -2335,8 +2351,8 @@ function btCdTick(){const c=CD;if(!c)return;if(!BT||BT.over||BT.sa!==c.sa){btCdC
   if(!BT.roomStarted){BT.roomStarted=true;BT.qid=1;btNextQ();if(!BT.bot)btSend();if(view==='battle')render()}
   setTimeout(()=>{if(c.el)c.el.remove();if(CD===c)CD=null},600)}
 function vBattle(){btAuto();if(!BT&&!MM&&wFull())return `<h2>⚔️ 單字對戰</h2>`+wBlockH('對戰');if(MM&&(!BT||(BT.mm&&!BT.opp&&!BT.over)))return `<h2>⚔️ 單字對戰</h2><div class="empty"><div class="big">🔎 正在找對手…</div><p>已經找了 <b id="mmSec">${MM.sec||0}</b> 秒…（最多等 45 秒，沒人就改打機器人）</p><p class="note">系統會在資料庫中尋找尚未過期的等待房間；配對不到真人時會改由機器人陪你練習。</p><div class="row" style="justify-content:center"><button type="button" id="mmAI">不等了，打機器人</button><button type="button" id="mmX">取消</button></div></div>`;
-  if(!BT)return `<h2>⚔️ 單字對戰</h2><button type="button" class="pri" id="mmGo" style="width:100%;min-height:58px;font-size:20px;margin:6px 0 12px">🎲 隨機配對</button><p class="note" style="margin-top:-6px">按下去就開始幫你找對手。</p><p>或是兩個人輸入<b>同一個房間代碼</b>對戰。每人 ${BMAX} 滴血（藍色騎士 120），答對單字就攻擊，先把對方打到 0 的人贏。</p>
-  <div class="mbox"><b>⚔️ 攻擊</b>：答對打對方 −${BATK}，答錯自己 −${BMISS}。<br><b>🛡️ 減傷</b>：血量 30 以下，受到的傷害自動減少 40%。<br><b class="potI">＋</b> <b>回血藥水</b>：每場 ${BHN} 瓶（橘色勇者 4 瓶），按一下 +${BHEAL} 血（橘色勇者 +20），每次用完要冷卻 ${BCD/1000} 秒。<br><b>🦸 角色被動</b>：每個角色都有自己的被動技能，有些會在喝藥水時發動。詳細請到「商店 → 角色」看角色說明。<br><span class="note">隨機配對沒有同學在線上時，會由電腦角色陪你練習；世界排行也有電腦角色一起排名。</span></div>
+  if(!BT)return `<h2>⚔️ 單字對戰</h2><button type="button" class="pri" id="mmGo" style="width:100%;min-height:58px;font-size:20px;margin:6px 0 12px">🎲 隨機配對</button><div class="row" style="margin-top:-6px;align-items:center;justify-content:space-between"><span class="note">按下去就開始幫你找對手。</span><button type="button" data-shopgo="h" style="min-height:40px">🧙 換角色 →</button></div><p>或是兩個人輸入<b>同一個房間代碼</b>對戰。每人 ${BMAX} 滴血（藍色騎士 120），答對單字就攻擊，先把對方打到 0 的人贏。</p>
+  <details class="mbox"><summary style="cursor:pointer;font-weight:800">查看對戰規則 ▾</summary><b>⚔️ 攻擊</b>：答對打對方 −${BATK}，答錯自己 −${BMISS}。<br><b>🛡️ 減傷</b>：血量 30 以下，受到的傷害自動減少 40%。<br><b class="potI">＋</b> <b>回血藥水</b>：每場 ${BHN} 瓶（橘色勇者 4 瓶），按一下 +${BHEAL} 血（橘色勇者 +20），每次用完要冷卻 ${BCD/1000} 秒。<br><b>🦸 角色被動</b>：每個角色都有自己的被動技能，有些會在喝藥水時發動。詳細請到「商店 → 角色」看角色說明。<br><span class="note">隨機配對沒有同學在線上時，會由電腦角色陪你練習；世界排行也有電腦角色一起排名。</span></details>
   <h3>進入房間</h3><div class="row"><input id="btCode" maxlength="8" placeholder="房間代碼，例如 ABCD" style="text-transform:uppercase;max-width:220px" autocomplete="off"><button type="button" class="pri" id="btGo">進入</button><button type="button" id="btRand">隨機產生代碼</button></div>
   <p class="note">把代碼用 LINE 傳給同學，兩個人都按「進入」就會開始。勝利 +15 XP，輸了也有 +5 XP。題目從你設定的難度範圍出。</p>
   ${btHistH()}
