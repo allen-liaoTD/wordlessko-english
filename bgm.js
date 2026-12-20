@@ -1,5 +1,5 @@
 /* 詞窮必敗・背景音樂與音效（獨立檔，index.html 只用一行 <script src="bgm.js"></script> 載入）
-   - 主畫面與一般頁面：bgm/bgm_home_xmas.mp3；對戰畫面：bgm/bgm_battle_xmas.mp3
+   - 主畫面與一般頁面：bgm/bgm_home_xmas.mp3；對戰畫面：bgm/bgm_battle_xmas.mp3；抽獎／聖誕活動頁：bgm/bgm_bonus_xmas.mp3
    - 用到哪首才建立／載入哪首（lazy loading），音量 0.35、循環播放
    - 對戰畫面先安靜，等倒數歸零呼叫 BGM.go() 才開始播戰鬥音樂
    - 瀏覽器擋自動播放時，等使用者第一次點畫面再播
@@ -8,7 +8,7 @@
 (function () {
 'use strict';
 const BASE = /測試版/.test(document.title) ? '../' : '';   // 測試版頁面在 staging/ 底下
-const SRC = { home: BASE + 'bgm/bgm_home_xmas.mp3', battle: BASE + 'bgm/bgm_battle_xmas.mp3' };
+const SRC = { home: BASE + 'bgm/bgm_home_xmas.mp3', battle: BASE + 'bgm/bgm_battle_xmas.mp3', bonus: BASE + 'bgm/bgm_bonus_xmas.mp3' };
 const VOL = 0.35, KEY = 'bgmMute';
 const tracks = {};            // 只在第一次需要時建立
 let want = '', cur = '', battleGo = false, unlocked = false, btn = null, ac = null;
@@ -30,7 +30,7 @@ function apply() {
 function scene() {
   const inBattle = !!document.querySelector('.arena');
   if (!inBattle) battleGo = false;
-  const next = inBattle ? (battleGo ? 'battle' : '') : 'home';
+  const next = inBattle ? (battleGo ? 'battle' : '') : document.querySelector('.gc') ? 'bonus' : 'home';   // 抽獎／聖誕活動頁（測試版）換活動音樂
   if (next !== want) { want = next; apply(); }
 }
 function onFirstTap() {

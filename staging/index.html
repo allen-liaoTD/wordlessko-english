@@ -23,7 +23,11 @@
     if (html.indexOf('<title>詞窮必敗｜Wordless KO</title>') < 0) throw new Error('找不到標題');
     html = html.replace('<title>詞窮必敗｜Wordless KO</title>', '<title>詞窮必敗（測試版）</title>');
     html = html.replace('<script src="hero-art.js"><\/script>', '<script src="../hero-art.js"><\/script>');
-    html = html.replace('<script src="bgm.js"><\/script>', '<script src="../bgm.js"><\/script>');
+    html = html.replace('<script src="bgm.js"><\/script>', '<script src="../xmas-skins.js"><\/script><script src="../gacha.js"><\/script><script src="../bgm.js"><\/script>');
+    // 抽獎模組（只有測試版載入）＋聖誕素材路徑改到上一層
+    html = html.replace('</head>', '<link rel="stylesheet" href="../gacha.css"></head>');
+    html = html.replace('<link rel="stylesheet" href="xmas.css">', '<link rel="stylesheet" href="../xmas.css">');
+    html = html.replace('<script src="xmas-art.js"><\/script>', '<script src="../xmas-art.js"><\/script>');
     document.open(); document.write(html); document.close();
   } catch (e) {
     document.body.textContent = '測試版載入失敗（' + (e && e.message) + '），請重新整理。';

@@ -915,7 +915,7 @@ function hsInit(){document.querySelectorAll(HS_SEL).forEach(el=>{if(!el.parentNo
   hsUpd(el)})}
 window.addEventListener('resize',()=>document.querySelectorAll(HS_SEL).forEach(hsUpd));
 function applyZoom(){try{const z=+st.zoom||1;document.body.style.zoom=z===1||view==='home'?'':String(z)}catch(e){}}
-{const _r=render;render=function(){_r();if(sayW)sayUI(sayW);applyZoom();hsInit();payQuest();setHH();if(view==='home')requestAnimationFrame(placeBg)}}
+{const _r=render;render=function(){_r();if(STAGE&&window.HX_GACHA)HX_GACHA.tick();if(sayW)sayUI(sayW);applyZoom();hsInit();payQuest();setHH();if(view==='home')requestAnimationFrame(placeBg)}}
 /* 主畫面填滿：量出上方標題列的高度，主畫面背景補滿剩下的高度 */
 function setHH(){try{const m=$('main');if(!m)return;const z=+st.zoom||1;document.documentElement.style.setProperty('--hh',Math.round((m.getBoundingClientRect().top+window.scrollY)/z)+'px')}catch(e){}}
 window.addEventListener('resize',setHH);
@@ -1693,7 +1693,7 @@ function vStudy(){const {due,nw}=poolCounts(),Q=st.quiz||{};return `<h2>📖 學
   <button type="button" class="good" data-v="learn"><span style="font-size:44px">🃏</span><span class="nm">背單字</span><span class="ds">今天要複習 ${due} 個・新字 ${nw} 個可學</span></button>
   <button type="button" class="good" data-v="quiz"><span style="font-size:44px">🎯</span><span class="nm">測驗關卡</span><span class="ds">目前第 ${Q.lv||1} 關・10 題答對 7 題過關</span></button></div>
   <p class="note">背單字用來認識新字和複習；測驗關卡用選擇題檢查有沒有記住。</p>`}
-function vGacha(){return `<h2>🎰 轉盤抽獎</h2><div class="mbox" style="text-align:center;padding:22px 12px"><div style="font-size:64px;line-height:1">🎡</div><h3 style="margin:10px 0 4px">即將開放</h3><p class="note">轉盤抽獎還在設計中，玩法和獎品確定後會在這裡開放。<br>目前不會扣任何鑽石。</p><button type="button" data-v="home" style="margin-top:10px">回主畫面</button></div>`}
+function vGacha(){if(STAGE&&window.HX_GACHA){queueMicrotask(()=>HX_GACHA.draw());return HX_GACHA.view()}return `<h2>🎰 轉盤抽獎</h2><div class="mbox" style="text-align:center;padding:22px 12px"><div style="font-size:64px;line-height:1">🎡</div><h3 style="margin:10px 0 4px">即將開放</h3><p class="note">轉盤抽獎還在設計中，玩法和獎品確定後會在這裡開放。<br>目前不會扣任何鑽石。</p><button type="button" data-v="home" style="margin-top:10px">回主畫面</button></div>`}
 const titleName=(t,xp)=>t&&t!=='auto'&&TT[t]?TT[t][0]:t&&ACHT[t]?ACHT[t].name:titleOf(level(xp||0));
 const myTitle=()=>titleName(st.eq.t,st.xp);
 function weekStart(){const d=today(),w=new Date(d+'T00:00').getDay();return addD(d,-((w+6)%7))}
@@ -1994,7 +1994,8 @@ document.addEventListener('click',e=>{const b=e.target.closest('#logAdd,[data-lo
   else logSet(LOGP.items.filter((_,i)=>i!==+b.dataset.logd))});
 /* ---------- 公告與補償（db: ann/<id>，只有作者能寫） ---------- */
 /* 更新紀錄：每次更新都加一筆在最上面。更新進到公開版後，每個人的信箱會出現這則公告，可以簽收 💎10 */
-const CHANGELOG=[{v:'2026-12-20',t:'v2.22 更新：詞窮必敗',items:['🏷️ 遊戲改名「詞窮必敗｜Wordless KO」','❄️ 冰雪公主：冰凍改成 5 秒（不能作答、不能切換攻防），冰凍期間傷害 ×1.5','👑 黃金國王：倒下自動復活（整場 1 次，30 血＋無敵 3 秒）；藥水回血後對對手造成 5 點真實傷害','🧜‍♀️ 海之人魚：免死期間傷害改成 ×1.5','🏅 新增「成就」：稱號改成完成任務解鎖，有銅／銀／金框，雅思、托福分開','🌱 單字熟練度 4 階段（陌生、不太熟、有點熟、穩穩拿下），越熟越少出現，每階段第一次達成送鑽石','🏆 世界排行顯示頭像外框、等級和稱號','📖 「背單字」和「測驗關卡」合併成「學習」；主畫面新增「成就」、「抽獎（即將開放）」','🎨 個人造型改成分頁，沒擁有的也看得到（灰色＋🔒）','⚔️ 對戰規則預設收起來，新增「換角色」捷徑','⏱️ 真人對戰改用伺服器時間同步開始，兩邊一起倒數 3-2-1']},{v:'2026-12-19',t:'12/19 小更新',items:['📚 難度一律以字庫與覆寫資料為準，不再依英文單字字母長度自動分類','🏠 新增可拖曳、會吸附側邊並記住位置的懸浮回首頁按鈕']},{v:'2026-12-18c',t:'12/18 管理後台 2',items:['🔧 修復「管理後台」入口誤開「我的資料」','✏️ 作者改單字直接同步所有玩家；一般玩家修改改為送作者審核','✅ 錯題關卡結算依每題實際作答顯示 ✓／✗']},{v:'2026-12-18b',t:'12/18 管理後台',items:['🛠️ 新增輕量管理後台 admin.html（公告、回報、發鑽石、單字覆寫），權限由 Supabase 白名單判斷','📢 首頁顯示作者公告','💬 回報也會存進 Supabase 回報表']},{v:'2026-12-18',t:'12/18 更新',items:['🏠 首頁瘦身：隱藏歷屆試題、每日練習、新增單字入口','📦 單字庫支援多分類 JSON、標籤交集／聯集與 1 萬字擴充','⚡ 新增快刷模式，答對後自動進入下一題']},{v:'2026-12-17',t:'12/17 更新',items:['🦸 新角色：時間大師（時間錨點）、火焰老爺（灼燒）','⚔️ 角色平衡：橘色勇者 4 瓶藥水、藍色騎士減傷 20%、森林弓手 20% 暴擊、星光魔法師封印對手 5 秒、單字機器人自己換簡單題','✏️ 測驗結束後可以直接修改剛才答過的題目中文與難度','🔎 修正「隨機配對」有時卡在等待畫面：加入房間輪詢與狀態重送','🧪 新增測試版網址 /staging/（排行榜唯讀、房間獨立）']},{v:'2026-12-12',t:'12/12 大更新',items:['🔊 修好聽不到發音的問題：手機聲音和 瀏覽器語音會互相備援，多了「🔊 聲音檢查」','🛒 新增鑽石商店：角色 9 款、背景 8 款、頭像 14 款、外框、稱號、聲音','🙂 頭像可以買了；買角色會送那個角色的頭像','🏠 主畫面改成全螢幕背景，主角站在中間，點他會跟你說英文、做動作','📚「單字表」改名「單字本」；拍照和打字加字移到新的「➕ 新增單字」','✏️ 單字本每個字都能改中文和難度，會送給作者審核，同意後大家都看得到','📰 新增「每日練習」：每天一段英文聽力、一篇英文閱讀','➕ 字庫補到 3000 個字']}];
+const CHANGELOG=[{v:'2026-12-20s',stg:1,t:'v2.23 測試版：抽獎轉盤＋聖誕活動',items:['🎰 抽獎系統：一般抽獎（常駐）、聖誕限定抽獎、兌換商店三個分頁，有單抽、十連抽、跳過動畫，20 抽小保底、100 抽大保底','🎄 聖誕活動到 12/30：聖誕限定獎池＋倒數，進抽獎頁會換成聖誕活動音樂','🎅 兩套聖誕永久造型：洛倫、火焰老爺（待機、攻擊、防禦舉盾、勝利、失敗 5 種動作），抽到或用 60 聖誕碎片兌換，在抽獎頁換上','🎟️ 抽獎券：每日任務每完成 1 項得 1 張；對戰、測驗關卡、錯題關卡、背 10 個字每次 20% 掉 1 張；也可以用 💎 30 換 1 張','🧩 史詩／傳說通用碎片可以換整隻角色（30／50 片）']},{v:'2026-12-20',t:'v2.22 更新：詞窮必敗',items:['🏷️ 遊戲改名「詞窮必敗｜Wordless KO」','❄️ 冰雪公主：冰凍改成 5 秒（不能作答、不能切換攻防），冰凍期間傷害 ×1.5','👑 黃金國王：倒下自動復活（整場 1 次，30 血＋無敵 3 秒）；藥水回血後對對手造成 5 點真實傷害','🧜‍♀️ 海之人魚：免死期間傷害改成 ×1.5','🏅 新增「成就」：稱號改成完成任務解鎖，有銅／銀／金框，雅思、托福分開','🌱 單字熟練度 4 階段（陌生、不太熟、有點熟、穩穩拿下），越熟越少出現，每階段第一次達成送鑽石','🏆 世界排行顯示頭像外框、等級和稱號','📖 「背單字」和「測驗關卡」合併成「學習」；主畫面新增「成就」、「抽獎（即將開放）」','🎨 個人造型改成分頁，沒擁有的也看得到（灰色＋🔒）','⚔️ 對戰規則預設收起來，新增「換角色」捷徑','⏱️ 真人對戰改用伺服器時間同步開始，兩邊一起倒數 3-2-1']},{v:'2026-12-19',t:'12/19 小更新',items:['📚 難度一律以字庫與覆寫資料為準，不再依英文單字字母長度自動分類','🏠 新增可拖曳、會吸附側邊並記住位置的懸浮回首頁按鈕']},{v:'2026-12-18c',t:'12/18 管理後台 2',items:['🔧 修復「管理後台」入口誤開「我的資料」','✏️ 作者改單字直接同步所有玩家；一般玩家修改改為送作者審核','✅ 錯題關卡結算依每題實際作答顯示 ✓／✗']},{v:'2026-12-18b',t:'12/18 管理後台',items:['🛠️ 新增輕量管理後台 admin.html（公告、回報、發鑽石、單字覆寫），權限由 Supabase 白名單判斷','📢 首頁顯示作者公告','💬 回報也會存進 Supabase 回報表']},{v:'2026-12-18',t:'12/18 更新',items:['🏠 首頁瘦身：隱藏歷屆試題、每日練習、新增單字入口','📦 單字庫支援多分類 JSON、標籤交集／聯集與 1 萬字擴充','⚡ 新增快刷模式，答對後自動進入下一題']},{v:'2026-12-17',t:'12/17 更新',items:['🦸 新角色：時間大師（時間錨點）、火焰老爺（灼燒）','⚔️ 角色平衡：橘色勇者 4 瓶藥水、藍色騎士減傷 20%、森林弓手 20% 暴擊、星光魔法師封印對手 5 秒、單字機器人自己換簡單題','✏️ 測驗結束後可以直接修改剛才答過的題目中文與難度','🔎 修正「隨機配對」有時卡在等待畫面：加入房間輪詢與狀態重送','🧪 新增測試版網址 /staging/（排行榜唯讀、房間獨立）']},{v:'2026-12-12',t:'12/12 大更新',items:['🔊 修好聽不到發音的問題：手機聲音和 瀏覽器語音會互相備援，多了「🔊 聲音檢查」','🛒 新增鑽石商店：角色 9 款、背景 8 款、頭像 14 款、外框、稱號、聲音','🙂 頭像可以買了；買角色會送那個角色的頭像','🏠 主畫面改成全螢幕背景，主角站在中間，點他會跟你說英文、做動作','📚「單字表」改名「單字本」；拍照和打字加字移到新的「➕ 新增單字」','✏️ 單字本每個字都能改中文和難度，會送給作者審核，同意後大家都看得到','📰 新增「每日練習」：每天一段英文聽力、一篇英文閱讀','➕ 字庫補到 3000 個字']}];
+CHANGELOG.splice(0,CHANGELOG.length,...CHANGELOG.filter(c=>STAGE||!c.stg));/* stg:1＝只在測試版顯示的更新紀錄 */
 const CLGIFT=10;
 const clAnn=()=>CHANGELOG.map(c=>({id:'cl-'+c.v,title:'更新紀錄：'+c.t,text:c.items.map(x=>'・'+x).join('\n')+`\n\n謝謝大家一起用單字本，送你 💎${CLGIFT}！`,at:c.v+'T00:00:00',gn:CLGIFT}));
 const annAll=()=>[...clAnn(),...ANN];
@@ -2670,6 +2671,8 @@ try{const l=JSON.parse(localStorage.getItem(LSKEY)||'null');if(l&&l.cards)st=nor
 if(nick()&&!st.tutDone)setTimeout(()=>{if(tutI<0&&!st.tutDone)tutStart()},2600);
 // GitHub Pages standalone mode: no Claude SDK, remote database, or room service is initialized.
 window.__HXEV=(c)=>eval(c);
+/* 抽獎模組（gacha.js，只在測試版載入）讀寫存檔用的介面 */
+if(STAGE){window.HX_GAPI={st:()=>st,save,header,pop,toast,nick,today,day:()=>st.days&&st.days[today()]||{},heroes:()=>HEROES,shop:k=>SHOPK[k][1](),avbuy:AVBUY,fr:FR};const b=$('buildTag');if(b)b.textContent='v2.23 測試'}
 }
 
 </script>
