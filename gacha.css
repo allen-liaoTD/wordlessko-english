@@ -183,3 +183,11 @@
 .gc .gc-tabs{display:flex;gap:4px;padding:4px;width:100%;box-sizing:border-box;overflow:hidden}
 .gc .gc-tab{flex:1 1 0;min-width:0;white-space:nowrap;padding:0 4px;margin:0;font-size:13px;letter-spacing:0;overflow:hidden;text-overflow:ellipsis;min-height:40px}
 @media (max-width:380px){.gc .gc-tab{font-size:12px;padding:0 2px}}
+/* 跳過動畫：轉盤右下角的圖示按鈕 */
+.gc-skipb{position:absolute;right:6%;bottom:-8px;z-index:3;width:44px;height:44px;min-height:0;padding:0;border-radius:50%;border:2px solid #fff;background:rgba(76,29,149,.55);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.gc-skipb svg{width:22px;height:22px}
+.gc-skipb.on{background:linear-gradient(180deg,#22c55e,#15803d);box-shadow:0 0 0 3px rgba(34,197,94,.35),0 2px 6px rgba(0,0,0,.25)}
+.gc-skipb.on::after{content:"ON";position:absolute;top:-8px;right:-6px;font-size:9px;font-weight:900;background:#fff;color:#15803d;border-radius:6px;padding:0 3px}
+/* 抽獎券規則與今日進度 */
+.gc-rules ol{margin:6px 0;padding-left:20px}.gc-rules li{margin:3px 0}.gc-rules p{margin:4px 0 0}
+.gc-free{margin:6px 0;padding:6px 8px;border-radius:10px;background:rgba(124,58,237,.1)}.gc-free b{font-size:15px}
