@@ -171,7 +171,7 @@ function rulesH() { const td = API().today(), used = freeUsed(td), mx = FREE_MAX
   <div class="gc-free"><span>今日免費抽獎券：<b>${used} / ${mx}</b> 張</span><div class="gc-pbar"><i style="width:${Math.min(100, used / mx * 100)}%"></i></div></div>
   <ol><li><b>遊玩掉落</b>：對戰、測驗關卡、錯題關卡、背單字 10 個，每完成 1 次有 ${Math.round(T.drop_on_finish.chance * 100)}% 機率掉 1 張</li>
   <li><b>每日任務</b>：每完成 1 項得 ${T.daily_quest.per || 2} 張</li>
-  <li><b>連續登入</b>（7 天一輪）：第 1、3、5 天 ${L.odd || 5} 張；第 2、4、6 天 ${L.even || 10} 張；第 7 天 ${L.day7 || 50} 張</li>
+  <li><b>連續登入</b>（7 天一輪）：第 1、3、5 天 ${L.odd || 5} 張；第 2、4、6 天 ${L.even || 10} 張；第 7 天 ${L.day7 || 20} 張</li>
   <li><b>鑽石購買</b>：💎 ${T.buy_with_diamond.price} 換 1 張</li></ol>
   <p>前三種每天最多 <b>${mx} 張</b>（00:00 重置），超過的不會發；<b>鑽石購買不算在上限裡</b>，也不會被擋。</p></div>`; }
 function ticketBuyH() { const s = st(), tp = CFG.tickets.buy_with_diamond.price, d = s.dia || 0;
@@ -238,7 +238,7 @@ document.addEventListener('keydown', e => { const m = $('gcModal'); if (e.key ==
 const FREE_MAX = () => ((CFG.tickets.daily_free_cap || {}).max) || 100;
 function freeUsed(td) { const g = G(); if (!g.free || g.free.d !== td) g.free = { d: td, n: 0 }; return g.free.n; }
 function freeGive(n, td) { const g = G(), used = freeUsed(td), give = Math.max(0, Math.min(n, FREE_MAX() - used)); g.free.n += give; g.ticket += give; return give; }
-function loginTickets(c) { const L = CFG.tickets.login_streak || { odd: 5, even: 10, day7: 50 }; return c === 7 ? L.day7 : c % 2 ? L.odd : L.even; }
+function loginTickets(c) { const L = CFG.tickets.login_streak || { odd: 5, even: 10, day7: 20 }; return c === 7 ? L.day7 : c % 2 ? L.odd : L.even; }
 function tick() { const a = API(); if (!a || !a.st()) return; const s = st(); if (!s.nick && !(a.nick && a.nick())) return;
   const d = a.day() || {}, td = a.today(), g = G(), qd = s.qDia && s.qDia.d === td ? (s.qDia.got || []).length : 0;
   const now = { quest: qd, battle: d.battle || 0, qzc: d.qzc || 0, wqz: d.wqz || 0, w10: Math.floor(((d.new || 0) + (d.rev || 0)) / 10) };
