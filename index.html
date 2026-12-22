@@ -2130,7 +2130,10 @@ function cloudMergeValue(a,b,key){
   return clone(b)
 }
 function cloudMergeState(remote,local,options={}){
-  const r=norm(remote&&remote.cards?remote:{}),l=norm(local&&local.cards?local:{}),m=norm(cloudMergeValue(r,l,'state'));
+  const r=norm(remote&&remote.cards?remote:{}),l=norm(local&&local.cards?local:{});
+  /* v2.29 測試版：自動訪客（guest=1）登入「已有存檔」的帳號 → 直接用帳號的雲端存檔覆蓋，訪客進度不合併（避免訪客刷獎勵再併進帳號） */
+  cloudMergeState.ow=0;if(V29&&options.preferRemoteProfile&&Number(l.guest)===1&&!Number(r.guest)&&r.nick){const o=norm(clone(r));o.guest=0;cloudMergeState.ow=1;return o}
+  const m=norm(cloudMergeValue(r,l,'state'));
   if(r.uid)m.uid=r.uid;else if(l.uid)m.uid=l.uid;
   if(options.preferRemoteProfile&&r.nick)m.nick=r.nick;else m.nick=l.nick||r.nick||'';
   /* v2.18 錯題本：以「最後操作時間 u」為準合併，已克服的字用 wfixLog 墓碑刪除，避免被雲端舊資料復活 */
@@ -2143,9 +2146,6 @@ function cloudMergeState(remote,local,options={}){
   if(r.diaAt||l.diaAt){const L=(Number(l.diaAt)||0)>=(Number(r.diaAt)||0);m.dia=L?l.dia:r.dia;m.diaAt=Math.max(Number(r.diaAt)||0,Number(l.diaAt)||0)}
   if(r.gacha||l.gacha)m.gacha=clone(!r.gacha?l.gacha:!l.gacha?r.gacha:(Number(l.gacha.u)||0)>=(Number(r.gacha.u)||0)?l.gacha:r.gacha);
   if(!l.av)m.av=r.av||'';
-  /* v2.29 測試版：這台裝置的自動訪客（guest=1）登入「已有存檔」的帳號 → 訪客賺到的鑽石、抽獎券、碎片加進帳號，不互相蓋掉 */
-  if(Number(l.guest)===1&&!Number(r.guest)&&r.nick&&options.preferRemoteProfile){m.dia=(Number(r.dia)||0)+(Number(l.dia)||0);m.diaAt=Date.now();
-    if(r.gacha&&l.gacha){const a=clone(r.gacha),b=l.gacha,U=(x,y)=>[...new Set([...(Array.isArray(x)?x:[]),...(Array.isArray(y)?y:[])])];a.ticket=(Number(a.ticket)||0)+(Number(b.ticket)||0);a.frag={...(a.frag||{})};for(const k of ['legend','epic','xmas'])a.frag[k]=(Number(a.frag[k])||0)+(Number((b.frag||{})[k])||0);a.skins=U(a.skins,b.skins);a.cos=U(a.cos,b.cos);a.u=Date.now();m.gacha=a}}
   if(l.guest!=null||r.guest!=null)m.guest=0;
   return m
 }
@@ -2178,7 +2178,7 @@ async function cloudSaveNow(){if(TESTQ||!cloudClient||!cloudSession||!cloudReady
 function cloudWatch(uid){if(!cloudClient||!uid||cloudChannelUser===uid)return;if(cloudChannel)cloudClient.removeChannel(cloudChannel);cloudChannelUser=uid;cloudChannel=cloudClient.channel('game-save-'+uid).on('postgres_changes',{event:'*',schema:'public',table:'game_saves',filter:'user_id=eq.'+uid},()=>{if(cloudReady&&!cloudBusy){clearTimeout(cloudTimer);cloudTimer=setTimeout(()=>cloudSaveNow(),350)}}).subscribe()}
 async function cloudBootstrap(session){const uid=session&&session.user&&session.user.id;if(!cloudClient||!uid||cloudLoadedUser===uid)return;if(view==='battle'){setTimeout(()=>cloudBootstrap(session),2000);return}cloudLoadedUser=uid;cloudLoading=true;cloudReady=false;cloudError='';cloudMessage='正在讀取存檔…';cloudRender();
   try{const {data:row,error}=await cloudClient.from('game_saves').select('state,revision,updated_at').eq('user_id',uid).maybeSingle();if(error)throw error;if(view==='battle'){cloudLoadedUser='';setTimeout(()=>cloudBootstrap(session),2000);return}
-    if(row){const remote=norm(row.state),local=norm(st),merged=cloudMergeState(remote,local,{preferRemoteProfile:true}),changed=!cloudSame(cloudData(remote),cloudData(merged));st=merged;spendStamp(1);saveLocal();cloudRevision=Number(row.revision||1);cloudSavedAt=row.updated_at||'';cloudMessage=changed?'已合併這台裝置與帳號中的進度。':'已讀取雲端進度。';cloudReady=true;cloudLoading=false;if(view==='home'&&welcomeAuthOpen&&nick()){welcomeAuthOpen=false;view='today';cloudMessage='登入成功，已載入你的進度。';render()}cloudWatch(uid);cloudRender();lbPush();if(changed)await cloudSaveNow()}
+    if(row){const remote=norm(row.state),local=norm(st),merged=cloudMergeState(remote,local,{preferRemoteProfile:true}),changed=!cloudSame(cloudData(remote),cloudData(merged));st=merged;spendStamp(1);saveLocal();cloudRevision=Number(row.revision||1);cloudSavedAt=row.updated_at||'';cloudMessage=cloudMergeState.ow?'已載入此帳號的雲端存檔（訪客進度沒有合併）。':changed?'已合併這台裝置與帳號中的進度。':'已讀取雲端進度。';cloudReady=true;cloudLoading=false;if(view==='home'&&welcomeAuthOpen&&nick()){welcomeAuthOpen=false;view='today';cloudMessage='登入成功，已載入你的進度。';render()}cloudWatch(uid);cloudRender();lbPush();if(changed)await cloudSaveNow()}
     else{cloudMessage='尚無雲端存檔，正在備份這台裝置的訪客進度。';cloudReady=true;cloudLoading=false;if(view==='home'&&welcomeAuthOpen&&nick()){welcomeAuthOpen=false;view='today';render()}cloudWatch(uid);cloudRender();lbPush();await cloudSaveNow()}
   }catch(e){cloudLoading=false;cloudReady=false;cloudError=e.message||'讀取雲端存檔失敗；本機進度沒有變更。';cloudRender()}}
 function cloudSetSession(session){cloudSession=session||null;if(cloudSession&&cloudSession.user)adminCheck(cloudSession.user.id);else if(!cloudSession){clearTimeout(cloudTimer);lbUid='';if(cloudChannel){cloudClient&&cloudClient.removeChannel(cloudChannel);cloudChannel=null}cloudChannelUser='';cloudLoadedUser='';cloudReady=false;cloudLoading=false;cloudBusy=false;cloudRevision=0;cloudSavedAt='';if(view==='me'||(view==='home'&&welcomeAuthOpen))cloudRender();return}
@@ -2751,7 +2751,7 @@ function annH(){if(!ANNS.length)return '';return `<div class="annb" role="status
 async function sendFeedback(){if(!cloudClient||!rep.text.trim())return;try{await cloudClient.from('feedback').insert({user_id:cloudSession&&cloudSession.user?cloudSession.user.id:null,player_uid:String(st.uid||''),nickname:String(nick()||''),type:rep.type,word:rep.word||null,body:rep.text.slice(0,4000),email:st.email||null,stats:rep.stats?String(statsLine()||'').slice(0,4000):null})}catch(e){}}
 /* ===================== v2.29 測試版（?stage=1，V29）：零阻力登入、新手福利＋任務分頁、學習夥伴、角色編輯器同步 ===================== */
 /* 1. 零阻力登入：新玩家不用選難度（預設簡單）、不用取暱稱，直接用 Player＋4 位數字當訪客進入（guest=1；綁定 Email 時進度保留並合併，見 cloudMergeState） */
-function autoGuest(){if(nick())return;st.nick='Player'+String(Math.floor(1000+Math.random()*9000));if(!st.uid)st.uid=newUid();st.rng=[0,0];st.guest=1;save();try{watchMail()}catch(e){}setTimeout(()=>toast(`嗨，${nick()}！已用訪客身分進入；有帳號可到「我的資料」登入`),600)}
+function autoGuest(){if(nick())return;delete st.noAuto;st.nick='Player'+String(Math.floor(1000+Math.random()*9000));if(!st.uid)st.uid=newUid();st.rng=[0,0];st.guest=1;save();try{watchMail()}catch(e){}setTimeout(()=>toast(`嗨，${nick()}！已用訪客身分進入；有帳號可到「我的資料」登入`),600)}
 /* 2. 新手任務（st.nb.got＝已領取；條件看真實紀錄，舊玩家做過的也算） */
 const nbDays=k=>Object.values(st.days||{}).reduce((a,d)=>a+(Number(d&&d[k])||0),0);
 const nbMail=()=>!!(cloudSession&&cloudSession.user&&cloudSession.user.email)||!!(st.nb&&st.nb.em);
@@ -2761,7 +2761,7 @@ const NBQ=[
   {id:'w10',t:'背完 10 個單字',sub:()=>`已背 ${Math.min(10,Object.values(st.cards||{}).filter(c=>c&&c.b).length)} / 10 個`,go:'learn',tk:2,ok:()=>Object.values(st.cards||{}).filter(c=>c&&c.b).length>=10},
   {id:'gc',t:'體驗 1 次抽獎',sub:'到「抽獎」轉一次轉盤',go:'gacha',tk:3,ok:()=>{const g=st.gacha||{},P=g.pity||{};return (Number(g.pulls)||0)>0||['normal','xmas'].some(k=>P[k]&&(P[k].soft>0||P[k].hard>0))}},
   {id:'fix',t:'在錯題本訂正 1 題（或完成 1 關測驗）',sub:'錯題答對 1 次，或通過 1 個生字關卡',go:'wrong',dia:50,ok:()=>!!(st.nb&&st.nb.fx)||(st.wfixed||0)>0||((st.quiz||{}).clears||0)>0},
-  {id:'mail',t:'綁定 Email 帳號',sub:'保護資料不遺失，換手機也找得回來（我的資料 → 登入）',go:'me',dia:50,tk:5,ok:nbMail},
+  {id:'mail',t:'綁定 Email 帳號',sub:'需綁定 Email 才能在雲端永久保存與跨裝置保護資料（我的資料 → 登入）',go:'me',dia:50,tk:5,ok:nbMail},
   {id:'grad',t:'全部完成畢業禮',sub:'領完上面 6 項獎勵',go:'',tk:10,ok:()=>NBQ.slice(0,6).every(q=>nbGot(q.id))}];
 const nbGot=id=>!!(st.nb&&Array.isArray(st.nb.got)&&st.nb.got.includes(id));
 const nbLeft=()=>NBQ.some(q=>!nbGot(q.id));
@@ -2817,7 +2817,7 @@ if(V29){const cs=document.createElement('style');cs.textContent=`.sbud{display:f
 @keyframes nbP{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}@media (prefers-reduced-motion:reduce){.nbB{animation:none}}`;document.head.appendChild(cs)}
 /* 包裝既有畫面函式（只在 V29 生效） */
 if(V29){
-  const _r=render;render=function(){if(!nick()&&!welcomeAuthOpen&&!STAGE)autoGuest();if(st.guest&&cloudSession&&cloudReady&&!cloudLoading){st.guest=0;save()}if(nbMail()&&!(st.nb&&st.nb.em)){st.nb={...(st.nb||{}),em:1};save()}
+  const _r=render;render=function(){if(!nick()&&!welcomeAuthOpen&&!STAGE&&!st.noAuto)autoGuest();if(st.guest&&cloudSession&&cloudReady&&!cloudLoading){st.guest=0;save()}if(nbMail()&&!(st.nb&&st.nb.em)){st.nb={...(st.nb||{}),em:1};save()}
     _r();const nv=document.querySelector('#nav [data-v="today"]');if(nv&&nv.firstChild&&nv.firstChild.nodeType===3)nv.firstChild.textContent='任務';sbPaint()};
   const _hi=homeItems;homeItems=function(){return _hi().map(x=>x[0]==='today'?[x[0],x[1],'任務',...x.slice(3)]:x)};
   const _vh=vHome;vHome=function(){let h=_vh().replace('點「今日任務」看全部','點「任務」看全部');if(nbLeft()){const n=nbReady();h=h.replace('<div class="ring">',`<button type="button" class="nbB" data-nbopen aria-label="新手福利${n?`（${n} 項可領）`:''}"><span class="e">🎁</span>新手福利${n?`<span class="n">${n}</span>`:''}</button><div class="ring">`)}return h};
@@ -2826,6 +2826,17 @@ if(V29){
   const _gw=gradeWC;gradeWC=function(ok){if(wc&&wc.cur){sbSay(!!ok);if(ok)st.nb={...(st.nb||{}),fx:1}}return _gw(ok)};
   const _pq=pickQ;pickQ=function(oi){if(qz&&qz.picked==null&&!qz.done){const q=qz.qs[qz.i],ok=oi===q.ans;sbSay(ok);if(ok&&qz.mode==='wrong')st.nb={...(st.nb||{}),fx:1}}return _pq(oi)};
 }
+/* 綁定／登入提示：說清楚雲端保存，以及「已有存檔的帳號會覆蓋訪客進度」 */
+if(V29){const _cu=cloudUi;cloudUi=function(){const h=_cu();if(cloudSession||!cloudClient)return h;
+    return `<div class="banner" style="text-align:left;margin-bottom:8px">🔐 <b>需綁定 Email 才能在雲端永久保存與跨裝置保護資料。</b>${Number(st.guest)===1?'<br>・全新 Email：目前的訪客進度會保留並存到雲端。<br>・已有存檔的 Email：<b>將載入此帳號存檔，目前的訪客進度不會合併。</b>':''}</div>`+h};
+  const _vw=vWelcome;vWelcome=function(){const k='<div style="text-align:left;margin-top:14px"><p class="note">第一次使用或想先試玩';return _vw().replace(k,`<button type="button" data-nbguest style="width:100%;min-height:52px;margin-top:4px">直接開始玩（訪客，之後可改名）</button>`+k)};
+  document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('[data-nbguest]')){delete st.noAuto;welcomeAuthOpen=false;autoGuest();view='home';render()}});
+  /* 登出：先把進度同步上雲端，登出成功後清掉本機遊戲資料與畫面暫存，立刻回到歡迎／登入畫面（不會自動變成新訪客） */
+  const _so=cloudSignOut;cloudSignOut=async function(){if(!cloudClient)return;clearTimeout(cloudTimer);try{if(cloudReady&&!cloudBusy)await cloudSaveNow()}catch(e){}
+    await _so();if(cloudError||cloudSession)return;
+    try{if(BT)btLeave()}catch(e){}try{mmStop()}catch(e){}sess=null;qz=null;wc=null;allC=null;qTab='day';SB={m:'',t:0,s:''};
+    st=norm({});st.noAuto=1;spendStamp(1);saveLocal();cloudEmail='';cloudOtpSent=false;cloudMessage='已登出。';welcomeAuthOpen=false;view='home';
+    if(tutI>=0){tutI=-1;$('tut').hidden=true;$('tutHole').hidden=true}document.body.classList.remove('homev');const fh=$('floatHome');if(fh)fh.hidden=true;window.scrollTo(0,0);header();render();toast('已登出，本機遊戲資料已清除；雲端存檔還在，登入即可找回')}}
 /* 4／5. 角色覆寫（Supabase hero_overrides）：定位標籤、上手難度也同步到商店；冰雪公主說明依實際冰凍秒數 */
 const DESC_OV_FROM='2026-12-22';
 /* 只改內建的固定說明（HERO_DESC_FIX）；編輯器存的新說明照原文顯示 */
