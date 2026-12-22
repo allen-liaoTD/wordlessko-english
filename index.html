@@ -380,7 +380,7 @@ html.testmode header::after{content:'🧪';margin-left:6px}
 </header>
 <button type="button" id="floatHome" data-v="home" aria-label="回首頁" title="拖曳調整位置，點一下回首頁">🏠</button>
 <main id="main"></main>
-<div class="toast" id="toast"></div><div id="pops" aria-live="polite"></div><div id="tutHole" hidden></div><div id="tut" role="dialog" aria-modal="false" aria-labelledby="tutT" hidden></div><span id="buildTag" title="頁面版本">v2.28</span>
+<div class="toast" id="toast"></div><div id="pops" aria-live="polite"></div><div id="tutHole" hidden></div><div id="tut" role="dialog" aria-modal="false" aria-labelledby="tutT" hidden></div><span id="buildTag" title="頁面版本">v2.29</span>
 <script src="hero-art.js"></script>
 <script>
 {
@@ -388,7 +388,7 @@ html.testmode header::after{content:'🧪';margin-left:6px}
 
 /* ---------- v2.8 資料檔載入：data/*.json 為準，index.html 內建的只是備援（沒有 JSON 時使用） ---------- */
 const STAGE=/測試版/.test(document.title),__DATAREL=(STAGE?'../':'');
-const TESTQ=/[?&]stage=1(&|$)/.test(location.search),V29=TESTQ,TESTHEROQ=((location.search.match(/[?&]hero=([\w-]{1,20})/)||[])[1]||'');
+const TESTQ=/[?&]stage=1(&|$)/.test(location.search),V29=true,TESTHEROQ=((location.search.match(/[?&]hero=([\w-]{1,20})/)||[])[1]||'');
 let TEST=false;
 function hxJson(p){try{const x=new XMLHttpRequest();x.open('GET',p,false);x.send(null);if(x.status!==200)return null;return JSON.parse(x.responseText)}catch(e){return null}}
 function hxData(f){return hxJson(__DATAREL+(STAGE?'data/staging/':'data/')+f)||(STAGE?hxJson(__DATAREL+'data/'+f):null)}
@@ -2056,7 +2056,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('#logAdd,[data-lo
   else logSet(LOGP.items.filter((_,i)=>i!==+b.dataset.logd))});
 /* ---------- 公告與補償（db: ann/<id>，只有作者能寫） ---------- */
 /* 更新紀錄：每次更新都加一筆在最上面。更新進到公開版後，每個人的信箱會出現這則公告，可以簽收 💎10 */
-const CHANGELOG=[{v:'2026-12-21',t:'v2.28 更新：登入和每日任務改送抽獎券',items:['📅 每日登入改送抽獎券：第 1、3、5 天 5 張，第 2、4、6 天 10 張，第 7 天 20 張','📋 每日任務每完成 1 項送 2 張抽獎券','💎 登入和每日任務不再送鑽石；鑽石還是可以從升級、熟練單字、回報建議拿到']},{v:'2026-12-20g',t:'v2.27 更新：抽獎券規則與每日上限',items:['🎟️ 每日任務每完成 1 項改送 2 張抽獎券','📅 連續登入送抽獎券（7 天一輪）：第 1、3、5 天 5 張，第 2、4、6 天 10 張，第 7 天 20 張','🍀 對戰、測驗關卡、錯題關卡、背 10 個字，每次 20% 掉 1 張','⛔ 免費抽獎券每天最多 100 張（00:00 重置），用 💎30 買不受限制；兌換商店看得到今日進度','🧩 商店角色頁右上方顯示你的史詩／傳說通用碎片','⏩ 跳過動畫改成轉盤右下角的小按鈕','🎁 角色限免延長到 12/30；之後史詩、傳說角色改成抽獎或用碎片兌換']},{v:'2026-12-20f',t:'v2.26 更新：聖誕裝飾可以關掉、聖誕雪夜背景',items:['🎅 商店和個人造型的「角色」分頁多了「聖誕帽與圍巾」開關，不喜歡可以換回原皮','🏰 新背景「聖誕雪夜」：聖誕限定抽獎抽到就解鎖，可以在個人造型選，沒抽到會顯示鎖頭','🌤️ 抽到聖誕雪夜的人，晴天草原會恢復原本的樣子；沒抽到的人，聖誕期間晴天草原還是雪夜']},{v:'2026-12-20e',t:'v2.25 更新：🎰 抽獎轉盤＋🎄 聖誕活動上線',items:['🎄 聖誕限定抽獎到 12/30：聖誕永久造型機率 1%，100 抽大保底必出還沒擁有的聖誕造型','🔁 重複抽到已擁有的角色或造型直接送鑽石：史詩角色 💎80、傳說角色 💎200、聖誕造型 💎250','🎟️ 兌換商店可以一次買 ×1（💎30）或 ×10（💎300）抽獎券','🎅 聖誕造型的動作跟著對戰走：平常待機，攻擊、受傷／回血各 0.5 秒，結束時勝利或失敗','🎰 抽獎系統：一般抽獎（常駐）、聖誕限定抽獎、兌換商店三個分頁，有單抽、十連抽、跳過動畫，20 抽小保底、100 抽大保底','🎄 聖誕活動到 12/30：聖誕限定獎池＋倒數，進抽獎頁會換成聖誕活動音樂','🎅 兩套聖誕永久造型：洛倫、火焰老爺（待機、攻擊、防禦舉盾、勝利、失敗 5 種動作），抽到或用 60 聖誕碎片兌換，在抽獎頁換上','🎟️ 抽獎券：每日任務每完成 1 項得 1 張；對戰、測驗關卡、錯題關卡、背 10 個字每次 20% 掉 1 張；也可以用 💎 30 換 1 張','🧩 史詩／傳說通用碎片可以換整隻角色（30／50 片）']},{v:'2026-12-20d',t:'v2.24 更新：角色商店改版',items:['🧙 商店的角色改成精簡卡片：只顯示角色圖、名稱和定位（攻擊型、防禦型、控制型…）','🔍 點角色會打開詳情：完整技能說明、上手難度星等（★★★☆☆）、造型切換，購買和換上也在這裡']},{v:'2026-12-20c',t:'v2.23 更新：對戰快速換角色',items:['🧙 對戰準備頁的「換角色」改成直接打開「選擇出戰角色」面板，只列出你擁有的角色，點一下就換好，按「返回對戰」回到準備畫面','🛒 商店的角色卡下方會顯示鑽石和碎片狀態（限免期間也會顯示）']},{v:'2026-12-20',t:'v2.22 更新：詞窮必敗',items:['🏷️ 遊戲改名「詞窮必敗｜Wordless KO」','❄️ 冰雪公主：冰凍改成 5 秒（不能作答、不能切換攻防），冰凍期間傷害 ×1.5','👑 黃金國王：倒下自動復活（整場 1 次，30 血＋無敵 3 秒）；藥水回血後對對手造成 5 點真實傷害','🧜‍♀️ 海之人魚：免死期間傷害改成 ×1.5','🏅 新增「成就」：稱號改成完成任務解鎖，有銅／銀／金框，雅思、托福分開','🌱 單字熟練度 4 階段（陌生、不太熟、有點熟、穩穩拿下），越熟越少出現，每階段第一次達成送鑽石','🏆 世界排行顯示頭像外框、等級和稱號','📖 「背單字」和「測驗關卡」合併成「學習」；主畫面新增「成就」、「抽獎（即將開放）」','🎨 個人造型改成分頁，沒擁有的也看得到（灰色＋🔒）','⚔️ 對戰規則預設收起來，新增「換角色」捷徑','⏱️ 真人對戰改用伺服器時間同步開始，兩邊一起倒數 3-2-1']},{v:'2026-12-19',t:'12/19 小更新',items:['📚 難度一律以字庫與覆寫資料為準，不再依英文單字字母長度自動分類','🏠 新增可拖曳、會吸附側邊並記住位置的懸浮回首頁按鈕']},{v:'2026-12-18c',t:'12/18 管理後台 2',items:['🔧 修復「管理後台」入口誤開「我的資料」','✏️ 作者改單字直接同步所有玩家；一般玩家修改改為送作者審核','✅ 錯題關卡結算依每題實際作答顯示 ✓／✗']},{v:'2026-12-18b',t:'12/18 管理後台',items:['🛠️ 新增輕量管理後台 admin.html（公告、回報、發鑽石、單字覆寫），權限由 Supabase 白名單判斷','📢 首頁顯示作者公告','💬 回報也會存進 Supabase 回報表']},{v:'2026-12-18',t:'12/18 更新',items:['🏠 首頁瘦身：隱藏歷屆試題、每日練習、新增單字入口','📦 單字庫支援多分類 JSON、標籤交集／聯集與 1 萬字擴充','⚡ 新增快刷模式，答對後自動進入下一題']},{v:'2026-12-17',t:'12/17 更新',items:['🦸 新角色：時間大師（時間錨點）、火焰老爺（灼燒）','⚔️ 角色平衡：橘色勇者 4 瓶藥水、藍色騎士減傷 20%、森林弓手 20% 暴擊、星光魔法師封印對手 5 秒、單字機器人自己換簡單題','✏️ 測驗結束後可以直接修改剛才答過的題目中文與難度','🔎 修正「隨機配對」有時卡在等待畫面：加入房間輪詢與狀態重送','🧪 新增測試版網址 /staging/（排行榜唯讀、房間獨立）']},{v:'2026-12-12',t:'12/12 大更新',items:['🔊 修好聽不到發音的問題：手機聲音和 瀏覽器語音會互相備援，多了「🔊 聲音檢查」','🛒 新增鑽石商店：角色 9 款、背景 8 款、頭像 14 款、外框、稱號、聲音','🙂 頭像可以買了；買角色會送那個角色的頭像','🏠 主畫面改成全螢幕背景，主角站在中間，點他會跟你說英文、做動作','📚「單字表」改名「單字本」；拍照和打字加字移到新的「➕ 新增單字」','✏️ 單字本每個字都能改中文和難度，會送給作者審核，同意後大家都看得到','📰 新增「每日練習」：每天一段英文聽力、一篇英文閱讀','➕ 字庫補到 3000 個字']}];
+const CHANGELOG=[{v:'2026-12-22',t:'v2.29 更新：新手福利、學習夥伴、登入更簡單',items:['🎁 主畫面右上角新增「新手福利」：完成 8 項新手任務領鑽石和抽獎券','📋「今日任務」改名「任務」，分成「新手任務」和「每日任務」','🙂 背單字、測驗關卡、錯題本會有出戰角色陪你：點它會說話，答對歡呼、答錯安慰（可切換安靜模式）','🚪 第一次玩不用取名、不用選難度，直接開始；之後可以改名、調整難度','🔐 綁定 Email 才能在雲端永久保存；登入已有存檔的帳號會直接載入該帳號的進度','❄️ 冰雪公主冰凍時間 5 秒 → 3 秒（冰凍中傷害 ×1.5 不變）']},{v:'2026-12-21',t:'v2.28 更新：登入和每日任務改送抽獎券',items:['📅 每日登入改送抽獎券：第 1、3、5 天 5 張，第 2、4、6 天 10 張，第 7 天 20 張','📋 每日任務每完成 1 項送 2 張抽獎券','💎 登入和每日任務不再送鑽石；鑽石還是可以從升級、熟練單字、回報建議拿到']},{v:'2026-12-20g',t:'v2.27 更新：抽獎券規則與每日上限',items:['🎟️ 每日任務每完成 1 項改送 2 張抽獎券','📅 連續登入送抽獎券（7 天一輪）：第 1、3、5 天 5 張，第 2、4、6 天 10 張，第 7 天 20 張','🍀 對戰、測驗關卡、錯題關卡、背 10 個字，每次 20% 掉 1 張','⛔ 免費抽獎券每天最多 100 張（00:00 重置），用 💎30 買不受限制；兌換商店看得到今日進度','🧩 商店角色頁右上方顯示你的史詩／傳說通用碎片','⏩ 跳過動畫改成轉盤右下角的小按鈕','🎁 角色限免延長到 12/30；之後史詩、傳說角色改成抽獎或用碎片兌換']},{v:'2026-12-20f',t:'v2.26 更新：聖誕裝飾可以關掉、聖誕雪夜背景',items:['🎅 商店和個人造型的「角色」分頁多了「聖誕帽與圍巾」開關，不喜歡可以換回原皮','🏰 新背景「聖誕雪夜」：聖誕限定抽獎抽到就解鎖，可以在個人造型選，沒抽到會顯示鎖頭','🌤️ 抽到聖誕雪夜的人，晴天草原會恢復原本的樣子；沒抽到的人，聖誕期間晴天草原還是雪夜']},{v:'2026-12-20e',t:'v2.25 更新：🎰 抽獎轉盤＋🎄 聖誕活動上線',items:['🎄 聖誕限定抽獎到 12/30：聖誕永久造型機率 1%，100 抽大保底必出還沒擁有的聖誕造型','🔁 重複抽到已擁有的角色或造型直接送鑽石：史詩角色 💎80、傳說角色 💎200、聖誕造型 💎250','🎟️ 兌換商店可以一次買 ×1（💎30）或 ×10（💎300）抽獎券','🎅 聖誕造型的動作跟著對戰走：平常待機，攻擊、受傷／回血各 0.5 秒，結束時勝利或失敗','🎰 抽獎系統：一般抽獎（常駐）、聖誕限定抽獎、兌換商店三個分頁，有單抽、十連抽、跳過動畫，20 抽小保底、100 抽大保底','🎄 聖誕活動到 12/30：聖誕限定獎池＋倒數，進抽獎頁會換成聖誕活動音樂','🎅 兩套聖誕永久造型：洛倫、火焰老爺（待機、攻擊、防禦舉盾、勝利、失敗 5 種動作），抽到或用 60 聖誕碎片兌換，在抽獎頁換上','🎟️ 抽獎券：每日任務每完成 1 項得 1 張；對戰、測驗關卡、錯題關卡、背 10 個字每次 20% 掉 1 張；也可以用 💎 30 換 1 張','🧩 史詩／傳說通用碎片可以換整隻角色（30／50 片）']},{v:'2026-12-20d',t:'v2.24 更新：角色商店改版',items:['🧙 商店的角色改成精簡卡片：只顯示角色圖、名稱和定位（攻擊型、防禦型、控制型…）','🔍 點角色會打開詳情：完整技能說明、上手難度星等（★★★☆☆）、造型切換，購買和換上也在這裡']},{v:'2026-12-20c',t:'v2.23 更新：對戰快速換角色',items:['🧙 對戰準備頁的「換角色」改成直接打開「選擇出戰角色」面板，只列出你擁有的角色，點一下就換好，按「返回對戰」回到準備畫面','🛒 商店的角色卡下方會顯示鑽石和碎片狀態（限免期間也會顯示）']},{v:'2026-12-20',t:'v2.22 更新：詞窮必敗',items:['🏷️ 遊戲改名「詞窮必敗｜Wordless KO」','❄️ 冰雪公主：冰凍改成 5 秒（不能作答、不能切換攻防），冰凍期間傷害 ×1.5','👑 黃金國王：倒下自動復活（整場 1 次，30 血＋無敵 3 秒）；藥水回血後對對手造成 5 點真實傷害','🧜‍♀️ 海之人魚：免死期間傷害改成 ×1.5','🏅 新增「成就」：稱號改成完成任務解鎖，有銅／銀／金框，雅思、托福分開','🌱 單字熟練度 4 階段（陌生、不太熟、有點熟、穩穩拿下），越熟越少出現，每階段第一次達成送鑽石','🏆 世界排行顯示頭像外框、等級和稱號','📖 「背單字」和「測驗關卡」合併成「學習」；主畫面新增「成就」、「抽獎（即將開放）」','🎨 個人造型改成分頁，沒擁有的也看得到（灰色＋🔒）','⚔️ 對戰規則預設收起來，新增「換角色」捷徑','⏱️ 真人對戰改用伺服器時間同步開始，兩邊一起倒數 3-2-1']},{v:'2026-12-19',t:'12/19 小更新',items:['📚 難度一律以字庫與覆寫資料為準，不再依英文單字字母長度自動分類','🏠 新增可拖曳、會吸附側邊並記住位置的懸浮回首頁按鈕']},{v:'2026-12-18c',t:'12/18 管理後台 2',items:['🔧 修復「管理後台」入口誤開「我的資料」','✏️ 作者改單字直接同步所有玩家；一般玩家修改改為送作者審核','✅ 錯題關卡結算依每題實際作答顯示 ✓／✗']},{v:'2026-12-18b',t:'12/18 管理後台',items:['🛠️ 新增輕量管理後台 admin.html（公告、回報、發鑽石、單字覆寫），權限由 Supabase 白名單判斷','📢 首頁顯示作者公告','💬 回報也會存進 Supabase 回報表']},{v:'2026-12-18',t:'12/18 更新',items:['🏠 首頁瘦身：隱藏歷屆試題、每日練習、新增單字入口','📦 單字庫支援多分類 JSON、標籤交集／聯集與 1 萬字擴充','⚡ 新增快刷模式，答對後自動進入下一題']},{v:'2026-12-17',t:'12/17 更新',items:['🦸 新角色：時間大師（時間錨點）、火焰老爺（灼燒）','⚔️ 角色平衡：橘色勇者 4 瓶藥水、藍色騎士減傷 20%、森林弓手 20% 暴擊、星光魔法師封印對手 5 秒、單字機器人自己換簡單題','✏️ 測驗結束後可以直接修改剛才答過的題目中文與難度','🔎 修正「隨機配對」有時卡在等待畫面：加入房間輪詢與狀態重送','🧪 新增測試版網址 /staging/（排行榜唯讀、房間獨立）']},{v:'2026-12-12',t:'12/12 大更新',items:['🔊 修好聽不到發音的問題：手機聲音和 瀏覽器語音會互相備援，多了「🔊 聲音檢查」','🛒 新增鑽石商店：角色 9 款、背景 8 款、頭像 14 款、外框、稱號、聲音','🙂 頭像可以買了；買角色會送那個角色的頭像','🏠 主畫面改成全螢幕背景，主角站在中間，點他會跟你說英文、做動作','📚「單字表」改名「單字本」；拍照和打字加字移到新的「➕ 新增單字」','✏️ 單字本每個字都能改中文和難度，會送給作者審核，同意後大家都看得到','📰 新增「每日練習」：每天一段英文聽力、一篇英文閱讀','➕ 字庫補到 3000 個字']}];
 CHANGELOG.splice(0,CHANGELOG.length,...CHANGELOG.filter(c=>STAGE||!c.stg));/* stg:1＝只在測試版顯示的更新紀錄 */
 const CLGIFT=10;
 const clAnn=()=>CHANGELOG.map(c=>({id:'cl-'+c.v,title:'更新紀錄：'+c.t,text:c.items.map(x=>'・'+x).join('\n')+`\n\n謝謝大家一起用單字本，送你 💎${CLGIFT}！`,at:c.v.slice(0,10)+'T00:00:00',gn:CLGIFT}));
@@ -2757,12 +2757,13 @@ const nbDays=k=>Object.values(st.days||{}).reduce((a,d)=>a+(Number(d&&d[k])||0),
 const nbMail=()=>!!(cloudSession&&cloudSession.user&&cloudSession.user.email)||!!(st.nb&&st.nb.em);
 const NBQ=[
   {id:'name',t:'替自己取一個名字',sub:'把 PlayerXXXX 改成你的名字（個人造型 → 名稱）',go:'profile',dia:30,ok:()=>!!nick()&&!/^Player\d{4}$/.test(nick())},
+  {id:'rng',t:'調整單字難度',sub:'到「任務 → 每日任務」拖兩個圓點，選你想背的難度範圍',qt:'day',dia:10,ok:()=>!!(st.nb&&st.nb.rg)},
   {id:'bt',t:'完成 1 場單字對戰',sub:'機器人、同學都可以，勝敗皆算',go:'battle',tk:2,ok:()=>nbDays('battle')>=1||(st.btHist||[]).length>0},
   {id:'w10',t:'背完 10 個單字',sub:()=>`已背 ${Math.min(10,Object.values(st.cards||{}).filter(c=>c&&c.b).length)} / 10 個`,go:'learn',tk:2,ok:()=>Object.values(st.cards||{}).filter(c=>c&&c.b).length>=10},
   {id:'gc',t:'體驗 1 次抽獎',sub:'到「抽獎」轉一次轉盤',go:'gacha',tk:3,ok:()=>{const g=st.gacha||{},P=g.pity||{};return (Number(g.pulls)||0)>0||['normal','xmas'].some(k=>P[k]&&(P[k].soft>0||P[k].hard>0))}},
   {id:'fix',t:'在錯題本訂正 1 題（或完成 1 關測驗）',sub:'錯題答對 1 次，或通過 1 個生字關卡',go:'wrong',dia:50,ok:()=>!!(st.nb&&st.nb.fx)||(st.wfixed||0)>0||((st.quiz||{}).clears||0)>0},
   {id:'mail',t:'綁定 Email 帳號',sub:'需綁定 Email 才能在雲端永久保存與跨裝置保護資料（我的資料 → 登入）',go:'me',dia:50,tk:5,ok:nbMail},
-  {id:'grad',t:'全部完成畢業禮',sub:'領完上面 6 項獎勵',go:'',tk:10,ok:()=>NBQ.slice(0,6).every(q=>nbGot(q.id))}];
+  {id:'grad',t:'全部完成畢業禮',sub:'領完上面所有新手任務',go:'',tk:10,ok:()=>NBQ.filter(q=>q.id!=='grad').every(q=>nbGot(q.id))}];
 const nbGot=id=>!!(st.nb&&Array.isArray(st.nb.got)&&st.nb.got.includes(id));
 const nbLeft=()=>NBQ.some(q=>!nbGot(q.id));
 const nbReady=()=>NBQ.filter(q=>!nbGot(q.id)&&q.ok()).length;
@@ -2773,7 +2774,7 @@ function nbClaim(id){const q=NBQ.find(x=>x.id===id);if(!q||nbGot(id)||!q.ok())re
 function nbH(){const n=NBQ.filter(q=>nbGot(q.id)).length;
   return `<p class="note">完成任務後按「領取」。已領 ${n} / ${NBQ.length}${nbLeft()?'':'・全部領完了，主畫面的「新手福利」圓圈會自動消失 🎉'}</p><div class="goal"><i style="width:${Math.round(n/NBQ.length*100)}%"></i></div>
   <div class="quest" style="margin-top:12px">${NBQ.map((q,i)=>{const got=nbGot(q.id),ok=q.ok(),sub=typeof q.sub==='function'?q.sub():q.sub;
-    return `<div class="q${got?' done':''}" style="display:flex;align-items:center;gap:8px"><span class="ck">${got?'✓':i+1}</span><span class="tt" style="flex:1">${esc(q.t)}<br><span class="note">${esc(sub)}</span></span><span class="xp" style="text-align:right">${nbRew(q)}<br>${got?'<span class="note">已領取</span>':ok?`<button type="button" class="pri" data-nbc="${q.id}" style="min-height:34px;padding:2px 12px">領取</button>`:q.go?`<button type="button" data-go="${q.go}" style="min-height:34px;padding:2px 12px">去完成</button>`:'<span class="note">未完成</span>'}</span></div>`}).join('')}</div>`}
+    return `<div class="q${got?' done':''}" style="display:flex;align-items:center;gap:8px"><span class="ck">${got?'✓':i+1}</span><span class="tt" style="flex:1">${esc(q.t)}<br><span class="note">${esc(sub)}</span></span><span class="xp" style="text-align:right">${nbRew(q)}<br>${got?'<span class="note">已領取</span>':ok?`<button type="button" class="pri" data-nbc="${q.id}" style="min-height:34px;padding:2px 12px">領取</button>`:q.qt?`<button type="button" data-qt="${q.qt}" style="min-height:34px;padding:2px 12px">去完成</button>`:q.go?`<button type="button" data-go="${q.go}" style="min-height:34px;padding:2px 12px">去完成</button>`:'<span class="note">未完成</span>'}</span></div>`}).join('')}</div>`}
 let qTab='day';
 const qTabsH=()=>`<div class="seg" role="group" aria-label="任務分頁" style="margin-bottom:10px"><button type="button" data-qt="nb"${qTab==='nb'?' class="on"':''}>新手任務${nbReady()?` <span class="n">${nbReady()}</span>`:''}</button><button type="button" data-qt="day"${qTab==='day'?' class="on"':''}>每日任務</button></div>`;
 document.addEventListener('click',e=>{if(!V29||!e.target.closest)return;const t=e.target.closest('[data-qt],[data-nbc],[data-nbopen]');if(!t)return;
@@ -2822,6 +2823,7 @@ if(V29){
   const _hi=homeItems;homeItems=function(){return _hi().map(x=>x[0]==='today'?[x[0],x[1],'任務',...x.slice(3)]:x)};
   const _vh=vHome;vHome=function(){let h=_vh().replace('點「今日任務」看全部','點「任務」看全部');if(nbLeft()){const n=nbReady();h=h.replace('<div class="ring">',`<button type="button" class="nbB" data-nbopen aria-label="新手福利${n?`（${n} 項可領）`:''}"><span class="e">🎁</span>新手福利${n?`<span class="n">${n}</span>`:''}</button><div class="ring">`)}return h};
   const _vt=vToday;vToday=function(){if(qTab==='nb')return `<h2>任務</h2>${qTabsH()}${nbH()}`;return _vt().replace('<h2>今日任務</h2>','<h2>任務</h2>'+qTabsH())};
+  const _sr=setRng;setRng=function(lo,hi,full){if(!(st.nb&&st.nb.rg))st.nb={...(st.nb||{}),rg:1};return _sr(lo,hi,full)};
   const _g=grade;grade=function(ok){if(sess&&sess.cur)sbSay(!!ok);return _g(ok)};
   const _gw=gradeWC;gradeWC=function(ok){if(wc&&wc.cur){sbSay(!!ok);if(ok)st.nb={...(st.nb||{}),fx:1}}return _gw(ok)};
   const _pq=pickQ;pickQ=function(oi){if(qz&&qz.picked==null&&!qz.done){const q=qz.qs[qz.i],ok=oi===q.ans;sbSay(ok);if(ok&&qz.mode==='wrong')st.nb={...(st.nb||{}),fx:1}}return _pq(oi)};
@@ -2829,10 +2831,13 @@ if(V29){
 /* 綁定／登入提示：說清楚雲端保存，以及「已有存檔的帳號會覆蓋訪客進度」 */
 if(V29){const _cu=cloudUi;cloudUi=function(){const h=_cu();if(cloudSession||!cloudClient)return h;
     return `<div class="banner" style="text-align:left;margin-bottom:8px">🔐 <b>需綁定 Email 才能在雲端永久保存與跨裝置保護資料。</b>${Number(st.guest)===1?'<br>・全新 Email：目前的訪客進度會保留並存到雲端。<br>・已有存檔的 Email：<b>將載入此帳號存檔，目前的訪客進度不會合併。</b>':''}</div>`+h};
-  const _vw=vWelcome;vWelcome=function(){const k='<div style="text-align:left;margin-top:14px"><p class="note">第一次使用或想先試玩';return _vw().replace(k,`<button type="button" data-nbguest style="width:100%;min-height:52px;margin-top:4px">直接開始玩（訪客，之後可改名）</button>`+k)};
+  /* 歡迎畫面：拿掉取暱稱和難度設定（改到新手任務），只留「直接開始玩」 */
+  const _vw=vWelcome;vWelcome=function(){let h=_vw();const a=h.indexOf('<div style="text-align:left;margin-top:14px"><p class="note">第一次使用或想先試玩'),z=h.indexOf('建立新玩家並開始</button></div>',a);
+    if(!welcomeAuthOpen&&a>=0&&z>a)h=h.slice(0,a)+`<button type="button" data-nbguest class="pri" style="width:100%;min-height:52px;margin-top:4px">直接開始玩</button><p class="note" style="margin-top:6px">會先用 PlayerXXXX 當名字，之後在新手任務改名、調整難度。</p>`+h.slice(z+'建立新玩家並開始</button></div>'.length);return h};
   document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('[data-nbguest]')){delete st.noAuto;welcomeAuthOpen=false;autoGuest();view='home';render()}});
   /* 登出：先把進度同步上雲端，登出成功後清掉本機遊戲資料與畫面暫存，立刻回到歡迎／登入畫面（不會自動變成新訪客） */
   const _so=cloudSignOut;cloudSignOut=async function(){if(!cloudClient)return;clearTimeout(cloudTimer);try{if(cloudReady&&!cloudBusy)await cloudSaveNow()}catch(e){}
+    if(cloudError&&!TESTQ&&!confirm('雲端同步失敗（'+cloudError+'）。\n現在登出，這台裝置還沒同步的進度會消失。仍要登出嗎？'))return;
     await _so();if(cloudError||cloudSession)return;
     try{if(BT)btLeave()}catch(e){}try{mmStop()}catch(e){}sess=null;qz=null;wc=null;allC=null;qTab='day';SB={m:'',t:0,s:''};
     st=norm({});st.noAuto=1;spendStamp(1);saveLocal();cloudEmail='';cloudOtpSent=false;cloudMessage='已登出。';welcomeAuthOpen=false;view='home';
@@ -2856,7 +2861,7 @@ if(nick()&&!st.tutDone)setTimeout(()=>{if(tutI<0&&!st.tutDone)tutStart()},2600);
 // GitHub Pages standalone mode: no Claude SDK, remote database, or room service is initialized.
 window.__HXEV=(c)=>eval(c);
 /* 抽獎模組（gacha.js）讀寫存檔用的介面 */
-{window.HX_GAPI={anim:()=>view==='battle'&&BT&&BT.anim||window.__SBA||'idle',bgs:BGS,st:()=>st,save,header,pop,toast,nick,today,day:()=>st.days&&st.days[today()]||{},heroes:()=>HEROES,shop:k=>SHOPK[k][1](),avbuy:AVBUY,fr:FR};const b=$('buildTag');if(b&&STAGE)b.textContent='v2.28 測試'}
+{window.HX_GAPI={anim:()=>view==='battle'&&BT&&BT.anim||window.__SBA||'idle',bgs:BGS,st:()=>st,save,header,pop,toast,nick,today,day:()=>st.days&&st.days[today()]||{},heroes:()=>HEROES,shop:k=>SHOPK[k][1](),avbuy:AVBUY,fr:FR};const b=$('buildTag');if(b&&STAGE)b.textContent='v2.29 測試'}
 /* 作者測試模式 ?stage=1：管理員登入後，每次打開把鑽石補到 100000（這個模式不寫雲端，存檔只在這台裝置） */
 function gcTestLoad(){if(!TESTQ||STAGE||gcTestLoad.on)return;gcTestLoad.on=1;window.HX_GTEST=1;const b=$('buildTag');if(b)b.textContent='v2.29 測試';render()}
 }
