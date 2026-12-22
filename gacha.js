@@ -198,7 +198,7 @@ function spinTo(key, itemId, done) { const it = CFG.pools[key].items, n = it.len
   const loop = t => { if (fin) return; const a = angleOf(w); let d = a - last; if (d < -180) d += 360; if (d > 180) d -= 360; if (d > 0) acc += d; last = a; const s = Math.floor(acc / seg); if (s !== lastSeg && t - lastT > 28) { lastSeg = s; lastT = t; SFX.tick(); } requestAnimationFrame(loop); }; requestAnimationFrame(loop);
   const end = () => { if (fin) return; fin = true; done(); }; w.addEventListener('transitionend', end, { once: true }); setTimeout(end, 5200); }
 function pull(n) { const key = tab, g = G(); if (spinning || g.ticket < n || (key === 'xmas' && !xmasOn())) return;
-  g.ticket -= n; const res = []; for (let i = 0; i < n; i++) res.push(pullOne(key)); commit();
+  g.ticket -= n; g.pulls = (g.pulls || 0) + n; const res = []; for (let i = 0; i < n; i++) res.push(pullOne(key)); commit();
   const top = res.reduce((a, b) => RK[b.item.rarity] > RK[a.item.rarity] ? b : a); spinning = true; draw();
   const hub = $('gcHub'); if (hub) hub.classList.add('go');
   spinTo(key, top.item.id, () => { spinning = false; draw(); showRes(res, n); }); }

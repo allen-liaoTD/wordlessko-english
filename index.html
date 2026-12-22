@@ -388,7 +388,7 @@ html.testmode header::after{content:'🧪';margin-left:6px}
 
 /* ---------- v2.8 資料檔載入：data/*.json 為準，index.html 內建的只是備援（沒有 JSON 時使用） ---------- */
 const STAGE=/測試版/.test(document.title),__DATAREL=(STAGE?'../':'');
-const TESTQ=/[?&]stage=1(&|$)/.test(location.search),TESTHEROQ=((location.search.match(/[?&]hero=([\w-]{1,20})/)||[])[1]||'');
+const TESTQ=/[?&]stage=1(&|$)/.test(location.search),V29=TESTQ,TESTHEROQ=((location.search.match(/[?&]hero=([\w-]{1,20})/)||[])[1]||'');
 let TEST=false;
 function hxJson(p){try{const x=new XMLHttpRequest();x.open('GET',p,false);x.send(null);if(x.status!==200)return null;return JSON.parse(x.responseText)}catch(e){return null}}
 function hxData(f){return hxJson(__DATAREL+(STAGE?'data/staging/':'data/')+f)||(STAGE?hxJson(__DATAREL+'data/'+f):null)}
@@ -1066,8 +1066,8 @@ function applyHeroOverrides(rows){if(!Array.isArray(rows))return;let ch=0,seen=[
     else if(HEROES[id]&&id!=='h0'){delete HEROES[id];ch=1}
     if(d.skill&&typeof d.skill==='object'){HERO_SKILL[id]=Object.assign({},d.skill);ch=1}else if(d.skill===null){delete HERO_SKILL[id];ch=1}}
   for(const id of Object.keys(HERO_SKILL)){if(/^h\d{1,2}$/.test(id)&&!seen.includes(id)&&HERO_OV[id]&&!HERO_OV[id].enabled)delete HERO_SKILL[id]}
-  heroDescFix();if(ch){if(!HEROES[st.eq.h]){st.eq.h='h0';try{save()}catch(e){}}allC=null;try{header()}catch(e){}try{render()}catch(e){}}}
-async function heroOverridesLoad(){if(!cloudClient)return;try{const {data,error}=await cloudClient.from('hero_overrides').select('id,enabled,stage_only,data');if(error||!Array.isArray(data))return;applyHeroOverrides(data)}catch(e){}}
+  heroDescFix();if(V29)heroOvMeta(rows);if(ch||V29){if(!HEROES[st.eq.h]){st.eq.h='h0';try{save()}catch(e){}}allC=null;try{header()}catch(e){}try{render()}catch(e){}}}
+async function heroOverridesLoad(){if(!cloudClient)return;try{const {data,error}=await cloudClient.from('hero_overrides').select(V29?'id,enabled,stage_only,data,updated_at':'id,enabled,stage_only,data');if(error||!Array.isArray(data))return;applyHeroOverrides(data)}catch(e){}}
 function homeItems(){const n=id=>{const e=$(id);return e&&!e.hidden?e.textContent:''},q=quests(),qd=q.filter(x=>!x.done).length;
   const L=[['today','📋','今日任務',qd?String(qd):'',!qd],['battle','⚔️','對戰'],['study','📖','學習',n('dueN')],['wrong','📕','錯題本',n('wN')],['list','📚','單字本'],
     ['shop','🛒','商店'],['ach','🏅','成就'],['gacha','🎰','抽獎'],['friends','🤝','好友'],['world','🏆','排行榜'],['me','👤','我的資料'],['report','💬','回報建議',n('mN')]];if(STAGE)L.push(['jpsync','🔄','日語同步']);
@@ -2143,6 +2143,10 @@ function cloudMergeState(remote,local,options={}){
   if(r.diaAt||l.diaAt){const L=(Number(l.diaAt)||0)>=(Number(r.diaAt)||0);m.dia=L?l.dia:r.dia;m.diaAt=Math.max(Number(r.diaAt)||0,Number(l.diaAt)||0)}
   if(r.gacha||l.gacha)m.gacha=clone(!r.gacha?l.gacha:!l.gacha?r.gacha:(Number(l.gacha.u)||0)>=(Number(r.gacha.u)||0)?l.gacha:r.gacha);
   if(!l.av)m.av=r.av||'';
+  /* v2.29 測試版：這台裝置的自動訪客（guest=1）登入「已有存檔」的帳號 → 訪客賺到的鑽石、抽獎券、碎片加進帳號，不互相蓋掉 */
+  if(Number(l.guest)===1&&!Number(r.guest)&&r.nick&&options.preferRemoteProfile){m.dia=(Number(r.dia)||0)+(Number(l.dia)||0);m.diaAt=Date.now();
+    if(r.gacha&&l.gacha){const a=clone(r.gacha),b=l.gacha,U=(x,y)=>[...new Set([...(Array.isArray(x)?x:[]),...(Array.isArray(y)?y:[])])];a.ticket=(Number(a.ticket)||0)+(Number(b.ticket)||0);a.frag={...(a.frag||{})};for(const k of ['legend','epic','xmas'])a.frag[k]=(Number(a.frag[k])||0)+(Number((b.frag||{})[k])||0);a.skins=U(a.skins,b.skins);a.cos=U(a.cos,b.cos);a.u=Date.now();m.gacha=a}}
+  if(l.guest!=null||r.guest!=null)m.guest=0;
   return m
 }
 function cloudUi(){
@@ -2217,12 +2221,14 @@ let BT=null,battleClosePromise=Promise.resolve();
 const CID=(()=>{let c='';try{c=sessionStorage.getItem('hxcid')||'';if(!c){c=Math.random().toString(36).slice(2,10);sessionStorage.setItem('hxcid',c)}}catch(e){c=Math.random().toString(36).slice(2,10)}return c})();
 const battleChannelName=id=>'hero-english:room:'+String(id||'').replace(/[^a-f0-9-]/gi,'').slice(0,36);
 function battleWaitSubscribed(ch,onStatus){return new Promise((resolve,reject)=>{let done=false;const timer=setTimeout(()=>{if(!done){done=true;reject(new Error('Realtime 連線逾時'))}},15000);ch.subscribe(status=>{try{if(onStatus)onStatus(status)}catch(e){}if(status==='SUBSCRIBED'){done=true;clearTimeout(timer);resolve(ch)}else if(['CHANNEL_ERROR','TIMED_OUT','CLOSED'].includes(status)&&!done){done=true;clearTimeout(timer);reject(new Error('Realtime '+status))}})})}
-const FRZMS=5000,KTD=5,KREV=30,KINV=3000,KRVW=10000,BMAX=100,BATK=10,BMISS=5,BHEAL=15,BDEF=.6,BHN=3,BCD=3000,BEXE=.1,BLOW=30,BLS=5000,BANC=5000,BURN=5;
+const FRZ0=V29?3000:5000,KTD=5,KREV=30,KINV=3000,KRVW=10000,BMAX=100,BATK=10,BMISS=5,BHEAL=15,BDEF=.6,BHN=3,BCD=3000,BEXE=.1,BLOW=30,BLS=5000,BANC=5000,BURN=5;
 /* 🧪 測試模式：讀取角色編輯器草稿中的 skill／desc（只影響 ?stage=1 且載入的草稿角色；正式角色不受影響） */
 let HKSK=null;const SKMAP={burn:'h11',rewind:'h10',silence:'h3',easy_swap:'h7',shield:'h1',heal:'h0'};
 function PH(h){if(!TEST||!HKSK||!Object.prototype.hasOwnProperty.call(HKSK,h))return h;return SKMAP[String(((HKSK[h]||{}).type)||'')]||h}
 function PSV(h,k,def){const s=hSkill(h);const v=s?Number(s[k]):NaN;return Number.isFinite(v)&&v>0?v:def}
 function hSkill(h){if(TEST&&HKSK&&Object.prototype.hasOwnProperty.call(HKSK,h)){const q=HKSK[h];return q&&typeof q==='object'?q:null}const q=HERO_SKILL[h];return q&&typeof q==='object'?q:null}
+/* v2.29 測試版：冰凍秒數（預設 3 秒；角色編輯器的 skill 若是 freeze 且填了 duration_sec，以它為準） */
+function frzMs(){return V29&&hType('h6')==='freeze'?Math.max(1,Math.min(10,PSV('h6','duration_sec',FRZ0/1000)))*1000:FRZ0}
 function hType(h){const q=hSkill(h);return q&&q.type||''}
 function undyingOn(h){return hType(h)==='undying_extend'||(!TEST&&h==='h9')}
 function comboAwake(S,h){return hType(h)==='combo_awaken'&&!!(S&&S.awaken)}
@@ -2244,8 +2250,8 @@ function defend(D,h,d){if(D.inv>Date.now())return [0,'👑 無敵中，不受傷
 function hurt(D,h,d,who){if(D.ls>Date.now()||D.inv>Date.now())return 0;if(D.anc>Date.now()){D.hp=Math.max(1,D.hp-d);return d}D.hp=Math.max(0,D.hp-d);if(D.hp<=0&&PH(h)==='h8'&&!D.rvU){D.rvU=1;D.rv=0;D.hp=KREV;D.inv=Date.now()+KINV;BT.log.unshift(who==='me'?`👑 國王復活（整場 1 次）！血量 ${KREV}，無敵 ${KINV/1000} 秒`:`👑 ${BT.opp.n} 復活了！無敵 ${KINV/1000} 秒`);return d}if(D.hp<=0&&undyingOn(h)&&!D.lsU){D.hp=1;D.lsU=1;D.lsStart=Date.now();D.ls=Date.now()+undyingDur(h);D.lsMax=undyingDur(h);D.undyingUses=0;BT.log.unshift(who==='me'?'🧜‍♀️ 人魚免死！進入免死時間，快打！':`🧜‍♀️ ${BT.opp.n} 進入免死時間！`)}return d}
 function btElim(){if(!BT||!BT.q)return;const w=shuffle(BT.q.opts.map((_,i)=>i).filter(i=>i!==BT.q.ans));BT.q.elim=w.slice(0,2)}
 /* 我喝藥水 → 對手吃到效果（機器人在本機算；真人透過 Broadcast 傳送效果） */
-function fxTo(k,a,b){if(!BT)return;if(k==='tdmg'&&BT.bot){const d=hurt(BT.opp,oppH(),KTD,'opp');if(d>0)btFloat('opp',d);return}if(k!=='tdmg'&&controlImmune(BT.opp,oppH())){BT.log.unshift('🌹 玫瑰覺醒：免疫控制效果');return}if(BT.bot){const E=BT.opp.ef||(BT.opp.ef={});if(k==='hell')E.hell=1;if(k==='cov')E.cov=Date.now()+3000;if(k==='frz')E.frz=1;if(k==='freeze'){E.freezeUntil=Date.now()+FRZMS;E.frz=1}if(k==='burn'){E.burn=Number(a)||3;E.burnV=Number(b)||BURN}if(k==='sil')BT.opp.sil=Date.now()+(Number(a)||5)*1000}else{BT.fxn=(BT.fxn||0)+1;BT.fxo=[...(BT.fxo||[]),[BT.fxn,k,a,b]].slice(-4)}}
-function fxMe(k,from,a,b){if(k==='tdmg'){const d=hurt(BT,myH(),KTD,'me');if(d>0){btFloat('me',d);BT.log.unshift(`👑 ${from} 王權制裁：你受到 ${d} 點真實傷害`)}return}if(controlImmune(BT,myH())){BT.log.unshift('🌹 玫瑰覺醒：免疫控制效果');return}const E=BT.ef;if(k==='hell'){E.hell=1;BT.log.unshift(`🤖 ${from} 讓你下一題變成地獄題`)}if(k==='cov'){E.cov=Date.now()+3000;BT.log.unshift(`🌸 ${from} 用櫻花遮住你的單字 3 秒`)}if(k==='frz'){E.frz=1;BT.log.unshift(`❄️ ${from} 冰凍了你：下一題答了也不算`)}if(k==='freeze'){E.freezeUntil=Date.now()+FRZMS;E.frz=1;BT.log.unshift(`❄️ ${from} 冰凍你 ${FRZMS/1000} 秒：不能作答、不能切換攻防`)}if(k==='burn'){E.burn=Number(a)||3;E.burnV=Number(b)||BURN;BT.log.unshift(`🔥 ${from} 點燃了你：接下來 ${E.burn} 次答題各 −${E.burnV}`)}if(k==='sil'){BT.sil=Date.now()+(Number(a)||5)*1000;BT.log.unshift(`🔮 ${from} 封印了你 ${Number(a)||5} 秒：不能喝藥水、不能放技能`)}}
+function fxTo(k,a,b){if(!BT)return;if(k==='tdmg'&&BT.bot){const d=hurt(BT.opp,oppH(),KTD,'opp');if(d>0)btFloat('opp',d);return}if(k!=='tdmg'&&controlImmune(BT.opp,oppH())){BT.log.unshift('🌹 玫瑰覺醒：免疫控制效果');return}if(BT.bot){const E=BT.opp.ef||(BT.opp.ef={});if(k==='hell')E.hell=1;if(k==='cov')E.cov=Date.now()+3000;if(k==='frz')E.frz=1;if(k==='freeze'){E.freezeUntil=Date.now()+frzMs();E.frz=1}if(k==='burn'){E.burn=Number(a)||3;E.burnV=Number(b)||BURN}if(k==='sil')BT.opp.sil=Date.now()+(Number(a)||5)*1000}else{BT.fxn=(BT.fxn||0)+1;BT.fxo=[...(BT.fxo||[]),[BT.fxn,k,a,b]].slice(-4)}}
+function fxMe(k,from,a,b){if(k==='tdmg'){const d=hurt(BT,myH(),KTD,'me');if(d>0){btFloat('me',d);BT.log.unshift(`👑 ${from} 王權制裁：你受到 ${d} 點真實傷害`)}return}if(controlImmune(BT,myH())){BT.log.unshift('🌹 玫瑰覺醒：免疫控制效果');return}const E=BT.ef;if(k==='hell'){E.hell=1;BT.log.unshift(`🤖 ${from} 讓你下一題變成地獄題`)}if(k==='cov'){E.cov=Date.now()+3000;BT.log.unshift(`🌸 ${from} 用櫻花遮住你的單字 3 秒`)}if(k==='frz'){E.frz=1;BT.log.unshift(`❄️ ${from} 冰凍了你：下一題答了也不算`)}if(k==='freeze'){E.freezeUntil=Date.now()+frzMs();E.frz=1;BT.log.unshift(`❄️ ${from} 冰凍你 ${frzMs()/1000} 秒：不能作答、不能切換攻防`)}if(k==='burn'){E.burn=Number(a)||3;E.burnV=Number(b)||BURN;BT.log.unshift(`🔥 ${from} 點燃了你：接下來 ${E.burn} 次答題各 −${E.burnV}`)}if(k==='sil'){BT.sil=Date.now()+(Number(a)||5)*1000;BT.log.unshift(`🔮 ${from} 封印了你 ${Number(a)||5} 秒：不能喝藥水、不能放技能`)}}
 function potPass(h,who){const me=who==='me',nm=me?'':BT.opp.n,S=me?BT:BT.opp,p=PH(h);
   const DUR=Math.max(1,Math.min(60,PSV(h,'duration_sec',5))),TICK=Math.max(1,Math.min(10,PSV(h,'ticks',3))),BV=PSV(h,'value',5);
   if(p==='h2'){S.arcP=1;BT.log.unshift(me?'🏹 技能發動：下一次攻擊傷害 ×1.5':`🏹 ${nm} 技能發動：下一次攻擊 ×1.5`)}
@@ -2257,7 +2263,7 @@ function potPass(h,who){const me=who==='me',nm=me?'':BT.opp.n,S=me?BT:BT.opp,p=P
   if(p==='h3'){if(me){const had=BT.ef.hell||BT.ef.frz||BT.ef.burn>0||BT.ef.cov>Date.now()||(BT.q&&BT.q.hell&&BT.picked==null);BT.ef={};if(BT.q&&BT.q.hell&&BT.picked==null)btNextQ();BT.log.unshift(had?'✨ 解除了所有負面效果':'✨ 淨化（目前沒有負面效果）')}else{BT.opp.ef={};BT.log.unshift(`✨ ${nm} 解除了負面效果`)}}
   if(p==='h7'){if(me){fxTo('hell');BT.log.unshift('🤖 對手下一題會變成地獄題')}else fxMe('hell',nm)}
   if(p==='h5'){if(me){if(BT.q&&BT.picked==null)btElim();else BT.elimNext=1;fxTo('cov');BT.log.unshift('🌸 排除兩個錯誤選項，櫻花遮住對手的單字 3 秒')}else{BT.opp.ef=BT.opp.ef||{};BT.opp.ef.elim=1;fxMe('cov',nm)}}
-  if(p==='h6'){S.frzOut=Date.now()+FRZMS;if(me){fxTo('freeze',FRZMS/1000,0);BT.log.unshift(`❄️ 冰凍對手 ${FRZMS/1000} 秒：他不能作答，你的傷害 ×1.5`)}else fxMe('freeze',nm,FRZMS/1000,0)}
+  if(p==='h6'){S.frzOut=Date.now()+frzMs();if(me){fxTo('freeze',frzMs()/1000,0);BT.log.unshift(`❄️ 冰凍對手 ${frzMs()/1000} 秒：他不能作答，你的傷害 ×1.5`)}else fxMe('freeze',nm,frzMs()/1000,0)}
   if(p==='h8'){if(me){fxTo('tdmg',KTD);BT.log.unshift(`👑 王權制裁：對手受到 ${KTD} 點真實傷害`)}else fxMe('tdmg',nm,KTD)}}
 function btNew(code){return {sa:0,code,cid:CID,resend:0,pollT:null,r:null,hp:hmx(heroOK(st.eq.h)),ef:{},mode:'atk',dmg:0,seen:0,opp:null,q:null,picked:null,over:'',log:[],combo:0,started:false,rew:0,peerSeen:false,peerDisconnected:false,peerGapTimer:null,mmFallbackTimer:null,ls:0,lsStart:0,lsMax:0,undyingUses:0,awaken:0,stunUntil:0}}
 /* 房間輪詢：真人房每 2.5 秒用 RPC 再確認一次房間狀態（RPC 會回傳自己房間的 status）。
@@ -2743,6 +2749,92 @@ function clNewH(){const c=CHANGELOG[0];if(!c||st.clSeen===c.v)return '';return `
 document.addEventListener('click',e=>{if(!(e.target.closest&&e.target.closest('#clOk')))return;st.clSeen=CHANGELOG[0].v;save();render()});
 function annH(){if(!ANNS.length)return '';return `<div class="annb" role="status">${ANNS.map((a,i)=>i===0?`<div class="annTop" style="font-size:14px;line-height:1.45;white-space:pre-wrap"><b>📢 ${esc(a.title)}</b>${a.body?`\n${esc(a.body)}`:''}</div>`:`<details class="annMore"><summary>還有 ${ANNS.length-1} 則公告</summary><div style="white-space:pre-wrap"><b>${esc(a.title)}</b>${a.body?`\n${esc(a.body)}`:''}</div></details>`).join('')}</div>`}
 async function sendFeedback(){if(!cloudClient||!rep.text.trim())return;try{await cloudClient.from('feedback').insert({user_id:cloudSession&&cloudSession.user?cloudSession.user.id:null,player_uid:String(st.uid||''),nickname:String(nick()||''),type:rep.type,word:rep.word||null,body:rep.text.slice(0,4000),email:st.email||null,stats:rep.stats?String(statsLine()||'').slice(0,4000):null})}catch(e){}}
+/* ===================== v2.29 測試版（?stage=1，V29）：零阻力登入、新手福利＋任務分頁、學習夥伴、角色編輯器同步 ===================== */
+/* 1. 零阻力登入：新玩家不用選難度（預設簡單）、不用取暱稱，直接用 Player＋4 位數字當訪客進入（guest=1；綁定 Email 時進度保留並合併，見 cloudMergeState） */
+function autoGuest(){if(nick())return;st.nick='Player'+String(Math.floor(1000+Math.random()*9000));if(!st.uid)st.uid=newUid();st.rng=[0,0];st.guest=1;save();try{watchMail()}catch(e){}setTimeout(()=>toast(`嗨，${nick()}！已用訪客身分進入；有帳號可到「我的資料」登入`),600)}
+/* 2. 新手任務（st.nb.got＝已領取；條件看真實紀錄，舊玩家做過的也算） */
+const nbDays=k=>Object.values(st.days||{}).reduce((a,d)=>a+(Number(d&&d[k])||0),0);
+const nbMail=()=>!!(cloudSession&&cloudSession.user&&cloudSession.user.email)||!!(st.nb&&st.nb.em);
+const NBQ=[
+  {id:'name',t:'替自己取一個名字',sub:'把 PlayerXXXX 改成你的名字（個人造型 → 名稱）',go:'profile',dia:30,ok:()=>!!nick()&&!/^Player\d{4}$/.test(nick())},
+  {id:'bt',t:'完成 1 場單字對戰',sub:'機器人、同學都可以，勝敗皆算',go:'battle',tk:2,ok:()=>nbDays('battle')>=1||(st.btHist||[]).length>0},
+  {id:'w10',t:'背完 10 個單字',sub:()=>`已背 ${Math.min(10,Object.values(st.cards||{}).filter(c=>c&&c.b).length)} / 10 個`,go:'learn',tk:2,ok:()=>Object.values(st.cards||{}).filter(c=>c&&c.b).length>=10},
+  {id:'gc',t:'體驗 1 次抽獎',sub:'到「抽獎」轉一次轉盤',go:'gacha',tk:3,ok:()=>{const g=st.gacha||{},P=g.pity||{};return (Number(g.pulls)||0)>0||['normal','xmas'].some(k=>P[k]&&(P[k].soft>0||P[k].hard>0))}},
+  {id:'fix',t:'在錯題本訂正 1 題（或完成 1 關測驗）',sub:'錯題答對 1 次，或通過 1 個生字關卡',go:'wrong',dia:50,ok:()=>!!(st.nb&&st.nb.fx)||(st.wfixed||0)>0||((st.quiz||{}).clears||0)>0},
+  {id:'mail',t:'綁定 Email 帳號',sub:'保護資料不遺失，換手機也找得回來（我的資料 → 登入）',go:'me',dia:50,tk:5,ok:nbMail},
+  {id:'grad',t:'全部完成畢業禮',sub:'領完上面 6 項獎勵',go:'',tk:10,ok:()=>NBQ.slice(0,6).every(q=>nbGot(q.id))}];
+const nbGot=id=>!!(st.nb&&Array.isArray(st.nb.got)&&st.nb.got.includes(id));
+const nbLeft=()=>NBQ.some(q=>!nbGot(q.id));
+const nbReady=()=>NBQ.filter(q=>!nbGot(q.id)&&q.ok()).length;
+const nbRew=q=>[q.dia?`💎 ${q.dia}`:'',q.tk?`🎟️ ×${q.tk}`:''].filter(Boolean).join('＋');
+function nbClaim(id){const q=NBQ.find(x=>x.id===id);if(!q||nbGot(id)||!q.ok())return;const nb=st.nb||{};st.nb={...nb,got:[...(Array.isArray(nb.got)?nb.got:[]),id]};
+  if(q.dia)st.dia=(Number(st.dia)||0)+q.dia;if(q.tk){if(!st.gacha)st.gacha={ticket:0};st.gacha.ticket=(Number(st.gacha.ticket)||0)+q.tk}
+  save();header();pop(id==='grad'?'🎓':'🎁',id==='grad'?'新手畢業！':`完成：${q.t}`,nbRew(q));render()}
+function nbH(){const n=NBQ.filter(q=>nbGot(q.id)).length;
+  return `<p class="note">完成任務後按「領取」。已領 ${n} / ${NBQ.length}${nbLeft()?'':'・全部領完了，主畫面的「新手福利」圓圈會自動消失 🎉'}</p><div class="goal"><i style="width:${Math.round(n/NBQ.length*100)}%"></i></div>
+  <div class="quest" style="margin-top:12px">${NBQ.map((q,i)=>{const got=nbGot(q.id),ok=q.ok(),sub=typeof q.sub==='function'?q.sub():q.sub;
+    return `<div class="q${got?' done':''}" style="display:flex;align-items:center;gap:8px"><span class="ck">${got?'✓':i+1}</span><span class="tt" style="flex:1">${esc(q.t)}<br><span class="note">${esc(sub)}</span></span><span class="xp" style="text-align:right">${nbRew(q)}<br>${got?'<span class="note">已領取</span>':ok?`<button type="button" class="pri" data-nbc="${q.id}" style="min-height:34px;padding:2px 12px">領取</button>`:q.go?`<button type="button" data-go="${q.go}" style="min-height:34px;padding:2px 12px">去完成</button>`:'<span class="note">未完成</span>'}</span></div>`}).join('')}</div>`}
+let qTab='day';
+const qTabsH=()=>`<div class="seg" role="group" aria-label="任務分頁" style="margin-bottom:10px"><button type="button" data-qt="nb"${qTab==='nb'?' class="on"':''}>新手任務${nbReady()?` <span class="n">${nbReady()}</span>`:''}</button><button type="button" data-qt="day"${qTab==='day'?' class="on"':''}>每日任務</button></div>`;
+document.addEventListener('click',e=>{if(!V29||!e.target.closest)return;const t=e.target.closest('[data-qt],[data-nbc],[data-nbopen]');if(!t)return;
+  if(t.dataset.qt){qTab=t.dataset.qt;render()}else if(t.dataset.nbc)nbClaim(t.dataset.nbc);else{qTab='nb';go('today')}});
+/* 3. 學習夥伴：背單字、測驗關卡、錯題本的題目上方右邊放縮小版出戰角色（st.sbQ＝安靜模式） */
+const SBL={h0:[['一起變強吧！一個字一個字來。','勇者的劍，是用單字磨利的！'],'Great! 這招漂亮！','沒關係，勇者也會跌倒，再來！'],
+  h1:[['我會守住你的專注力。','穩穩來，防守也是一種進攻。'],'Solid! 防線很穩！','盾牌擋住了，這題記下來就好。'],
+  h2:[['瞄準、呼吸、放箭——答題也一樣。','森林裡的風說：慢慢看清楚。'],'Bullseye! 正中紅心！','偏了一點，下一箭會更準。'],
+  h3:[['咒語要唸對，單字也要拼對喔 ✨','星星在看你唸書呢。'],'Magic! 咒語成功！','咒語失敗很正常，再唸一次就記住了。'],
+  h4:[['……（安靜地陪你背單字）喵。','忍者的修行：每天一點點。'],'Swift! 快狠準，喵！','沒躲過…沒事，喵，下次就躲得掉。'],
+  h5:[['一緒にがんばろう！一起加油！','櫻花開了，單字也要開花 🌸'],'すごい！好厲害！','ドンマイ！別在意，下一題！'],
+  h6:[['冷靜，答案會像冰晶一樣清楚。','本公主陪你讀書，要專心喔。'],'Brilliant! 像冰晶一樣漂亮。','別慌，冷靜下來再看一次。'],
+  h7:[['嗶——記憶體載入中。','我的資料庫有一萬個字，你也可以。'],'CORRECT. 資料寫入成功。','ERROR 已記錄，重新學習中…沒問題。'],
+  h8:[['本王的國度，需要博學的臣民。','單字就是你的財富。'],'Splendid! 賞你黃金！','王者也有失手時，抬起頭來。'],
+  h9:[['海浪一波一波，單字也一個一個來。','要不要一起游向下一關？'],'Wonderful! 像浪花一樣漂亮！','潮水會退也會回來，再試一次。'],
+  h10:[['時間站在努力的人這邊。','每天十分鐘，會變成好幾年的實力。'],'On time! 時機完美！','時間不能倒轉，但你可以記住它。'],
+  h11:[['呵呵，年輕人，火要慢慢燒才旺。','老夫當年也是這樣背單字的。'],'Hot! 火力全開！','火苗還在，再添一把柴！'],
+  h12:[['一劍一字，心要專注。','連續答對，劍就會越來越快。'],'Combo! 劍招連擊！','收劍、呼吸，下一招再來。']};
+const SBP=['Nice! 答對了！','Good job! 記得很牢！','Perfect! 繼續保持！'],SBC=['沒關係，錯了才記得住。','差一點！已經記進錯題本了。','Don\'t worry! 下次一定會。'];
+let SB={m:'',t:0,s:''};
+function sbOn(){return V29&&!!nick()&&((view==='learn'&&sess&&sess.cur)||(view==='quiz'&&qz&&qz.mode==='level'&&!qz.done)||(view==='wrong'&&((qz&&qz.mode==='wrong'&&!qz.done)||(wc&&wc.cur))))}
+function sbSay(ok){const hk=heroOK(st.eq.h),L=SBL[hk]||SBL.h0,r=a=>a[Math.floor(Math.random()*a.length)];SB={m:ok?'win':'sad',t:Date.now(),s:ok?(Math.random()<.5?L[1]:r(SBP)):(Math.random()<.5?L[2]:r(SBC))}}
+function sbPaint(){const old=$('sbud');if(old)old.remove();if(!sbOn())return;const dk=document.querySelector('#main .deck');if(!dk)return;
+  const d=document.createElement('div');d.id='sbud';d.className='sbud';
+  if(st.sbQ){d.innerHTML='<button type="button" class="sbq" data-sbq title="顯示學習夥伴">🙂 夥伴</button>';dk.before(d);return}
+  const hk=heroOK(st.eq.h),fresh=Date.now()-SB.t<1600,m=fresh?SB.m:'';window.__SBA=m==='win'?'win':'';let a='';try{a=ART('l','atk',HEROES[hk][3].bot,hk)}catch(e){}window.__SBA='';
+  d.innerHTML=`<span class="sbB" id="sbB"${fresh?'':' hidden'}>${esc(fresh?SB.s:'')}</span><button type="button" class="sbF${m?' sb-'+m:''}" id="sbF" aria-label="學習夥伴：點我說話">${a}</button><button type="button" class="sbq" data-sbq title="安靜模式：收起學習夥伴" aria-label="安靜模式">🔇</button>`;dk.before(d);
+  if(fresh){clearTimeout(sbPaint.t);sbPaint.t=setTimeout(()=>{const b=$('sbB');if(b)b.hidden=true;const f=$('sbF');if(f)f.classList.remove('sb-win','sb-sad')},2200)}}
+document.addEventListener('click',e=>{if(!V29||!e.target.closest)return;if(e.target.closest('[data-sbq]')){st.sbQ=st.sbQ?0:1;save();sbPaint();return}
+  if(e.target.closest('#sbF')){const hk=heroOK(st.eq.h),L=(SBL[hk]||SBL.h0)[0];let i;do{i=Math.floor(Math.random()*L.length)}while(L.length>1&&i===sbPaint.li);sbPaint.li=i;const b=$('sbB'),f=$('sbF');if(b){b.textContent=L[i];b.hidden=false}if(f){f.classList.remove('sb-tap');void f.offsetWidth;f.classList.add('sb-tap')}clearTimeout(sbPaint.t);sbPaint.t=setTimeout(()=>{const x=$('sbB');if(x)x.hidden=true},2600)}});
+if(V29){const cs=document.createElement('style');cs.textContent=`.sbud{display:flex;justify-content:flex-end;align-items:flex-end;gap:6px;margin:2px 2px -4px;min-height:22px;position:relative;z-index:2}
+.sbud .sbq{min-height:22px;padding:0 4px;font-size:11px;font-weight:500;opacity:.4;border:0;background:none;box-shadow:none;align-self:flex-start}
+.sbud .sbF{width:54px;height:62px;padding:0;margin:0;border:0;background:none;box-shadow:none;min-height:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.sbud .sbF svg{width:100%;height:100%;display:block;filter:drop-shadow(0 3px 4px rgba(0,0,0,.2))}
+.sbud .sbB{max-width:62%;background:#fff;color:#333;border:2px solid #f0b400;border-radius:14px 14px 2px 14px;padding:4px 10px;font-size:13px;line-height:1.35;margin-bottom:20px;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+.sbF.sb-win{animation:sbJ .5s ease-out 2}.sbF.sb-sad{animation:sbS .6s ease-in-out}.sbF.sb-tap{animation:sbJ .45s ease-out}
+@keyframes sbJ{0%,100%{transform:translateY(0)}40%{transform:translateY(-12px) scale(1.06)}}@keyframes sbS{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(6deg)}}
+@media (prefers-reduced-motion:reduce){.sbF.sb-win,.sbF.sb-sad,.sbF.sb-tap{animation:none}}
+.nbB{position:absolute;top:calc(env(safe-area-inset-top) + 96px);right:10px;z-index:6;width:64px;height:64px;border-radius:50%;padding:0;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;font-size:11px;font-weight:800;line-height:1.1;background:radial-gradient(circle at 35% 30%,#fff7c2,#ffc83d 60%,#e8960c);color:#5a3200;border:3px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.28);animation:nbP 2.4s ease-in-out infinite}
+.nbB .e{font-size:24px;line-height:1}.nbB .n{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;border-radius:10px;background:#e53e3e;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+@keyframes nbP{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}@media (prefers-reduced-motion:reduce){.nbB{animation:none}}`;document.head.appendChild(cs)}
+/* 包裝既有畫面函式（只在 V29 生效） */
+if(V29){
+  const _r=render;render=function(){if(!nick()&&!welcomeAuthOpen&&!STAGE)autoGuest();if(st.guest&&cloudSession&&cloudReady&&!cloudLoading){st.guest=0;save()}if(nbMail()&&!(st.nb&&st.nb.em)){st.nb={...(st.nb||{}),em:1};save()}
+    _r();const nv=document.querySelector('#nav [data-v="today"]');if(nv&&nv.firstChild&&nv.firstChild.nodeType===3)nv.firstChild.textContent='任務';sbPaint()};
+  const _hi=homeItems;homeItems=function(){return _hi().map(x=>x[0]==='today'?[x[0],x[1],'任務',...x.slice(3)]:x)};
+  const _vh=vHome;vHome=function(){let h=_vh().replace('點「今日任務」看全部','點「任務」看全部');if(nbLeft()){const n=nbReady();h=h.replace('<div class="ring">',`<button type="button" class="nbB" data-nbopen aria-label="新手福利${n?`（${n} 項可領）`:''}"><span class="e">🎁</span>新手福利${n?`<span class="n">${n}</span>`:''}</button><div class="ring">`)}return h};
+  const _vt=vToday;vToday=function(){if(qTab==='nb')return `<h2>任務</h2>${qTabsH()}${nbH()}`;return _vt().replace('<h2>今日任務</h2>','<h2>任務</h2>'+qTabsH())};
+  const _g=grade;grade=function(ok){if(sess&&sess.cur)sbSay(!!ok);return _g(ok)};
+  const _gw=gradeWC;gradeWC=function(ok){if(wc&&wc.cur){sbSay(!!ok);if(ok)st.nb={...(st.nb||{}),fx:1}}return _gw(ok)};
+  const _pq=pickQ;pickQ=function(oi){if(qz&&qz.picked==null&&!qz.done){const q=qz.qs[qz.i],ok=oi===q.ans;sbSay(ok);if(ok&&qz.mode==='wrong')st.nb={...(st.nb||{}),fx:1}}return _pq(oi)};
+}
+/* 4／5. 角色覆寫（Supabase hero_overrides）：定位標籤、上手難度也同步到商店；冰雪公主說明依實際冰凍秒數 */
+const DESC_OV_FROM='2026-12-22';
+/* 只改內建的固定說明（HERO_DESC_FIX）；編輯器存的新說明照原文顯示 */
+function h6Desc(){if(!V29)return;HERO_DESC_FIX.h6=HERO_DESC_FIX.h6.replace(/5 秒/g,(FRZ0/1000)+' 秒');heroDescFix()}
+function heroOvMeta(rows){for(const r of rows||[]){const id=String((r&&r.id)||'');if(!HEROES[id]||!HERO_OV[id]||!HERO_OV[id].enabled)continue;const d=(r.data&&typeof r.data==='object')?r.data:{},m=HMETA[id]||(HMETA[id]={tags:['平衡型'],diff:3});
+    const tg=Array.isArray(d.tags)?d.tags.map(String).filter(t=>t&&t.length<=8&&!/^(對戰|測試中|預設角色)$/.test(t)):[];if(tg.length)m.tags=tg.slice(0,3);const df=Math.round(Number(d.difficulty));if(df>=1&&df<=5)m.diff=df;
+    /* 編輯器在 v2.29 之後存的說明優先（以前固定說明會把 h6／h8／h9 的新說明蓋掉） */
+    if(d.desc&&HERO_DESC_FIX[id]&&String(r.updated_at||'')>=DESC_OV_FROM)HEROES[id][2]=String(d.desc)}}
+if(V29)h6Desc();
 /* ---------- boot ---------- */
 if(STAGE){const a=document.createElement('a');a.className='n1seal';a.id='swap';a.href=N1_URL;a.title='點兩下切換到N1日文單字本';a.setAttribute('aria-label','切換到N1日文單字本（點兩下）');a.innerHTML='<span>⇄ 日</span><small>N1</small>';$('ava').after(a);
   let last=0;a.addEventListener('click',e=>{const now=Date.now();if(now-last<500){last=0;return}last=now;e.preventDefault();toast('再點一下，切換到N1日文單字本')})}
@@ -2753,9 +2845,9 @@ if(nick()&&!st.tutDone)setTimeout(()=>{if(tutI<0&&!st.tutDone)tutStart()},2600);
 // GitHub Pages standalone mode: no Claude SDK, remote database, or room service is initialized.
 window.__HXEV=(c)=>eval(c);
 /* 抽獎模組（gacha.js）讀寫存檔用的介面 */
-{window.HX_GAPI={anim:()=>view==='battle'&&BT&&BT.anim||'idle',bgs:BGS,st:()=>st,save,header,pop,toast,nick,today,day:()=>st.days&&st.days[today()]||{},heroes:()=>HEROES,shop:k=>SHOPK[k][1](),avbuy:AVBUY,fr:FR};const b=$('buildTag');if(b&&STAGE)b.textContent='v2.28 測試'}
+{window.HX_GAPI={anim:()=>view==='battle'&&BT&&BT.anim||window.__SBA||'idle',bgs:BGS,st:()=>st,save,header,pop,toast,nick,today,day:()=>st.days&&st.days[today()]||{},heroes:()=>HEROES,shop:k=>SHOPK[k][1](),avbuy:AVBUY,fr:FR};const b=$('buildTag');if(b&&STAGE)b.textContent='v2.28 測試'}
 /* 作者測試模式 ?stage=1：管理員登入後，每次打開把鑽石補到 100000（這個模式不寫雲端，存檔只在這台裝置） */
-function gcTestLoad(){if(!TESTQ||STAGE||gcTestLoad.on)return;gcTestLoad.on=1;window.HX_GTEST=1;const b=$('buildTag');if(b)b.textContent='v2.28 測試';render()}
+function gcTestLoad(){if(!TESTQ||STAGE||gcTestLoad.on)return;gcTestLoad.on=1;window.HX_GTEST=1;const b=$('buildTag');if(b)b.textContent='v2.29 測試';render()}
 }
 
 </script>
