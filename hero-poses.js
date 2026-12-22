@@ -1,4 +1,4 @@
-/* 詞窮必敗・角色 5 種動作（獨立檔，還沒接進遊戲；不改 index.html、hero-art.js）。要先載入 hero-art.js，再載入這個檔。
+/* 詞窮必敗・角色 5 種動作（index.html 只在 ?stage=1 測試模式載入，正式版不載入）。要先載入 hero-art.js，再載入這個檔。
    用法：window.HX_POSE(HEROES, hk, state, styleOverride)
    - HEROES：遊戲的角色表（傳 null 就用下面的預覽備援表 HX_POSE.heroes）
    - hk：'h0'～'h12'（作者後台新增的角色也能用，會套預設的長劍動作）
@@ -128,7 +128,7 @@ function legs(kind, p, P) {
   return `<ellipse cx="44" cy="117" rx="13" ry="6.5" fill="${leg}"/><ellipse cx="76" cy="117" rx="13" ry="6.5" fill="${leg}"/><ellipse cx="32" cy="116" rx="5.5" ry="7" fill="${boot}"/><ellipse cx="88" cy="116" rx="5.5" ry="7" fill="${boot}"/>${skirt ? `<g transform="translate(0 40) scale(1 .6)">${skirt}</g>` : ''}`;
 }
 
-/* ---------- 把 HX_ART 的輸出拆成零件（一般角色 20 行、機器人 6 行；格式對不上就回傳 null，改用原圖） ---------- */
+/* ---------- 把 HX_ART 的輸出拆成零件（一般角色至少 20 行、機器人 6 行；格式對不上就回傳 null，改用原圖） ---------- */
 function split(H, hk, P, ov) {
   const s = BASE(H, 'l', 'atk', P.bot, hk, ov || {}), L = s.replace(/<\/svg>\s*$/, '').split('\n');
   if (P.bot) {
@@ -136,8 +136,9 @@ function split(H, hk, P, ov) {
     const cut = L[2].indexOf('<g class="hx-eN">');
     return cut < 0 ? null : { bot: 1, defs: L[0], shadow: L[1].match(/<ellipse[^>]*>/)[0], back: '', ant: L[1].replace(/<ellipse[^>]*>/, ''), head: L[2].slice(0, cut), idle: L[2].slice(cut), torso: L[3], legs: L[4], acc: '', wpn: L[5], raw: s };
   }
-  if (L.length !== 20) return null;
-  return { defs: L[0], shadow: L[1], back: L[2], legs: L[3], torso: L[4] + L[5], head: L[6] + L[7] + L[8], idle: L.slice(9, 17).join(''), cheeks: L[12], acc: L[17], wpn: L[18], raw: s };
+  /* 節日配件（聖誕帽、圍巾）會接在「配件」那一行後面，可能多出幾行：前 17 行和最後 2 行位置固定，中間全部算配件 */
+  if (L.length < 20 || !/class="hx-eN"/.test(L[9]) || !/class="hx-ms"/.test(L[16])) return null;
+  return { defs: L[0], shadow: L[1], back: L[2], legs: L[3], torso: L[4] + L[5], head: L[6] + L[7] + L[8], idle: L.slice(9, 17).join(''), cheeks: L[12], acc: L.slice(17, -2).join(''), wpn: L[L.length - 2], raw: s };
 }
 
 /* ---------- 組合：所有角色、所有動作都走這裡 ---------- */
