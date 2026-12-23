@@ -1,0 +1,170 @@
+#1
+V|The scientist spent years trying to ______ the mystery of why bees were disappearing.|solve|absolve|dissolve|involve|這位科學家花了多年時間，想解開蜜蜂消失之謎。|solve the mystery＝解開謎團。dissolve 是溶解，involve 是牽涉。
+V|Because of the ______ drought, farmers in the south could not grow enough rice.|severe|gentle|minor|brief|因為嚴重的乾旱，南部農民種不出足夠的稻米。|種不出稻米，表示乾旱很 severe（嚴重的）。minor 輕微的、brief 短暫的。
+V|The museum's new exhibition ______ thousands of visitors in its first week.|attracted|attacked|attached|attempted|博物館的新展覽第一週就吸引了數千名參觀者。|attract visitors＝吸引遊客。attach 是附上，attempt 是嘗試。
+V|Jack was ______ for the accident because he was texting while driving.|responsible|reasonable|remarkable|reliable|傑克要為這場車禍負責，因為他開車時在傳訊息。|be responsible for＝要為……負責。
+V|The two companies reached an ______ after months of negotiation.|agreement|argument|achievement|amusement|經過數月協商，兩家公司達成了協議。|reach an agreement＝達成協議。argument 是爭吵。
+V|Many young people find it hard to ______ a balance between work and personal life.|strike|stroke|strip|stride|很多年輕人覺得很難在工作和個人生活之間取得平衡。|strike a balance＝取得平衡，固定搭配。
+G|______ in the 1920s, the theater is one of the oldest buildings in the city.|Built|Building|Having built|To build|這座戲院建於 1920 年代，是市內最古老的建築之一。|戲院是「被建造」，分詞構句用過去分詞 Built。
+G|Had I known about the traffic jam, I ______ earlier.|would have left|would leave|had left|will leave|要是我早知道會塞車，我就會早點出門。|與過去事實相反的假設，主要子句用 would have＋p.p.；Had I known 是 If I had known 的倒裝。
+G|The number of students who walk to school ______ decreasing.|is|are|have been|were|走路上學的學生人數在減少。|主詞是 The number（數量），單數，所以用 is。A number of 才是複數。
+G|It was not until she lost her job ______ she realized the value of saving money.|that|when|which|then|直到失業，她才明白存錢的重要。|強調句型 It was not until ... that ...（直到……才……）。
+G|The professor, ______ lectures are always full, is retiring next year.|whose|who|whom|which|那位講課總是爆滿的教授明年要退休了。|lectures 屬於教授，用所有格 whose。
+G|Only by working together ______ solve this problem.|can we|we can|we could|could|只有一起合作，我們才能解決這個問題。|Only＋副詞片語放句首，主要子句要倒裝：can we。
+P|For centuries, people believed that the Great Wall of China could be seen from space with the naked eye. This idea appeared in textbooks and even in popular quiz shows. However, astronauts who have actually been to space say this is not true. Although the wall is very long, it is only about six meters wide in most places, and its color is similar to the land around it. In fact, from low orbit, roads and airports are easier to see than the wall. The myth shows how easily an interesting idea can spread, even without evidence.
+R|What is the main idea of the passage?|A popular belief about the Great Wall is false.|The Great Wall is the longest wall in the world.|Astronauts enjoy looking at China from space.|Roads in China are wider than the Great Wall.|這篇文章的主旨是什麼？|文章說明「從太空肉眼可見長城」這個流行說法是錯的，並解釋原因。
+R|Why is the Great Wall hard to see from space?|It is narrow and similar in color to the land.|It has been damaged in many places.|It is covered by clouds all year.|It is too far from the cities.|為什麼從太空很難看見長城？|it is only about six meters wide ... its color is similar to the land：牆很窄，顏色又和地面相近。
+R|What does the last sentence suggest?|Ideas can spread even if they are not proven.|Textbooks are always correct.|Quiz shows should be banned.|Scientists rarely make mistakes.|最後一句暗示什麼？|an interesting idea can spread, even without evidence：沒有證據的說法也可能廣為流傳。
+#2
+V|The government plans to ______ the tax on sugary drinks to encourage healthier habits.|raise|rise|arise|arouse|政府計畫提高含糖飲料稅，鼓勵更健康的習慣。|及物動詞 raise（提高）後面可以接受詞；rise 是不及物動詞，不能直接接 the tax。
+V|The witness gave a ______ description of the thief, including his height and clothes.|detailed|delayed|devoted|deserted|目擊者對小偷做了詳細描述，包括身高和衣著。|包括身高和衣著，表示描述很 detailed（詳細的）。
+V|After the earthquake, volunteers from all over the island came to ______ the victims.|assist|insist|resist|consist|地震後，來自全島各地的志工前來協助災民。|assist＝協助。insist 是堅持，resist 是抵抗。
+V|Her speech was so ______ that many people in the audience were moved to tears.|touching|tempting|threatening|tiring|她的演講非常感人，很多觀眾都感動落淚。|讓人落淚的演講是 touching（感人的）。
+V|The doctor said the medicine might cause some ______ effects, such as sleepiness.|side|wide|inside|aside|醫生說這藥可能有一些副作用，例如嗜睡。|side effects＝副作用。
+V|Mount Jade is the highest ______ in Taiwan.|peak|beak|leak|pick|玉山是台灣最高的山峰。|最高的 peak（山峰）。beak 是鳥嘴，leak 是漏。
+G|Not only ______ the exam, but she also got the highest score in the class.|did she pass|she passed|she did pass|passed she|她不只通過考試，還拿到全班最高分。|Not only 放句首要倒裝：Not only did she pass ...。
+G|The house needs ______ before we can move in.|repairing|to repair|repair|repaired|這間房子要先修理，我們才能搬進去。|need＋V-ing 表示被動：需要被修理。
+G|I would appreciate it if you ______ me know your decision by Friday.|could let|let|will let|letting|如果你能在星期五前告訴我你的決定，我會很感激。|I would appreciate it if you could ... 是有禮貌的請求句型。
+G|She talks as if she ______ everything about the topic.|knew|knows|has known|will know|她說話的樣子好像她對這個主題無所不知。|as if 表示與事實相反的假設，用過去式 knew。
+G|______ the bad weather, the outdoor concert went on as planned.|Despite|Although|Because of|Even|儘管天氣不好，戶外音樂會還是照計畫舉行。|後面是名詞片語 the bad weather，要用介系詞 Despite。Although 要接子句。
+G|The more carefully you read the instructions, ______ mistakes you will make.|the fewer|the less|fewer|less|你越仔細讀說明，犯的錯就越少。|the＋比較級 ..., the＋比較級；mistakes 是可數名詞，用 fewer。
+P|In many Taiwanese cities, convenience stores are more than just places to buy snacks. People can pay bills, pick up online orders, print documents, and even buy train tickets there. Some stores provide seats and free Wi-Fi, so students use them as study spaces. Experts say the stores have become an important part of community life, especially for people living alone. However, some worry that the long working hours of store clerks are a hidden cost of this convenience.
+R|What is the passage mainly about?|The many roles convenience stores play in Taiwan|How to start a convenience store|Why snacks are popular in Taiwan|The history of online shopping|這篇文章主要在談什麼？|文章介紹便利商店除了賣零食之外的多種功能。
+R|According to the passage, why do students go to convenience stores?|To study using the seats and Wi-Fi|To work as part-time clerks|To buy cheap textbooks|To meet their teachers|根據文章，學生為什麼去便利商店？|文中提到：Some stores provide seats and free Wi-Fi, so students use them as study spaces。
+R|What concern is mentioned at the end?|Clerks work very long hours.|Stores are too crowded.|Prices are rising quickly.|Online shopping is unsafe.|文末提到什麼隱憂？|the long working hours of store clerks are a hidden cost：店員工時過長。
+#3
+V|The new law will take ______ on January 1 next year.|effect|affect|effort|effective|新法將在明年一月一日生效。|take effect＝生效，effect 是名詞。affect 是動詞。
+V|To stay healthy, you should ______ your intake of fried food.|reduce|produce|induce|seduce|要保持健康，你應該減少油炸食物的攝取。|reduce intake＝減少攝取。
+V|The little girl was too ______ to speak in front of the whole class.|shy|sly|dry|spy|那個小女孩太害羞，不敢在全班面前說話。|不敢在全班面前說話，是因為 shy（害羞）。sly 是狡猾的。
+V|The bridge was closed because engineers found ______ in its structure.|cracks|tracks|snacks|stacks|橋梁封閉了，因為工程師發現結構有裂縫。|結構有 cracks（裂縫）才需要封閉。
+V|His ______ to music started when he heard his grandmother play the piano.|devotion|motion|notion|lotion|他對音樂的熱愛，始於聽到奶奶彈鋼琴的那一刻。|devotion to＝對……的熱愛、投入。notion 是概念，lotion 是乳液。
+V|We must take ______ action to protect endangered animals before it is too late.|immediate|intermediate|immense|innocent|我們必須立即採取行動保護瀕危動物，以免為時已晚。|before it is too late 表示要「立即」行動，用 immediate。
+G|It is high time that we ______ action against climate change.|took|take|will take|have taken|我們早該對氣候變遷採取行動了。|It is high time that＋過去式，表示「早該做了（卻還沒做）」。
+G|Seldom ______ such a beautiful sunset.|have I seen|I have seen|I saw|saw I|我很少看到這麼美的夕陽。|否定副詞 Seldom 放句首要倒裝：have I seen。
+G|The students were made ______ the classroom after school.|to clean|clean|cleaning|cleaned|學生們放學後被要求打掃教室。|make 人 V 改成被動時要加 to：be made to V。
+G|She regretted ______ her friend's secret to others.|telling|to tell|tell|told|她後悔把朋友的秘密告訴別人。|regret＋V-ing 表示後悔做過某事；regret to V 是「遺憾要做」。
+G|This is the village ______ I grew up.|in which|which|where in|that|這就是我長大的村子。|grow up in the village，所以用介系詞＋which：in which（＝where）。
+G|No sooner had he arrived home ______ it started to pour.|than|when|then|that|他一到家就下起大雨。|No sooner ... than ...（一……就……）是固定搭配。
+P|A recent study found that people who spend time in nature at least two hours a week report better health and happiness. The researchers asked 20,000 people how much time they spent in parks, forests, or near the sea. It did not matter whether the two hours came all at once or in several short visits. Interestingly, the benefits stopped increasing after about five hours. The researchers suggest that cities should create more green spaces so that everyone can reach nature easily.
+R|What did the study find?|Two hours a week in nature is good for people.|People should live in forests.|Short visits to nature are harmful.|Most people dislike parks.|研究發現了什麼？|at least two hours a week ... report better health and happiness：每週兩小時接觸自然對身心有益。
+R|What does "It did not matter" refer to?|How the two hours were divided|Where people lived|How old the people were|What people did in nature|It did not matter 指的是什麼不重要？|指的是兩小時一次待完或分幾次去都沒差別。
+R|What do the researchers suggest?|Building more green spaces in cities|Spending more than five hours outdoors daily|Moving all schools to the countryside|Closing parks at night|研究人員建議什麼？|cities should create more green spaces：城市應增加綠地。
+#4
+V|The company had to ______ its plan because of a lack of funding.|abandon|abundant|absorb|abuse|因為資金不足，公司只好放棄這個計畫。|缺錢而「放棄」計畫，用 abandon。abundant 是形容詞「豐富的」。
+V|The athlete's ______ performance earned her a gold medal.|outstanding|outgoing|outdated|outward|這位運動員的傑出表現為她贏得金牌。|拿到金牌是因為 outstanding（傑出的）表現。outgoing 是外向的。
+V|Please ______ from taking photos inside the temple.|refrain|remain|retain|restrain|請勿在廟裡拍照。|refrain from V-ing＝克制不做、請勿。
+V|The two sisters look so ______ that people often mix them up.|alike|alive|alone|aloud|兩姊妹長得很像，大家常把她們搞混。|常被搞混是因為長得 alike（相像的）。
+V|Smartphones have become an ______ part of daily life.|essential|eventual|emotional|exclusive|智慧型手機已經成為日常生活中不可或缺的一部分。|essential＝必要的、不可或缺的。
+V|The police are ______ the cause of the fire.|investigating|inviting|inventing|investing|警方正在調查起火原因。|調查原因用 investigate。invest 是投資。
+G|I'd rather you ______ smoke in the house.|didn't|don't|won't|not|我寧願你不要在屋子裡抽菸。|would rather＋人＋過去式，表示希望別人現在或以後怎麼做。
+G|Whoever ______ the competition will receive a scholarship.|wins|win|winning|to win|贏得比賽的人都會得到獎學金。|Whoever 引導的名詞子句當主詞，視為單數：wins。
+G|Having been warned about the storm, ______.|the fishermen stayed in port|the boats were kept in port|it was safe to stay in port|staying in port was wise|因為事先被警告會有暴風雨，漁夫們待在港口。|分詞構句的主詞要和主要子句一致；被警告的是人，所以是 the fishermen。
+G|She is one of the few students who ______ finished the project on time.|have|has|having|had been|她是少數準時完成專題的學生之一。|關係代名詞 who 的先行詞是 the few students（複數），所以用 have。
+G|______ you need any help, please don't hesitate to call me.|Should|Would|Could|Might|如果你需要任何幫忙，請隨時打給我。|Should 放句首是 If you should 的倒裝，表示「萬一」。
+G|The film was so ______ that we left before it ended.|disappointing|disappointed|disappoint|disappointment|那部電影很令人失望，我們沒看完就離開了。|描述電影「令人失望」用 disappointing；人感到失望才用 disappointed。
+P|Plastic bags were once seen as a wonderful invention: light, strong, and cheap. Today, however, they are a symbol of pollution. Many end up in the ocean, where sea turtles mistake them for jellyfish and eat them. To fight this problem, Taiwan began limiting free plastic bags in 2002 and has expanded the rules since then. Shoppers are now used to bringing their own bags. Still, experts warn that reusable bags must be used many times to truly be better for the environment.
+R|Why are plastic bags dangerous to sea turtles?|Turtles think they are food.|They block the turtles' nests.|They make the water too warm.|They scare away fish.|塑膠袋為什麼對海龜有害？|sea turtles mistake them for jellyfish and eat them：海龜誤以為是水母而吃下。
+R|What has Taiwan done since 2002?|Limited free plastic bags|Banned all shopping bags|Taxed sea food|Built new beaches|台灣從 2002 年開始做了什麼？|文中提到：Taiwan began limiting free plastic bags in 2002。
+R|What do experts warn about reusable bags?|They need to be used many times to help.|They are more harmful than plastic bags.|They are too expensive.|They cannot carry heavy items.|專家對環保袋提出什麼提醒？|reusable bags must be used many times to truly be better：要重複使用很多次才真的環保。
+#5
+V|The ancient temple was ______ damaged in the war but has since been rebuilt.|badly|barely|boldly|briefly|這座古廟在戰爭中嚴重受損，後來已經重建。|後面說 rebuilt（重建），表示損壞很嚴重，用 badly。barely 是幾乎沒有。
+V|Online shopping allows customers to ______ prices from different stores easily.|compare|compete|compose|complete|網購讓顧客可以輕鬆比較不同商店的價格。|compare prices＝比價。compete 是競爭。
+V|The teacher's ______ words gave the students confidence before the exam.|encouraging|enormous|endless|elderly|老師鼓勵的話讓學生在考前有了信心。|給人信心的話是 encouraging（鼓勵的）。
+V|The flood forced thousands of people to ______ their homes.|evacuate|evaluate|evaporate|elevate|洪水迫使數千人撤離家園。|evacuate＝撤離。evaluate 評估，evaporate 蒸發。
+V|The singer has a ______ voice that is easy to recognize.|unique|united|uniform|universal|這位歌手的嗓音很獨特，很容易認出來。|容易認出的聲音是 unique（獨特的）。
+V|We should treat everyone with ______, regardless of their background.|respect|aspect|suspect|prospect|不論對方背景如何，我們都應該尊重每個人。|treat with respect＝以尊重對待。
+G|By next June, I ______ English for ten years.|will have studied|will study|have studied|had studied|到明年六月，我學英文就滿十年了。|By＋未來時間，用未來完成式 will have p.p.。
+G|The boy denied ______ the window.|breaking|to break|break|broke|男孩否認打破窗戶。|文中提到：deny＋V-ing。
+G|There is no point ______ about things you cannot change.|worrying|to worry|worry|worried|擔心無法改變的事是沒有意義的。|There is no point (in) V-ing＝做……沒有意義。
+G|______ his help, I would have failed the test.|Without|Unless|If|With|要是沒有他的幫忙，我早就考不及格了。|後面接名詞 his help，用介系詞 Without 表示假設（＝If it had not been for）。
+G|The teacher asked us ______ we had finished our homework.|whether|that|what|which|老師問我們作業寫完了沒有。|間接問句的是非問句，用 whether（或 if）。
+G|Little ______ that his life was about to change forever.|did he know|he knew|he did know|knew he|他完全不知道自己的人生即將永遠改變。|否定詞 Little 放句首要倒裝：did he know。
+P|Bubble tea was invented in Taiwan in the 1980s. Since then, it has spread to cities all over the world, from Tokyo to London. Its popularity comes partly from the fun of chewing the tapioca balls and partly from the endless ways to customize drinks. Customers can choose the sweetness, the amount of ice, and many toppings. However, nutritionists point out that one large cup may contain more sugar than an adult should eat in a whole day.
+R|Where did bubble tea come from?|Taiwan|Tokyo|London|It is not mentioned.|珍珠奶茶起源於哪裡？|文中提到：Bubble tea was invented in Taiwan in the 1980s。
+R|Which is NOT given as a reason for bubble tea's popularity?|It is cheaper than coffee.|Chewing the tapioca balls is fun.|Drinks can be customized.|Customers can choose toppings.|哪一項「不是」文中提到的珍奶受歡迎的原因？|文中提到嚼珍珠的樂趣和可客製化，沒有說比咖啡便宜。
+R|What do nutritionists warn about?|The high sugar content|The price of toppings|The safety of plastic cups|The lack of protein|營養師提醒什麼？|one large cup may contain more sugar than an adult should eat in a whole day：糖分太高。
+#6
+V|Many fans waited outside the hotel, hoping to ______ a glimpse of the movie star.|catch|cast|cash|chase|許多粉絲在飯店外等候，希望能瞥見那位電影明星一眼。|catch a glimpse of＝瞥見，固定搭配。
+V|The rescue team worked around the ______ to find survivors.|clock|block|flock|lock|救援隊日以繼夜地搜尋倖存者。|around the clock＝日以繼夜。
+V|The village is famous for its ______ hot springs.|natural|national|neutral|nervous|這個村子以天然溫泉聞名。|natural hot springs＝天然溫泉。neutral 是中立的。
+V|The manager ______ the new employee to the rest of the team.|introduced|produced|reduced|seduced|經理把新員工介紹給團隊的其他成員。|introduce A to B＝把 A 介紹給 B。
+V|The novel was ______ into a successful movie.|adapted|adopted|adjusted|admitted|這本小說被改編成一部成功的電影。|adapt into＝改編成。adopt 是收養、採用。
+V|Exercise can ______ stress and improve sleep quality.|relieve|receive|retrieve|relive|運動可以紓解壓力、改善睡眠品質。|relieve stress＝紓解壓力。relive 是重溫。
+G|The concert, ______ was held in the stadium, attracted 50,000 fans.|which|that|what|where|那場在體育場舉辦的演唱會吸引了五萬名歌迷。|非限定子句（有逗號）不能用 that；指物當主詞用 which。
+G|It is essential that every student ______ the safety rules.|follow|follows|followed|will follow|每位學生都必須遵守安全規定。|It is essential that 子句用原形動詞（should 省略）。
+G|She was the first woman ______ the mountain alone.|to climb|climbing|climbed|climbs|她是第一位獨自攀登這座山的女性。|the first＋名詞＋to V。
+G|I would have called you if I ______ your number.|had had|had|have had|would have|如果當時我有你的號碼，我就會打給你了。|與過去事實相反：if 子句用過去完成式 had had。
+G|The harder she worked, ______ she became.|the more successful|the most successful|more successful|most successful|她越努力，就越成功。|the＋比較級 ..., the＋比較級 ...。
+G|Rarely ______ students complain about this teacher.|do|does|are|have been|學生很少抱怨這位老師。|Rarely 放句首倒裝；主詞 students 複數，搭配一般動詞 complain，用 do。
+P|Starting next semester, a high school in Hsinchu will let students choose when to begin class. Students may start at 8:00 or at 9:00, and those who start later will finish later. The principal explained that research shows teenagers' body clocks make it hard for them to fall asleep early. Some parents worry that a later schedule will make it difficult for families to plan their mornings. The school will review the plan after one year.
+R|What is new about the school's schedule?|Students can choose their start time.|Classes will be shorter.|School will start at 7:00.|Students will study only in the afternoon.|學校的作息有什麼新改變？|let students choose when to begin class：學生可以選擇上課時間。
+R|Why did the principal support the change?|Teenagers find it hard to sleep early.|Teachers want to sleep longer.|Traffic is heavy at 8:00.|The school has too few classrooms.|校長為什麼支持這項改變？|文中提到：research shows teenagers' body clocks make it hard for them to fall asleep early。
+R|What will happen after one year?|The plan will be reviewed.|All schools will copy it.|The school will close.|Parents will vote to end it.|一年後會怎樣？|文中提到：The school will review the plan after one year。
+#7
+V|The doctor advised him to get plenty of rest to ______ from the illness.|recover|discover|cover|uncover|醫生建議他多休息，好從病中康復。|recover from＝從……康復。
+V|The teacher's explanation was so ______ that everyone understood the concept immediately.|clear|clean|close|cheap|老師的解釋很清楚，大家馬上就懂了這個概念。|大家馬上懂，表示解釋 clear（清楚的）。
+V|The fire spread quickly because of the strong ______.|winds|wings|winners|windows|因為強風，火勢迅速蔓延。|火勢被 strong winds（強風）吹得蔓延。
+V|Our school ______ an English speech contest every spring.|holds|folds|molds|scolds|我們學校每年春天都會舉辦英文演講比賽。|hold a contest＝舉辦比賽。
+V|The CEO announced her ______ after leading the company for twenty years.|retirement|requirement|refinement|recruitment|領導公司二十年後，執行長宣布退休。|帶領公司二十年後宣布 retirement（退休）。
+V|Living abroad helped him become more ______ and confident.|independent|indifferent|incredible|innocent|在國外生活讓他變得更獨立、更有自信。|獨自在國外生活使人 independent（獨立的）。
+G|He apologized for ______ late for the meeting.|being|be|been|to be|他為開會遲到道歉。|介系詞 for 後面接 V-ing：being。
+G|Neither of the answers ______ correct.|is|be|being|have been|兩個答案都不對。|Neither of＋複數名詞當主詞，動詞用單數 is；be、being 不能當主要動詞，have been 和 answers 單複數也不合。
+G|I'll lend you the book on condition that you ______ it by Monday.|return|will return|returned|returning|我會借你這本書，條件是你星期一前還我。|on condition that 是條件子句，用現在式表示未來。
+G|The more you complain, ______ people want to help you.|the less|the fewer|less|fewer|你越抱怨，別人就越不想幫你。|want to help 是程度，不是可數名詞，用 the less。
+G|She left the room without ______ a word.|saying|to say|say|said|她一句話也沒說就離開了房間。|介系詞 without 後接 V-ing。
+G|So tired ______ that he fell asleep on the bus.|was he|he was|did he|he did|他累到在公車上睡著了。|So＋形容詞放句首要倒裝：So tired was he that ...。
+P|Every year, thousands of black-faced spoonbills fly from Korea to spend the winter in Taiwan. In the 1990s, there were fewer than 300 of these birds in the world, and scientists feared they would disappear. Thanks to protected wetlands and the work of local volunteers, the number has risen to over 6,000. The Tainan coast is now home to more than half of them each winter. Bird watchers come from around the world to see the birds feeding in shallow water with their spoon-shaped beaks.
+R|What was the situation in the 1990s?|The birds were in danger of disappearing.|The birds were too many to count.|The birds lived only in Taiwan.|Scientists had not yet discovered the birds.|1990 年代的情況如何？|fewer than 300 ... scientists feared they would disappear：數量很少，面臨絕種。
+R|What helped the number of birds increase?|Protected wetlands and volunteers|Feeding programs in Korea|New laws against fishing|Zoos raising the birds|是什麼幫助鳥的數量增加？|文中提到：Thanks to protected wetlands and the work of local volunteers。
+R|What is special about the birds' beaks?|They are shaped like spoons.|They are bright red.|They are very short.|They can catch flying insects.|這種鳥的嘴有什麼特別？|spoon-shaped beaks：湯匙狀的嘴，也是 spoonbill 名稱的由來。
+#8
+V|The two countries signed a ______ to end the long war.|treaty|treatment|trail|trait|兩國簽署條約，結束了漫長的戰爭。|sign a treaty＝簽署條約。trait 是特質。
+V|The company offers a ______ salary to attract talented workers.|competitive|comparative|compulsory|comfortable|公司提供有競爭力的薪水來吸引人才。|competitive salary＝有競爭力的薪水。compulsory 是強制的。
+V|Her ______ for animals led her to become a vet.|passion|portion|position|pension|她對動物的熱愛讓她成為獸醫。|passion for＝對……的熱愛。pension 是退休金。
+V|The heavy rain caused ______ in the low-lying areas.|flooding|floating|flowing|flattering|大雨造成低窪地區淹水。|大雨在低窪地區造成 flooding（淹水）。
+V|The thief ______ into the house through an open window.|sneaked|sneezed|snored|snapped|小偷從一扇開著的窗戶溜進屋裡。|偷偷溜進去是 sneak into。sneeze 是打噴嚏。
+V|Scientists are trying to develop a ______ for the new virus.|vaccine|vacation|vacuum|variety|科學家正努力研發對抗新病毒的疫苗。|對抗病毒要研發 vaccine（疫苗）。
+G|The meeting was put off ______ the manager was ill.|because|because of|due to|owing to|會議延期了，因為經理生病了。|後面是完整子句 the manager was ill，要用連接詞 because；because of、due to、owing to 都要接名詞。
+G|This is by far ______ movie I have seen this year.|the best|better|the better|best|這絕對是我今年看過最好的電影。|by far 用來強調最高級：by far the best。
+G|I remember ______ this man somewhere before.|seeing|to see|see|saw|我記得以前在哪裡見過這個人。|remember＋V-ing 表示記得「做過」某事。
+G|The rain prevented us ______ going on the picnic.|from|of|to|with|下雨讓我們無法去野餐。|prevent A from V-ing＝阻止 A 做某事。
+G|The students, most of ______ were tired, went to bed early.|whom|who|them|which|那些學生大部分都很累，所以早早就寢。|介系詞 of 後面的關係代名詞要用受格 whom；most of them 會變成兩個句子沒有連接詞。
+G|Under no circumstances ______ open this door.|should you|you should|you shouldn't|shouldn't you|無論如何你都不該打開這扇門。|否定片語 Under no circumstances 放句首要倒裝：should you。
+P|Many people think that multitasking, or doing several things at the same time, helps them get more done. However, studies show the opposite. When we switch between tasks, our brain needs time to adjust, which leads to more mistakes and wasted time. One study found that people who often use several media at once, such as texting while watching TV, have more trouble focusing. Experts suggest finishing one task before starting another and turning off phone notifications while working.
+R|What do studies show about multitasking?|It makes people less efficient.|It helps people finish work faster.|It improves memory.|It is only harmful to children.|研究對一心多用有什麼發現？|studies show the opposite：剛好相反，會讓人犯更多錯、浪費更多時間。
+R|Why does switching between tasks cause problems?|The brain needs time to adjust.|People forget their passwords.|Phones run out of battery.|People get hungry more quickly.|為什麼切換任務會造成問題？|our brain needs time to adjust：大腦需要時間調整。
+R|Which advice is given in the passage?|Turn off notifications while working.|Watch TV while studying.|Work on many tasks at once.|Take a nap every hour.|文中給了哪一個建議？|turning off phone notifications while working：工作時關掉手機通知。
+#9
+V|The tour guide gave us a ______ introduction to the history of the old street.|brief|grief|chief|thief|導遊為我們簡短介紹了這條老街的歷史。|brief introduction＝簡短介紹。grief 是悲傷。
+V|The athlete had to ______ from the race because of a knee injury.|withdraw|withhold|withstand|wither|這位選手因為膝傷必須退出比賽。|withdraw from the race＝退出比賽。wither 是枯萎。
+V|The painting is ______; it is worth millions of dollars.|priceless|pointless|powerless|harmless|這幅畫非常珍貴，價值數百萬美元。|priceless 是「無價的、極珍貴的」，不是沒價值。pointless 是沒意義的。
+V|The festival ______ people from different cultures together.|brings|bends|blends in|breaks|這個節慶把不同文化的人聚在一起。|bring ... together＝把……聚在一起。
+V|Please make sure your seat is in the ______ position before landing.|upright|outright|downright|forthright|降落前請確認您的座椅已豎直。|飛機上的 upright position＝椅背豎直。
+V|The new policy received strong ______ from local residents.|opposition|operation|occupation|observation|新政策遭到當地居民強烈反對。|strong opposition＝強烈反對。
+G|You'd better take a map ______ you get lost.|in case|so that|unless|as if|你最好帶張地圖，以免迷路。|in case＝以防萬一。
+G|The thief was seen ______ the store at midnight.|leaving|leave|left|to leaving|有人看到小偷半夜離開那家店。|感官動詞被動 be seen V-ing（或 to V）。
+G|There's no doubt ______ she is the best player on the team.|that|whether|if|what|毫無疑問，她是隊上最好的球員。|There's no doubt that ...＝毫無疑問……。
+G|She would rather ______ at home than go out in the rain.|stay|stayed|staying|to stay|她寧可待在家，也不要冒雨出門。|would rather＋原形動詞＋than＋原形動詞。
+G|Hardly anyone came to the party, ______?|did they|didn't they|did he|was it|幾乎沒人來派對，對吧？|Hardly 帶否定意思，附加問句用肯定 did；anyone 在附加問句裡用 they。
+G|What surprised me most was ______ he spoke five languages.|that|what|which|whether|最讓我驚訝的是他會說五種語言。|名詞子句當補語，內容完整用 that。
+P|In Japan, some companies have started giving employees "sleep breaks." Workers can take short naps of up to 30 minutes in special rooms during the afternoon. The idea is based on research showing that a short nap improves memory, mood, and productivity. However, sleeping longer than 30 minutes can cause people to feel more tired when they wake up. Some companies even reward workers who sleep at least six hours a night, tracking their sleep with an app.
+R|What are "sleep breaks"?|Short naps at work|Long holidays|Free time to exercise|Early finishing times|「sleep breaks」是什麼？|Workers can take short naps of up to 30 minutes：上班時間的短暫午睡。
+R|Why are naps limited to 30 minutes?|Longer naps can make people more tired.|Rooms are needed for meetings.|Bosses don't like sleeping workers.|Apps cannot track longer naps.|為什麼午睡限制在 30 分鐘？|文中提到：sleeping longer than 30 minutes can cause people to feel more tired。
+R|How do some companies encourage good sleep at night?|By rewarding workers who sleep six hours|By giving free beds|By shortening work hours|By banning phones|有些公司怎麼鼓勵員工晚上睡好？|文中提到：reward workers who sleep at least six hours a night。
+#10
+V|The village was ______ by the outside world for weeks after the landslide.|cut off|cut down|cut in|cut out|土石流之後，這個村子與外界隔絕了好幾週。|be cut off＝被隔絕、中斷聯繫。cut down 是砍倒、減少。
+V|The movie's ______ ending shocked the audience.|unexpected|unemployed|unknown|unarmed|電影出人意料的結局讓觀眾震驚。|令人震驚的是 unexpected（意外的）結局。
+V|Doctors ______ that people drink at least eight glasses of water a day.|recommend|recover|record|reconcile|醫生建議每天至少喝八杯水。|recommend that＝建議。
+V|The ______ of the new library is expected to take two years.|construction|instruction|destruction|obstruction|新圖書館的興建預計需要兩年。|建造新館是 construction。destruction 是破壞。
+V|The ______ population in Taiwan is growing as birth rates fall.|elderly|early|elegant|eldest|隨著出生率下降，台灣的老年人口逐漸增加。|the elderly population＝老年人口。
+V|He was ______ to learn that he had won the lottery.|astonished|accomplished|abolished|established|他得知自己中了樂透，非常驚訝。|中樂透感到 astonished（震驚的）。
+G|Were it not for the internet, our lives ______ very different.|would be|will be|would have been|are|要是沒有網路，我們的生活會很不一樣。|Were it not for 是與現在事實相反的假設（＝If it were not for），主要子句用 would be。
+G|I'm used to ______ alone, so I don't feel lonely.|living|live|lived|be living|我習慣一個人住，所以不會覺得寂寞。|文中提到：be used to＋V-ing。
+G|The reason ______ he was late was that he missed the bus.|why|because|which|what|他遲到的原因是錯過了公車。|the reason why ...＝……的原因。
+G|It is said that the old house ______ by a famous architect.|was designed|designed|has designed|designs|據說這棟老房子是一位知名建築師設計的。|房子是「被設計的」，用被動 was designed。
+G|______ the time you get there, the show will have started.|By|Until|Since|At|等你到那裡的時候，表演已經開始了。|By the time＋現在式，主要子句用未來完成式。
+G|She is not so much a teacher ______ a friend to her students.|as|than|but|like|與其說她是老師，不如說她是學生的朋友。|not so much A as B＝與其說是 A，不如說是 B。
+P|Food waste is a growing problem around the world. About one third of all food produced is never eaten. In Taiwan, some restaurants have started selling "ugly" fruits and vegetables that supermarkets reject because of their shape. Others use apps to sell leftover meals at a discount before closing time. Supporters say these ideas save money and reduce waste. Critics argue that the real solution is for consumers to buy only what they need.
+R|How much food is never eaten?|About one third|About half|About ten percent|Almost all|有多少食物從沒被吃掉？|文中提到：About one third of all food produced is never eaten。
+R|Why do supermarkets reject some fruits and vegetables?|Because of their shape|Because they are expensive|Because they are not fresh|Because they are imported|超市為什麼不收某些蔬果？|reject because of their shape：因為外形不好看。
+R|What do critics think is the real solution?|Consumers buying only what they need|Restaurants closing earlier|Farmers growing less food|Apps raising prices|批評者認為真正的解決辦法是什麼？|文中提到：the real solution is for consumers to buy only what they need。

@@ -1,0 +1,170 @@
+#1
+V|The restaurant was so ______ that we had to wait an hour for a table.|crowded|empty|quiet|cheap|這家餐廳人很多，我們等了一小時才有位子。|要等一小時才有位子，表示人很多，用 crowded（擁擠的）。empty 空的、quiet 安靜的、cheap 便宜的都無法解釋為什麼要久等。
+V|Please ______ the form and hand it to the clerk at the counter.|fill out|give up|put off|turn down|請填好這張表格，交給櫃檯的職員。|表格要 fill out（填寫）。give up 放棄、put off 延後、turn down 拒絕。
+V|Mark saved money for months so that he could ______ a new laptop.|afford|attend|avoid|admit|馬克存了好幾個月的錢，才買得起新筆電。|存錢是為了「負擔得起」，用 afford。attend 參加、avoid 避免、admit 承認。
+V|The bus driver asked all the passengers to ______ their seat belts.|fasten|loosen|borrow|repair|公車司機請所有乘客繫好安全帶。|安全帶搭配 fasten（繫緊）。loosen 是鬆開，和安全提醒相反。
+V|Our teacher set a ______ for the project: it must be handed in by Friday.|deadline|headline|guideline|skyline|老師訂了專題的期限：星期五前要交。|「某日前一定要交」是 deadline（截止期限）。headline 是新聞標題、skyline 是天際線。
+D|A: Excuse me, how can I get to the train station? B: ______|Go straight and turn left at the second light.|It costs about two hundred dollars.|I have been there twice.|The train leaves every hour.|A：請問火車站怎麼走？B：直走，到第二個紅綠燈左轉。|A 在問路，要回答路線。其他選項說的是價錢、經驗和班次，答非所問。
+D|A: Would you like something to drink? B: ______|Just a glass of water, please.|Here you are.|I'd like a window seat.|It's on the second floor.|A：要喝點什麼嗎？B：一杯水就好，謝謝。|對方問要喝什麼，回答飲料。Here you are 是「東西給你」，是遞東西的人說的話。
+D|A: Sorry I'm late. The traffic was terrible. B: ______|That's all right. We just started.|You're welcome.|Congratulations!|Yes, I'm late too.|A：抱歉我遲到了，路上很塞。B：沒關係，我們才剛開始。|回應別人的道歉用 That's all right。You're welcome 是回應道謝。
+G|If it ______ tomorrow, the school picnic will be canceled.|rains|rained|will rain|has rained|如果明天下雨，學校野餐會取消。|第一類條件句：if 子句用現在簡單式，主要子句用 will。主詞 it 是第三人稱單數，所以用 rains。
+G|My brother is used to ______ up at six every morning.|getting|get|got|be getting|我哥哥習慣每天早上六點起床。|be used to 的 to 是介系詞，後面接 V-ing：be used to getting up。
+G|This is the hotel ______ we stayed last summer.|where|which|what|who|這是我們去年夏天住的那間飯店。|先行詞 the hotel 是地點，後面子句 we stayed 已經完整，要用關係副詞 where（＝in which）。
+G|Neither Tom nor his parents ______ at home right now.|are|is|was|has|湯姆和他爸媽現在都不在家。|neither A nor B 的動詞和靠近的 B 一致；parents 是複數，現在式用 are。
+P|NOTICE TO ALL STUDENTS: The school library will be closed from July 10 to July 14 for new carpets. During this time, students can borrow books from the reading room on the third floor of Building B, which will be open from 9 a.m. to 4 p.m. Books that are due during the closing period can be returned on July 15 without any late fee. If you have questions, please call the front desk at extension 215.
+R|Why will the library be closed?|New carpets will be put in.|The books are being counted.|The staff are on vacation.|The building is being painted.|為什麼圖書館要關閉？|公告第一句：closed ... for new carpets，要鋪新地毯。
+R|Where can students borrow books while the library is closed?|In the reading room in Building B|At the front desk of the library|In any classroom on the third floor|At a library in another school|圖書館關閉期間，學生可以在哪裡借書？|公告寫 the reading room on the third floor of Building B。
+R|What is true about books that are due during the closing period?|They can be returned on July 15 with no late fee.|They must be returned before July 10.|Students will pay half the late fee.|They should be mailed to the school.|關閉期間到期的書，哪一項正確？|without any late fee：7 月 15 日歸還不用付逾期費。
+#2
+V|I can't hear you clearly. Could you speak a little ______?|louder|longer|lower|later|我聽不太清楚，你可以說大聲一點嗎？|聽不清楚，請對方說「大聲一點」，用 louder。lower 是更小聲，意思相反。
+V|The fire alarm went off, and everyone left the building ______.|immediately|carefully|finally|rarely|火災警報響了，大家立刻離開大樓。|警報響時大家「立刻」離開，用 immediately。rarely 是很少，不合語意。
+V|Wearing a helmet can ______ you from serious head injuries.|protect|promote|provide|produce|戴安全帽可以保護你不受嚴重的頭部傷害。|固定用法 protect A from B（保護 A 不受 B 傷害）。promote 促進、provide 提供、produce 生產都不能接 from 表示保護。
+V|Jenny is very ______; she always tells the truth.|honest|curious|nervous|jealous|珍妮很誠實，她總是說實話。|說實話＝honest（誠實的）。curious 好奇的、nervous 緊張的、jealous 嫉妒的。
+V|The price of vegetables usually goes up after a ______ hits the island.|typhoon|festival|holiday|concert|颱風侵襲之後，菜價通常會上漲。|會 hit（侵襲）島嶼、讓菜價上漲的是 typhoon（颱風）。
+D|A: How often do you go to the gym? B: ______|About three times a week.|For two hours.|By bus.|With my sister.|A：你多久去一次健身房？B：大約一週三次。|How often 問頻率，要回答「次數」。For two hours 回答多久，By bus 回答交通方式。
+D|A: This sweater is too small for me. B: ______|Would you like to try a larger size?|It's on sale for half price.|You look great in red.|We close at nine.|A：這件毛衣我穿太小。B：要不要試大一號的？|顧客說太小，店員應該提議換大一號。
+D|A: I passed my driving test! B: ______|Good for you! You must be very happy.|Never mind. Try again.|Drive more slowly next time.|I don't think so.|A：我考過駕照了！B：真替你高興！你一定很開心。|對方分享好消息，要恭喜。Never mind 是安慰沒考過的人。
+G|She has worked at this company ______ ten years.|for|since|during|until|她在這家公司工作十年了。|ten years 是一段時間，用 for。since 後面要接起點，例如 since 2015。
+G|The movie was ______ boring that half the audience fell asleep.|so|such|too|very|電影無聊到一半的觀眾都睡著了。|so＋形容詞＋that 表示「太……以致於」。such 要接名詞，例如 such a boring movie。
+G|You had better ______ your umbrella. It looks like rain.|take|to take|taking|took|你最好帶傘，看起來要下雨了。|had better 後面接原形動詞：had better take。
+G|I don't know ______ the meeting will start.|when|what|which|who|我不知道會議什麼時候開始。|間接問句問「時間」，用 when；後面 the meeting will start 是直述句語序。
+P|Dear Mr. Lin, Thank you for ordering from Green Leaf Online Store. We are sorry to tell you that the blue backpack you ordered on May 3 is out of stock. It will be available again around May 20. You can wait for it, choose the same backpack in black, which we can send today, or cancel the order and get your money back. Please reply to this email by May 8 and let us know your choice. Best regards, Customer Service
+R|What is the main purpose of this email?|To tell a customer about a problem with his order|To ask a customer to pay for a backpack|To advertise a new store opening|To thank a customer for a gift|這封電子郵件的主要目的是什麼？|信中說訂購的藍色背包缺貨，並提供幾種處理方式，是在通知訂單出了問題。
+R|Which choice is NOT offered to Mr. Lin?|Getting a different backpack for free|Waiting for the blue backpack|Getting a black one right away|Getting his money back|哪一個選項「不是」店家提供給林先生的？|店家提供等藍色、改黑色、退款三種，沒有說免費送別的背包。
+R|By when should Mr. Lin reply?|May 8|May 3|May 20|Today|林先生應該在什麼時候前回覆？|信中寫 Please reply ... by May 8。
+#3
+V|The new MRT line makes it more ______ for people to get to the airport.|convenient|expensive|dangerous|difficult|新的捷運線讓大家去機場更方便。|新捷運線帶來的好處是 convenient（方便的）。
+V|After the long hike, we were so ______ that we fell asleep right away.|exhausted|excited|surprised|satisfied|長途健行之後，我們累到馬上就睡著了。|一躺下就睡著，表示非常疲累，用 exhausted。
+V|Please ______ your phone to silent mode during the concert.|switch|swing|shake|share|音樂會進行中請把手機切換成靜音模式。|switch ... to ... 是「把……切換到……」。
+V|The doctor told my grandfather to ______ eating too much salt.|avoid|enjoy|allow|accept|醫生要我爺爺避免吃太多鹽。|醫生建議「避免」高鹽，avoid＋V-ing。enjoy 是喜歡做，意思相反。
+V|This shop offers a ten percent ______ to students with an ID card.|discount|account|amount|count|這家店給持學生證的學生打九折。|折扣是 discount。account 帳戶、amount 數量。
+D|A: Can I borrow your pen for a minute? B: ______|Sure, here you go.|No, I don't have a minute.|Yes, I lent it.|It's a blue one.|A：可以借我一下筆嗎？B：當然，拿去吧。|答應借東西常說 Sure, here you go。
+D|A: What do you do for a living? B: ______|I'm a nurse at a local hospital.|I live in Taichung.|I'm doing fine, thanks.|I like to go hiking.|A：你從事什麼工作？B：我在當地一家醫院當護理師。|What do you do for a living? 是在問職業，不是問住哪裡或興趣。
+D|A: Do you mind if I open the window? B: ______|Not at all. Go ahead.|Yes, please open it.|No, I mind.|I don't know the window.|A：介意我開窗嗎？B：一點也不，請開吧。|Do you mind ...? 回答 Not at all 表示「不介意」。回答 Yes 反而是介意，不能接 please open it。
+G|By the time we arrived, the train ______.|had left|has left|leaves|was leaving|等我們到的時候，火車已經開走了。|By the time＋過去式，主要子句用過去完成式 had left，表示在那之前已經發生。
+G|I'm looking forward to ______ from you soon.|hearing|hear|heard|be heard|期待很快收到你的回音。|look forward to 的 to 是介系詞，後接 V-ing。
+G|The man ______ car was stolen called the police.|whose|who|whom|which|那位車子被偷的男子報了警。|car 屬於 the man，要用所有格關係代名詞 whose。
+G|There is ______ milk left in the bottle, so we need to buy some.|little|few|many|a few|瓶子裡幾乎沒有牛奶了，我們得去買一些。|milk 是不可數名詞，用 little（幾乎沒有）。few、a few、many 接可數名詞。
+P|Many people throw away old clothes, but a small shop in Tainan is trying to change that. The shop, called Second Chance, collects used clothes from the community. Volunteers wash and repair them, and then sell them at low prices. Half of the money goes to a local children's home. The owner, Ms. Chen, says that each shirt sold means less waste and one more meal for a child. Last year, the shop sold more than 3,000 pieces of clothing.
+R|What does Second Chance do with the used clothes?|Repairs them and sells them cheaply|Gives them to a factory to make paper|Sends them to other countries for free|Burns them to produce energy|Second Chance 怎麼處理舊衣？|志工 wash and repair them, then sell them at low prices：修補後便宜賣出。
+R|Where does half of the money go?|To a children's home|To the volunteers|To the city government|To a clothing factory|一半的收入給誰？|文中寫 Half of the money goes to a local children's home。
+R|According to Ms. Chen, what does selling a shirt mean?|Less waste and a meal for a child|More work for the volunteers|A better job for her|Cheaper clothes in every store|根據陳女士的說法，賣出一件襯衫代表什麼？|她說 each shirt sold means less waste and one more meal for a child。
+#4
+V|My phone's ______ is almost dead. Do you have a charger?|battery|signal|screen|button|我的手機快沒電了，你有充電器嗎？|快沒電＝battery is almost dead，所以要借充電器。
+V|The company decided to ______ three new workers this month.|hire|fire|retire|tire|公司決定這個月僱用三名新員工。|新員工要用 hire（僱用）。fire 是解僱，意思相反。
+V|Please keep the medicine out of ______ of children.|reach|touch|sight|range|請把藥放在兒童拿不到的地方。|固定用法 out of reach of children（兒童拿不到的地方）。
+V|He tried to ______ his parents that the trip was safe.|convince|complain|connect|consider|他試著說服爸媽這趟旅行很安全。|convince 人 that ...＝說服某人相信……。complain 抱怨、consider 考慮。
+V|The museum is ______ on Mondays, so let's go on Tuesday.|closed|crowded|cleaned|changed|博物館週一休館，我們星期二再去吧。|改天去的原因是週一 closed（休館）。
+D|A: What's wrong? You look pale. B: ______|I have a terrible headache.|I'm looking for my keys.|That's a good idea.|It's my pleasure.|A：怎麼了？你臉色好蒼白。B：我頭痛得很厲害。|對方說你臉色蒼白，回答身體不舒服最合理。
+D|A: Let's eat out tonight. B: ______|Sounds great. How about the new Thai place?|Yes, I ate out yesterday too.|No, it's out of order.|I'm sorry to hear that.|A：今晚出去吃吧。B：好啊，去那間新開的泰式餐廳如何？|回應邀約：Sounds great 表示贊成，再提議地點。
+D|A: Is this seat taken? B: ______|No, please have a seat.|Yes, take it, please.|I took it yesterday.|It's very comfortable.|A：這個位子有人坐嗎？B：沒有，請坐。|Is this seat taken? 回答 No 表示沒人坐。說 Yes 卻又請對方坐，前後矛盾。
+G|I wish I ______ more time to finish my homework.|had|have|will have|having|真希望我有多一點時間把作業寫完。|wish 表示和現在事實相反的願望，用過去式 had。
+G|The new students were asked ______ their names on the list.|to write|writing|write|wrote|新生被要求在名單上寫下名字。|被動 be asked to V（被要求做某事）。
+G|Hardly ______ the door when the phone rang.|had I opened|I had opened|did I open|I opened|我一打開門，電話就響了。|Hardly 放句首要倒裝，搭配過去完成式：Hardly had I opened ... when ...。
+G|Exercising regularly ______ you stay healthy.|helps|help|helping|to help|規律運動幫助你保持健康。|動名詞 Exercising 當主詞視為單數，動詞用 helps。
+P|Lucky Bakery is looking for a part-time helper. The job is on weekends from 7 a.m. to 1 p.m. You will serve customers, keep the shop clean, and help put bread on the shelves. No experience is needed, but you must be at least 18 years old and friendly. We pay NT$200 an hour, and you can take home one free loaf of bread every day you work. To apply, visit the shop and ask for Mr. Wu.
+R|When is the job?|On weekend mornings|On weekday evenings|Every afternoon|Only on holidays|這份工作在什麼時間？|weekends from 7 a.m. to 1 p.m.：週末早上。
+R|What is required for this job?|Being at least 18 and friendly|Having bakery experience|Being able to bake bread|Owning a car|這份工作需要什麼條件？|文中提到：No experience is needed, but you must be at least 18 years old and friendly。
+R|What extra benefit do workers get?|A free loaf of bread each workday|A free meal every week|A bonus at the end of the year|Free bus tickets|員工有什麼額外福利？|文中提到：you can take home one free loaf of bread every day you work。
+#5
+V|Please be ______ when you cross the busy road.|careful|careless|useful|helpless|過那條車多的馬路時要小心。|車多的馬路要 careful（小心的）。careless 是粗心的。
+V|I'm ______ about the exam tomorrow, so I can't sleep.|nervous|bored|proud|lazy|我很擔心明天的考試，睡不著。|睡不著是因為考試前 nervous（緊張的）。
+V|The flight was ______ because of the heavy snow.|delayed|delivered|decided|designed|因為下大雪，班機延誤了。|大雪造成班機 delayed（延誤）。delivered 是被送達。
+V|My aunt runs a small ______ that sells fruit and vegetables.|business|building|bottle|balance|我阿姨經營一家賣蔬果的小生意。|run a business＝經營生意。
+V|Recycling paper helps ______ trees.|save|spend|serve|sell|回收紙張有助於拯救樹木。|回收紙可以少砍樹，save trees（拯救樹木）。
+D|A: Thank you so much for helping me move. B: ______|No problem. That's what friends are for.|You're right.|Never mind the boxes.|I'm afraid I can't.|A：非常謝謝你幫我搬家。B：不客氣，朋友本來就該互相幫忙。|回應道謝：No problem。I'm afraid I can't 是拒絕，對方已經幫完了。
+D|A: How much is this T-shirt? B: ______|It's 350 dollars.|It's made of cotton.|It's size medium.|It's very popular.|A：這件 T 恤多少錢？B：350 元。|How much 問價錢，要回答金額。
+D|A: Could you tell me when the next bus comes? B: ______|In about ten minutes.|At the bus stop.|Bus number 5.|Every morning.|A：你可以告訴我下一班公車什麼時候來嗎？B：大約十分鐘後。|問 when（何時），回答時間：In about ten minutes。
+G|The room needs ______ before the guests arrive.|cleaning|clean|cleaned|to clean it|客人到之前，房間需要打掃。|need＋V-ing 有被動意思：The room needs cleaning（＝needs to be cleaned）。
+G|I'd rather stay home ______ go to the party.|than|to|and|but|我寧可待在家，也不要去派對。|would rather A than B（寧可 A 而不要 B），A、B 都用原形動詞。
+G|Not until midnight ______ home.|did he come|he came|came he|he did come|他直到半夜才回家。|Not until 放句首要倒裝：Not until midnight did he come home。
+G|The teacher made us ______ the essay again.|write|to write|writing|written|老師要我們把作文重寫一次。|使役動詞 make＋受詞＋原形動詞。
+P|Taiwan Sky Lantern Festival: Every year in Pingxi, thousands of visitors write their wishes on paper lanterns and let them fly into the night sky. However, many lanterns fall into the mountains and rivers, causing pollution and even fire danger. This year, the town is trying something new. Visitors will get lanterns made of paper that breaks down naturally, and volunteers will pick up fallen lanterns the next morning. Visitors who bring back three fallen lanterns will receive a free cup of tea.
+R|What problem do sky lanterns cause?|Pollution and fire danger|Traffic jams in the town|Noise late at night|Too many hotel bookings|天燈造成什麼問題？|文中提到：lanterns fall into the mountains and rivers, causing pollution and even fire danger。
+R|What new idea is the town trying?|Lanterns that break down naturally|Selling lanterns at higher prices|Stopping the festival completely|Letting lanterns fly only in the daytime|鎮上嘗試了什麼新做法？|改用 paper that breaks down naturally（會自然分解的紙）做天燈。
+R|How can visitors get a free cup of tea?|By bringing back three fallen lanterns|By writing three wishes|By buying three lanterns|By arriving before noon|遊客怎麼拿到免費的茶？|文中提到：Visitors who bring back three fallen lanterns will receive a free cup of tea。
+#6
+V|The factory produces 500 cars a day with the help of ______.|robots|rivers|rumors|riddles|這座工廠靠機器人一天生產 500 輛車。|工廠生產汽車靠 robots（機器人）。
+V|We need to ______ the meeting room for Thursday afternoon.|book|cook|look|hook|我們要預約星期四下午的會議室。|book 當動詞是「預訂」。
+V|Mom ______ me to bring a jacket because it might get cold.|reminded|remembered|repeated|reported|媽媽提醒我帶外套，因為可能會變冷。|remind 人 to V＝提醒某人做某事。remember 是自己記得。
+V|The comfortable sofa was a great ______ for my tired legs.|relief|belief|brief|thief|那張舒服的沙發讓我疲憊的雙腿得到很大的舒緩。|疲累後得到舒緩是 relief。belief 是信念，thief 是小偷。
+V|You should ______ your work carefully before you hand it in.|check|cheat|chase|choose|交出去之前，你應該仔細檢查你的作業。|交作業前要 check（檢查）。cheat 是作弊。
+D|A: I'm going to Japan next week. B: ______|Have a nice trip!|Welcome back!|Long time no see!|Help yourself!|A：我下週要去日本。B：祝你旅途愉快！|對要出發旅行的人說 Have a nice trip。Welcome back 是對回來的人說。
+D|A: May I speak to Ms. Lee, please? B: ______|Hold on, please. I'll get her.|Yes, you may speak English.|This is my number.|She's very kind.|A：請問李小姐在嗎？B：請稍等，我去叫她。|電話中找人，回答 Hold on, please（請稍等）。
+D|A: Have you finished your report? B: ______|Not yet. I need one more day.|Yes, I'll finish it tomorrow.|I'm reporting the news.|It's on the radio.|A：你報告寫完了嗎？B：還沒，我還需要一天。|Yes 表示寫完了，後面卻說明天才寫完，前後矛盾。
+G|You can borrow my bike ______ you return it by six.|as long as|even though|unless|so that|只要你六點前還，就可以借我的腳踏車。|as long as＝只要（條件）。unless 是「除非」，語意相反。
+G|The letter ______ in English, so I couldn't read it.|was written|wrote|was writing|has written|那封信是用英文寫的，所以我看不懂。|信是「被寫的」，用被動 was written。
+G|He spends two hours ______ the piano every day.|practicing|to practice|practice|practiced|他每天花兩小時練鋼琴。|spend 時間＋V-ing。
+G|If I ______ you, I would apologize to her.|were|am|will be|have been|如果我是你，我會向她道歉。|與現在事實相反的假設，be 動詞一律用 were。
+P|To: All staff. From: Office Manager. Subject: Power cut on Saturday. The power company will repair the electricity lines near our building this Saturday from 8 a.m. to 6 p.m. During this time, the elevators, air conditioning, and computers will not work. Please save your files and turn off your computers before you leave on Friday. Anyone who needs to work on Saturday should work from home. Normal power will return on Sunday.
+R|Why will there be a power cut?|Electricity lines will be repaired.|The building will be painted.|The company is moving.|There will be a fire drill.|為什麼會停電？|The power company will repair the electricity lines：電力公司要維修線路。
+R|What are staff asked to do on Friday?|Save files and turn off computers|Take the stairs instead of the elevator|Bring their own fans|Arrive early on Saturday|員工被要求星期五做什麼？|文中提到：Please save your files and turn off your computers before you leave on Friday。
+R|What should people who need to work on Saturday do?|Work from home|Come in after 6 p.m.|Use the meeting room|Call the power company|星期六需要工作的人該怎麼做？|文中提到：Anyone who needs to work on Saturday should work from home。
+#7
+V|The singer's new song quickly became ______ among teenagers.|popular|polite|patient|private|這位歌手的新歌很快就在青少年之間紅起來。|「在某群人之間很受歡迎」是 popular among。
+V|My father ______ smoking last year for his health.|quit|quiet|quite|quote|我爸爸去年為了健康戒菸。|戒菸是 quit smoking。quiet 安靜的、quite 相當。
+V|Can you ______ this sentence into Chinese for me?|translate|transfer|transport|transform|你可以幫我把這句話翻成中文嗎？|translate A into B＝把 A 翻譯成 B。
+V|The children waited ______ for their turn to ride the horse.|patiently|angrily|loudly|suddenly|孩子們耐心地等著輪到他們騎馬。|排隊等輪到自己，用 patiently（耐心地）最合理。
+V|We should ______ water by turning off the tap while brushing our teeth.|save|waste|spill|boil|刷牙時把水龍頭關掉，就能節約用水。|關水龍頭是為了 save water（省水）。waste 是浪費，意思相反。
+D|A: Let me help you carry that box. B: ______|Thanks. It's really heavy.|Yes, I'm helping.|Sorry, it's mine.|No, I didn't carry it.|A：我幫你搬那個箱子吧。B：謝謝，它真的很重。|接受幫忙並道謝最自然。
+D|A: What time shall we meet? B: ______|How about six thirty?|At the front gate.|We met last week.|With Kevin and Amy.|A：我們幾點見面？B：六點半好不好？|問 What time，要回答時間；At the front gate 是地點。
+D|A: I failed the math test again. B: ______|Don't give up. I can help you study.|That's great news!|Me neither.|Keep the change.|A：我數學又考不及格了。B：別放棄，我可以幫你讀書。|朋友考不好，要給予鼓勵。
+G|The more you practice, ______ you will become.|the better|the best|better|best|你練得越多，就會變得越好。|句型 the＋比較級 ..., the＋比較級 ...（越……就越……）。
+G|I saw a cat ______ across the street.|run|to run|ran|runs|我看到一隻貓跑過馬路。|感官動詞 see＋受詞＋原形動詞（或 V-ing）。
+G|It was raining hard; ______, the game went on.|however|therefore|besides|for example|雨下得很大，但比賽還是照常進行。|下大雨卻照常比賽是轉折，用 however。therefore 是因此。
+G|My sister, ______ lives in Kaohsiung, is a teacher.|who|which|that|whom|我住在高雄的姊姊是老師。|非限定子句（前後有逗號）不能用 that；指人當主詞用 who。
+P|Last month, our class visited an organic farm in Yilan. The farmer, Mr. Huang, does not use any chemicals on his crops. Instead, he raises ducks in the rice fields. The ducks eat insects and weeds, and their waste becomes natural fertilizer. Mr. Huang said this way takes more time, but the rice is healthier and the land stays rich. At the end of the visit, each of us planted a small rice plant with our own hands.
+R|What do the ducks do on the farm?|Eat insects and weeds|Protect the farm from thieves|Help carry the rice|Lay eggs to sell|鴨子在農場做什麼？|The ducks eat insects and weeds：吃害蟲和雜草。
+R|What does Mr. Huang say about his way of farming?|It is slower but healthier.|It is cheaper and faster.|It needs many chemicals.|It is too difficult to continue.|黃先生怎麼評論自己的耕作方式？|this way takes more time, but the rice is healthier：比較費時但比較健康。
+R|What did the students do at the end of the visit?|Planted rice plants|Fed the ducks|Cooked a rice meal|Bought vegetables|參訪最後學生做了什麼？|文中提到：each of us planted a small rice plant with our own hands。
+#8
+V|The hotel room had a beautiful ______ of the ocean.|view|voice|vote|visit|那間飯店房間可以欣賞美麗的海景。|a view of the ocean＝海景。
+V|I ______ my keys and couldn't get into my apartment.|lost|lent|left out|let|我弄丟了鑰匙，進不了公寓。|進不了家是因為 lost（遺失）鑰匙。
+V|Please ______ in line and wait for your turn.|stand|stay up|stop by|step on|請排隊等候輪到你。|stand in line＝排隊。
+V|The weather report says there's a high ______ of rain this afternoon.|chance|change|charge|choice|氣象報告說今天下午很可能下雨。|a high chance of rain＝降雨機率高。
+V|Kevin is ______ at fixing computers, so everyone asks him for help.|skilled|scared|tired|bored|凱文很會修電腦，所以大家都找他幫忙。|大家都找他幫忙，表示他 skilled（熟練的）。be skilled at＝擅長。
+D|A: Could you turn down the music? I'm studying. B: ______|Oh, sorry. I'll turn it down right away.|Sure, I'll turn it up.|I'm studying, too.|Yes, it's my favorite song.|A：你可以把音樂關小聲一點嗎？我在讀書。B：喔，抱歉，我馬上關小聲。|turn down 是調小聲；turn up 是調大聲，意思相反。
+D|A: How was your weekend? B: ______|It was relaxing. I stayed home and read.|I'll go hiking this weekend.|It's on Saturday.|For two days.|A：你週末過得怎樣？B：很放鬆，我待在家看書。|問過去的週末，要用過去式描述經過。
+D|A: Here's your change, sir. B: ______|Thank you. Have a nice day.|You're welcome to keep it.|Please change it.|I'm changing.|A：先生，這是找您的零錢。B：謝謝，祝你有美好的一天。|店員找零給客人，客人道謝即可。
+G|He suggested that we ______ by train.|go|went|going|to go|他建議我們搭火車去。|suggest that 子句裡用原形動詞（should 省略）。
+G|I have two brothers. One is a doctor, and ______ is a pilot.|the other|another|other|the others|我有兩個哥哥，一個是醫生，另一個是飛行員。|兩者之中，一個用 one，另一個用 the other。
+G|The house ______ roof is red belongs to my uncle.|whose|which|that|where|那棟紅色屋頂的房子是我叔叔的。|屋頂屬於房子，用所有格 whose。
+G|Please call me ______ you get to the airport.|as soon as|so that|even if|in case of|你一到機場就打電話給我。|as soon as＝一……就……。in case of 後面要接名詞。
+P|The Wang family recently moved into a new apartment, but their dog, Lucky, kept barking at night. The neighbors began to complain. Mrs. Wang took Lucky to a dog trainer, who explained that Lucky was afraid of the new place. The trainer suggested putting Lucky's old blanket in his bed and walking him for longer every evening. Two weeks later, Lucky was sleeping quietly, and one neighbor even brought him a treat.
+R|Why did Lucky bark at night?|He was afraid of the new place.|He was hungry.|He wanted to play.|He was sick.|Lucky 為什麼晚上一直叫？|trainer 說 Lucky was afraid of the new place：對新環境感到害怕。
+R|What did the trainer suggest?|Using his old blanket and longer walks|Buying a new bed|Moving back to the old home|Keeping him outside at night|訓練師建議什麼？|文中提到：putting Lucky's old blanket in his bed and walking him for longer every evening。
+R|How did one neighbor feel in the end?|Friendly toward Lucky|Still angry|Afraid of dogs|Worried about the noise|最後一位鄰居的態度如何？|one neighbor even brought him a treat：還帶零食給牠，態度變得友善。
+#9
+V|We had a ______ time at the beach; the weather was perfect.|wonderful|terrible|boring|tiring|我們在海邊玩得很開心，天氣非常好。|天氣很完美，所以玩得 wonderful（很棒的）。
+V|Please ______ the plants while I'm away on vacation.|water|wash|wear|wave|我去度假的時候，請幫我澆花。|water 當動詞是「澆水」。
+V|The bank will ______ at 3:30 p.m. today.|close|clothe|climb|clean|銀行今天下午 3:30 關門。|銀行營業時間到了就 close（關門）。
+V|My little brother is afraid of the ______, so he sleeps with the light on.|dark|desk|duck|dust|我弟弟怕黑，所以開著燈睡覺。|開燈睡是因為 afraid of the dark（怕黑）。
+V|You can ______ the bus schedule on the city's website.|find|fund|fold|feed|你可以在市政府網站上找到公車時刻表。|在網站上 find（找到）時刻表。
+D|A: I'd like to make a reservation for two at seven. B: ______|Certainly. May I have your name, please?|Sorry, we don't sell tickets.|Two dollars, please.|The menu is over there.|A：我想訂七點兩位。B：好的，請問您的大名？|訂位時店員通常會問名字。
+D|A: Whose umbrella is this? B: ______|I think it's Amy's.|It's a black one.|It's raining outside.|I bought it in the morning.|A：這是誰的傘？B：我想是艾咪的。|Whose 問「誰的」，回答所有者。
+D|A: Would you like to join us for dinner? B: ______|I'd love to, but I have to work late.|Yes, I joined it last year.|No, thanks. I'm hungry.|Dinner is ready.|A：要不要一起吃晚餐？B：很想去，但我得加班。|婉拒邀約要給理由。No, thanks. I'm hungry 前後矛盾。
+G|I'm not sure ______ she will come to the party or not.|whether|that|what|which|我不確定她會不會來派對。|whether ... or not＝是否……。
+G|The book is ______ difficult for children to understand.|too|so|very|enough|這本書對小孩來說太難懂了。|too＋形容詞＋(for 人)＋to V＝太……而無法……。
+G|We ______ each other since we were in elementary school.|have known|knew|know|are knowing|我們從國小就認識了。|since＋過去時間點，主要子句用現在完成式。
+G|______ hard, she passed the exam easily.|Having studied|Studied|Being studied|To study|因為很用功讀書，她輕鬆通過考試。|分詞構句表示「先完成的原因」，用 Having＋p.p.。
+P|Bike Sharing Rules: 1. You must register with a phone number before renting. 2. The first 30 minutes are free. After that, it costs NT$10 for every 30 minutes. 3. Return the bike to any station in the city. 4. If the bike is damaged, report it in the app right away. 5. Do not ride on sidewalks where there are many people walking. Riders under 12 must be with an adult.
+R|How much does it cost to ride for one hour?|NT$10|Free|NT$20|NT$30|騎一小時要多少錢？|前 30 分鐘免費，之後每 30 分鐘 10 元，所以一小時是 10 元。
+R|Where can riders return the bike?|At any station in the city|Only where they rented it|At the city government|At any bus stop|騎完可以還到哪裡？|文中提到：Return the bike to any station in the city。
+R|What should a rider do if the bike is damaged?|Report it in the app|Fix it by himself|Leave it on the sidewalk|Pay a fine at the station|腳踏車壞了應該怎麼做？|文中提到：If the bike is damaged, report it in the app right away。
+#10
+V|Our team ______ the championship after a hard final game.|won|earned|beat|gained|經過一場艱苦的決賽，我們隊贏得冠軍。|win the championship＝贏得冠軍。beat 後面要接對手，不能接 championship。
+V|He always keeps his promises; he is very ______.|reliable|terrible|available|valuable|他總是遵守承諾，非常可靠。|遵守承諾＝reliable（可靠的）。available 是有空的、valuable 是有價值的。
+V|I need to ______ some money from the ATM.|withdraw|withhold|withstand|without|我需要去提款機領一些錢。|從 ATM 領錢是 withdraw money。
+V|The teacher divided the class into small ______ for the discussion.|groups|grades|guests|goals|老師把全班分成幾個小組討論。|divide into groups＝分組。
+V|Please don't ______ the other students during the test.|disturb|discover|discuss|distribute|考試時請不要打擾其他同學。|考試時不要 disturb（打擾）別人。
+D|A: Can you recommend a good place to eat around here? B: ______|Try the noodle shop on the corner.|I'm not hungry yet.|I usually eat at seven.|The food here is mine.|A：可以推薦附近好吃的地方嗎？B：試試轉角那家麵店。|對方請你推薦餐廳，就給一個地點。
+D|A: Oh no! I left my wallet at home. B: ______|Don't worry. I'll pay for you this time.|Good. Let's buy more.|Your wallet looks new.|I left mine at school.|A：糟糕！我把錢包忘在家裡了。B：別擔心，這次我先幫你付。|對方忘了帶錢包，主動幫忙付錢最合理。
+D|A: How long does it take to get to Taipei by high-speed rail? B: ______|About ninety minutes.|Four times a day.|By high-speed rail.|It's very expensive.|A：搭高鐵到台北要多久？B：大約九十分鐘。|How long does it take 問「花多少時間」。
+G|The window ______ by the kids playing baseball.|was broken|broke|was breaking|has broken|窗戶被打棒球的孩子們打破了。|by＋行為者表示被動：was broken by。
+G|Would you mind ______ the door for me?|opening|to open|open|opened|你介意幫我開門嗎？|文中提到：mind＋V-ing。
+G|Tom runs faster than ______ student in his class.|any other|any|all|the other|湯姆跑得比他班上任何其他學生都快。|比較級＋than any other＋單數名詞，表示最高級的意思。
+G|I didn't have breakfast, ______ I'm very hungry now.|so|because|although|unless|我沒吃早餐，所以現在很餓。|沒吃早餐是原因，很餓是結果，用 so。
+P|Every Sunday morning, a group of retired teachers meets at the city park to give free English lessons. Anyone can join; there is no need to sign up. The lessons start at 8 a.m. and last for one hour. Students of all ages come, from elementary school children to people in their seventies. One teacher, Mrs. Ho, says the best part is seeing grandparents and grandchildren practicing together. If it rains, the lessons are held in the community center nearby.
+R|Who teaches the lessons?|Retired teachers|University students|Foreign tourists|Park workers|誰在教課？|a group of retired teachers：一群退休老師。
+R|What is true about joining the lessons?|Anyone can come without signing up.|Only children may join.|You must pay a small fee.|You need to sign up online.|關於參加課程，哪一項正確？|文中提到：Anyone can join; there is no need to sign up。
+R|Where are the lessons held on rainy days?|In a nearby community center|In a school classroom|In Mrs. Ho's home|They are canceled.|下雨天在哪裡上課？|文中提到：If it rains, the lessons are held in the community center nearby。

@@ -1,0 +1,170 @@
+#1
+V|All employees must ______ their ID badges at the security gate.|present|prevent|pretend|preserve|所有員工都必須在保全門口出示識別證。|present 當動詞是「出示」。prevent 防止、pretend 假裝、preserve 保存。
+V|The marketing team will ______ the results of the survey at Monday's meeting.|discuss|discount|dismiss|dispose|行銷團隊會在週一的會議上討論調查結果。|discuss the results＝討論結果。dismiss 是解散、駁回。
+V|Due to high ______, the workshop has been moved to a larger room.|demand|command|remand|reprimand|由於報名踴躍，工作坊移到更大的教室舉行。|需要換大教室是因為 high demand（需求高）。
+V|Please submit your travel expense ______ within two weeks of your return.|report|resort|retort|reward|請在出差回來兩週內繳交差旅費報告。|expense report＝費用報告，是公司常用的固定說法。
+V|Ms. Kim was promoted to regional manager ______ her excellent sales record.|because of|in spite of|instead of|regardless of|金小姐因為業績優異而升為區域經理。|升遷的原因是業績好，用 because of。in spite of 是儘管。
+V|The new software is ______ with most operating systems.|compatible|comparable|comfortable|competent|這套新軟體和大多數作業系統相容。|be compatible with＝與……相容。comparable 是可比較的。
+V|Customers who sign up before March 1 will receive a 15% ______.|discount|deposit|deficit|debit|三月一日前註冊的顧客可享 85 折。|receive a discount＝獲得折扣。deposit 是押金，deficit 是赤字。
+G|The conference room ______ for the board meeting this afternoon.|has been reserved|has reserved|is reserving|reserves|會議室已經為今天下午的董事會預約好了。|會議室是「被預約」，用被動完成式 has been reserved。
+G|Mr. Patel asked his assistant to send the contract to the client ______.|immediately|immediate|immediacy|more immediate|帕特爾先生請助理立刻把合約寄給客戶。|修飾動詞 send，要用副詞 immediately。
+G|Neither the manager nor the assistants ______ aware of the schedule change.|were|was|is|has been|經理和助理們都不知道行程有變。|neither A nor B 的動詞和 B 一致；assistants 是複數，用 were。
+G|Applicants ______ resumes are selected will be contacted for an interview.|whose|who|which|whom|履歷被選中的應徵者會接到面試通知。|resumes 屬於 applicants，用所有格 whose。
+G|The shipment is expected to arrive ______ Friday at the latest.|by|until|since|during|貨物最晚預計週五前送達。|「在某時間點之前完成」用 by。until 表示持續到某時。
+P|From: Laura Chen, Human Resources. To: All staff. Subject: New parking policy. Starting May 1, employees will need a parking permit to use the company garage. Permits can be requested through the HR website and cost $20 per month, which will be taken directly from your paycheck. Employees who carpool with at least two coworkers can park for free in the reserved spaces near the entrance. Visitors should continue to use the public lot across the street.
+R|What is the purpose of the email?|To announce a new parking rule|To introduce a new HR manager|To invite staff to a company event|To report a car accident|這封電子郵件的目的是什麼？|主旨 New parking policy：公布新的停車規定。
+R|How will employees pay for the permit?|It will be taken from their salary.|They will pay at the garage.|They will pay in cash to HR.|They will pay once a year online.|員工怎麼支付停車證費用？|taken directly from your paycheck：直接從薪水扣。
+R|Who can park for free?|Employees who carpool with two or more coworkers|All visitors|Managers only|Employees who live nearby|誰可以免費停車？|文中提到：carpool with at least two coworkers can park for free。
+#2
+V|The hotel offers a free airport ______ service for all guests.|shuttle|shutter|shuffle|subtle|這家飯店為所有住客提供免費的機場接駁服務。|airport shuttle＝機場接駁車。shutter 是百葉窗。
+V|Please ______ the attached file for more details about the project.|refer to|refer for|prefer to|confer with|專案的詳細資訊請參閱附件。|refer to＝參考、參閱。
+V|Our sales ______ increased by 12 percent in the last quarter.|figures|fingers|fixtures|features|我們上一季的銷售數字成長了 12%。|sales figures＝銷售數字。fixtures 是固定裝置。
+V|The company is looking for a ______ candidate with at least five years of experience.|qualified|quantified|qualitative|quarterly|公司在找至少有五年經驗的合格人選。|qualified candidate＝合格人選。quarterly 是每季的。
+V|Mr. Lopez will be out of the office until Thursday. ______, please contact his assistant.|Meanwhile|Moreover|Otherwise|Therefore|羅培茲先生週四前都不在辦公室，這段期間請聯絡他的助理。|Meanwhile＝在此期間。Otherwise 是否則，語意不合。
+V|The factory had to ______ production because of a shortage of materials.|suspend|suspect|sustain|suspense|由於原料短缺，工廠只好暫停生產。|suspend production＝暫停生產。sustain 是維持。
+V|The finance department will ______ all receipts before reimbursing expenses.|verify|vary|verbal|very|財務部門在核銷費用前會核對所有收據。|verify＝核實、核對。vary 是變化。
+G|If the client ______ the proposal, we will start the project next week.|approves|approved|will approve|approving|如果客戶核准這份提案，我們下週就開始專案。|第一類條件句：if 子句用現在式表示未來。
+G|The training session was ______ informative than we had expected.|more|most|much|very|這場訓練比我們預期的更有收穫。|後面有 than，要用比較級 more informative。
+G|Ms. Wong has been working at the firm ______ 2015.|since|for|from|at|黃小姐從 2015 年就在這家公司工作。|現在完成進行式＋起點時間，用 since。
+G|The manager suggested ______ the meeting to next Tuesday.|moving|to move|move|moved|經理建議把會議改到下週二。|文中提到：suggest＋V-ing。
+G|______ the delay in delivery, we are offering free shipping on your next order.|Because of|Because|Although|Despite of|由於延遲送貨，我們提供您下次訂單免運。|後面是名詞片語，用 because of。Despite 不加 of。
+P|Notice to Tenants: The water supply in Riverside Tower will be shut off on Wednesday, June 12, from 10:00 a.m. to 2:00 p.m. for scheduled pipe maintenance. We recommend storing some water in advance. The fitness center and laundry room will also be closed during this period. We apologize for the inconvenience. If you have any questions, please call the management office at 555-0192 between 9:00 a.m. and 5:00 p.m.
+R|Why will the water be shut off?|For pipe maintenance|Because of a water shortage|For a fire inspection|Because of a storm|為什麼要停水？|for scheduled pipe maintenance：水管定期維修。
+R|What are tenants advised to do?|Store water before the shut-off|Leave the building for the day|Use the laundry room early|Call the office on Wednesday|住戶被建議怎麼做？|We recommend storing some water in advance：事先儲水。
+R|Which facility will be closed?|The fitness center|The parking garage|The lobby|The rooftop garden|哪一個設施會關閉？|文中提到：The fitness center and laundry room will also be closed。
+#3
+V|The keynote speaker will ______ the conference at 9 a.m.|open|operate|oppose|occupy|主講人將在上午九點為大會開幕。|open the conference＝為會議開幕。
+V|Our customer service team is ______ 24 hours a day.|available|affordable|valuable|adorable|我們的客服團隊 24 小時都在線。|available＝有空的、可聯繫的。affordable 是負擔得起的。
+V|Please ______ the form carefully before signing it.|review|renew|revise|reveal|簽名前請仔細檢查這份表格。|簽名前要 review（檢閱）。reveal 是揭露。
+V|The company will ______ new safety regulations next month.|implement|implicate|imply|import|公司下個月將實施新的安全規定。|implement regulations＝實施規定。imply 是暗示。
+V|All orders over $50 qualify for free ______.|shipping|shopping|shaping|sharing|滿 50 美元的訂單都享有免運。|free shipping＝免運費。
+V|The board of directors ______ approved the budget for next year.|unanimously|anonymously|unfortunately|unnecessarily|董事會一致通過了明年的預算。|unanimously＝全體一致地。anonymously 是匿名地。
+V|Employees are ______ to attend the safety training once a year.|required|acquired|inquired|retired|員工每年都必須參加一次安全訓練。|be required to V＝被要求、必須。
+G|The report must be completed ______ the end of the month.|by|until|while|among|報告必須在月底前完成。|在期限前完成用 by。
+G|Mr. Tan is the person ______ you should talk to about the budget.|whom|whose|which|what|關於預算，你應該找譚先生談。|talk to 的受詞是人，用受格 whom。
+G|The new office is ______ larger than the old one.|much|very|many|more|新辦公室比舊的大得多。|強調比較級用 much，very 不能修飾比較級。
+G|Once the contract ______, we will begin construction.|is signed|signs|will sign|will be signed|合約一簽好，我們就開始施工。|時間子句用現在式表示未來；合約是被簽，用被動 is signed。
+G|The package was delivered to the wrong address, ______ caused a delay.|which|that|what|where|包裹被送錯地址，因而造成延誤。|which 可以指前面整個子句，前面要加逗號。
+P|Greenway Café is celebrating its tenth anniversary! On Saturday, September 7, all drinks will be half price from 7 a.m. to noon. The first 50 customers will also receive a free reusable cup. In the afternoon, local musicians will perform in our garden. Members of our rewards program will earn double points on every purchase that day. Not a member yet? Sign up at the counter or on our website.
+R|What is being celebrated?|The café's tenth anniversary|A new menu|A music festival|The opening of a garden|在慶祝什麼？|文中提到：Greenway Café is celebrating its tenth anniversary。
+R|What will the first 50 customers get?|A free reusable cup|A free lunch|A membership card|Double points|前 50 名顧客會拿到什麼？|文中提到：The first 50 customers will also receive a free reusable cup。
+R|What can rewards members do on that day?|Earn double points|Get free drinks all day|Attend a private concert|Bring a friend for free|會員當天可以享有什麼？|文中提到：Members ... will earn double points on every purchase。
+#4
+V|The airline apologized for the ______ of the flight.|cancellation|calculation|celebration|circulation|航空公司為航班取消致歉。|為航班 cancellation（取消）道歉。circulation 是流通。
+V|We need to ______ the budget by 10% next year.|cut|cutting|cute|cure|我們明年需要把預算刪減 10%。|cut the budget＝刪減預算。
+V|The manager asked everyone to ______ their ideas for improving sales.|contribute|distribute|attribute|substitute|經理請大家提出提升銷售的點子。|contribute ideas＝貢獻想法。distribute 是分發。
+V|Please arrive at least 15 minutes ______ to your appointment.|prior|prime|prompt|proper|請在預約時間前至少 15 分鐘到達。|prior to＝在……之前。
+V|The company's profits have ______ steadily over the past five years.|grown|grew|grow|growth|公司的獲利過去五年穩定成長。|have＋過去分詞，grow 的過去分詞是 grown。
+V|Our office will be closed for the national holiday. We will ______ business on Monday.|resume|assume|consume|presume|國定假日本公司休息，週一恢復營業。|resume business＝恢復營業。consume 是消耗。
+V|The receptionist will ______ you to the conference room.|direct|detect|deduct|defect|接待員會帶您到會議室。|direct＝指引、帶路。deduct 是扣除。
+G|The documents ______ on your desk need to be signed today.|placed|placing|were placed|place|放在你桌上的文件今天需要簽名。|文件是「被放置」，用過去分詞 placed 修飾 documents。句子已有主要動詞 need。
+G|Ms. Rivera is responsible for ______ new employees.|training|train|trained|to train|里維拉小姐負責訓練新員工。|介系詞 for 後面接 V-ing。
+G|The sales report, ______ was due yesterday, has not been submitted yet.|which|that|what|who|昨天截止的銷售報告還沒交。|非限定子句（有逗號）指物用 which。
+G|Had we left earlier, we ______ the train.|would have caught|would catch|caught|will catch|如果我們早點出發，就趕得上火車了。|Had we left 是與過去事實相反的倒裝假設，主要子句用 would have p.p.。
+G|Our team worked ______ to finish the project on time.|efficiently|efficient|efficiency|more efficient|我們團隊有效率地工作，準時完成專案。|修飾動詞 worked，用副詞 efficiently。
+P|Dear Mr. Harris, Thank you for your interest in the Assistant Editor position at Lakeview Publishing. We were impressed by your application and would like to invite you for an interview on Tuesday, October 15, at 2:00 p.m. The interview will last about one hour and will include a short editing test. Please bring a copy of your portfolio. Kindly confirm your attendance by replying to this email by October 10. Sincerely, Amy Wu, Hiring Manager
+R|Why was the letter written?|To invite Mr. Harris to an interview|To offer Mr. Harris a job|To reject Mr. Harris's application|To ask Mr. Harris to edit a book|這封信的目的是什麼？|would like to invite you for an interview：邀請面試。
+R|What will the interview include?|An editing test|A group discussion|A tour of the office|A lunch with the team|面試內容包含什麼？|文中提到：will include a short editing test。
+R|What should Mr. Harris bring?|His portfolio|His passport|A recommendation letter|A laptop|哈里斯先生應該帶什麼？|文中提到：Please bring a copy of your portfolio。
+#5
+V|The CEO will ______ a press conference to announce the merger.|hold|held|hole|whole|執行長將召開記者會宣布合併。|hold a press conference＝召開記者會；助動詞 will 後面用原形 hold。
+V|The hotel's ______ rate includes breakfast and Wi-Fi.|room|roam|rum|rim|飯店的房價包含早餐和無線網路。|room rate＝房價。
+V|Please keep your receipt as ______ of purchase.|proof|roof|prove|proud|請保留收據作為購買證明。|proof of purchase＝購買證明，proof 是名詞；prove 是動詞。
+V|The company plans to ______ its operations to Asia next year.|expand|expend|expect|expose|公司計畫明年把業務擴展到亞洲。|expand operations＝擴展業務。expend 是花費。
+V|The new printer is easy to use and very ______.|reliable|relevant|reluctant|religious|新印表機很好用，也很可靠。|reliable＝可靠的。reluctant 是不情願的。
+V|The meeting has been ______ until next week due to the manager's illness.|postponed|proposed|purposed|positioned|由於經理生病，會議延到下週。|postpone＝延期。propose 是提議。
+V|Please ______ any questions to the human resources department.|direct|correct|collect|select|有任何問題請洽人力資源部。|direct questions to＝把問題轉給。
+G|The seminar ______ next Thursday has been canceled.|scheduled|scheduling|schedules|to schedule|原定下週四舉行的研討會已經取消。|研討會是「被安排的」，用過去分詞 scheduled。
+G|Each department ______ its own budget.|manages|manage|managing|are managing|每個部門各自管理預算。|Each＋單數名詞當主詞，動詞用單數。
+G|The products were shipped yesterday, so they should arrive ______.|soon|soonest|sooner than|lately|產品昨天已出貨，應該很快就會到。|should arrive soon＝應該很快到。lately 是「最近」，不能指未來。
+G|I look forward to ______ with you on this project.|working|work|worked|be working|期待在這個專案上和您合作。|文中提到：look forward to＋V-ing。
+G|The manager will not approve the request ______ all the forms are completed.|unless|if|as soon as|so that|除非所有表格都填好，否則經理不會核准申請。|unless＝除非。
+P|Attention Shoppers: Starting this Monday, Fresh Mart will open one hour earlier, at 7 a.m., to serve customers who shop before work. Our bakery will have freshly baked bread ready by 7:30 every morning. In addition, we are adding a self-checkout area near the main entrance. Staff will be available to help customers learn how to use the new machines during the first two weeks.
+R|What change is announced?|The store will open earlier.|The store will close on Mondays.|The bakery will close.|Prices will be lowered.|公告了什麼改變？|文中提到：Fresh Mart will open one hour earlier, at 7 a.m.。
+R|Why is the store making the change?|To serve customers who shop before work|To save electricity|To give staff more breaks|To receive deliveries|為什麼做這個改變？|文中提到：to serve customers who shop before work。
+R|What will staff do during the first two weeks?|Help customers use self-checkout|Give out free bread|Clean the entrance|Check customers' bags|頭兩週員工會做什麼？|文中提到：Staff will be available to help customers learn how to use the new machines。
+#6
+V|The marketing campaign was a huge ______, increasing sales by 30%.|success|succeed|successful|succession|這次行銷活動非常成功，銷售提高了 30%。|a huge success＝大成功，名詞 success。succession 是連續、繼承。
+V|Please fill in all ______ fields on the application form.|required|reluctant|reliant|rejected|請填寫申請表上所有必填欄位。|required fields＝必填欄位。
+V|The company offers health ______ to all full-time employees.|insurance|assurance|endurance|entrance|公司為所有全職員工提供健康保險。|health insurance＝健康保險。endurance 是耐力。
+V|The technician will ______ the air conditioner tomorrow morning.|inspect|expect|respect|suspect|技師明天早上會來檢查冷氣。|inspect＝檢查。suspect 是懷疑。
+V|We received many ______ from customers about the new product.|inquiries|injuries|industries|inventories|我們收到許多顧客對新產品的詢問。|inquiries＝詢問。inventories 是存貨清單。
+V|The firm has decided to ______ a new branch in Singapore.|establish|estimate|escape|exhaust|公司決定在新加坡設立新分公司。|establish a branch＝設立分公司。estimate 是估計。
+V|The price ______ tax and delivery charges.|includes|concludes|exceeds|intrudes|價格已含稅和運費。|includes＝包含。concludes 是結束。
+G|The new employees ______ an orientation session on their first day.|will attend|attending|attended to|attends|新進員工第一天會參加新生說明會。|主詞是複數，表示未來安排用 will attend。
+G|The proposal was rejected ______ it was too expensive.|because|because of|despite|in case|提案被否決，因為太昂貴了。|後面接子句，用 because。
+G|This is the ______ quarterly result in the company's history.|best|better|good|well|這是公司史上最好的季度成績。|in the company's history 表示最高級，用 best。
+G|Mr. Ito asked me ______ the report had been sent.|whether|that|what|which|伊藤先生問我報告寄出了沒。|間接問句的是非問句用 whether。
+G|______ the heavy traffic, Ms. Diaz arrived at the meeting on time.|Despite|Although|Because|Even though|儘管交通壅塞，迪亞茲小姐還是準時到達會議。|後面是名詞片語，用介系詞 Despite。Although、Even though 要接子句。
+P|Brightline Electronics is recalling its X200 portable charger due to a risk of overheating. Customers who purchased the charger between January and March of this year should stop using it immediately. To receive a full refund or a free replacement, return the product to any Brightline store or mail it using the prepaid label on our website. No receipt is required. We sincerely apologize to our customers.
+R|Why is the charger being recalled?|It may overheat.|It is too heavy.|It charges too slowly.|It was too expensive.|為什麼召回這款充電器？|due to a risk of overheating：有過熱風險。
+R|What should customers do?|Stop using it immediately|Use it only at night|Charge it for less time|Wait for a software update|顧客應該怎麼做？|文中提到：should stop using it immediately。
+R|What is NOT required to get a refund?|A receipt|The product|A visit to a store or mailing the product|Purchasing it between January and March|退款「不」需要什麼？|No receipt is required：不需要收據。
+#7
+V|The company ______ its annual meeting in the main hall every December.|holds|holes|halls|heals|公司每年十二月在大禮堂舉行年會。|hold a meeting＝舉行會議。
+V|Due to ______ weather, the outdoor event has been moved indoors.|inclement|incremental|incidental|independent|由於天候不佳，戶外活動改到室內舉行。|inclement weather＝惡劣天氣，常見於公告。
+V|Please ______ your seat belt fastened while the sign is on.|keep|stay|remain|sit|安全帶指示燈亮著時，請保持繫好安全帶。|keep＋受詞＋過去分詞：keep your seat belt fastened。stay、remain 後面不能接受詞，sit 意思不合。
+V|The new policy will ______ all employees, including part-time staff.|affect|effect|afford|effort|新政策會影響所有員工，包括兼職人員。|affect 是動詞「影響」。effect 是名詞「效果」。
+V|Ms. Park was ______ for her contributions to the company.|recognized|recovered|recorded|reconciled|朴小姐因為對公司的貢獻而受到表揚。|be recognized for＝因……受到肯定。
+V|We are pleased to ______ that our new store will open next month.|announce|pronounce|denounce|renounce|我們很高興宣布新店下個月開幕。|announce that＝宣布。pronounce 是發音。
+V|The meeting room is equipped with a projector and video ______ equipment.|conferencing|conferred|confer|conferring|會議室配備投影機和視訊會議設備。|video conferencing equipment＝視訊會議設備。
+G|Since the manager is on vacation, all questions should be sent to ______.|me|I|my|mine|經理在休假，所有問題請寄給我。|介系詞 to 後面用受格 me。
+G|The more customers we attract, ______ our profits will be.|the higher|the highest|higher|high|吸引越多顧客，利潤就越高。|the＋比較級 ..., the＋比較級。
+G|The files ______ by the IT department last night.|were updated|updated|have updating|were updating|檔案昨晚已由資訊部更新。|by＋行為者，用被動 were updated。
+G|Ms. Green will be in charge of the project ______ Mr. Liu is away.|while|during|for|until then|劉先生不在的期間，由格林小姐負責專案。|while＋子句＝在……期間；during 要接名詞。
+G|The training manual is available ______ the company intranet.|on|in|at|by|訓練手冊可以在公司內網取得。|網路、網站用 on：on the intranet。
+P|To: Project Team. From: David Kim. Re: Client visit. Representatives from Nova Corp will visit our office next Wednesday at 10 a.m. They want to see a demonstration of our new inventory software. Jenny will give the demonstration, and Tom will prepare a short presentation on pricing. I will take the visitors to lunch afterward. Please make sure the meeting room is clean and that the projector is working by Tuesday afternoon.
+R|Why will Nova Corp visit?|To see a software demonstration|To sign a contract|To interview new staff|To deliver equipment|Nova Corp 為什麼來訪？|文中提到：They want to see a demonstration of our new inventory software。
+R|What will Tom do?|Give a presentation on pricing|Lead the demonstration|Take the visitors to lunch|Fix the projector|湯姆會負責什麼？|文中提到：Tom will prepare a short presentation on pricing。
+R|What should be ready by Tuesday afternoon?|The meeting room and projector|The lunch reservation|The contract|The pricing list|週二下午前要準備好什麼？|文中提到：make sure the meeting room is clean and that the projector is working by Tuesday afternoon。
+#8
+V|The company had a record ______ of $5 million last year.|profit|prophet|proper|profile|公司去年創下 500 萬美元的獲利紀錄。|record profit＝創紀錄的獲利。prophet 是先知。
+V|Please ______ from using your mobile phone during the presentation.|refrain|retain|regain|remain|簡報進行中請勿使用手機。|refrain from＝避免、請勿。
+V|Applicants must have a ______ knowledge of Spanish.|working|walking|waiting|wanting|應徵者必須具備能實際運用的西班牙語能力。|a working knowledge＝足以使用的知識。
+V|The store manager ______ the staff for their hard work during the holiday season.|praised|prized|priced|pressed|店長稱讚員工在假期期間的辛勤工作。|praise＝稱讚。priced 是標價。
+V|The ______ for the position closes on Friday.|application|appliance|applause|apology|這個職缺的申請在週五截止。|application closes＝申請截止。applause 是掌聲。
+V|We are committed to providing ______ service to every customer.|excellent|excess|exhaustive|exempt|我們致力為每位顧客提供優質服務。|excellent service＝優質服務。exempt 是免除的。
+V|The new branch will ______ about 50 local residents.|employ|employer|employee|employment|新分店將僱用約 50 位當地居民。|助動詞 will 後面用原形動詞 employ。
+G|The manager wants the report ______ by noon.|finished|finishing|finish|to finishing|經理要報告在中午前完成。|want＋受詞＋過去分詞，表示被完成。
+G|______ you need assistance, please contact the front desk.|If|Unless|Although|Because of|如果需要協助，請聯絡櫃檯。|條件子句用 If。
+G|The company has hired ______ new staff this year than last year.|more|most|much|many|公司今年僱用的新員工比去年多。|後面有 than，用比較級 more。
+G|All visitors must sign in ______ entering the building.|before|until|during|by|所有訪客進入大樓前都必須登記。|before＋V-ing＝在……之前。
+G|Mr. Brown, ______ has worked here for 20 years, will retire next month.|who|which|whom|whose|在這裡工作 20 年的布朗先生下個月退休。|非限定子句指人當主詞用 who。
+P|Riverside Library is offering a free four-week course on starting a small business. The course meets every Thursday evening from 6:30 to 8:00 p.m., beginning on April 4. Topics include writing a business plan, finding funding, and online marketing. Space is limited to 25 participants, so early registration is recommended. To register, visit the library's information desk or call 555-0147. Participants who attend all four sessions will receive a certificate.
+R|What is the course about?|Starting a small business|Using the library|Learning a language|Cooking healthy meals|這門課的主題是什麼？|文中提到：a free four-week course on starting a small business。
+R|Why is early registration recommended?|Space is limited.|The course fee will rise.|The course may be canceled.|Books must be ordered.|為什麼建議提早報名？|文中提到：Space is limited to 25 participants。
+R|How can participants get a certificate?|By attending all four sessions|By paying a small fee|By writing a business plan|By registering online|學員怎麼拿到證書？|文中提到：Participants who attend all four sessions will receive a certificate。
+#9
+V|The company is seeking a ______ to manage its social media accounts.|specialist|specialty|specify|special|公司在徵求一位專員管理社群媒體帳號。|a＋名詞，指人用 specialist（專員）。specialty 是專長。
+V|We will ______ your order as soon as payment is received.|process|progress|proceed|produce|收到款項後我們會立即處理您的訂單。|process an order＝處理訂單。proceed 是不及物動詞。
+V|The museum is ______ located near the central train station.|conveniently|convenient|convenience|conveyed|博物館位置方便，就在中央車站附近。|修飾過去分詞 located，用副詞 conveniently。
+V|The meeting was very ______; we made several important decisions.|productive|protective|provocative|permissive|這場會議很有成效，我們做了幾個重要決定。|做了重要決定，表示會議 productive（有成效的）。
+V|Please ______ your password regularly to keep your account secure.|change|charge|chance|chain|請定期更改密碼，確保帳號安全。|change your password＝更改密碼。charge 是充電、收費。
+V|Our goal is to ______ customer satisfaction by 20%.|increase|incline|include|income|我們的目標是把顧客滿意度提高 20%。|increase satisfaction＝提高滿意度。
+V|The contract will ______ at the end of the year.|expire|inspire|aspire|perspire|合約將於年底到期。|expire＝到期。inspire 是激勵，perspire 是流汗。
+G|The new product line ______ next month.|will be launched|will launch|launched|has launched|新產品線將於下個月推出。|產品是「被推出」，用被動 will be launched。
+G|Ms. Ahmed is ______ qualified candidate we have interviewed.|the most|more|most|the more|艾哈邁德小姐是我們面試過最合格的人選。|最高級前面要加 the：the most qualified。
+G|The office is closed today ______ the holiday.|due to|because|so|although|因為假日，辦公室今天休息。|後面是名詞 the holiday，用 due to。
+G|Not only ______ the project on time, but they also stayed under budget.|did they finish|they finished|they did finish|finished they|他們不只準時完成專案，還沒有超出預算。|Not only 放句首要倒裝：did they finish。
+G|All employees are encouraged ______ the new training program.|to join|joining|join|joined|鼓勵所有員工參加新的訓練課程。|文中提到：be encouraged to V。
+P|Thank you for staying at the Harbor View Hotel. Check-out time is 11:00 a.m. If you need a late check-out, please contact the front desk; late check-out until 2:00 p.m. is available for a fee of $30. Luggage can be stored at the front desk free of charge on your day of departure. A shuttle bus to the airport leaves from the main entrance every hour on the hour. We hope you enjoyed your stay.
+R|What is the regular check-out time?|11:00 a.m.|2:00 p.m.|10:00 a.m.|Noon|一般退房時間是幾點？|文中提到：Check-out time is 11:00 a.m.。
+R|How much does late check-out cost?|$30|It is free.|$11|$2|延遲退房要多少錢？|文中提到：available for a fee of $30。
+R|How often does the airport shuttle leave?|Every hour|Every 30 minutes|Twice a day|Only in the morning|機場接駁車多久一班？|leaves ... every hour on the hour：每整點一班。
+#10
+V|The company decided to ______ the project due to lack of funding.|terminate|terminal|terminology|termite|由於資金不足，公司決定終止這個專案。|terminate＝終止，是動詞。terminal 是航廈或終端。
+V|Please arrive early to ______ a good seat.|secure|secret|second|sector|請提早到場，以確保有好位子。|secure a seat＝確保座位。
+V|The sales team ______ their target for the third quarter.|exceeded|excluded|exercised|excused|銷售團隊超越了第三季的目標。|exceed a target＝超越目標。excuse 是原諒。
+V|The ______ of the merger will be announced next week.|details|retails|entails|tails|合併的細節將於下週公布。|details＝細節。retail 是零售。
+V|The hotel ______ a stunning view of the mountains.|offers|offends|officers|offsets|飯店可以欣賞壯麗的山景。|offer a view＝提供景觀。offend 是冒犯。
+V|Employees must ______ with all safety rules.|comply|compile|complete|compete|員工必須遵守所有安全規定。|comply with＝遵守。compile 是編纂。
+V|The restaurant ______ in seafood dishes.|specializes|specifies|speculates|spectates|這家餐廳專賣海鮮料理。|specialize in＝專精於。speculate 是推測。
+G|I would like to ______ a table for four at 7 p.m.|reserve|reserved|reserving|reservation|我想預訂晚上七點四人桌。|would like to＋原形動詞。
+G|Ms. Lee asked that the documents ______ to her office.|be sent|are sent|were sent|sending|李小姐要求把文件送到她辦公室。|ask that 子句用原形動詞；文件是被送，用 be sent。
+G|The company's revenue rose ______ 8% last year.|by|at|on|with|公司營收去年成長了 8%。|rise by＋幅度＝增加了多少。
+G|The meeting will begin ______ everyone has arrived.|once|during|despite|due to|大家一到齊，會議就開始。|once＋子句＝一旦。
+G|The printer on the second floor is ______ repair.|under|in|on|below|二樓的印表機正在維修中。|under repair＝維修中。
+P|Westfield City Marathon – Volunteers Needed! We are looking for 200 volunteers to help at this year's marathon on Sunday, November 3. Volunteers will hand out water, guide runners, and help at the finish line. No experience is required. All volunteers will receive a free T-shirt and lunch. Volunteers must be at least 16 years old; those under 18 need a parent's signature. Sign up online at westfieldmarathon.org by October 20.
+R|What is the purpose of the notice?|To find volunteers for a marathon|To invite runners to sign up|To announce a road closure|To sell T-shirts|這則公告的目的是什麼？|We are looking for 200 volunteers：招募志工。
+R|What will volunteers receive?|A T-shirt and lunch|A cash payment|A free race entry|A medal|志工會得到什麼？|文中提到：All volunteers will receive a free T-shirt and lunch。
+R|What do volunteers under 18 need?|A parent's signature|Running experience|A doctor's note|A school ID|未滿 18 歲的志工需要什麼？|文中提到：those under 18 need a parent's signature。
