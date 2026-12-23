@@ -6,6 +6,7 @@
  *   node tools/sync-data.mjs export            從 index.html 內建資料匯出 data/*.json（首次建立或重設）
  *   node tools/sync-data.mjs export staging    匯出到 data/staging/*.json（測試版用）
  *   node tools/sync-data.mjs check             檢查 data/*.json 格式（Claude 產出後先跑這個）
+ *   ⚠️ 目前 data/staging/ 是舊單字檔，先不要 promote，會蓋掉主題標籤（見 data/staging/README.md）
  *   node tools/sync-data.mjs promote           把 data/staging/*.json 複製成 data/*.json（測試版確認沒問題後，隔日同步到公開版）
  *
  * 檔案格式（Claude 只需要產出這三個純資料檔）：
