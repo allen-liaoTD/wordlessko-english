@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""exam/mock/src/*.txt → exam/mock/*.json（英文模擬試題庫：統測、學測、多益）。用法：python3 tools/build-mock-exam.py
+"""exam/mock/src/*.txt → exam/mock/*.json（英文模擬試題庫：統測、學測、多益、雅思）。用法：python3 tools/build-mock-exam.py
 格式和 exam/data.json 相同（v/papers/items/pas），每題多 zh（翻譯）、why（詳解），文章多 zh（全文翻譯）。
 原始檔一行一筆，用 | 分隔；正確答案永遠寫第一個，選項順序由這支程式固定打散；文字裡的 \\n 代表換行。
   #回數
@@ -9,11 +9,12 @@
   P|文章|文章翻譯                        閱讀測驗，後面接 R|題目|正確|錯1|錯2|錯3|翻譯|詳解"""
 import json,pathlib,random,re,sys,collections
 R=pathlib.Path(__file__).resolve().parent.parent/'exam/mock'
-EX={'tongce':('mtc','統測'),'xuece':('mgs','學測'),'toeic':('mto','多益')}
+EX={'tongce':('mtc','統測'),'xuece':('mgs','學測'),'toeic':('mto','多益'),'ielts':('mie','雅思')}
 SEC={'V':'vocab','G':'vocab','D':'dialog','R':'reading'}
 def balanced(n,seed):
     """正解位置平均分到 A～D，避免固定猜同一個選項也能拿高分"""
-    r=random.Random(seed);L=[i%4 for i in range(n)];r.shuffle(L);return L
+    r=random.Random(seed);off=int(seed[-2:]) if n%4 else 0  # 題數不是 4 的倍數（如雅思每回 15 題）時，少的那個選項依回數輪替
+    L=[(i+off)%4 for i in range(n)];r.shuffle(L);return L
 for key,(pre,ex) in EX.items():
     papers,items,pas=[],[],[];pid=None;k=0;y=0;grp=[]
     lines=[l for l in (R/f'src/{key}.txt').read_text('utf8').splitlines() if l.strip()]
@@ -46,7 +47,7 @@ for key,(pre,ex) in EX.items():
             w=f[3:6];random.Random(it['id']).shuffle(w);a=pos.pop();w.insert(a,f[2])
             it.update(sec='cloze' if t=='c' else SEC[t],q=f[1],o=w,a=a,zh=f[6],why=f[7])
             if t in 'cR':it['p']=pid
-            if t in 'VG' and ex=='多益':it['sub']={'V':'字彙','G':'文法'}[t]
+            if t in 'VG' and ex in ('多益','雅思'):it['sub']={'V':'字彙','G':'文法'}[t]
         items.append(it);papers[-1]['n']=k
     flush()
     (R/f'{key}.json').write_text(json.dumps({'v':1,'mock':1,'papers':papers,'items':items,'pas':pas},ensure_ascii=False,separators=(',',':'))+'\n','utf8')
