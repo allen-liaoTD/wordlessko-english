@@ -266,6 +266,6 @@ if (A0 && window.HX_XSKIN) window.HX_ART = function (H, kind, mode, bot, hk, ov)
   try { const a = API(), s = a && a.st(); if (s && s.gacha && hk && !ov && kind === 'l' && s.eq && s.eq.h === hk && s.gacha.skinOn && s.gacha.skinOn[hk] && s.gacha.skins.includes('xmas_' + hk)) { const v = HX_XSKIN('xmas_' + hk, (a.anim && a.anim()) || 'idle'); if (v) return v; } } catch (e) {}
   return A0.apply(this, arguments); };
 
-window.HX_GACHA = { open: t => { tab = t; pick = ''; }, frag: () => G().frag, view, draw, tick, icon: k => k === 'ticket' ? tIco() : fragIco(k), regCos };
+window.HX_GACHA = { free: n => freeGive(Math.max(0, n | 0), API().today()), freeLeft: () => Math.max(0, FREE_MAX() - freeUsed(API().today())), open: t => { tab = t; pick = ''; }, frag: () => G().frag, view, draw, tick, icon: k => k === 'ticket' ? tIco() : fragIco(k), regCos };
 try { if (API()) { regCos(); if (typeof render === 'function') render(); } } catch (e) {}
 })();
