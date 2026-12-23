@@ -191,3 +191,11 @@
 /* 抽獎券規則與今日進度 */
 .gc-rules ol{margin:6px 0;padding-left:20px}.gc-rules li{margin:3px 0}.gc-rules p{margin:4px 0 0}
 .gc-free{margin:6px 0;padding:6px 8px;border-radius:10px;background:rgba(124,58,237,.1)}.gc-free b{font-size:15px}
+
+/* v2.33 手機窄螢幕：轉盤縮小置中、跳過鈕收進轉盤框內、抽獎按鈕的票券圖示縮小，×1／×10 不會擠出按鈕 */
+.gc-stage{--r:min(36vw,160px);margin:20px auto 14px}
+.gc-skipb{right:-2px;bottom:-2px;width:40px;height:40px}
+.gc-btn{min-width:0;padding:0 6px;gap:4px}
+.gc-btn small{gap:1px;min-width:0}
+.gc-btn small .gc-tico{width:1.45em;height:1.05em;flex:none}
+@media (max-width:340px){.gc-btn{flex-direction:column;gap:0;font-size:15px;line-height:1.1}.gc-btn small{font-size:13px}}
