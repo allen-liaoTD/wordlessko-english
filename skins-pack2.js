@@ -1,4 +1,4 @@
-/* 詞窮必敗・造型擴充包 2（獨立模組，還沒接進遊戲）。載入順序：hero-art.js → hero-poses.js → skins-pack1.js → 這個檔。
+/* 詞窮必敗・造型擴充包 2（購買、換裝在 index.html 的「造型」區）。載入順序：hero-art.js → hero-poses.js → skins-pack1.js → 這個檔。
    補齊 h0～h5、h7、h10 各 2 套專屬造型，直接登記到 HX_SKIN，用法和 pack1 完全一樣：HX_SKIN('h0_space', 'h0', 'attack')
    零件座標和寫法的說明在 skins-pack1.js 開頭 */
 (function () {

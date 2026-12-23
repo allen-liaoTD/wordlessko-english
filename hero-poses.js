@@ -1,4 +1,4 @@
-/* 詞窮必敗・角色 5 種動作（index.html 只在 ?stage=1 測試模式載入，正式版不載入）。要先載入 hero-art.js，再載入這個檔。
+/* 詞窮必敗・角色 5 種動作。要先載入 hero-art.js，再載入這個檔。
    用法：window.HX_POSE(HEROES, hk, state, styleOverride)
    - HEROES：遊戲的角色表（傳 null 就用下面的預覽備援表 HX_POSE.heroes）
    - hk：'h0'～'h12'（作者後台新增的角色也能用，會套預設的長劍動作）

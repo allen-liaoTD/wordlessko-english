@@ -1,4 +1,4 @@
-/* 詞窮必敗・造型擴充包 1（獨立模組，還沒接進遊戲）。載入順序：hero-art.js → hero-poses.js → 這個檔。
+/* 詞窮必敗・造型擴充包 1（購買、換裝在 index.html 的「造型」區）。載入順序：hero-art.js → hero-poses.js → 這個檔。
    用法：window.HX_SKIN(skinId, hk, state, HEROES)
    - skinId：共用主題 'dark'｜'star'｜'gold'｜'ocean'（任何角色都能套），或專屬造型 'h12_academy' 這類 id
    - hk：'h0'～'h12'；專屬造型只給自己的角色用，傳錯角色會回傳 ''

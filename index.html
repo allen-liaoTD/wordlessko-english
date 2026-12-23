@@ -317,6 +317,11 @@ body.homev .home .tip{position:absolute;left:0;right:0;bottom:0;padding:8px 12px
 .hdet .hds{text-align:left;background:#f8fafc;border-radius:12px;padding:8px 10px;margin:8px 0}.hdet .hds p{margin:4px 0 0;font-size:14px;line-height:1.5}
 .hdet .hdk{text-align:left;margin:8px 0}.hdet .hdk div{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}.hdet .hdk button{min-height:36px;padding:0 12px;border-radius:999px}
 .hdet .hdk button.on{background:#f59e0b;color:#fff;border-color:#f59e0b}.hdet .hdk small{color:var(--mute);font-size:12px}
+.skhs{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 6px;scrollbar-width:none}.skhs button{flex:none;width:66px;min-height:0;padding:4px 2px;border-radius:12px;font-size:12px;line-height:1.25;display:flex;flex-direction:column;align-items:center}.skhs button span{width:42px;height:46px;overflow:hidden}.skhs button svg{width:100%;height:100%;display:block}.skhs button.on{outline:3px solid var(--shu);outline-offset:-3px;font-weight:800}
+.skg .good{min-width:0;padding:6px;gap:4px}.skg .skp{padding:0;border:0;background:none;box-shadow:none;min-height:0;width:100%;max-width:150px;margin:0 auto}.skg .pv{width:100%}.skg .nm{font-size:14px;line-height:1.3}.skg .htg{display:inline-block;margin:0 auto;padding:1px 8px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:12px;font-weight:800}
+.skb{width:100%;min-height:44px;padding:2px 6px;margin-top:auto;border-radius:12px;font-size:14px;font-weight:800;white-space:normal;line-height:1.2}.skb.buy{background:#c2410c;border-color:#c2410c;color:#fff}.skb.arm{background:#b91c1c;border-color:#b91c1c}.skb.own{background:#166534;border-color:#166534;color:#fff}.skb:disabled{opacity:1;background:#f1f5f9;border-color:#cbd5e1;color:#475569}.skb.on:disabled{background:#dcfce7;border-color:#166534;color:#166534}
+.skps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:10px 0}.skps button{min-height:44px;padding:2px 0;font-size:14px;border-radius:10px}.skps button.on{background:#92400e;border-color:#92400e;color:#fff}
+.hdet .skall{min-height:44px;width:100%;margin-top:6px}
 .hdet .hbuy{width:100%;margin-top:6px;min-height:48px;justify-content:center}.hdet .hbuy .pv,.hdet .hbuy .nm,.hdet .hbuy .ds{display:none}.hdet .hbuy .pr{font-size:16px}.hdet .hdt .htg{margin:0}
 @media (prefers-reduced-motion:reduce){.hdet .hdb{animation:none}}
 .fragbar{display:flex;justify-content:flex-end;margin:-4px 0 8px}.fragbar button{display:inline-flex;align-items:center;gap:4px;min-height:38px;padding:2px 12px;border-radius:999px;background:#faf5ff;border:1px solid #d8b4fe;font-size:13px}.fragbar b{font-size:15px}.fragbar span{font-size:11px;color:#6b21a8;margin-right:4px}.fragbar em{font-style:normal;font-size:12px;color:#7c3aed;font-weight:800}.fragbar .gc-ico{width:20px;height:20px}
@@ -1074,7 +1079,7 @@ const BGGY={b0:300,b1:378,b2:362,b3:338,b4:338,b5:352,b6:402,b7:382};
 const XBG='bg_xmas_snow';BGS[XBG]=['聖誕雪夜',0,'聖誕抽獎限定：抽到後永久擁有',()=>{const X=window.HX_XMAS&&HX_XMAS.bg;return X?X.replace('<svg class="bg xbg"','<svg class="bg" data-xs="1"').replace(/(<svg[^>]*>)/,'$1<g class="xbg">').replace(/<\/svg>\s*$/,'</g></svg>'):BGS.b0[3]()}];
 window.HX_XBGOWN=()=>ownK('b').includes(XBG);
 /* 聖誕帽與圍巾配件開關：關掉就顯示原皮（只影響自己這台的畫面） */
-window.HX_NOXACC=()=>!!st.noXacc;
+window.HX_NOXACC=()=>!!(st.noXacc||window.__HXSK);/* __HXSK＝正在畫造型：造型有自己的帽子，不再加聖誕帽 */
 const xaccH=()=>window.HX_XMAS&&HX_XMAS.season()?`<button type="button" id="xaccT" class="xacc" aria-pressed="${!st.noXacc}">${st.noXacc?'🎅 聖誕帽與圍巾：已取消（點一下戴回去）':'🎅 聖誕帽與圍巾：配戴中（點一下換回原皮）'}</button>`:'';
 const bgSvg=k=>(BGS[k]||BGS.b0)[3]();
 /* 主角站在地上：把主畫面背景放大、上下移動，讓背景的地面剛好在主角腳下（不會留白邊） */
@@ -1449,7 +1454,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button,#card,#wc
   if(b.id==='chRe'){chLoad();return}if(b.dataset.cha!=null){CH.all=b.dataset.cha==='1';render();return}if(b.dataset.chs){const [a,id]=b.dataset.chs.split(':');chSet(id,a);return}
   if(b.id==='gfGo'){admGift();return}if(b.id==='cpUid'){navigator.clipboard.writeText(st.uid).then(()=>toast('已複製玩家ID'),()=>toast('複製失敗，請手動選取'));return}if(b.dataset.af){ADM.filter=b.dataset.af;render();return}if(b.id==='admRe'){admLoad();return}if(b.dataset.arep){admReply(+b.dataset.arep);return}
   if(b.dataset.hdet!=null){hDet=b.dataset.hdet;arm='';render();if(hDet)setTimeout(()=>{const x=document.querySelector('#hDet .hdx');x&&x.focus()},0);return}
-  if(b.dataset.hskin){const [k,id]=b.dataset.hskin.split(':');if(id&&!ownK('h').includes(k))return;if(id&&!(st.gacha&&(st.gacha.skins||[]).includes(id)))return;if(st.gacha){st.gacha.skinOn={...(st.gacha.skinOn||{}),[k]:!!id};save()}render();return}
+  if(b.dataset.hskin){const [k,id]=b.dataset.hskin.split(':');skWear(k,id);return}
   if(b.dataset.gcopen&&window.HX_GACHA){hDet='';HX_GACHA.open(b.dataset.gcopen);go('gacha');return}
   if(b.id==='xaccT'){st.noXacc=!st.noXacc;save();render();toast(st.noXacc?'已換回原皮（不戴聖誕帽和圍巾）':'戴上聖誕帽和圍巾了');return}
   if(b.dataset.buy){const [k1,k2]=b.dataset.buy.split(':');buy(k1,k2);return}
@@ -1857,7 +1862,7 @@ const FREE_TO='2026-12-30',FREEH=()=>!STAGE&&today()<=FREE_TO,
 /* 12/30 之後取消角色限免：史詩、傳說角色（HTIER）改成只能抽獎或用通用碎片兌換；已經擁有的角色不受影響 */
 /* v2.30：史詩、傳說角色一律不能用鑽石買（抽獎或碎片）；活動期間（FREEH）所有角色不用領就能直接出戰 */
 HONLY=k=>!!HTIER[k],heroTry=k=>FREEH()&&!!HEROES[k]&&!ownK('h').includes(k),priceOf=(kind,k,pr)=>kind==='h'&&FREEH()?0:pr;
-const SHOPK={h:['🧙 角色',()=>HEROES],a:['🙂 頭像',AVS],b:['🏞️ 背景',()=>BGS],f:['🖼️ 外框',()=>FR],t:['🏷️ 稱號',()=>TT],v:['🔊 聲音',null]};
+const SHOPK={h:['🧙 角色',()=>HEROES],s:['👗 造型',()=>skItems()],a:['🙂 頭像',AVS],b:['🏞️ 背景',()=>BGS],f:['🖼️ 外框',()=>FR],t:['🏷️ 稱號',()=>TT],v:['🔊 聲音',null]};
 let shopTab='h';
 const ownK=kind=>kind==='a'?['a0',...((st.own&&st.own.a)||[]),...ownK('h').map(h=>'ah'+h)]:(st.own&&st.own[kind])||[];
 function goodPv(kind,k){if(kind==='a')return `<span class="pv"><span class="mini ${frCls(st.eq.f)}" style="width:74px;height:74px;padding:4px"><span class="pic" style="font-size:34px;${avBg(k)?'background:'+avBg(k):''}">${k==='a0'?(st.av?`<img src="${st.av}" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:50%">`:esc([...nick()][0]||'？')):avInner(k)}</span></span></span>`;if(kind==='h')return `<span class="pv">${bgSvg(st.eq.b)}<span class="hf">${ART('l','atk',HEROES[k][3].bot,k)}</span></span>`;
@@ -1873,23 +1878,66 @@ const HTIER={h8:'legend',h10:'legend',h11:'legend',h12:'legend',h5:'epic',h6:'ep
 function heroCostH(k,pr){const t=HTIER[k],need=t==='legend'?50:30,have=Math.min(need,(st.gacha&&st.gacha.frag&&st.gacha.frag[t])||0);return `<span class="fg">${HONLY(k)?'':`💎 ${st.dia||0}/${pr}`}${t&&window.HX_GACHA?`${HONLY(k)?'':'・'}🧩 ${t==='legend'?'傳說':'史詩'}碎片 ${have}/${need}`:''}</span>`}
 /* 角色詳情：技能說明、上手難度星等、造型切換（只列已擁有的造型），下方是購買／換上按鈕 */
 let hDet='';
-function hSkins(k){const L=[['','預設造型']];if(window.HX_XSKIN&&st.gacha&&(st.gacha.skins||[]).includes('xmas_'+k))L.push(['xmas_'+k,'🎅 聖誕造型']);return L}
-function hDetH(k){const H=HEROES[k],m=HMETA[k]||{tags:[],diff:3},sk=hSkins(k),son=!!(st.gacha&&st.gacha.skinOn&&st.gacha.skinOn[k])&&sk.length>1,art=son?HX_XSKIN('xmas_'+k,'idle'):ART('l','atk',H[3].bot,k);
+function hSkins(k){const L=[['','預設造型']];if(window.HX_XSKIN&&st.gacha&&(st.gacha.skins||[]).includes('xmas_'+k))L.push(['xmas_'+k,'🎅 聖誕造型']);const I=skItems();for(const id of ownK('s'))if(I[id]&&skFit(k,id))L.push([id,I[id].name]);return L}
+function hDetH(k){const H=HEROES[k],m=HMETA[k]||{tags:[],diff:3},sk=hSkins(k),wo=skWorn(k),son=skX(wo),art=son?HX_XSKIN(wo,'idle'):ART('l','atk',H[3].bot,k);
   return `<div class="hdet" id="hDet" role="dialog" aria-modal="true" aria-label="${esc(H[0])} 角色詳情"><div class="hdb"><button type="button" class="hdx" data-hdet="" aria-label="關閉">✕</button>
   <div class="hdp${son?' xs':''}">${art}</div><h3>${esc(H[0])}</h3><div class="hdt">${m.tags.map(t=>`<span class="htg">${esc(t)}</span>`).join('')}</div>
   <p class="hdd">上手難度 <b class="hst" aria-label="${m.diff} 顆星">${hStars(m.diff)}</b></p>
   <div class="hds"><b>技能說明</b><p>${esc(H[2])}</p></div>
-  <div class="hdk"><b>造型</b><div>${sk.map(([id,n])=>`<button type="button" class="${(id?son:!son)?'on':''}" data-hskin="${k}:${id}"${id&&!ownK('h').includes(k)?' disabled title="先擁有角色才能換造型"':''}>${n}</button>`).join('')}</div>${sk.length<2?'<small>目前只有預設造型</small>':''}</div>
+  <div class="hdk"><b>造型</b><div>${sk.map(([id,n])=>`<button type="button" class="${id===wo?'on':''}" data-hskin="${k}:${id}"${id&&!(skHero(k)||heroTry(k))?' disabled title="先擁有角色才能換造型"':''}>${n}</button>`).join('')}</div>${window.HX_SKIN?`<button type="button" class="skall" data-skall="${k}">👗 看全部造型</button>`:''}</div>
   ${goodH('h',k,true).replace('class="good','class="good hbuy')}</div></div>`}
 /* 商店角色頁右上方：抽到的通用碎片（點一下到兌換商店換角色） */
 function fragBarH(){if(!window.HX_GACHA||!HX_GACHA.frag)return '';const f=HX_GACHA.frag()||{};return `<div class="fragbar"><button type="button" data-gcopen="shop" aria-label="通用碎片：史詩 ${f.epic||0}、傳說 ${f.legend||0}，點一下到兌換商店">${HX_GACHA.icon('frag_epic')}<b>${f.epic||0}</b><span>史詩</span>${HX_GACHA.icon('frag_legend')}<b>${f.legend||0}</b><span>傳說</span><em>兌換 →</em></button></div>`}
+/* ---------- 造型（hero-poses.js＋skins-pack1/2.js 畫圖，這裡管擁有、購買、換裝） ----------
+   存檔：st.own.s＝擁有的造型代號（雲端合併取聯集）；st.sk＝{角色:造型代號}，'base'＝預設。
+   聖誕永久造型仍存在 st.gacha.skins／skinOn，同一隻角色只會穿其中一套。
+   定價：共用造型買一次全部角色都能穿；專屬造型依角色稀有度 */
+const SKPR={shared:240,common:120,epic:160,legend:200};
+function skItems(){const S=window.HX_SKIN,o={};if(!S)return o;for(const [k,v] of Object.entries(S.themes))o[k]={name:v.name,sty:'全角色共用',shared:1,pr:SKPR.shared};
+  for(const [k,v] of Object.entries(S.skins))o[k]={name:v.name,sty:v.style||'專屬造型',hk:v.hk,pr:SKPR[HTIER[v.hk]||'common']};return o}
+const skX=id=>/^xmas_/.test(id),skOwn=id=>!id||(skX(id)?!!(st.gacha&&(st.gacha.skins||[]).includes(id)):ownK('s').includes(id)),skFit=(hk,id)=>{const x=skItems()[id];return !!x&&(x.shared||x.hk===hk)};
+/* 這隻角色現在穿哪一套（''＝預設） */
+function skWorn(hk){if(st.gacha&&st.gacha.skinOn&&st.gacha.skinOn[hk]&&skOwn('xmas_'+hk))return 'xmas_'+hk;const id=st.sk&&Object.prototype.hasOwnProperty.call(st.sk,hk)?st.sk[hk]:'';return id&&id!=='base'&&skOwn(id)&&skFit(hk,id)?id:''}
+function skSvg(hk,id,state){try{if(skX(id))return window.HX_XSKIN?HX_XSKIN(id,state):'';window.__HXSK=id?1:0;return id?HX_SKIN(id,hk,state,HEROES):HX_POSE(HEROES,hk,state)}catch(e){return ''}finally{window.__HXSK=0}}
+const skHero=hk=>ownK('h').includes(hk)||hk==='h0';
+function skWear(hk,id){if(!HEROES[hk]||id&&!skOwn(id)||!(skHero(hk)||heroTry(hk)))return false;const x=skX(id);if(st.gacha&&st.gacha.skinOn&&(x||st.gacha.skinOn[hk]))st.gacha.skinOn={...st.gacha.skinOn,[hk]:x};if(!x)st.sk={...(st.sk||{}),[hk]:id||'base'};arm='';save();render();return true}
+let skH='',skDet=null;
+const skSel=()=>HEROES[skH]?skH:heroOK(st.eq.h),skName=id=>id?skX(id)?'聖誕造型':(skItems()[id]||{}).name||'':'預設造型';
+function skBtn(hk,id){const it=skItems()[id],own=skOwn(id),on=skWorn(hk)===id,ak='buys'+hk+id;
+  if(!own&&!it.shared&&!skHero(hk))return `<button type="button" class="skb" disabled>🔒 先擁有角色</button>`;
+  if(on)return '<button type="button" class="skb on" disabled>✓ 使用中</button>';
+  if(own)return skHero(hk)||heroTry(hk)?`<button type="button" class="skb own" data-skgo="${hk}:${id}">換上</button>`:'<button type="button" class="skb" disabled>🔒 先擁有角色</button>';
+  return `<button type="button" class="skb buy${arm===ak?' arm':''}" data-skgo="${hk}:${id}">${arm===ak?`確定 💎${it.pr}？`:`💎 ${it.pr}`}</button>`}
+function skinsH(){const hk=skSel(),I=skItems(),own=ownK('s').filter(k=>I[k]).length,ids=['',...Object.keys(I).filter(k=>I[k].hk===hk),...(window.HX_XSKIN&&skOwn('xmas_'+hk)?['xmas_'+hk]:[]),...Object.keys(I).filter(k=>I[k].shared)];
+  if(!window.HX_SKIN)return '<p class="note">造型載入失敗，重新整理再試一次。</p>';
+  setTimeout(()=>{const r=document.querySelector('.skhs'),b=r&&r.querySelector('.on');if(b)r.scrollLeft=b.offsetLeft-r.offsetLeft-(r.clientWidth-b.offsetWidth)/2},0);
+  return `<p class="note" style="margin:8px 0 6px">先選角色，點圖片可以看 5 種動作。已收集 ${own} / ${Object.keys(I).length} 套。</p>
+  <div class="skhs" role="group" aria-label="選角色">${Object.keys(HEROES).map(k=>`<button type="button" data-skh="${k}" class="${k===hk?'on':''}" aria-pressed="${k===hk}"><span>${HX_ART(HEROES,'a','atk',HEROES[k][3].bot,k)}</span>${esc(HEROES[k][0].split(' ').pop())}</button>`).join('')}</div>
+  <div class="goods skg">${ids.map(id=>{const x=I[id];return `<div class="good${skWorn(hk)===id?' on':''}"><button type="button" class="skp" data-skpv="${hk}:${id}" aria-label="預覽 ${esc(skName(id))}"><span class="pv">${bgSvg(st.eq.b)}<span class="hf">${skSvg(hk,id,'idle')}</span></span></button><span class="nm">${esc(skName(id))}</span><span class="htg">${x?esc(x.sty):id?'抽獎限定':'原版'}</span>${skBtn(hk,id)}</div>`}).join('')}</div>
+  <p class="note">「全角色共用」買一次，所有角色都能穿。專屬造型要先擁有那隻角色才能買。買過的造型隨時免費換，會跟著帳號存檔。</p>${skDet?skDetH():''}`}
+function skDetH(){const {hk,id,p}=skDet,x=skItems()[id];return `<div class="hdet skdet" id="skDet" role="dialog" aria-modal="true" aria-label="${esc(skName(id))} 預覽"><div class="hdb"><button type="button" class="hdx" data-skpv="" aria-label="關閉">✕</button>
+  <div class="hdp" id="skArt">${skSvg(hk,id,p)}</div><h3>${esc(skName(id))}</h3><p class="note" style="margin:0">${esc(HEROES[hk][0])}・${x?esc(x.sty):id?'抽獎限定':'原版'}</p>
+  <div class="skps" role="group" aria-label="看動作">${[['idle','待機'],['attack','攻擊'],['hurt','防禦'],['win','勝利'],['lose','失敗']].map(([k,n])=>`<button type="button" data-skps="${k}" class="${k===p?'on':''}" aria-pressed="${k===p}">${n}</button>`).join('')}</div>${skBtn(hk,id)}</div></div>`}
+function skGo(hk,id){const it=skItems()[id];if(!HEROES[hk]||id&&!skX(id)&&(!it||!skFit(hk,id)))return;
+  if(skOwn(id)){if(skWear(hk,id))toast(`「${HEROES[hk][0]}」換上「${skName(id)}」`);return}
+  if(!it||!it.shared&&!skHero(hk))return;
+  if((st.dia||0)<it.pr){toast(`鑽石不夠，還差 ${it.pr-(st.dia||0)} 顆`);return}
+  const ak='buys'+hk+id;if(arm!==ak){arm=ak;render();setTimeout(()=>{if(arm===ak){arm='';render()}},4000);return}
+  arm='';st.dia-=it.pr;st.own={...st.own,s:[...ownK('s'),id]};const w=skHero(hk)||heroTry(hk);if(!w||!skWear(hk,id)){save();render()}pop('👗',`買到「${it.name}」`,`${w?'已經換上了・':''}💎 -${it.pr}`)}
+document.addEventListener('click',e=>{if(!e.target.closest)return;if(e.target.id==='skDet'){skDet=null;arm='';render();return}const b=e.target.closest('[data-skh],[data-skpv],[data-skps],[data-skgo],[data-skall]');if(!b)return;const D=b.dataset;
+  if(D.skh){skH=D.skh;arm='';render()}
+  else if(D.skpv!=null){const [hk,id]=D.skpv.split(':');skDet=hk?{hk,id:id||'',p:'idle'}:null;arm='';render();if(skDet)setTimeout(()=>{const x=document.querySelector('#skDet .hdx');x&&x.focus()},0)}
+  else if(D.skps&&skDet){skDet.p=D.skps;const a=$('skArt');if(a)a.innerHTML=skSvg(skDet.hk,skDet.id,skDet.p);document.querySelectorAll('[data-skps]').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)})}
+  else if(D.skgo){const [hk,id]=D.skgo.split(':');skGo(hk,id||'')}
+  else if(D.skall){hDet='';skH=D.skall;shopTab='s';go('shop')}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&skDet){skDet=null;arm='';render()}});
 function vShop(){if(shopTab==='t')shopTab='h';const T=shopTab==='v'?null:SHOPK[shopTab][1](),keys=T?Object.keys(T):[];
   const ownN=k=>k==='v'?voiceList().filter(x=>x.free||(st.ownV||[]).includes(x.id)).length:ownK(k).length,allN=k=>k==='v'?voiceList().length:Object.keys(SHOPK[k][1]()).length;
   return `<h2>🛒 鑽石商店</h2>
   <div class="diab"><span>我的鑽石 <b>💎 ${st.dia||0}</b></span><button type="button" data-go="profile" style="min-height:40px">看我擁有的東西</button></div>
   ${FREEH()?`<div class="banner" style="margin-top:8px">🎉 <b>角色限免到 ${FREE_TO.slice(5).replace('-','/')}！</b>活動期間所有角色都能直接出戰，不用領。活動結束後，沒擁有的角色會換回橘色勇者；史詩、傳說角色要靠抽獎或碎片取得。</div>`:''}<p class="note" style="margin:8px 0 0">用每天背單字、打關卡賺來的 💎 買角色、背景、外框和聲音（稱號改成在「🏅 成就」完成任務解鎖）。點一次看價錢，再點一次「確定」才會扣鑽石；買過的東西點一下就能換上。</p>
   <div class="stabs" role="tablist" aria-label="商品種類">${Object.entries(SHOPK).filter(([k])=>k!=='t').map(([k,[l]])=>`<button type="button" role="tab" data-stab="${k}" aria-selected="${shopTab===k}"${shopTab===k?' class="on"':''}>${l} <small>${ownN(k)}/${allN(k)}</small></button>`).join('')}</div>
-  ${shopTab==='h'?fragBarH()+xaccH():''}${shopTab==='v'?voiceH(false):`<div class="goods">${keys.map(k=>goodH(shopTab,k,false)).join('')}</div>`}${shopTab==='h'&&hDet&&HEROES[hDet]?hDetH(hDet):''}
+  ${shopTab==='h'?fragBarH()+xaccH():''}${shopTab==='v'?voiceH(false):shopTab==='s'?skinsH():`<div class="goods">${keys.map(k=>goodH(shopTab,k,false)).join('')}</div>`}${shopTab==='h'&&hDet&&HEROES[hDet]?hDetH(hDet):''}
   ${shopTab==='a'?'<p class="note">角色頭像不用買：買了角色就會自動送你那個角色的頭像。</p>':shopTab==='h'?'<p class="note">角色會站在主畫面中間，對戰時也會用這個角色。買角色會送那個角色的頭像。</p>':shopTab==='b'?'<p class="note">背景會鋪滿整個主畫面。</p>':''}
   <p class="note">鑽石怎麼拿：回報問題一天一次 +${DIA.rep}・每升一級 +${DIA.lv}・每熟練 1 個字 +${DIA.mast}。</p>`}
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#repSend'))sendFeedback();const a=e.target.closest&&e.target.closest('a[data-go]');if(!a)return;e.preventDefault();sess=null;wc=null;go(a.dataset.go)});
@@ -1900,7 +1948,7 @@ document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest
 let pfTab='h';document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-pftab]');if(!b)return;pfTab=b.dataset.pftab;render()});
 function vProfile(){const l=level(st.xp),mineV=voiceList().filter(x=>x.free||(st.ownV||[]).includes(x.id));
   const sec=(kind,title)=>{const T=SHOPK[kind][1](),own=ownK(kind).filter(k=>T[k]),ks=Object.keys(T);return `<h3>${title} <span class="note">已擁有 ${own.length} / ${ks.length}</span></h3><div class="goods">${own.map(k=>goodH(kind,k,true)).join('')}${ks.filter(k=>!own.includes(k)).map(k=>lockH(kind,k)).join('')}</div>`};
-  const PT=[['h','🧙 角色'],['a','🙂 頭像'],['b','🏞️ 背景'],['f','🖼️ 外框'],['v','🔊 聲音']];if(!PT.some(x=>x[0]===pfTab))pfTab='h';
+  const PT=[['h','🧙 角色'],['s','👗 造型'],['a','🙂 頭像'],['b','🏞️ 背景'],['f','🖼️ 外框'],['v','🔊 聲音']];if(!PT.some(x=>x[0]===pfTab))pfTab='h';
   return `<h2>個人造型</h2>
   <div style="display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:10px"><span class="ava big ${frCls(st.eq.f)}" role="img" aria-label="我的頭像"><span class="pic" id="pvPic"></span><span class="lvb">${l}</span></span>
    <div><div style="font-size:22px;font-weight:800">${esc(nick())}</div><span class="ttl ${titleCss(st.eq.t)}">${esc(myTitle())}</span><p class="note" style="margin:6px 0 0">💎 ${st.dia||0} 顆鑽石・Lv${l}</p></div></div>
@@ -1911,7 +1959,7 @@ function vProfile(){const l=level(st.xp),mineV=voiceList().filter(x=>x.free||(st
   <h3>名稱</h3><div class="row" style="align-items:center"><input id="meN" maxlength="12" value="${esc(nick())}" style="flex:1 1 160px"><button type="button" id="meNs">改名</button></div>
   <p class="note" style="margin-top:14px">已擁有的點一下就能換上；灰色有 🔒 的還沒擁有，點一下會帶你去 <a href="#shop" data-go="shop">🛒 鑽石商店</a>。稱號請到主畫面的「🏅 成就」。</p>
   <div class="stabs" role="tablist" aria-label="造型種類">${PT.map(([k,t])=>`<button type="button" role="tab" data-pftab="${k}" aria-selected="${pfTab===k}"${pfTab===k?' class="on"':''}>${t}</button>`).join('')}</div>
-  ${pfTab==='h'?xaccH():''}${pfTab==='v'?voiceH(true):sec(pfTab,PT.find(x=>x[0]===pfTab)[1])}
+  ${pfTab==='h'?xaccH():''}${pfTab==='v'?voiceH(true):pfTab==='s'?skinsH():sec(pfTab,PT.find(x=>x[0]===pfTab)[1])}
   <a href="#shop" class="btn shoplink" data-go="shop" role="button">🛒 鑽石商店（角色・背景・外框・聲音）</a>`}
 function buy(kind,k){const T=SHOPK[kind]&&SHOPK[kind][1]?SHOPK[kind][1]():null;if(!T||!T[k])return;
   if(kind==='h'&&heroTry(k)){st.eq={...st.eq,h:k};arm='';save();render();toast(`「${T[k][0]}」限免中，已直接出戰（活動到 ${FREE_TO.slice(5).replace('-','/')}）`);return}
@@ -3101,7 +3149,7 @@ window.__HXEV=(c)=>eval(c);
     render()}};
  const _sp=sbPaint;sbPaint=function(){_sp();if(window.HX_WR)HX_WR.paint()};render()}
 /* 抽獎模組（gacha.js）讀寫存檔用的介面 */
-{window.HX_GAPI={anim:()=>view==='battle'&&BT&&BT.anim||window.__SBA||'idle',bgs:BGS,st:()=>st,save,header,pop,toast,nick,today,day:()=>st.days&&st.days[today()]||{},heroes:()=>HEROES,shop:k=>SHOPK[k][1](),avbuy:AVBUY,fr:FR};const b=$('buildTag');if(b&&STAGE)b.textContent='v2.29 測試'}
+{window.HX_GAPI={worn:skWorn,skArt:skSvg,anim:()=>view==='battle'&&BT&&BT.anim||window.__SBA||'idle',bgs:BGS,st:()=>st,save,header,pop,toast,nick,today,day:()=>st.days&&st.days[today()]||{},heroes:()=>HEROES,shop:k=>SHOPK[k][1](),avbuy:AVBUY,fr:FR};const b=$('buildTag');if(b&&STAGE)b.textContent='v2.29 測試'}
 /* 作者測試模式 ?stage=1：管理員登入後，每次打開把鑽石補到 100000（這個模式不寫雲端，存檔只在這台裝置） */
 function gcTestLoad(){if(!TESTQ||STAGE||gcTestLoad.on)return;gcTestLoad.on=1;window.HX_GTEST=1;const b=$('buildTag');if(b)b.textContent='v2.29 測試';render()}
 }
@@ -3109,6 +3157,11 @@ function gcTestLoad(){if(!TESTQ||STAGE||gcTestLoad.on)return;gcTestLoad.on=1;win
 </script>
 <script src="xmas-art.js"></script>
 <script>if(HX_XMAS.season()){const A=window.HX_ART;if(A)window.HX_ART=(...a)=>{const r=A(...a);return window.HX_NOXACC&&HX_NOXACC()?r:HX_XMAS.dress(r)};const s=document.createElement('div');s.className='bg-xmas';s.style.cssText='position:fixed;inset:0;background:none;pointer-events:none;z-index:5';document.body.append(s);new MutationObserver(()=>{const b=document.getElementById('homeBg');if(b&&!b.classList.contains('xbg')&&b.querySelector('#gb0')&&!(window.HX_XBGOWN&&HX_XBGOWN()))b.outerHTML=HX_XMAS.bg.replace('<svg class="bg xbg"','<svg class="bg xbg" id="homeBg"');s.hidden=!document.body.classList.contains('homev')||!document.querySelector('#homeBg.xbg')}).observe(document.body,{childList:true,subtree:true});if(typeof render==='function')render()}</script>
+<!-- 角色 5 種動作＋造型。順序固定：聖誕帽（上面）→ 動作與造型 → gacha.js（聖誕永久造型優先）。畫不出來就退回原圖 -->
+<script src="hero-poses.js"></script>
+<script src="skins-pack1.js"></script>
+<script src="skins-pack2.js"></script>
+<script>{const A=window.HX_ART;if(A&&window.HX_POSE)window.HX_ART=(H,kind,mode,bot,hk,ov)=>{try{const G=window.HX_GAPI;if(G&&kind==='l'&&hk&&H[hk]&&!ov){const s=G.anim(),id=G.worn(hk),k=id&&!/^xmas_/.test(id)?id:'';/* 血量 30 以下的待機保留原本的減傷盾牌圖（預設造型才有） */if(k||!(s==='idle'&&mode==='def')){const v=G.skArt(hk,k,s);if(v)return v}}}catch(e){}return A(H,kind,mode,bot,hk,ov)}}</script>
 <script src="xmas-skins.js"></script>
 <script src="hero-stats.js"></script>
 <script src="gacha.js"></script>
