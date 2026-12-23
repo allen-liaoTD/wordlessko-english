@@ -1,0 +1,3 @@
+/* 萬聖節南瓜夜：紫橘夜空。只有開啟主題時才生效 */
+.hxt-halloween{--hxt-sky:linear-gradient(#1a0d38,#42217a 40%,#8a3d8f 66%,#f0813a);--hxt-floor:#1a0c30}
+body[data-hxt=halloween]{--ai:light-dark(#6b2fa0,#532480);--ai2:light-dark(#fff3e6,#231436);--shu:#ff9f38;--line:light-dark(#ecdcf5,#3d2757);--rd:light-dark(#7a35b5,#ffb06a)}

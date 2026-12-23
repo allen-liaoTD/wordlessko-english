@@ -1,0 +1,4 @@
+/* 暑假海洋：海灘（hxt-v-beach）／水族館（hxt-v-aqua）。只有開啟主題時才生效 */
+.hxt-summer{--hxt-sky:linear-gradient(#2a9df0,#7fcbf7 45%,#d9f3ff 75%);--hxt-floor:#e6c27a}
+.hxt-summer.hxt-v-aqua{--hxt-sky:linear-gradient(#5fd0f5,#1f8fd0 40%,#0f5c9c 80%);--hxt-floor:#c7aa70}
+body[data-hxt=summer]{--ai:light-dark(#0b6fa4,#0a5c88);--ai2:light-dark(#eaf7ff,#0f2430);--shu:#ffd84d;--line:light-dark(#cfe7f3,#1f3d4d);--rd:light-dark(#0b6a9c,#7fd3ff)}

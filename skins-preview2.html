@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>30 套造型預覽｜詞窮必敗</title>
+<style>
+:root{color-scheme:light;--ink:#2b1408;--org:#c2410c;--sun:#ffc61a;--mute:#74503a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff3df;color:var(--ink);font:16px/1.5 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+.hx-eH,.hx-eW,.hx-mo,.hx-ml,.hx-ms{display:none}
+button{font:inherit;font-weight:700;min-height:44px;padding:4px 12px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:#fff}
+button:focus-visible{outline:3px solid #0b6fa4;outline-offset:2px}
+.wrap{max-width:960px;margin:auto;padding:0 16px}
+header{background:var(--org);color:#fff;border-bottom:5px solid var(--sun);padding:14px 0}
+h1{margin:0;font-size:24px;line-height:1.3}h2{margin:20px 0 8px;font-size:18px}
+.stage{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;align-items:start;padding-top:16px}
+.big{aspect-ratio:120/140;background:#ffe2b8;border-radius:16px}
+.big.frame{outline:2px dashed #d1293d;outline-offset:-1px}
+svg{display:block;width:100%;height:100%}
+.set{margin:0 0 12px;padding:0;border:0}.set legend{padding:0 0 6px;font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+#hs{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr))}
+#hs button{padding:2px;font-size:12px;line-height:1.2}#hs svg{height:56px}
+.sheet{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.sheet button{padding:2px 2px 6px;font-size:13px;border-color:transparent;background:#ffe2b8}
+.sheet button[aria-pressed=true]{border-color:var(--org);background:#fff;color:var(--ink)}
+.sheet svg{height:auto;aspect-ratio:120/140}
+.sk{border-top:2px solid #e9c99b;padding:10px 0}.sk h3{margin:0 0 6px;font-size:16px}.sk small{color:var(--mute);font-weight:400}
+main{padding-bottom:48px}
+@media(max-width:640px){.stage{grid-template-columns:minmax(0,1fr)}.big{width:min(62vw,240px);margin:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><h1>30 套造型預覽</h1></div></header>
+<main class="wrap">
+  <div class="stage">
+    <div class="big" id="big"></div>
+    <div>
+      <fieldset class="set"><legend>角色</legend><div id="hs" class="row"></div></fieldset>
+      <fieldset class="set"><legend>造型</legend><div id="ss" class="row"></div></fieldset>
+      <fieldset class="set"><legend>動作</legend><div id="as" class="row"></div></fieldset>
+      <div class="row"><button type="button" id="play" aria-pressed="false">連續播放</button><button type="button" id="flip" aria-pressed="false">轉到對手側</button><button type="button" id="frame" aria-pressed="false">顯示畫布邊框</button></div>
+    </div>
+  </div>
+  <h2 id="lt"></h2>
+  <div id="list"></div>
+</main>
+<script src="hero-art.js"></script>
+<script src="hero-poses.js"></script>
+<script src="skins-pack1.js"></script>
+<script src="skins-pack2.js"></script>
+<script>
+{
+const $ = i => document.getElementById(i), ST = HX_POSE.states, H = HX_POSE.heroes, hks = Object.keys(H);
+let hk = 'h12', sk = 'h12_academy', st = 'idle', flip = false, timer = 0;
+const draw = (h, s, a) => s ? HX_SKIN(s, h, a) : HX_POSE(null, h, a);
+const skins = h => [{ id: '', name: '原版', shared: true }, ...HX_SKIN.listFor(h)];
+const btn = (attr, on, html) => `<button type="button" ${attr} aria-pressed="${on}">${html}</button>`;
+function list() {
+  $('hs').innerHTML = hks.map(k => btn(`data-h="${k}"`, k === hk, HX_POSE(null, k, 'idle') + H[k][0])).join('');
+  $('ss').innerHTML = skins(hk).map(s => btn(`data-s="${s.id}"`, s.id === sk, s.name)).join('');
+  $('lt').textContent = `${H[hk][0]}：全部造型`;
+  $('list').innerHTML = skins(hk).map(s => `<section class="sk"><h3>${s.name} <small>${!s.id ? '' : s.shared ? '共用主題' : '專屬造型・' + s.style}</small></h3><div class="sheet">${ST.map(([a, n]) => btn(`data-s="${s.id}" data-a="${a}"`, false, draw(hk, s.id, a) + n)).join('')}</div></section>`).join('');
+}
+function show() {
+  $('big').innerHTML = draw(hk, sk, st); $('big').firstElementChild.style.transform = flip ? 'scaleX(-1)' : '';
+  $('as').innerHTML = ST.map(([a, n]) => btn(`data-a="${a}"`, a === st, n)).join('');
+  document.querySelectorAll('#ss button').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === sk));
+  document.querySelectorAll('.sheet button').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === sk && b.dataset.a === st));
+}
+const stop = () => { clearInterval(timer); timer = 0; $('play').setAttribute('aria-pressed', false); $('play').textContent = '連續播放'; };
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
+  if (b.id === 'play') { if (timer) return stop(); timer = setInterval(() => { st = ST[(ST.findIndex(x => x[0] === st) + 1) % 5][0]; show(); }, 800); b.setAttribute('aria-pressed', true); b.textContent = '停止播放'; return; }
+  if (b.id === 'flip') { flip = !flip; b.setAttribute('aria-pressed', flip); return show(); }
+  if (b.id === 'frame') { b.setAttribute('aria-pressed', $('big').classList.toggle('frame')); return; }
+  if (d.h) { hk = d.h; if (!skins(hk).some(s => s.id === sk)) sk = skins(hk)[5] ? skins(hk)[5].id : ''; list(); $('hs').querySelector(`[data-h="${hk}"]`).focus(); }
+  if (d.s != null) sk = d.s;
+  if (d.a) { stop(); st = d.a; const back = b.closest('#as'); if (!back) $('big').scrollIntoView({ block: 'nearest' }); show(); if (back) back.querySelector(`[data-a="${st}"]`).focus(); return; }
+  show();
+});
+list(); show();
+}
+</script>
+</body>
+</html>
