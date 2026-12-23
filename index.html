@@ -2352,7 +2352,7 @@ function btPick(i){if(!BT||!BT.q||BT.picked!=null||BT.over||!BT.opp||BT.peerDisc
   else{const wasCombo=hType(mh)==='combo_awaken';BT.combo=0;if(wasCombo){BT.awaken=0;BT.stunUntil=Date.now()+comboCfg(mh,'wrong_self_stun_sec',5)*1000;BT.log.unshift(`🌹 劍術士連勝中斷，傷害重置 2，暫停 ${comboCfg(mh,'wrong_self_stun_sec',5)} 秒`)}hurt(BT,mh,BMISS,'me');btFloat('me',BMISS);BT.log.unshift(`😵 ${BT.q.w} 答錯，自己 −${BMISS}`);btShake('me')}
   if(!ok)markWrong&&markWrong(BT.q.w);
   if(BT.ef.burn>0&&BT.hp>0&&!(BT.bot&&o.hp<=0)){BT.ef.burn--;if(mh==='h4'&&BT.nimm>0){BT.nimm=0;BT.log.unshift('🥷 忍術擋下了灼燒')}else if(hurt(BT,mh,Number(BT.ef.burnV)||BURN,'me'))BT.log.unshift(`🔥 灼燒 −${BURN}（還剩 ${BT.ef.burn} 次）`)}
-  BT.log=BT.log.slice(0,6);if(BT.hp<=0)btEnd('lose');else if(BT.bot&&o.hp<=0)btEnd('win');btSend();render();setTimeout(()=>{if(BT!==game||game.over||game.q!==question||game.picked!==i)return;game.qid=(game.qid||0)+1;btNextQ();btSend();render()},ok?700:2000)}
+  BT.log=BT.log.slice(0,6);if(BT.hp<=0)btEnd('lose');else if(BT.bot&&o.hp<=0)btEnd('win');btSend();render();setTimeout(()=>{if(BT!==game||game.over||game.q!==question||game.picked!==i)return;game.qid=(game.qid||0)+1;btNextQ();btSend();render()},ok?500:1000)}
 /* 計時效果：人魚免死倒數、櫻花遮眼、藥水冷卻 */
 setInterval(()=>{if(!BT||BT.over)return;const now=Date.now(),o=BT.opp;let r=false;
   if(BT.sa&&!BT.roomStarted&&BT.opp){btCdArm();r=true}
