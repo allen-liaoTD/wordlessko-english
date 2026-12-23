@@ -439,342 +439,342 @@ const WORDS_FILES=['words_basic.json','words_exam.json','words_adv.json','idioms
 const WORDS_DATA=(()=>{const out=[],seen=new Set();for(const f of WORDS_FILES){const x=hxData(f);if(!x||!Array.isArray(x.words))continue;for(const r of x.words){const w=String(r.w||'').trim();if(!w||seen.has(w.toLowerCase()))continue;seen.add(w.toLowerCase());out.push({...r,w,tags:Array.isArray(r.tags)&&r.tags.length?r.tags:['日常高頻']})}}if(!out.length){const x=hxData('words.json');if(x&&Array.isArray(x.words))return x.words.map(r=>({...r,tags:Array.isArray(r.tags)&&r.tags.length?r.tags:['日常高頻']}))}return out})();
 const WORDS_RAW=(()=>{
   if(WORDS_DATA.length)return WORDS_DATA.map(r=>[r.w,r.pos||'',r.zh||'',r.ex||'',r.exz||'',(r.tags||['日常高頻']).join(','),r.lv!=null&&r.lv!==''&&isFinite(+r.lv)?+r.lv:''].join('|')).join('\n');
-  return `ability|n.|能力|She has the ability to speak three languages.|她有能力說三種語言。
-absent|adj.|缺席的|Tom was absent from class because he was sick.|湯姆因為生病沒來上課。
-accept|v.|接受|Do you accept credit cards here?|你們這裡收信用卡嗎？
-accident|n.|意外；事故|He hurt his leg in a car accident last year.|他去年在車禍中傷了腿。
-achieve|v.|達成|If you study every day, you can achieve your goal.|如果你每天讀書，就能達成目標。
-active|adj.|積極的；活躍的|My grandma stays active by walking every morning.|我奶奶每天早上散步，保持活躍。
-activity|n.|活動|Our school has many fun activities after class.|我們學校放學後有很多有趣的活動。
-actually|adv.|實際上|I thought it was hard, but it was actually easy.|我以為很難，但其實很簡單。
-add|v.|增加|Please add some sugar to my coffee.|請在我的咖啡裡加點糖。
-address|n.|地址；演說|Can you write your home address on this form?|你可以在這張表格寫上你家地址嗎？
-admire|v.|欽佩|I really admire my mom for working so hard.|我真的很佩服我媽媽這麼努力工作。
-adult|n.|成人|Tickets are 300 dollars for adults and 150 for kids.|成人票三百元，兒童票一百五十元。
-advantage|n.|優點；好處|One advantage of living here is the cheap rent.|住這裡的一個好處是房租便宜。
-adventure|n.|冒險|Our trip to the mountains was a real adventure.|我們的登山之旅真是一場冒險。
-advertisement|n.|廣告|I saw an advertisement for a new phone on the bus.|我在公車上看到一支新手機的廣告。
-advice|n.|建議|My teacher gave me some good advice about my future.|老師給了我一些關於未來的好建議。
-afford|v.|負擔得起|I can't afford a new laptop right now.|我現在買不起新的筆電。
-afraid|adj.|害怕的|My little brother is afraid of the dark.|我弟弟怕黑。
-agree|v.|同意|I agree with you; this restaurant is the best.|我同意你，這家餐廳最好吃。
-aim|n.|目標|Our aim is to finish the project by Friday.|我們的目標是星期五前完成這個專題。
-allow|v.|允許|My parents don't allow me to play games after ten.|我爸媽不准我十點後玩遊戲。
-amazing|adj.|令人驚奇的|The view from the top of the mountain was amazing.|山頂的風景太棒了。
-amount|n.|數量；金額|You need to pay the full amount before Friday.|你必須在星期五前付清全部金額。
-ancient|adj.|古代的|We saw many ancient things in the museum.|我們在博物館看到很多古代的東西。
-anniversary|n.|週年紀念|My parents went out to dinner for their anniversary.|我爸媽為了結婚週年出去吃晚餐。
-announce|v.|宣布|The teacher will announce the test results tomorrow.|老師明天會宣布考試結果。
-annual|adj.|每年的|Our school's annual sports day is in November.|我們學校每年的運動會在十一月。
-anxious|adj.|焦慮的|I always feel anxious before a big exam.|大考前我總是很焦慮。
-apologize|v.|道歉|You should apologize to your sister for being rude.|你對妹妹沒禮貌，應該向她道歉。
-appear|v.|出現；似乎|A cat suddenly appeared in front of my bike.|一隻貓突然出現在我的腳踏車前面。
-appointment|n.|約會；預約|I have a dentist appointment at three o'clock.|我三點有預約看牙醫。
-appreciate|v.|感激；欣賞|I really appreciate your help with my homework.|真的很感謝你幫我寫作業。
-apply|v.|申請；應用|She wants to apply for a part-time job at the café.|她想應徵咖啡店的打工。
-approach|v.|接近|A stranger approached me and asked for directions.|一個陌生人走過來向我問路。
-argue|v.|爭論|My brother and I often argue about the TV remote.|我和哥哥常為了電視遙控器吵架。
-arrange|v.|安排|Can you help me arrange the chairs for the meeting?|你可以幫我排好開會用的椅子嗎？
-arrive|v.|抵達|The train will arrive at Taipei Station at 9:30.|火車九點半會抵達台北車站。
-article|n.|文章|I read an interesting article about sleep online.|我在網路上讀到一篇關於睡眠的有趣文章。
-attend|v.|參加；出席|All students must attend the meeting this afternoon.|所有學生都必須參加今天下午的集會。
-attention|n.|注意|Please pay attention to the teacher.|請專心聽老師說話。
-attitude|n.|態度|Your attitude is more important than your grades.|你的態度比成績更重要。
-attract|v.|吸引|The cute bakery attracts many young customers.|那家可愛的麵包店吸引很多年輕客人。
-audience|n.|觀眾|The audience clapped loudly after the show.|表演結束後觀眾大聲鼓掌。
-available|adj.|可用的；有空的|Is this seat available, or is someone sitting here?|這個位子有人坐嗎？
-average|adj.|平均的|The average price of a lunch box is about 90 dollars.|便當的平均價格大約九十元。
-avoid|v.|避免|I take the MRT to avoid traffic jams.|我搭捷運來避開塞車。
-award|n.|獎|She won an award for her science project.|她的科展作品得了獎。
-aware|adj.|察覺的|Are you aware that the store closes early today?|你知道那家店今天提早關門嗎？
-balance|n.|平衡；餘額|Please check your account balance at the ATM.|請到提款機查一下帳戶餘額。
-bargain|n.|便宜貨；討價還價|This jacket was only 299 dollars. What a bargain!|這件外套只要兩百九十九元，真划算！
-basic|adj.|基本的|You only need basic math to do this job.|做這份工作只需要基本的數學。
-behavior|n.|行為|The teacher praised his good behavior in class.|老師稱讚他上課表現很好。
-benefit|n.|好處；利益|Exercise has many benefits for your health.|運動對健康有很多好處。
-bill|n.|帳單|Can we have the bill, please?|請給我們帳單好嗎？
-borrow|v.|借入|Can I borrow your pen for a minute?|我可以借一下你的筆嗎？
-brand|n.|品牌|Which brand of phone do you use?|你用哪個牌子的手機？
-budget|n.|預算|I have a budget of 500 dollars for this week.|我這週的預算是五百元。
-burn|v.|燃燒|Be careful not to burn your hand on the pot.|小心別被鍋子燙到手。
-business|n.|生意；商業|My uncle runs a small business selling tea.|我叔叔經營一家賣茶的小生意。
-busy|adj.|忙碌的|I'm busy with homework tonight, so I can't go out.|我今晚忙著寫作業，不能出去。
-calm|adj.|冷靜的|Stay calm and read the question again.|保持冷靜，再讀一次題目。
-cancel|v.|取消|The game was canceled because of the heavy rain.|比賽因為大雨取消了。
-career|n.|職業生涯|She wants a career in nursing after graduation.|她畢業後想從事護理工作。
-careful|adj.|小心的|Be careful when you cross the street.|過馬路的時候要小心。
-cash|n.|現金|Sorry, this night market stand only takes cash.|抱歉，這個夜市攤位只收現金。
-celebrate|v.|慶祝|We celebrated my birthday with a big cake.|我們用一個大蛋糕慶祝我的生日。
-challenge|n.|挑戰|Learning English is a challenge, but I won't give up.|學英文是個挑戰，但我不會放棄。
-chance|n.|機會|This is your last chance to join the team.|這是你加入球隊的最後機會。
-change|n.|改變；零錢|Here is your change: 50 dollars.|這是找你的零錢，五十元。
-character|n.|性格；角色|Which character do you like most in this anime?|這部動畫裡你最喜歡哪個角色？
-charge|v.|收費；充電|I need to charge my phone; the battery is almost dead.|我要幫手機充電，快沒電了。
-cheap|adj.|便宜的|The food at the school cafeteria is cheap and good.|學校餐廳的食物便宜又好吃。
-check|v.|檢查|Please check your answers before you hand in the test.|交卷前請檢查你的答案。
-choice|n.|選擇|You have two choices: chicken or fish.|你有兩個選擇：雞肉或魚。
-citizen|n.|市民|Every citizen should follow the traffic rules.|每個市民都應該遵守交通規則。
-climate|n.|氣候|Taiwan has a warm and wet climate.|台灣的氣候溫暖潮濕。
-comfortable|adj.|舒適的|These shoes are very comfortable to walk in.|這雙鞋走起路來很舒服。
-common|adj.|常見的；共同的|It's common for students to have part-time jobs.|學生打工是很常見的事。
-communicate|v.|溝通|We communicate with each other on LINE every day.|我們每天用 LINE 互相聯絡。
-company|n.|公司|My sister works for a computer company.|我姊姊在一家電腦公司上班。
-compare|v.|比較|I always compare prices before I buy something online.|我網購前一定會比價。
-competition|n.|競爭；比賽|Our class won first place in the singing competition.|我們班在歌唱比賽得了第一名。
-complain|v.|抱怨|The customer complained that the soup was cold.|那位客人抱怨湯是冷的。
-complete|v.|完成|Please complete the form and give it to the nurse.|請填完表格交給護理師。
-concern|n.|擔心；關心|My main concern is passing the math test.|我最擔心的是數學考試能不能過。
-condition|n.|狀況；條件|The used bike is in good condition.|這台二手腳踏車的狀況很好。
-confident|adj.|有自信的|After practicing a lot, I feel confident about my speech.|練習很多次之後，我對演講很有信心。
-confirm|v.|確認|Please call to confirm your hotel booking.|請打電話確認你的飯店訂房。
-connect|v.|連接|I can't connect my phone to the Wi-Fi.|我的手機連不上 Wi-Fi。
-consider|v.|考慮|Have you considered studying abroad?|你考慮過出國讀書嗎？
-contact|v.|聯絡|If you have questions, contact me by email.|有問題的話，用電子郵件聯絡我。
-contain|v.|包含|This drink contains a lot of sugar.|這杯飲料含有很多糖。
-continue|v.|繼續|Let's continue our discussion after lunch.|我們午餐後再繼續討論。
-control|v.|控制|He couldn't control his anger and started shouting.|他控制不住脾氣，開始大吼。
-convenient|adj.|方便的|Living near the MRT station is very convenient.|住在捷運站附近很方便。
-conversation|n.|對話|I had a long conversation with my grandpa last night.|我昨晚和爺爺聊了很久。
-cost|v.|花費|How much does this T-shirt cost?|這件 T 恤多少錢？
-count|v.|計算|The little boy can count from one to one hundred.|那個小男孩會從一數到一百。
-courage|n.|勇氣|It takes courage to say sorry first.|先道歉需要勇氣。
-create|v.|創造|The students created a short video for the contest.|學生們為比賽製作了一支短片。
-credit card|n.|信用卡|My dad paid for the hotel with his credit card.|我爸用信用卡付了飯店的錢。
-crowded|adj.|擁擠的|The night market is always crowded on weekends.|夜市週末總是很擁擠。
-culture|n.|文化|Learning a language helps you understand its culture.|學一種語言能幫你了解它的文化。
-customer|n.|顧客|The clerk was very polite to every customer.|那位店員對每位客人都很有禮貌。
-damage|v.|損壞|The typhoon damaged many trees in the park.|颱風吹壞了公園裡很多樹。
-deal|n.|交易|I'll give you a good deal: two for 100 dollars.|算你便宜：兩個一百元。
-decide|v.|決定|I can't decide which drink to order.|我決定不了要點哪杯飲料。
-decrease|v.|減少|The number of students in our school has decreased.|我們學校的學生人數減少了。
-degree|n.|程度；學位；度|It's 35 degrees outside, so drink more water.|外面三十五度，要多喝水。
-delay|v.|延誤|Our flight was delayed for two hours.|我們的班機延誤了兩小時。
-deliver|v.|遞送|The store will deliver the sofa on Saturday.|商店星期六會把沙發送來。
-demand|n.|需求|There is a high demand for bubble tea in summer.|夏天珍奶的需求量很大。
-depend|v.|依靠；取決於|Whether we go hiking depends on the weather.|我們去不去爬山要看天氣。
-deposit|n.|存款；押金|You need to pay a deposit to rent this room.|租這個房間要先付押金。
-describe|v.|描述|Can you describe the man you saw?|你可以描述一下你看到的那個男人嗎？
-design|v.|設計|She designed the T-shirts for our class.|她幫我們班設計了班服。
-destroy|v.|破壞|The fire destroyed the old house.|大火燒毀了那棟老房子。
-develop|v.|發展|Reading every day can help you develop good habits.|每天閱讀可以幫你養成好習慣。
-difference|n.|差異|Can you tell the difference between these two pictures?|你看得出這兩張圖的差別嗎？
-difficult|adj.|困難的|The last question on the test was really difficult.|考卷最後一題真的很難。
-direction|n.|方向|Excuse me, which direction is the train station?|不好意思，火車站往哪個方向？
-discount|n.|折扣|Students can get a 10% discount with their ID card.|學生出示學生證可以打九折。
-discover|v.|發現|I discovered a nice little café near my school.|我在學校附近發現一家不錯的小咖啡店。
-discuss|v.|討論|Let's discuss the plan during lunch.|我們午餐時討論一下這個計畫吧。
-disease|n.|疾病|Washing your hands can help prevent disease.|洗手可以幫助預防疾病。
-distance|n.|距離|The distance from my home to school is about 3 kilometers.|我家到學校的距離大約三公里。
-download|v.|下載|You can download the app for free.|你可以免費下載這個 App。
-earn|v.|賺|I earn 190 dollars an hour at my part-time job.|我打工一小時賺一百九十元。
-economy|n.|經濟|Tourism is important to Taiwan's economy.|觀光對台灣的經濟很重要。
-education|n.|教育|My parents think education is very important.|我爸媽認為教育非常重要。
-effect|n.|效果；影響|Too much screen time has a bad effect on your eyes.|看太久螢幕對眼睛有不好的影響。
-effort|n.|努力|He made a lot of effort and finally passed the test.|他非常努力，終於通過考試。
-electricity|n.|電|Turn off the lights to save electricity.|關燈來節省電。
-employ|v.|雇用|The new shop will employ ten workers.|那家新店會雇用十名員工。
-encourage|v.|鼓勵|My coach always encourages me to keep trying.|教練總是鼓勵我繼續努力。
-energy|n.|能量|I don't have enough energy to go jogging today.|我今天沒力氣去慢跑。
-enjoy|v.|享受|Did you enjoy the movie last night?|你喜歡昨晚那部電影嗎？
-enough|adj.|足夠的|Do we have enough time to eat before class?|我們上課前有足夠的時間吃東西嗎？
-environment|n.|環境|We should protect the environment by using less plastic.|我們應該少用塑膠來保護環境。
-equal|adj.|相等的|Boys and girls should get equal chances.|男生和女生應該得到同等的機會。
-especially|adv.|特別地|I love fruit, especially mangoes.|我很愛水果，尤其是芒果。
-event|n.|事件；活動|The school is holding a big event this Saturday.|學校這星期六要舉辦一個大活動。
-exactly|adv.|確切地|The bus came at exactly 7:15.|公車剛好在七點十五分來。
-examine|v.|檢查；審查|The doctor examined my throat.|醫生檢查了我的喉嚨。
-example|n.|例子|Can you give me an example of this word?|你可以給我這個字的例子嗎？
-excellent|adj.|優秀的|Your English speech was excellent!|你的英文演講太棒了！
-exchange|v.|交換|Can I exchange this shirt for a bigger size?|這件襯衫可以換大一號嗎？
-excuse|n.|藉口|Don't make excuses; just say sorry.|不要找藉口，道歉就好。
-exercise|n.|運動；練習|I do some exercise every morning before school.|我每天早上上學前做一些運動。
-expect|v.|期待；預期|I didn't expect the test to be so easy.|我沒想到考試這麼簡單。
-expensive|adj.|昂貴的|The concert tickets are too expensive for me.|演唱會門票對我來說太貴了。
-experience|n.|經驗|Working at the store gave me good experience.|在那家店打工給了我很好的經驗。
-explain|v.|解釋|Can you explain this math problem to me?|你可以跟我解釋這題數學嗎？
-express|v.|表達|It's hard for me to express my feelings in English.|用英文表達我的感受對我來說很難。
-fail|v.|失敗|He failed the driving test the first time.|他第一次考駕照沒過。
-familiar|adj.|熟悉的|This song sounds familiar. Have I heard it before?|這首歌聽起來好熟，我以前聽過嗎？
-famous|adj.|有名的|Taiwan is famous for its night markets.|台灣以夜市聞名。
-fee|n.|費用|There is a small fee for using the parking lot.|使用停車場要付一點費用。
-fill|v.|填滿|Please fill the bottle with water.|請把瓶子裝滿水。
-final|adj.|最後的|The final exam is next Tuesday.|期末考在下星期二。
-finance|n.|財務；金融|My sister studies finance at college.|我姊姊在大學念財務金融。
-flight|n.|班機|Our flight to Tokyo leaves at 8 a.m.|我們飛東京的班機早上八點起飛。
-focus|v.|專注|Put your phone away and focus on your homework.|把手機收起來，專心寫作業。
-follow|v.|跟隨；遵守|Please follow the rules when you use the library.|使用圖書館時請遵守規定。
-force|v.|強迫|Nobody forced me; I wanted to join the club.|沒人逼我，是我自己想加入社團。
-foreign|adj.|外國的|I want to make friends with foreign students.|我想和外國學生交朋友。
-forgive|v.|原諒|Please forgive me for being late.|請原諒我遲到。
-form|n.|表格；形式|Please fill out this form with your name and phone number.|請在這張表格填上你的名字和電話。
-free|adj.|免費的；自由的|The drinks are free if you buy a meal.|點套餐的話飲料免費。
-frequent|adj.|頻繁的|He is a frequent customer at this coffee shop.|他是這家咖啡店的常客。
-gain|v.|獲得|I gained three kilos during the winter break.|我寒假胖了三公斤。
-general|adj.|一般的|In general, people in Taiwan are friendly.|一般來說，台灣人很友善。
-goal|n.|目標|My goal is to get 60 points in English.|我的目標是英文考六十分。
-government|n.|政府|The government is building a new MRT line.|政府正在蓋一條新的捷運線。
-graduate|v.|畢業|My brother will graduate from high school this June.|我哥哥今年六月高中畢業。
-guess|v.|猜|Guess what? I got a new phone!|你猜怎樣？我買了新手機！
-habit|n.|習慣|Drinking water every morning is a good habit.|每天早上喝水是個好習慣。
-handle|v.|處理|Don't worry. I can handle this problem myself.|別擔心，我可以自己處理這個問題。
-healthy|adj.|健康的|Eating vegetables helps you stay healthy.|吃蔬菜幫助你保持健康。
-helpful|adj.|有幫助的|Thank you; your notes were very helpful.|謝謝你，你的筆記很有幫助。
-hire|v.|雇用|The restaurant wants to hire two part-time workers.|那家餐廳想雇用兩個工讀生。
-holiday|n.|假日|We are going to visit my grandparents during the holiday.|假期我們要去看爺爺奶奶。
-honest|adj.|誠實的|To be honest, I didn't do my homework.|老實說，我沒寫作業。
-huge|adj.|巨大的|There was a huge line outside the new restaurant.|那家新餐廳外面排了超長的隊。
-ignore|v.|忽視|He ignored my message and didn't reply.|他忽略我的訊息，沒有回覆。
-image|n.|形象；影像|The company wants to improve its image.|那家公司想改善它的形象。
-imagine|v.|想像|Can you imagine life without a smartphone?|你能想像沒有智慧型手機的生活嗎？
-immediately|adv.|立刻|Call me immediately if you need help.|需要幫忙的話立刻打給我。
-improve|v.|改善|I listen to English songs to improve my listening.|我聽英文歌來加強聽力。
-include|v.|包括|The price includes breakfast.|這個價錢包含早餐。
-income|n.|收入|Part of my income goes to my savings.|我收入的一部分會存起來。
-increase|v.|增加|The price of eggs has increased a lot this year.|今年雞蛋的價格漲了很多。
-independent|adj.|獨立的|Living alone helped me become more independent.|自己住讓我變得更獨立。
-influence|n.|影響|My older sister has a big influence on me.|我姊姊對我影響很大。
-information|n.|資訊|You can find more information on our website.|你可以在我們的網站找到更多資訊。
-injure|v.|使受傷|He was injured while playing basketball.|他打籃球時受傷了。
-instead|adv.|取而代之|Let's walk instead of taking a taxi.|我們用走的，不要搭計程車。
-interest|n.|興趣；利息|I have a strong interest in drawing.|我對畫畫很有興趣。
-interview|n.|面試；訪問|I have a job interview tomorrow morning.|我明天早上有個工作面試。
-introduce|v.|介紹|Let me introduce my friend Amy to you.|我來跟你介紹我的朋友艾咪。
-invest|v.|投資|My dad invests some money in stocks every month.|我爸每個月拿一些錢投資股票。
-invite|v.|邀請|She invited me to her birthday party.|她邀請我去她的生日派對。
-item|n.|項目；物品|You can only bring five items into the fitting room.|你只能帶五件衣服進試衣間。
-journey|n.|旅程|The train journey from Taipei to Kaohsiung takes two hours.|從台北到高雄的火車旅程要兩小時。
-judge|v.|判斷|Don't judge people by how they look.|不要以貌取人。
-knowledge|n.|知識|Reading news can increase your knowledge.|看新聞可以增加你的知識。
-lack|n.|缺乏|Many students are tired because of a lack of sleep.|很多學生因為睡眠不足而很累。
-language|n.|語言|English is the most common second language in the world.|英文是世界上最常見的第二語言。
-lead|v.|帶領；導致|This road leads to the beach.|這條路通往海邊。
-lend|v.|借出|Could you lend me 100 dollars until tomorrow?|你可以借我一百元嗎？明天還你。
-limit|n.|限制|There's a time limit of 50 minutes for this test.|這次考試限時五十分鐘。
-local|adj.|當地的|We tried some local snacks in Tainan.|我們在台南吃了一些當地小吃。
-loan|n.|貸款|He got a loan from the bank to buy a car.|他向銀行貸款買車。
-lose|v.|失去；輸|I lost my wallet on the bus.|我把錢包掉在公車上了。
-manage|v.|管理；設法做到|She managed to finish her homework before dinner.|她設法在晚餐前寫完作業。
-market|n.|市場|My mom buys fresh vegetables at the market.|我媽在市場買新鮮蔬菜。
-material|n.|材料|This bag is made of strong material.|這個包包是用很堅固的材料做的。
-measure|v.|測量|The nurse measured my height and weight.|護理師幫我量身高和體重。
-medicine|n.|藥|Take this medicine three times a day after meals.|這個藥一天三次，飯後吃。
-meeting|n.|會議|The class meeting will start at 1 p.m.|班會下午一點開始。
-member|n.|成員|He is a member of the school basketball team.|他是學校籃球隊的隊員。
-memory|n.|記憶|I have a good memory of our trip to Kenting.|我對我們的墾丁之旅有很美好的回憶。
-mention|v.|提到|Did the teacher mention the test date?|老師有提到考試日期嗎？
-message|n.|訊息|I'll send you a message when I get home.|我到家會傳訊息給你。
-method|n.|方法|What's the best method to remember new words?|記新單字最好的方法是什麼？
-mistake|n.|錯誤|Everyone makes mistakes; just learn from them.|每個人都會犯錯，從中學習就好。
-modern|adj.|現代的|The new library has a modern design.|新圖書館的設計很現代。
-moment|n.|片刻|Please wait a moment; I'll be right back.|請稍等一下，我馬上回來。
-nervous|adj.|緊張的|I was so nervous before my first job interview.|第一次工作面試前我超緊張。
-notice|v.|注意到|Did you notice that Amy got a new haircut?|你有注意到艾咪換了新髮型嗎？
-offer|v.|提供|The shop offers free delivery for orders over 500 dollars.|這家店訂單滿五百元免運費。
-opinion|n.|意見|In my opinion, this movie is too long.|我認為這部電影太長了。
-opportunity|n.|機會|This summer job is a great opportunity to learn.|這份暑期工作是學習的好機會。
-order|v.|點餐；命令；訂購|Are you ready to order, or do you need more time?|您準備好點餐了嗎，還是需要再看一下？
-organize|v.|組織；整理|Let's organize a party for our teacher.|我們來幫老師辦個派對吧。
-own|v.|擁有|My uncle owns a small restaurant.|我叔叔擁有一家小餐廳。
-pack|v.|打包|Don't forget to pack your toothbrush for the trip.|別忘了把牙刷放進旅行的行李裡。
-patient|adj.|有耐心的|Thank you for being so patient with me.|謝謝你對我這麼有耐心。
-pay|v.|付錢|I'll pay for the drinks this time.|這次的飲料我請。
-perform|v.|表演；執行|Our band will perform at the school festival.|我們樂團會在校慶表演。
-period|n.|期間|The store is closed for a short period during lunch.|這家店午餐時間會短暫休息。
-permit|v.|允許|Smoking is not permitted in the building.|大樓內禁止吸菸。
-personal|adj.|個人的|Don't share your personal information online.|不要在網路上分享你的個人資料。
-plan|n.|計畫|What's your plan for the weekend?|你週末有什麼計畫？
-pollution|n.|汙染|Air pollution is a big problem in many cities.|空氣汙染是很多城市的大問題。
-popular|adj.|受歡迎的|This bubble tea shop is very popular with students.|這家珍奶店很受學生歡迎。
-population|n.|人口|Taipei has a population of about 2.5 million.|台北人口大約兩百五十萬。
-positive|adj.|正面的|Try to stay positive even when things are hard.|即使事情很難，也要試著保持正面。
-possible|adj.|可能的|Is it possible to change my seat?|我可以換座位嗎？
-practice|v.|練習|I practice speaking English with my friend every day.|我每天和朋友練習說英文。
-prefer|v.|比較喜歡|I prefer tea to coffee.|比起咖啡我比較喜歡茶。
-prepare|v.|準備|My mom is preparing dinner in the kitchen.|我媽正在廚房準備晚餐。
-present|n.|禮物；現在|I bought a present for my best friend's birthday.|我買了一份禮物送最好的朋友當生日禮物。
-prevent|v.|預防|Wearing a helmet can prevent serious injuries.|戴安全帽可以預防重傷。
-price|n.|價格|The price of this phone is too high for me.|這支手機的價格對我來說太高了。
-private|adj.|私人的|This is a private room; please don't come in.|這是私人房間，請勿進入。
-produce|v.|生產|This factory produces bicycles.|這間工廠生產腳踏車。
-product|n.|產品|This store sells beauty products.|這家店賣美妝產品。
-profit|n.|利潤|The shop made a big profit during the holidays.|那家店在連假期間賺了很多。
-progress|n.|進步|Your English has made great progress this year.|你今年英文進步很多。
-promise|v.|承諾|I promise I won't be late again.|我保證不會再遲到了。
-protect|v.|保護|Sunglasses protect your eyes from the sun.|太陽眼鏡保護你的眼睛不被太陽傷害。
-provide|v.|提供|The hotel provides free Wi-Fi.|這家飯店提供免費 Wi-Fi。
-public|adj.|公共的|Please don't talk loudly in public places.|請不要在公共場所大聲講話。
-purpose|n.|目的|What is the purpose of your visit?|你這次來訪的目的是什麼？
-quality|n.|品質|This store's clothes are cheap but good quality.|這家店的衣服便宜但品質好。
-quantity|n.|數量|We need a large quantity of paper for the event.|這場活動需要大量的紙。
-raise|v.|舉起；提高；募集|Raise your hand if you have a question.|有問題的話請舉手。
-reach|v.|抵達；達到|I can't reach the top shelf. Can you help me?|我搆不到最上層的架子，你可以幫我嗎？
-realize|v.|了解；實現|I didn't realize it was already midnight.|我沒發現已經半夜了。
-reason|n.|理由|What's the reason you were late today?|你今天遲到的理由是什麼？
-receipt|n.|收據|Please keep your receipt in case you want to return it.|請保留收據，以防你想退貨。
-receive|v.|收到|Did you receive my email yesterday?|你昨天有收到我的電子郵件嗎？
-recently|adv.|最近|I have been very busy recently.|我最近很忙。
-recommend|v.|推薦|Can you recommend a good restaurant near here?|你可以推薦附近一家好餐廳嗎？
-reduce|v.|減少|We should reduce the amount of trash we make.|我們應該減少製造的垃圾量。
-refund|n.|退款|The shirt was broken, so I asked for a refund.|襯衫是壞的，所以我要求退款。
-refuse|v.|拒絕|He refused to lend me his notes.|他拒絕借我他的筆記。
-relax|v.|放鬆|I listen to music to relax after school.|我放學後聽音樂放鬆。
-remind|v.|提醒|Please remind me to bring my umbrella.|請提醒我帶雨傘。
-rent|v.|租|We rented bikes and rode along the river.|我們租了腳踏車沿著河邊騎。
-repair|v.|修理|How much will it cost to repair my phone screen?|修我的手機螢幕要多少錢？
-reply|v.|回覆|Sorry I didn't reply; my phone was dead.|抱歉沒回你，我手機沒電了。
-report|n.|報告|I have to write a report about air pollution.|我必須寫一份關於空氣汙染的報告。
-request|n.|請求|The hotel agreed to our request for a quiet room.|飯店答應了我們要安靜房間的請求。
-require|v.|需要；要求|This job requires good English skills.|這份工作需要很好的英文能力。
-reserve|v.|預訂|I'd like to reserve a table for four at 7 p.m.|我想預訂晚上七點四個人的位子。
-respect|v.|尊重|We should respect older people.|我們應該尊敬長輩。
-responsible|adj.|負責的|Who is responsible for cleaning the classroom today?|今天誰負責打掃教室？
-result|n.|結果|The results of the test will come out next week.|考試結果下週會出來。
-return|v.|歸還；返回|Please return the book to the library by Friday.|請在星期五前把書還給圖書館。
-review|v.|複習；評論|I review my notes every night before bed.|我每天睡前複習筆記。
-risk|n.|風險|Riding a scooter without a helmet is a big risk.|騎機車不戴安全帽風險很大。
-salary|n.|薪水|Her monthly salary is about 35,000 dollars.|她的月薪大約三萬五千元。
-sale|n.|銷售；特價|Everything in the store is on sale this weekend.|這週末店裡全部商品都在特價。
-satisfy|v.|使滿意|The cheap food didn't satisfy my hunger.|那份便宜的食物沒讓我吃飽。
-save|v.|節省；拯救；存|I'm saving money to buy a new bike.|我在存錢買新腳踏車。
-schedule|n.|行程表|My schedule is full this week.|我這星期的行程都排滿了。
-serious|adj.|嚴重的；認真的|Don't worry; it's not a serious problem.|別擔心，這不是嚴重的問題。
-service|n.|服務|The service at this restaurant is very fast.|這家餐廳的服務很快。
-share|v.|分享|Can I share this table with you?|我可以和你併桌嗎？
-shipping|n.|運送|Shipping is free for orders over 1,000 dollars.|訂單滿一千元免運費。
-skill|n.|技能|Cooking is a useful life skill.|煮飯是很實用的生活技能。
-solve|v.|解決|Can you help me solve this math problem?|你可以幫我解這題數學嗎？
-spend|v.|花費|I spend too much time on my phone.|我花太多時間在手機上了。
-staff|n.|員工|The hotel staff were very friendly.|飯店的員工都很友善。
-stock|n.|股票；存貨|Sorry, this size is out of stock.|抱歉，這個尺寸沒貨了。
-store|n.|商店|The convenience store is open 24 hours a day.|便利商店二十四小時營業。
-succeed|v.|成功|If you keep trying, you will succeed.|只要你繼續努力，就會成功。
-suggest|v.|建議|I suggest that you go to bed early tonight.|我建議你今晚早點睡。
-supply|n.|供應|The school gave us a supply of masks.|學校發給我們一批口罩。
-support|v.|支持|My family always supports my dreams.|我的家人總是支持我的夢想。
-suppose|v.|假定；認為|I suppose he is still sleeping.|我想他應該還在睡。
-surprise|n.|驚喜|We planned a surprise party for Mom.|我們幫媽媽辦了一場驚喜派對。
-survey|n.|調查|Please take a few minutes to fill out this survey.|請花幾分鐘填這份問卷。
-tax|n.|稅|The price already includes tax.|這個價格已經含稅了。
-technology|n.|科技|Technology makes our lives more convenient.|科技讓我們的生活更方便。
-temperature|n.|溫度|The temperature will drop to 12 degrees tonight.|今晚氣溫會降到十二度。
-total|n.|總數|The total is 450 dollars.|總共是四百五十元。
-tourist|n.|觀光客|Many tourists visit Jiufen every weekend.|每個週末都有很多觀光客去九份。
-trade|n.|貿易|Taiwan does a lot of trade with Japan.|台灣和日本有很多貿易往來。
-traffic|n.|交通|There was heavy traffic on the way to school.|上學途中塞車很嚴重。
-transfer|v.|轉帳；轉移|I will transfer the money to your bank account.|我會把錢轉到你的銀行帳戶。
-trouble|n.|麻煩|I had trouble finding the restaurant.|我找那家餐廳找得很辛苦。
-upset|adj.|難過的；不高興的|She was upset because she lost her phone.|她因為手機掉了很難過。
-useful|adj.|有用的|This app is very useful for learning words.|這個 App 對學單字很有用。
-valuable|adj.|有價值的|Don't leave valuable things in your car.|不要把貴重物品留在車上。
-value|n.|價值|The value of the old coin is very high now.|這枚舊硬幣現在價值很高。
-various|adj.|各種的|The shop sells various kinds of drinks.|這家店賣各種飲料。
-volunteer|n.|志工|She works as a volunteer at the animal shelter.|她在動物收容所當志工。
-wallet|n.|錢包|I left my wallet at home, so I can't pay.|我把錢包忘在家，所以沒辦法付錢。
-warn|v.|警告|The teacher warned us not to be late again.|老師警告我們不要再遲到。
-waste|v.|浪費|Don't waste food; finish your lunch.|不要浪費食物，把午餐吃完。
-wealth|n.|財富|Health is more important than wealth.|健康比財富更重要。
-weigh|v.|秤重|How much does your suitcase weigh?|你的行李箱有多重？
-worth|adj.|值得的|This museum is worth visiting.|這間博物館很值得去。`})();
+  return `ability|n.|能力|Dogs have a great ability to smell things.|狗有很強的嗅覺能力。
+absent|adj.|缺席的|Three students were absent from class because of the flu.|有三個學生因為流感缺課。
+accept|v.|接受|I'm happy to accept your invitation to the wedding.|我很樂意接受你的婚禮邀請。
+accident|n.|意外；事故|Nobody was hurt in the car accident this morning.|今天早上的車禍沒有人受傷。
+achieve|v.|達成|With hard work, you can achieve your goals.|只要努力，你就能達成目標。
+active|adj.|積極的；活躍的|She is an active member of the student council.|她是學生會裡很活躍的成員。
+activity|n.|活動|Swimming is my favorite summer activity.|游泳是我最喜歡的夏季活動。
+actually|adv.|實際上|The quiet boy is actually very funny.|那個安靜的男孩其實非常有趣。
+add|v.|增加|If the soup tastes plain, add a little salt and pepper.|如果湯喝起來太淡，就加一點鹽和胡椒。
+address|n.|地址；演說|Please write the correct address on the envelope.|請在信封上寫正確的地址。
+admire|v.|欽佩|I really admire her courage to speak up.|我真的很欽佩她敢於發聲的勇氣。
+adult|n.|成人|The ticket costs five hundred dollars for each adult.|每位成人的票價是五百元。
+advantage|n.|優點；好處|One advantage of living downtown is the short commute.|住在市中心的一個好處是通勤時間短。
+adventure|n.|冒險|The kids went on an adventure in the woods behind the house.|孩子們到屋後的樹林裡探險。
+advertisement|n.|廣告|The advertisement says the shoes are half price.|那則廣告說鞋子半價。
+advice|n.|建議|Can you give me some advice on choosing a college?|你可以給我一些選大學的建議嗎？
+afford|v.|負擔得起|We can't afford to stay at that fancy hotel this time.|這次我們住不起那家高級飯店。
+afraid|adj.|害怕的|My little sister is afraid of big dogs.|我妹妹很怕大狗。
+agree|v.|同意|I agree with you that we should take the train instead of driving.|我同意你的看法，我們應該搭火車而不是開車。
+aim|n.|目標|The aim of the club is to clean up local beaches.|那個社團的宗旨是清理當地的海灘。
+allow|v.|允許|The museum doesn't allow visitors to take photos inside.|博物館不允許遊客在館內拍照。
+amazing|adj.|令人驚奇的|She has an amazing memory for song lyrics.|她記歌詞的能力好驚人。
+amount|n.|數量；金額|A small amount of salt makes the cake taste better.|加少量的鹽會讓蛋糕更好吃。
+ancient|adj.|古代的|We visited the ruins of an ancient city in Greece.|我們去參觀了希臘一座古城的遺跡。
+anniversary|n.|週年紀念|My parents celebrated their twentieth wedding anniversary in Kenting.|我爸媽在墾丁慶祝結婚二十週年。
+announce|v.|宣布|The principal will announce the winners at the morning meeting.|校長將在朝會上宣布得獎者。
+annual|adj.|每年的|The annual lantern festival draws huge crowds.|一年一度的燈會吸引了大批人潮。
+anxious|adj.|焦慮的|She was anxious about her first day at the new job.|她對新工作的第一天感到很焦慮。
+apologize|v.|道歉|I want to apologize for being late yesterday.|我想為昨天遲到道歉。
+appear|v.|出現；似乎|A rainbow appeared in the sky after the rain.|雨後天空出現了一道彩虹。
+appointment|n.|約會；預約|She made an appointment with the eye doctor for next Tuesday.|她預約了下星期二看眼科。
+appreciate|v.|感激；欣賞|I appreciate it when people hold the door for me.|有人幫我扶門時我很感激。
+apply|v.|申請；應用|I want to apply for a summer job at the bookstore.|我想去書店應徵暑期工作。
+approach|v.|接近|The boat slowly approached the island in the morning mist.|小船在晨霧中慢慢接近那座島。
+argue|v.|爭論|The twins always argue over who sits in the front seat.|那對雙胞胎總是為了誰坐前座而爭吵。
+arrange|v.|安排|My mom arranged the flowers in a tall vase.|我媽媽把花插在一個高高的花瓶裡。
+arrive|v.|抵達|What time does your flight arrive in Osaka?|你的班機幾點抵達大阪？
+article|n.|文章|The article explains why bees are important.|那篇文章解釋了蜜蜂為什麼很重要。
+attend|v.|參加；出席|About two hundred people attended the wedding.|大約有兩百人參加了婚禮。
+attention|n.|注意|May I have your attention, please? The show will begin soon.|請各位注意，表演即將開始。
+attitude|n.|態度|A positive attitude can help you get through hard times.|正面的態度能幫助你度過難關。
+attract|v.|吸引|The colorful lanterns attract many tourists every year.|五彩繽紛的燈籠每年吸引許多遊客。
+audience|n.|觀眾|The audience stood up and clapped after the concert.|音樂會結束後，觀眾起立鼓掌。
+available|adj.|可用的；有空的|Are any rooms available for two nights this weekend?|這個週末還有空房可以住兩晚嗎？
+average|adj.|平均的|The average temperature in July is about thirty degrees.|七月的平均氣溫大約是三十度。
+avoid|v.|避免|Try to avoid drinking coffee late at night.|盡量避免深夜喝咖啡。
+award|n.|獎|He won an award for his short film about his grandmother.|他以一部關於奶奶的短片得獎。
+aware|adj.|察覺的|I wasn't aware that the store had closed early.|我不知道那家店提早關門了。
+balance|n.|平衡；餘額|She lost her balance and fell off her bike.|她失去平衡，從腳踏車上摔了下來。
+bargain|n.|便宜貨；討價還價|This jacket was a real bargain at half price.|這件外套打對折，真是撿到便宜。
+basic|adj.|基本的|This course teaches basic cooking skills for beginners.|這門課教初學者基本的烹飪技巧。
+behavior|n.|行為|The teacher praised the students for their good behavior.|老師稱讚學生們表現良好。
+benefit|n.|好處；利益|One benefit of walking to school is getting exercise.|走路上學的一個好處是可以運動。
+bill|n.|帳單|The electric bill was much higher this summer because of the air conditioner.|今年夏天因為開冷氣，電費帳單高了很多。
+borrow|v.|借入|Can I borrow your umbrella? It's raining outside.|我可以借你的傘嗎？外面在下雨。
+brand|n.|品牌|What brand of sneakers do you usually buy?|你通常買哪個牌子的球鞋？
+budget|n.|預算|We need to stay within our budget for the class party.|我們辦班級派對必須控制在預算內。
+burn|v.|燃燒|Dead leaves burned slowly in the campfire.|枯葉在營火中慢慢燃燒。
+business|n.|生意；商業|My parents run a small breakfast business near the school.|我爸媽在學校附近經營一家小早餐店。
+busy|adj.|忙碌的|I'm too busy with exams to go out this week.|我這星期忙著考試，沒空出去。
+calm|adj.|冷靜的|Stay calm and walk to the exit if there's a fire.|如果發生火災，要保持冷靜走向出口。
+cancel|v.|取消|We had to cancel the picnic because of the rain.|因為下雨，我們只好取消野餐。
+career|n.|職業生涯|She started her career as a nurse before becoming a doctor.|她在成為醫生之前，是以護理師開始她的職業生涯。
+careful|adj.|小心的|My dad is a careful driver, even on empty roads.|我爸爸開車很小心，就算路上沒車也一樣。
+cash|n.|現金|Do you accept cash, or only credit cards?|你們收現金嗎？還是只能刷卡？
+celebrate|v.|慶祝|We went out for hot pot to celebrate my sister's birthday.|我們去吃火鍋慶祝我姊姊的生日。
+challenge|n.|挑戰|Climbing Jade Mountain was a real challenge for me.|爬玉山對我來說是一大挑戰。
+chance|n.|機會|This trip is a great chance to practice my English.|這趟旅行是練習英文的好機會。
+change|n.|改變；零錢|Moving to Tainan was a big change for our family.|搬到台南對我們家來說是很大的改變。
+character|n.|性格；角色|The main character in the novel is a shy high school girl.|這本小說的主角是一個害羞的高中女生。
+charge|v.|收費；充電|Does this café charge extra for oat milk?|這家咖啡館的燕麥奶要另外收費嗎？
+cheap|adj.|便宜的|The food at the night market is cheap and tasty.|夜市的食物便宜又好吃。
+check|v.|檢查|Could you check the tire pressure before our long drive?|長途開車前你可以檢查一下胎壓嗎？
+choice|n.|選擇|You made the right choice by taking the train.|你選擇搭火車是對的。
+citizen|n.|市民|Every citizen has the right to vote at eighteen.|每位公民年滿十八歲就有投票權。
+climate|n.|氣候|The warm climate in Pingtung is perfect for growing mangoes.|屏東溫暖的氣候非常適合種芒果。
+comfortable|adj.|舒適的|These shoes are comfortable enough for a long walk.|這雙鞋很舒服，走長路也沒問題。
+common|adj.|常見的；共同的|Colds are very common during the winter months.|感冒在冬天的幾個月裡很常見。
+communicate|v.|溝通|Video calls make it easy to communicate with family abroad.|視訊通話讓我們和國外的家人溝通變得很容易。
+company|n.|公司|Her company lets workers stay home on Fridays.|她的公司讓員工星期五在家工作。
+compare|v.|比較|Let's compare the prices online before we buy the TV.|買電視之前，我們先上網比價吧。
+competition|n.|競爭；比賽|There is strong competition for places at that university.|那所大學的入學名額競爭非常激烈。
+complain|v.|抱怨|My brother always complains about doing the dishes.|我哥哥總是抱怨要洗碗。
+complete|v.|完成|I need to complete this form before I see the doctor.|看醫生之前，我必須先填完這份表格。
+concern|n.|擔心；關心|Thank you for your concern, but I'm feeling much better now.|謝謝你的關心，我現在感覺好多了。
+condition|n.|狀況；條件|My grandpa's heart condition is getting better.|我爺爺的心臟狀況正在好轉。
+confident|adj.|有自信的|After practicing a lot, she felt confident about the speech.|練習了很多次後，她對這次演講很有自信。
+confirm|v.|確認|Please confirm your hotel booking by email.|請透過電子郵件確認你的飯店訂房。
+connect|v.|連接|Can you connect your phone to the speaker?|你可以把手機連上喇叭嗎？
+consider|v.|考慮|Please consider all your options before you choose a college major.|選擇大學科系之前，請先考慮你所有的選項。
+contact|v.|聯絡|Please contact the front desk if your room is too cold.|如果房間太冷，請聯絡櫃台。
+contain|v.|包含|This drink does not contain any sugar or caffeine.|這種飲料不含任何糖或咖啡因。
+continue|v.|繼續|The rain continued all afternoon, so we stayed inside.|雨下了一整個下午，所以我們待在室內。
+control|v.|控制|It's hard to control your feelings when you're very tired.|人很累的時候很難控制自己的情緒。
+convenient|adj.|方便的|Is Saturday morning convenient for you to meet?|星期六早上見面對你來說方便嗎？
+conversation|n.|對話|We had an interesting conversation on the train.|我們在火車上聊得很有趣。
+cost|v.|花費|How much does it cost to take the high-speed rail to Kaohsiung?|搭高鐵到高雄要多少錢？
+count|v.|計算|Can you count how many people are coming to the party?|你可以算一下有多少人會來派對嗎？
+courage|n.|勇氣|It took courage to sing in front of the whole school.|在全校面前唱歌需要勇氣。
+create|v.|創造|The students worked together to create a short video about recycling.|學生們合作製作了一部關於回收的短片。
+credit card|n.|信用卡|Can I pay with a credit card here?|這裡可以用信用卡付款嗎？
+crowded|adj.|擁擠的|The MRT is always crowded during rush hour.|尖峰時段捷運總是很擠。
+culture|n.|文化|Learning about another culture can open your mind.|了解另一種文化能讓你眼界更開闊。
+customer|n.|顧客|The shop gives every customer a free bag on opening day.|開幕當天，這家店送每位顧客一個免費袋子。
+damage|v.|損壞|The strong wind damaged several roofs in our area.|強風損壞了我們這一帶好幾戶的屋頂。
+deal|n.|交易|I got a great deal on these headphones at the night market.|我在夜市用很划算的價格買到這副耳機。
+decide|v.|決定|We couldn't decide where to eat, so we flipped a coin.|我們決定不了要去哪裡吃，所以就丟硬幣決定。
+decrease|v.|減少|Prices usually decrease after the holiday season.|假期過後價格通常會下降。
+degree|n.|程度；學位；度|My cousin earned a degree in nursing last summer.|我表姊去年夏天拿到了護理學位。
+delay|v.|延誤|Heavy fog delayed our flight by three hours.|濃霧讓我們的班機延誤了三個小時。
+deliver|v.|遞送|The online store will deliver the package tomorrow afternoon.|網路商店明天下午會把包裹送到。
+demand|n.|需求|Demand for electric scooters keeps growing.|電動機車的需求持續成長。
+depend|v.|依靠；取決於|Whether we go to the beach will depend on the weather.|我們要不要去海邊要看天氣而定。
+deposit|n.|存款；押金|She made a deposit of five thousand dollars at the bank.|她在銀行存了五千元。
+describe|v.|描述|Try to describe your dream house in five sentences.|試著用五個句子描述你理想中的房子。
+design|v.|設計|She wants to design clothes for her own brand one day.|她希望有一天能為自己的品牌設計衣服。
+destroy|v.|破壞|The typhoon destroyed many fruit trees in the area.|颱風摧毀了這一帶很多果樹。
+develop|v.|發展|Joining a club helped my cousin develop more confidence.|參加社團讓我表弟變得更有自信。
+difference|n.|差異|What's the difference between a frog and a toad?|青蛙和蟾蜍有什麼不同？
+difficult|adj.|困難的|Learning to swim was difficult for me at first.|一開始學游泳對我來說很困難。
+direction|n.|方向|We walked in the wrong direction for ten minutes before checking the map.|我們走錯方向走了十分鐘才去看地圖。
+discount|n.|折扣|We got a big discount because the shirt had a small stain.|因為那件襯衫有一點污漬，我們拿到很大的折扣。
+discover|v.|發現|We were surprised to discover a small waterfall behind the trees.|我們很驚訝在樹林後面發現一座小瀑布。
+discuss|v.|討論|We need to discuss our trip budget tonight.|我們今晚要討論旅行預算。
+disease|n.|疾病|Mosquitoes can spread a disease called dengue.|蚊子會傳播一種叫做登革熱的疾病。
+distance|n.|距離|The school is within walking distance of my home.|學校離我家走路就能到。
+download|v.|下載|It took ten minutes to download the movie on the hotel Wi-Fi.|用飯店的無線網路下載這部電影花了十分鐘。
+earn|v.|賺|She earns extra money by teaching piano on weekends.|她週末教鋼琴賺外快。
+economy|n.|經濟|Tourism is very important to the island's economy.|觀光業對這座島的經濟非常重要。
+education|n.|教育|A good education opens many doors for young people.|良好的教育為年輕人開啟許多機會。
+effect|n.|效果；影響|The new medicine had a positive effect on his health.|新藥對他的健康產生了正面的效果。
+effort|n.|努力|Thanks to her effort, the team finished the project on time.|多虧她的努力，團隊準時完成了專案。
+electricity|n.|電|The storm cut off electricity to thousands of homes.|暴風雨讓數千戶人家停電。
+employ|v.|雇用|The hotel plans to employ more staff for the summer.|這家飯店打算在夏天增聘更多員工。
+encourage|v.|鼓勵|Our teacher always encourages us to ask questions.|老師總是鼓勵我們發問。
+energy|n.|能量|Bananas give you quick energy before a workout.|運動前吃香蕉可以迅速補充能量。
+enjoy|v.|享受|We enjoy eating hot pot together on cold winter nights.|寒冷的冬夜裡我們喜歡一起吃火鍋。
+enough|adj.|足夠的|Do we have enough chairs for everyone at the party?|派對上的椅子夠大家坐嗎？
+environment|n.|環境|Plants in the classroom create a calmer learning environment.|教室裡的植物營造出更平靜的學習環境。
+equal|adj.|相等的|Please cut the cake into eight equal pieces.|請把蛋糕切成八塊一樣大的。
+especially|adv.|特別地|Taipei is crowded, especially during rush hour.|台北很擁擠，尤其是尖峰時段。
+event|n.|事件；活動|The school sports day is the biggest event of the year.|學校運動會是一年中最大的活動。
+exactly|adv.|確切地|That's exactly what I wanted to say.|那正是我想說的。
+examine|v.|檢查；審查|The doctor will examine your eyes first.|醫生會先檢查你的眼睛。
+example|n.|例子|My big sister sets a good example for me.|我姊姊為我樹立了好榜樣。
+excellent|adj.|優秀的|Your English report was excellent; well done!|你的英文報告寫得非常好，做得好！
+exchange|v.|交換|The two classes exchange letters with a school in Japan.|這兩個班和日本的一所學校互相交換信件。
+excuse|n.|藉口|He always has an excuse for not doing his homework.|他總是有不寫作業的藉口。
+exercise|n.|運動；練習|Swimming is a good form of exercise for the whole body.|游泳是一種很好的全身運動。
+expect|v.|期待；預期|We expect the package to arrive on Friday.|我們預計包裹星期五會到。
+expensive|adj.|昂貴的|The hotel by the sea is too expensive for us.|海邊那家飯店對我們來說太貴了。
+experience|n.|經驗|Working at the night market gave me valuable experience with customers.|在夜市工作讓我累積了和客人打交道的寶貴經驗。
+explain|v.|解釋|Can you explain why the sky turns red at sunset?|你可以解釋為什麼日落時天空會變紅嗎？
+express|v.|表達|Writing in a diary helps me express my feelings.|寫日記幫助我表達自己的感受。
+fail|v.|失敗|Don't worry if you fail at first; just keep trying.|一開始失敗也別擔心，繼續嘗試就對了。
+familiar|adj.|熟悉的|This street looks familiar; I think I've been here before.|這條街看起來很眼熟，我想我以前來過。
+famous|adj.|有名的|Tainan is famous for its old streets and tasty snacks.|台南以老街和美味小吃聞名。
+fee|n.|費用|The entrance fee for the zoo is one hundred dollars.|動物園的入場費是一百元。
+fill|v.|填滿|Can you fill these cups with ice?|你可以把這些杯子裝滿冰塊嗎？
+final|adj.|最後的|The final match of the tournament will be held on Sunday.|錦標賽的最後一場比賽將在星期日舉行。
+finance|n.|財務；金融|She studies finance and hopes to work at a bank.|她念金融，希望將來能在銀行工作。
+flight|n.|班機|Our flight to Osaka leaves at seven in the morning.|我們飛往大阪的班機早上七點起飛。
+focus|v.|專注|Turn off the TV so you can focus.|把電視關掉，你才能專心。
+follow|v.|跟隨；遵守|Follow me, and I'll show you the way.|跟著我，我帶你走。
+force|v.|強迫|Nobody can force you to join a club you don't like.|沒有人能強迫你加入你不喜歡的社團。
+foreign|adj.|外國的|Learning a foreign language takes a lot of time and patience.|學習外語需要很多時間和耐心。
+forgive|v.|原諒|Please forgive me for forgetting your birthday.|請原諒我忘了你的生日。
+form|n.|表格；形式|The poem is written in the form of a letter to a friend.|這首詩是用寫信給朋友的形式寫成的。
+free|adj.|免費的；自由的|The museum is free for students on Wednesdays.|博物館每週三對學生免費開放。
+frequent|adj.|頻繁的|There are frequent buses from the station to the beach.|從車站到海灘的公車班次很多。
+gain|v.|獲得|I gained a lot of confidence after the speech contest.|演講比賽過後，我獲得了很多自信。
+general|adj.|一般的|The general idea of the article is easy to understand.|這篇文章的大意很容易懂。
+goal|n.|目標|My goal this year is to read twenty English books.|我今年的目標是讀二十本英文書。
+government|n.|政府|The government will give each family a cash gift.|政府將發給每個家庭一筆現金。
+graduate|v.|畢業|My sister will graduate from college next June.|我姊姊明年六月將從大學畢業。
+guess|v.|猜|Can you guess what's in the box?|你猜得到盒子裡裝什麼嗎？
+habit|n.|習慣|Reading before bed is a good habit.|睡前閱讀是個好習慣。
+handle|v.|處理|Can you handle all this work by yourself?|這麼多工作你一個人應付得來嗎？
+healthy|adj.|健康的|Eating vegetables every day keeps you healthy.|每天吃蔬菜能讓你保持健康。
+helpful|adj.|有幫助的|The staff at the information desk were very helpful.|服務台的工作人員非常熱心幫忙。
+hire|v.|雇用|The restaurant plans to hire more cooks for the holidays.|那家餐廳打算在假期增聘更多廚師。
+holiday|n.|假日|The Lunar New Year is the longest holiday of the year.|農曆新年是一年中最長的假期。
+honest|adj.|誠實的|Thank you for being honest with me about the problem.|謝謝你誠實地告訴我這個問題。
+huge|adj.|巨大的|A huge wave hit the rocks and splashed us.|一道巨浪打在岩石上，濺了我們一身。
+ignore|v.|忽視|Don't ignore the warning signs on the hiking trail.|不要忽視登山步道上的警告標誌。
+image|n.|形象；影像|The singer wants to change her image with a new hairstyle.|那位歌手想用新髮型改變她的形象。
+imagine|v.|想像|Can you imagine living on a small island without the internet?|你能想像住在沒有網路的小島上嗎？
+immediately|adv.|立刻|Please call the doctor immediately if the fever gets worse.|如果發燒變嚴重，請立刻打給醫生。
+improve|v.|改善|Reading English news every day can improve your vocabulary.|每天看英文新聞可以增加你的字彙量。
+include|v.|包括|The tour includes a boat ride and lunch.|這個行程包含搭船和午餐。
+income|n.|收入|Her part-time job gives her a small income for snacks and books.|她的兼職工作讓她有一點收入買零食和書。
+increase|v.|增加|The store plans to increase its staff during the holidays.|這家店打算在假期增加人手。
+independent|adj.|獨立的|After moving out, she became more independent.|搬出去住之後，她變得更獨立了。
+influence|n.|影響|Social media has a strong influence on teenagers.|社群媒體對青少年有很大的影響。
+information|n.|資訊|The tourist center has information about local buses.|遊客中心有當地公車的資訊。
+injure|v.|使受傷|Be careful not to injure yourself when lifting heavy things.|搬重物時小心別讓自己受傷。
+instead|adv.|取而代之|There was no milk, so I had juice instead.|沒有牛奶了，所以我改喝果汁。
+interest|n.|興趣；利息|She has a strong interest in marine biology.|她對海洋生物學很有興趣。
+interview|n.|面試；訪問|The singer gave an interview after the concert.|那位歌手在演唱會後接受了訪問。
+introduce|v.|介紹|The host will introduce each singer before they perform.|主持人會在每位歌手表演前介紹他們。
+invest|v.|投資|She invested some of her savings in a small café.|她把部分積蓄投資在一家小咖啡館上。
+invite|v.|邀請|I want to invite my classmates to my birthday party.|我想邀請同學來參加我的生日派對。
+item|n.|項目；物品|Please check every item on the list before we leave.|出發前請檢查清單上的每一樣東西。
+journey|n.|旅程|Our journey across Europe took a month.|我們橫越歐洲的旅程花了一個月。
+judge|v.|判斷|Don't judge people by their looks.|不要以貌取人。
+knowledge|n.|知識|Reading widely is a great way to gain knowledge.|廣泛閱讀是獲得知識的好方法。
+lack|n.|缺乏|A lack of sleep makes it hard to focus in class.|睡眠不足會讓人上課很難專心。
+language|n.|語言|My cousin can speak four languages.|我表姊會說四種語言。
+lead|v.|帶領；導致|The teacher will lead the students to the museum.|老師會帶學生們去博物館。
+lend|v.|借出|Could you lend me your notes for the history test?|你可以借我你的歷史考試筆記嗎？
+limit|n.|限制|Each student has a limit of five books at the library.|每位學生在圖書館最多可借五本書。
+local|adj.|當地的|We bought some fresh fruit from a local farmer at the market.|我們在市場向當地農夫買了一些新鮮水果。
+loan|n.|貸款|They took out a loan to buy their first apartment.|他們貸款買了第一間公寓。
+lose|v.|失去；輸|Don't lose your ticket, or you won't be allowed into the concert.|別把票弄丟了，不然你就不能進演唱會。
+manage|v.|管理；設法做到|She manages a small team at a design company.|她在一家設計公司管理一個小團隊。
+market|n.|市場|We buy fresh fish at the market every Saturday morning.|我們每個星期六早上都去市場買新鮮的魚。
+material|n.|材料|The bag is made from recycled material and feels very soft.|這個包包是用回收材料做的，摸起來很柔軟。
+measure|v.|測量|The nurse will measure your height and weight first.|護理師會先幫你量身高和體重。
+medicine|n.|藥|This cough medicine tastes like oranges.|這款咳嗽藥喝起來有柳橙的味道。
+meeting|n.|會議|The meeting has been moved from Monday to Wednesday.|會議從星期一改到星期三了。
+member|n.|成員|Every member of the team has to attend practice.|每位隊員都必須參加練習。
+memory|n.|記憶|She has a great memory for faces and names.|她很會記人的長相和名字。
+mention|v.|提到|Did the teacher mention anything about the quiz tomorrow?|老師有提到明天小考的事嗎？
+message|n.|訊息|Please leave a message after the beep.|請在嗶聲後留言。
+method|n.|方法|Flashcards are a simple method for memorizing new words.|單字卡是背新單字的一個簡單方法。
+mistake|n.|錯誤|Don't be afraid to make a mistake when you speak English.|說英文時不要害怕犯錯。
+modern|adj.|現代的|Grandma finds modern phones hard to use.|奶奶覺得現代的手機很難用。
+moment|n.|片刻|Please wait a moment while I check your reservation.|我查一下您的訂位，請稍等一下。
+nervous|adj.|緊張的|He gets nervous when he has to speak in public.|他必須在公開場合說話時就會緊張。
+notice|v.|注意到|I didn't notice the rain until I went outside.|我直到走出去才發現下雨了。
+offer|v.|提供|The hotel will offer free breakfast to all guests this week.|這家飯店這星期會提供所有房客免費早餐。
+opinion|n.|意見|In my opinion, the book is better than the movie.|我認為這本書比電影好看。
+opportunity|n.|機會|Studying abroad gave her the opportunity to make new friends.|出國留學讓她有機會結交新朋友。
+order|v.|點餐；命令；訂購|Let's order some fried chicken for dinner.|我們晚餐叫一些炸雞吧。
+organize|v.|組織；整理|Can you help me organize the books by subject?|你可以幫我把書依科目整理好嗎？
+own|v.|擁有|Do you own a car, or do you ride a scooter?|你有車嗎，還是騎機車？
+pack|v.|打包|I need to pack my suitcase tonight for tomorrow's flight.|我今晚得打包行李，準備明天搭飛機。
+patient|adj.|有耐心的|Our teacher is very patient when we make mistakes.|我們犯錯時，老師非常有耐心。
+pay|v.|付錢|Can I pay with my phone here?|這裡可以用手機付款嗎？
+perform|v.|表演；執行|The surgeons performed the operation in four hours.|外科醫生們花了四個小時完成手術。
+period|n.|期間|During the exam period, the library stays open until midnight.|考試期間，圖書館開到半夜十二點。
+permit|v.|允許|The museum does not permit visitors to take photos.|博物館不允許參觀者拍照。
+personal|adj.|個人的|My grandma keeps a personal diary in a locked box.|我奶奶把私人日記鎖在一個盒子裡。
+plan|n.|計畫|Do you have any plans for the long weekend?|連假你有什麼計畫嗎？
+pollution|n.|汙染|Cars and factories are the main causes of air pollution in the city.|汽車和工廠是城市空氣污染的主要原因。
+popular|adj.|受歡迎的|This beach is popular with surfers in the summer.|這片海灘夏天很受衝浪客歡迎。
+population|n.|人口|The population of this town has dropped in recent years.|這個小鎮的人口近年來減少了。
+positive|adj.|正面的|Try to keep a positive attitude, even on bad days.|就算是不順的日子，也試著保持正面的態度。
+possible|adj.|可能的|Please reply as soon as possible.|請盡快回覆。
+practice|v.|練習|I practice the piano for an hour every evening.|我每天晚上練一小時的鋼琴。
+prefer|v.|比較喜歡|Do you prefer the beach or the mountains?|你比較喜歡海邊還是山上？
+prepare|v.|準備|Mom always helps me prepare my lunch box the night before.|媽媽總是在前一天晚上幫我準備便當。
+present|n.|禮物；現在|Thank you for the present; I really love the scarf.|謝謝你的禮物，我很喜歡這條圍巾。
+prevent|v.|預防|Wash your hands often to prevent colds.|經常洗手可以預防感冒。
+price|n.|價格|The price of bubble tea has gone up again this year.|珍珠奶茶今年又漲價了。
+private|adj.|私人的|This beach is private, so only hotel guests can swim here.|這片海灘是私人的，只有飯店房客可以在這裡游泳。
+produce|v.|生產|This factory can produce over a thousand bottles an hour.|這間工廠每小時可以生產一千多個瓶子。
+product|n.|產品|This product is made from recycled plastic bottles.|這項產品是用回收的塑膠瓶製成的。
+profit|n.|利潤|The bakery turned a profit in its first year.|那家麵包店第一年就開始獲利。
+progress|n.|進步|The doctor says my grandpa is making good progress.|醫生說我爺爺的病情進展良好。
+promise|v.|承諾|I promise I'll be on time tomorrow.|我保證明天會準時到。
+protect|v.|保護|A thick coat of fur protects polar bears from the cold.|厚厚的毛皮保護北極熊不受寒冷侵襲。
+provide|v.|提供|The school will provide lunch for all students on the trip.|學校會在校外教學時提供所有學生午餐。
+public|adj.|公共的|Smoking is not allowed in any public building in this city.|這個城市的所有公共建築都禁止吸菸。
+purpose|n.|目的|The purpose of this meeting is to plan the school trip.|這次開會的目的是規劃校外旅行。
+quality|n.|品質|This shop sells shoes of very high quality.|這家店賣的鞋子品質非常好。
+quantity|n.|數量|The shop buys a large quantity of fruit every morning.|那家店每天早上都會進大量的水果。
+raise|v.|舉起；提高；募集|The shop raised the price of milk tea by five dollars.|那家店把奶茶漲了五塊錢。
+reach|v.|抵達；達到|Climbers reached the summit early in the morning.|登山者們一大早就攻上了山頂。
+realize|v.|了解；實現|I didn't realize how late it was until the store closed.|直到店家打烊，我才發現已經這麼晚了。
+reason|n.|理由|Is there a reason why you were late today?|你今天遲到有什麼理由嗎？
+receipt|n.|收據|Can I get a receipt for the taxi ride?|可以給我這趟計程車的收據嗎？
+receive|v.|收到|Did you receive the email I sent you this morning?|你有收到我今天早上寄給你的電子郵件嗎？
+recently|adv.|最近|I've recently started running in the morning.|我最近開始在早上跑步。
+recommend|v.|推薦|My doctor recommended walking thirty minutes a day.|我的醫生建議每天走路三十分鐘。
+reduce|v.|減少|Riding a bike instead of driving can reduce air pollution.|騎腳踏車取代開車可以減少空氣污染。
+refund|n.|退款|The store gave me a refund for the broken toaster.|那家店退錢給我，因為烤麵包機是壞的。
+refuse|v.|拒絕|She refused to give up, even after losing twice.|即使輸了兩次，她還是不肯放棄。
+relax|v.|放鬆|A warm bath helps me relax before bed.|睡前泡個熱水澡能幫助我放鬆。
+remind|v.|提醒|Please remind me to buy milk on the way home.|請提醒我回家路上要買牛奶。
+rent|v.|租|We rented bikes to ride around Sun Moon Lake.|我們租了腳踏車環日月潭騎一圈。
+repair|v.|修理|A mechanic came to repair the broken air conditioner in our classroom.|一位技師來修理我們教室壞掉的冷氣。
+reply|v.|回覆|Please reply to my message when you have time.|你有空時請回覆我的訊息。
+report|n.|報告|I need to finish my book report by Monday.|我必須在星期一前寫完讀書報告。
+request|n.|請求|The hotel staff answered my request for extra towels quickly.|飯店員工很快就回應了我加毛巾的要求。
+require|v.|需要；要求|This recipe will require two eggs and a cup of milk.|這道食譜需要兩顆蛋和一杯牛奶。
+reserve|v.|預訂|I'd like to reserve two tickets for the evening show.|我想預訂兩張晚場演出的票。
+respect|v.|尊重|We should respect the opinions of people who disagree with us.|我們應該尊重和我們意見不同的人。
+responsible|adj.|負責的|Pet owners are responsible for cleaning up after their dogs.|飼主有責任清理狗狗的排泄物。
+result|n.|結果|After weeks of practice, the result of the speech contest made her proud.|經過幾週的練習，演講比賽的結果讓她很驕傲。
+return|v.|歸還；返回|Please return the library books before Friday.|請在星期五之前歸還圖書館的書。
+review|v.|複習；評論|Let's review the vocabulary before the quiz.|小考前我們先複習一下單字吧。
+risk|n.|風險|There is a risk of rain this afternoon, so bring an umbrella.|今天下午可能會下雨，記得帶傘。
+salary|n.|薪水|Her first salary was enough to buy her parents a gift.|她的第一份薪水足夠買一份禮物送爸媽。
+sale|n.|銷售；特價|All winter coats are on sale this week.|所有冬季外套本週都在特價。
+satisfy|v.|使滿意|Nothing seems to satisfy my picky little brother.|似乎沒有什麼能讓我那挑剔的弟弟滿意。
+save|v.|節省；拯救；存|Turning off the lights can help save energy.|隨手關燈可以幫忙節省能源。
+schedule|n.|行程表|Let me check my schedule before I say yes.|我先看看我的行程表再答應你。
+serious|adj.|嚴重的；認真的|The doctor said the injury is not serious.|醫生說這個傷不嚴重。
+service|n.|服務|The service at this hotel is excellent.|這家飯店的服務非常好。
+share|v.|分享|Let's share this large pizza with everyone.|我們跟大家一起分這個大披薩吧。
+shipping|n.|運送|The shipping cost depends on the size of the box.|運費取決於箱子的大小。
+skill|n.|技能|Cooking is a useful skill for living on your own.|會煮飯是自己生活時很實用的技能。
+solve|v.|解決|We worked together to solve the puzzle in ten minutes.|我們合作在十分鐘內解開了謎題。
+spend|v.|花費|I spend about an hour on homework every night.|我每天晚上大約花一個小時寫作業。
+staff|n.|員工|All staff must wear a name tag at work.|所有員工上班時都必須戴名牌。
+stock|n.|股票；存貨|The store is out of stock, but more shoes will arrive Friday.|那家店缺貨了，但星期五會有更多鞋子到貨。
+store|n.|商店|The store around the corner sells cheap school supplies.|轉角那家店賣便宜的文具。
+succeed|v.|成功|If you keep practicing, you will succeed one day.|只要你持續練習，總有一天會成功的。
+suggest|v.|建議|Can you suggest a good place to eat near the station?|你可以推薦車站附近好吃的地方嗎？
+supply|n.|供應|The island has a limited supply of fresh water.|這座島的淡水供應有限。
+support|v.|支持|My parents always support my dream of becoming a chef.|我爸媽一直支持我當廚師的夢想。
+suppose|v.|假定；認為|I suppose we should leave now if we want to catch the bus.|我想如果我們要趕上公車，現在就該出發了。
+surprise|n.|驚喜|What a surprise to see you here at the airport!|在機場遇到你真是太意外了！
+survey|n.|調查|The survey shows that most students like the new menu.|調查顯示大部分學生喜歡新菜單。
+tax|n.|稅|The price on the menu includes tax.|菜單上的價格已含稅。
+technology|n.|科技|Technology has changed the way we learn English.|科技改變了我們學英文的方式。
+temperature|n.|溫度|Check the temperature of the milk before you feed the baby.|餵寶寶之前先檢查牛奶的溫度。
+total|n.|總數|The total for our dinner came to two thousand dollars.|我們晚餐的總金額是兩千元。
+tourist|n.|觀光客|The old street is always full of tourists on weekends.|那條老街週末總是擠滿了觀光客。
+trade|n.|貿易|Trade between the two countries has grown quickly.|這兩個國家之間的貿易成長得很快。
+traffic|n.|交通|The traffic is terrible during rush hour.|尖峰時段的交通很糟糕。
+transfer|v.|轉帳；轉移|You can transfer money to my account online.|你可以在網路上轉帳到我的帳戶。
+trouble|n.|麻煩|I had some trouble finding the restaurant, but I finally got there.|我找那家餐廳費了一些功夫，但最後還是到了。
+upset|adj.|難過的；不高興的|Don't be upset; it was just a game.|別難過，那只是一場比賽而已。
+useful|adj.|有用的|A small flashlight is useful on camping trips.|露營時一支小手電筒很好用。
+valuable|adj.|有價值的|My grandmother's ring is very valuable to our family.|奶奶的戒指對我們家來說非常珍貴。
+value|n.|價值|Old photos have great value to my family.|老照片對我家人來說很有價值。
+various|adj.|各種的|We tried various snacks at the night market.|我們在夜市吃了各式各樣的小吃。
+volunteer|n.|志工|The volunteers cleaned up the beach after the storm.|暴風雨過後，志工們清理了海灘。
+wallet|n.|錢包|My new wallet has a slot for my bus card.|我的新錢包有一個放悠遊卡的夾層。
+warn|v.|警告|The sign warns visitors not to feed the monkeys.|告示警告遊客不要餵猴子。
+waste|v.|浪費|Don't waste food; finish what's on your plate.|不要浪費食物，把盤子裡的吃完。
+wealth|n.|財富|He spent most of his wealth on helping poor students.|他把大部分的財富都用來幫助貧困學生。
+weigh|v.|秤重|Please weigh the apples at the counter.|請到櫃台秤一下蘋果的重量。
+worth|adj.|值得的|The museum is worth a visit if you like history.|如果你喜歡歷史，這間博物館很值得一去。`})();
 const DIFF_BASE={"absent":0,"accept":0,"active":0,"add":0,"address":0,"adult":0,"advice":0,"afraid":0,"agree":0,"allow":0,"arrive":0,"basic":0,"bill":0,"borrow":0,"burn":0,"business":0,"busy":0,"calm":0,"cash":0,"chance":0,"change":0,"cheap":0,"check":0,"choice":0,"common":0,"company":0,"compare":0,"continue":0,"cost":0,"count":0,"decide":0,"difference":0,"difficult":0,"direction":0,"discuss":0,"download":0,"enjoy":0,"enough":0,"example":0,"exercise":0,"expect":0,"expensive":0,"explain":0,"fail":0,"famous":0,"fill":0,"final":0,"follow":0,"foreign":0,"form":0,"free":0,"goal":0,"guess":0,"healthy":0,"helpful":0,"holiday":0,"honest":0,"huge":0,"imagine":0,"interest":0,"invite":0,"item":0,"language":0,"lend":0,"lose":0,"market":0,"meeting":0,"member":0,"message":0,"mistake":0,"modern":0,"moment":0,"notice":0,"offer":0,"order":0,"own":0,"pack":0,"pay":0,"plan":0,"popular":0,"possible":0,"practice":0,"prepare":0,"present":0,"price":0,"promise":0,"protect":0,"public":0,"reach":0,"reason":0,"receive":0,"relax":0,"repair":0,"reply":0,"report":0,"return":0,"save":0,"serious":0,"service":0,"share":0,"spend":0,"store":0,"surprise":0,"total":0,"tourist":0,"traffic":0,"trouble":0,"useful":0,"waste":0,"achieve":2,"admire":2,"advertisement":2,"ancient":2,"announce":2,"anxious":2,"apologize":2,"appointment":2,"appreciate":2,"apply":2,"approach":2,"argue":2,"arrange":2,"attend":2,"attitude":2,"attract":2,"audience":2,"available":2,"average":2,"aware":2,"balance":2,"benefit":2,"brand":2,"budget":2,"cancel":2,"career":2,"challenge":2,"citizen":2,"comfortable":2,"communicate":2,"competition":2,"complain":2,"concern":2,"confident":2,"confirm":2,"connect":2,"consider":2,"contact":2,"contain":2,"convenient":2,"conversation":2,"courage":2,"crowded":2,"customer":2,"damage":2,"decrease":2,"degree":2,"delay":2,"demand":2,"depend":2,"economy":2,"effort":2,"electricity":2,"employ":2,"encourage":2,"environment":2,"equal":2,"especially":2,"examine":2,"exchange":2,"familiar":2,"finance":2,"flight":2,"focus":2,"frequent":2,"gain":2,"graduate":2,"handle":2,"ignore":2,"immediately":2,"improve":2,"income":2,"independent":2,"influence":2,"injure":2,"instead":2,"interview":2,"invest":2,"knowledge":2,"limit":2,"loan":2,"local":2,"manage":2,"measure":2,"method":2,"opportunity":2,"organize":2,"patient":2,"permit":2,"pollution":2,"positive":2,"prevent":2,"private":2,"profit":2,"provide":2,"purpose":2,"quantity":2,"realize":2,"recently":2,"recommend":2,"reduce":2,"remind":2,"rent":2,"request":2,"require":2,"reserve":2,"responsible":2,"review":2,"risk":2,"sale":2,"satisfy":2,"schedule":2,"staff":2,"stock":2,"suggest":2,"supply":2,"survey":2,"tax":2,"technology":2,"temperature":2,"transfer":2,"upset":2,"valuable":2,"warn":2,"wealth":2,"credit card":2,"anniversary":3,"annual":3,"bargain":3,"deposit":3,"receipt":3,"refund":3,"shipping":3};
 const LV=['簡單','普通','困難','極難','地獄'],lvOf=x=>{const l=Number(x&&x.lv);return Number.isInteger(l)&&l>=0&&l<=4?l:1},dlH=(x,btn)=>btn?`<button type="button" class="dl dl${lvOf(x)}" data-dl="${esc(x.w)}" title="點一下換難度" style="min-height:30px;padding:2px 10px">${LV[lvOf(x)]}</button>`:`<span class="dl dl${lvOf(x)}">${LV[lvOf(x)]}</span>`;
 const BASE=WORDS_RAW.split('\n').map(l=>l.split('|')).filter(x=>x[0]).map(x=>({w:x[0].trim(),pos:(x[1]||'').trim(),zh:(x[2]||'').trim(),lv:DIFF_BASE[x[0].trim()]??(x[6]!==''&&x[6]!=null&&isFinite(+x[6])?Math.max(0,Math.min(4,+x[6])):1),ex:(x[3]||'').trim(),exz:(x[4]||'').trim(),tags:(x[5]||'日常高頻').split(',').map(t=>t.trim()).filter(Boolean)}));
