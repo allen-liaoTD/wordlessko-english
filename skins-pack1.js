@@ -219,5 +219,6 @@ window.HX_SKIN = function (id, hk, state, H) {
   } catch (e) { console.warn('HX_SKIN', e); return ''; }
 };
 Object.assign(window.HX_SKIN, { themes: THEMES, skins: SKINS,
+  kit: { swap, lines, dot, star, pearl, bubble, boots, robe, vest, cross },   // 給 skins-pack2.js 共用
   listFor: hk => Object.keys(THEMES).map(id => ({ id, name: THEMES[id].name, shared: true })).concat(Object.keys(SKINS).filter(id => SKINS[id].hk === hk).map(id => ({ id, name: SKINS[id].name, style: SKINS[id].style, shared: false }))) });
 })();

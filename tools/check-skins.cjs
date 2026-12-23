@@ -1,12 +1,12 @@
 /* 造型自動檢查：node tools/check-skins.cjs [輸出總覽圖的資料夾]
    檢查每張 SVG 的 XML 語法、id 不重複、url(#…) 都找得到、沒有 undefined／NaN，並實際畫出來量有沒有超出 120×140 的畫布。 */
 const { chromium } = require('playwright'), path = require('path'), fs = require('fs');
-const ROOT = path.join(__dirname, '..'), OUT = process.argv[2];
+const ROOT = path.join(__dirname, '..'), OUT = process.argv[2];   // 造型包清單在下面的 addScriptTag，之後有 pack3 就加在那裡
 (async () => {
   const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1200, height: 900 } }), warn = [];
   p.on('console', m => ['warning', 'error'].includes(m.type()) && warn.push(m.text())); p.on('pageerror', e => warn.push(String(e)));
   await p.setContent('<style>body{margin:0;background:#ffe2b8;font:700 13px sans-serif}.hx-eH,.hx-eW,.hx-mo,.hx-ml,.hx-ms{display:none}</style><div id="o"></div>');
-  for (const f of ['hero-art.js', 'hero-poses.js', 'skins-pack1.js']) await p.addScriptTag({ path: path.join(ROOT, f) });
+  for (const f of ['hero-art.js', 'hero-poses.js', 'skins-pack1.js', 'skins-pack2.js']) if (fs.existsSync(path.join(ROOT, f))) await p.addScriptTag({ path: path.join(ROOT, f) });
   const r = await p.evaluate(async () => {
     const ST = HX_POSE.states.map(x => x[0]), hks = Object.keys(HX_POSE.heroes), items = [], bad = [], over = [];
     for (const h of hks) { for (const a of ST) items.push({ n: `${h}/原版/${a}`, base: 1, a, h, s: HX_POSE(null, h, a) }); for (const k of HX_SKIN.listFor(h)) for (const a of ST) items.push({ n: `${h}/${k.id}/${a}`, id: k.id, h, a, own: !k.shared, s: HX_SKIN(k.id, h, a) }); }
@@ -30,6 +30,7 @@ const ROOT = path.join(__dirname, '..'), OUT = process.argv[2];
       t.o = Math.max(-L, R - 119.5, -T, B - 139.5); if (t.o > 0) over.push({ n: t.n, key: t.h + t.a, base: !!t.base, px: +t.o.toFixed(1), area: out / Z / Z });
     }
     window.IT = items;
+    for (const h of hks) if (HX_SKIN.listFor(h).filter(k => !k.shared).length < 2) bad.push(h + '：專屬造型不到 2 套');
     const S = items.filter(t => !t.base);
     return { bad, over, svg: S.length, ids: seen.size, themes: Object.keys(HX_SKIN.themes).length, own: Object.keys(HX_SKIN.skins).length, looks: S.length / 5 };
   });
