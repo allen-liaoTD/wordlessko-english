@@ -33,7 +33,7 @@
 
 ## 3. 檢查結果
 
-- 有修改的原有檔案：data/words_adv.json、data/words_basic.json、data/words_exam.json、index.html；其他原有檔案（含 exam/data.json）和基準版本 f2f1a96 相同：是
+- 有修改的原有檔案：admin.html、data/words_adv.json、data/words_basic.json、data/words_exam.json、index.html、staging/index.html；其他原有檔案（含 exam/data.json）和基準版本 f2f1a96 相同：是
 - 錯誤：0
 - 提醒：0
 - 原檔中文欄位疑似有簡體字或日文漢字的字（本次沒有改）：13 個，例如 lest、betray、discriminate、idiot、fire、employ、employee、employment、employer、bond、hire、disgust
