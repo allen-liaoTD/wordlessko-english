@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>節日主題預覽</title>
+<meta name="claude:search" content="詞窮必敗（Wordless KO）2027 節日主題切換預覽。可以切換農曆新年、春季櫻花、暑假海灘、水族館、萬聖南瓜夜，也能整個關掉；在模擬手機裡看主畫面、對戰和答題頁。">
+<link rel="stylesheet" href="theme-core.css"><link rel="stylesheet" href="theme-cny.css"><link rel="stylesheet" href="theme-sakura.css"><link rel="stylesheet" href="theme-summer.css"><link rel="stylesheet" href="theme-halloween.css">
+<style>
+:root{color-scheme:light;--ai:#c2410c;--ai2:#fff1e4;--shu:#ffc61a;--line:#f0dfcf;--rd:#b8450c}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--ai);color:#fff;font:16px/1.5 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip;transition:background .3s}
+.hx-eH,.hx-eW,.hx-mo,.hx-ml,.hx-ms{display:none}
+.wrap{max-width:1080px;margin:auto;padding:16px;display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:32px;align-items:start}
+h1{margin:0;font-size:clamp(28px,6vw,42px);line-height:1.1}
+.pn p{margin:8px 0 0;max-width:46ch}.pn h2{margin:20px 0 8px;font-size:18px}
+button{font:inherit;cursor:pointer}
+.b{min-height:44px;padding:6px 14px;border:2px solid #fff;border-radius:12px;background:transparent;color:#fff;font-weight:700}
+.b[aria-pressed=true]{background:#fff;color:var(--ai)}
+button:focus-visible{outline:3px solid var(--shu);outline-offset:2px}
+.bs{display:flex;flex-wrap:wrap;gap:8px}
+.sw{display:flex;align-items:center;gap:12px;margin-top:16px;padding:0;border:0;background:none;color:#fff;font-weight:700;min-height:44px}
+.sw i{width:58px;height:32px;border-radius:99px;background:rgba(0,0,0,.4);border:2px solid #fff;position:relative;flex:none}.sw i::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .2s}
+.sw[aria-checked=true] i{background:#15803d}.sw[aria-checked=true] i::after{transform:translateX(26px)}
+/* 模擬手機：結構、class 和尺寸照遊戲的 index.html */
+.phone{position:relative;width:100%;max-width:390px;height:780px;margin:auto;border-radius:34px;overflow:hidden;border:6px solid #111;background:#fff;color:#2a1a10;container-type:inline-size}
+.phone .home{position:absolute;inset:0;overflow:hidden;background:#4a9e56}
+.home>.bg{position:absolute;inset:0;width:100%;height:100%}
+.home>header{position:absolute;top:0;left:0;right:0;z-index:20;height:84px;display:flex;align-items:center;gap:10px;padding:8px 12px;background:linear-gradient(rgba(25,12,2,.62),rgba(25,12,2,.38));color:#fff}
+.av{width:56px;height:56px;border-radius:50%;background:#ffe9c7;color:#9a3412;display:grid;place-items:center;font-weight:800;font-size:24px}
+header b{font-size:20px;line-height:1.2;display:block}header span{font-size:13px}.dia{margin-left:auto;background:var(--shu);color:#4a2a00;border-radius:20px;padding:3px 10px;font-weight:800}
+.home .ring{position:absolute;left:50%;top:max(200px,calc((780px - 100cqw)/2 + 40px));width:calc(100cqw - 40px);height:calc(100cqw - 40px);transform:translateX(-50%)}
+.home .hero{position:absolute;left:50%;top:53%;width:38%;transform:translate(-50%,-50%);text-align:center;z-index:3}
+.herob{display:block;width:100%}.herob svg{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 8px rgba(0,0,0,.25))}
+.hn{display:inline-block;margin-top:2px;padding:2px 10px;border-radius:99px;background:rgba(255,255,255,.88);color:#3b2314;font-weight:800;font-size:15px;white-space:nowrap}
+.hl{display:table;margin:1px auto 0;font-size:12px;color:#fff;white-space:nowrap}
+.ic{position:absolute;width:13%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:3px}
+.ic .o{width:100%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ffe7c2 55%,#f3b770);border:3px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.25);display:grid;place-items:center;font-size:20px}
+.ic .t{font-size:12px;font-weight:800;white-space:nowrap;background:rgba(40,25,10,.62);color:#fff;padding:1px 7px;border-radius:99px;line-height:1.5}
+.tip{position:absolute;left:0;right:0;bottom:0;margin:0;padding:8px 12px 12px;text-align:center;font-size:13px;color:#fff}
+.page{height:100%;overflow:auto;background:#fff}
+.hd{background:var(--ai);color:#fff;border-bottom:5px solid var(--shu);padding:16px;font-size:20px;font-weight:800}
+.bd{padding:14px}
+.arena{position:relative;overflow:hidden;border-radius:18px;padding:16px 8px 10px;min-height:210px;display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:end;background:#4a9e56}
+.ft{text-align:center;position:relative;z-index:1}.ft .fig{width:104px;height:122px;margin:auto}.ft .fig svg{width:100%;height:100%}.ft.r .fig svg{transform:scaleX(-1)}
+.fn,.hpt{display:inline-block;background:#fff;color:#24180f;border-radius:99px;padding:1px 10px;font-size:14px;font-weight:800}.hpb{height:12px;border-radius:6px;background:#fff;margin:4px 4px 0;overflow:hidden}.hpb i{display:block;height:100%;background:#16a34a}
+.vs{position:relative;z-index:1;color:#fff;font-weight:900;font-size:20px;text-shadow:0 2px 4px #000;align-self:center}
+.w{text-align:center;font:800 34px Georgia,serif;margin:14px 0 10px}
+.op{display:flex;gap:10px;align-items:center;width:100%;min-height:52px;border:1px solid var(--line);border-radius:10px;background:#fff;color:#2a1a10;padding:8px 14px;margin-bottom:10px;font-size:17px;text-align:left}.op b{width:26px;height:26px;border-radius:50%;background:#ffe27a;color:#4a2a00;display:grid;place-items:center;font-size:13px}
+.op.pri{background:var(--ai);border-color:var(--ai);color:#fff;justify-content:center;font-weight:700}
+.bn{background:var(--ai2);border-left:5px solid var(--shu);border-radius:10px;padding:10px 14px;font-size:15px;color:#2a1a10}
+@media(max-width:820px){.wrap{grid-template-columns:minmax(0,1fr);gap:16px;padding:14px 12px 28px}.b{padding:4px 11px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="pn">
+    <h1>節日主題預覽</h1>
+    <p id="when"></p>
+    <button type="button" class="sw" id="sw" role="switch" aria-checked="true"><i></i><span id="swT">主題開啟中</span></button>
+    <h2>主題</h2><div class="bs" id="th"></div>
+    <h2>畫面</h2><div class="bs" id="vw"><button type="button" class="b" data-v="home">主畫面</button><button type="button" class="b" data-v="battle">對戰</button></div>
+    <h2>主角</h2><div class="bs" id="hr"></div>
+  </div>
+  <div class="phone" id="phone"></div>
+</div>
+<script src="hero-art.js"></script><script src="hero-poses.js"></script>
+<script src="theme-core.js"></script><script src="theme-cny.js"></script><script src="theme-sakura.js"></script><script src="theme-summer.js"></script><script src="theme-halloween.js"></script>
+<script>
+{
+const $ = i => document.getElementById(i);
+/* 主題清單直接問核心，之後加新主題，這裡會自動多一顆按鈕 */
+const TH = HX_THEME.list().flatMap(t => t.variants.length ? t.variants.map(([v, n]) => ({ id: t.id, v, n: `${v === 'aqua' ? '🐠' : t.icon} ${n}`, when: t.when })) : [{ id: t.id, v: '', n: `${t.icon} ${t.name}`, when: t.when }]);
+const HR = [['h0', '橘色勇者', s => HX_POSE(null, 'h0', s)], ['h5', '愛子', s => HX_POSE(null, 'h5', s)], ['cny_h8', '財神國王', s => HX_CNYSKIN('cny_h8', s)], ['cny_h5', '小羊愛子', s => HX_CNYSKIN('cny_h5', s)]];
+let t = 0, on = true, view = 'home', h = 0;
+const IC = [['📋', '任務'], ['⚔️', '對戰'], ['📖', '學習'], ['📕', '錯題本'], ['📚', '單字本'], ['🛒', '商店'], ['🏅', '成就'], ['🎰', '抽獎'], ['🤝', '好友'], ['🏆', '排行榜'], ['👤', '我的資料'], ['💬', '回報建議']];
+const bg = '<svg class="bg" viewBox="0 0 400 450" preserveAspectRatio="xMidYMid slice"><rect width="400" height="450" fill="#8cc9ff"/><path d="M0 300Q70 230 150 280T300 260T400 270V450H0z" fill="#8fd18b"/><path d="M0 340Q100 290 200 330T400 320V450H0z" fill="#5fb86a"/><path d="M0 395Q120 360 240 392T400 385V450H0z" fill="#4a9e56"/></svg>';
+const home = () => `<div class="home">${bg}<header><div class="av">A</div><div><b>Aiko</b><span>Lv12・單字高手</span></div><span class="dia">💎 320</span></header><div class="ring"><div class="hero"><div class="herob">${HR[h][2]('idle')}</div><span class="hn">Aiko</span><span class="hl">Lv12・單字高手</span></div>${IC.map(([e, n], i) => { const a = i * Math.PI / 6; return `<div class="ic" style="left:${50 + 43 * Math.sin(a)}%;top:${50 - 43 * Math.cos(a)}%"><span class="o">${e}</span><span class="t">${n}</span></div>`; }).join('')}</div><p class="tip">今天還有 4 項任務，點「任務」看全部</p></div>`;
+const battle = () => `<div class="page"><div class="hd">⚔️ 對戰</div><div class="bd"><div class="arena"><div class="ft"><div class="fig">${HR[h][2]('attack')}</div><span class="fn">Aiko（我）</span><div class="hpb"><i style="width:80%"></i></div><span class="hpt">80/100</span></div><div class="vs">VS</div><div class="ft r"><div class="fig">${HX_POSE(null, 'h1', 'hurt')}</div><span class="fn">Ken</span><div class="hpb"><i style="width:55%"></i></div><span class="hpt">66/120</span></div></div><div class="w">harvest</div>${['收穫；收成', '港口', '傷害', '和諧'].map((o, i) => `<button type="button" class="op"><b>${i + 1}</b>${o}</button>`).join('')}<div class="bn">連續答對 3 題，下一次攻擊會更強。</div><button type="button" class="op pri" style="margin-top:10px">喝回血藥水</button></div></div>`;
+const draw = () => {
+  $('phone').innerHTML = view === 'home' ? home() : battle();
+  if (on) HX_THEME.on(TH[t].id, TH[t].v); else HX_THEME.off();
+  $('when').textContent = on ? `檔期建議：${TH[t].when}。這裡只是預覽，遊戲裡沒有啟用。` : '主題已關閉，背景和配色都回到原本的樣子。';
+  $('sw').setAttribute('aria-checked', on); $('swT').textContent = on ? '主題開啟中' : '主題已關閉';
+  document.querySelectorAll('#th button').forEach((b, i) => b.setAttribute('aria-pressed', on && i === t));
+  document.querySelectorAll('#vw button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === view));
+  document.querySelectorAll('#hr button').forEach((b, i) => b.setAttribute('aria-pressed', i === h));
+};
+$('th').innerHTML = TH.map((x, i) => `<button type="button" class="b" data-t="${i}">${x.n}</button>`).join('');
+$('hr').innerHTML = HR.map((x, i) => `<button type="button" class="b" data-h="${i}">${x[1]}</button>`).join('');
+document.addEventListener('click', e => { const b = e.target.closest('.pn button'); if (!b) return; if (b.id === 'sw') on = !on; else if (b.dataset.t) { t = +b.dataset.t; on = true; } else if (b.dataset.v) view = b.dataset.v; else if (b.dataset.h) h = +b.dataset.h; draw(); });
+draw();
+}
+</script>
+</body>
+</html>
