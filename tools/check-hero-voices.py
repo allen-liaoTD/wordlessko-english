@@ -14,7 +14,7 @@ SIMP = set('这个们来时会对错习单词记开关门问闻间听说读写�
 err = []
 heroes = json.loads((ROOT / 'data/heroes.json').read_text(encoding='utf-8'))
 names = {k: v['name'] for k, v in heroes.items() if isinstance(v, dict) and 'name' in v}
-if list(D['situations']) != KEYS: err.append('situations 欄位不符')
+if list(D['scenes']) != KEYS: err.append('scenes 欄位不符')
 if list(D['heroes']) != [f'h{i}' for i in range(13)]: err.append('角色不是 h0～h12')
 seen, per = {}, Counter()
 for hid, h in D['heroes'].items():
@@ -35,10 +35,10 @@ for hid, h in D['heroes'].items():
             seen[n] = f'{hid}.{k}'
     if not h['sfx']['layers']: err.append(f'{hid} 沒有音效')
     for l in h['sfx']['layers']:
-        if l['type'] not in ('osc', 'noise') or (l['type'] == 'osc' and l['wave'] not in ('sine', 'square', 'sawtooth', 'triangle')): err.append(f'{hid} 音效類型錯誤 {l}')
-        if not (20 <= l['from'] <= 12000 and 20 <= l['to'] <= 12000 and 0 < l['dur'] <= 1 and 0 <= l['start'] <= 1 and 0 < l['gain'] <= .35): err.append(f'{hid} 音效參數超出範圍 {l}')
+        if l['type'] not in ('sine', 'square', 'sawtooth', 'triangle', 'noise') or (l['type'] == 'noise' and not l.get('filter')): err.append(f'{hid} 音效類型錯誤 {l}')
+        if not (20 <= l['f0'] <= 12000 and 20 <= l['f1'] <= 12000 and 0 < l['d'] <= 1.5 and 0 <= l['t'] <= 1.5 and 0 < l['g'] <= .35): err.append(f'{hid} 音效參數超出範圍 {l}')
 if len({json.dumps(h['sfx']['layers']) for h in D['heroes'].values()}) != len(D['heroes']): err.append('有角色的音效完全相同')
 print(f'角色 {len(D["heroes"])} 隻・台詞 {sum(per.values())} 句')
-print('　'.join(f'{D["situations"][k]} {per[k]}' for k in KEYS))
+print('　'.join(f'{D["scenes"][k]} {per[k]}' for k in KEYS))
 print('\n'.join('✗ ' + e for e in err) or '✓ 全部通過，0 錯誤')
 sys.exit(bool(err))

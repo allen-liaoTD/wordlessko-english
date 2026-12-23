@@ -32,32 +32,31 @@ const $ = i => document.getElementById(i);
 function playSfx(c, layers, dest = c.destination) {
   const t0 = c.currentTime + .02;
   for (const l of layers) {
-    const t = t0 + l.start, end = t + l.dur, g = c.createGain(); let src, out;
-    if (l.type === 'osc') {
-      src = c.createOscillator(); src.type = l.wave; out = src;
-      src.frequency.setValueAtTime(l.from, t); src.frequency.exponentialRampToValueAtTime(l.to, end);
-      if (l.filter) { const f = c.createBiquadFilter(); f.type = l.filter; f.frequency.value = l.cutoff; src.connect(f); out = f; }
+    const t = t0 + l.t, end = t + l.d, g = c.createGain(); let src, out;
+    if (l.type !== 'noise') {
+      src = c.createOscillator(); src.type = l.type; out = src;
+      src.frequency.setValueAtTime(l.f0, t); src.frequency.exponentialRampToValueAtTime(l.f1, end);
     } else {
-      const b = c.createBuffer(1, Math.ceil(c.sampleRate * l.dur), c.sampleRate), a = b.getChannelData(0);
+      const b = c.createBuffer(1, Math.ceil(c.sampleRate * l.d), c.sampleRate), a = b.getChannelData(0);
       for (let i = 0; i < a.length; i++) a[i] = Math.random() * 2 - 1;
       src = c.createBufferSource(); src.buffer = b;
-      const f = c.createBiquadFilter(); f.type = l.filter; f.Q.value = l.q;
-      f.frequency.setValueAtTime(l.from, t); f.frequency.exponentialRampToValueAtTime(l.to, end); src.connect(f); out = f;
+      const f = c.createBiquadFilter(); f.type = l.filter; f.Q.value = l.q || 1;
+      f.frequency.setValueAtTime(l.f0, t); f.frequency.exponentialRampToValueAtTime(l.f1, end); src.connect(f); out = f;
     }
-    g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(l.gain, t + Math.min(.015, l.dur / 3)); g.gain.exponentialRampToValueAtTime(.0001, end);
+    g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(l.g, t + Math.min(.012, l.d / 3)); g.gain.exponentialRampToValueAtTime(.0001, end);
     out.connect(g); g.connect(dest); src.start(t); src.stop(end + .01);
   }
 }
 function say(h, t) {
   if (!window.speechSynthesis) return;
   speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(t);
-  Object.assign(u, h.voice); speechSynthesis.speak(u);
+  Object.assign(u, h.voice, { lang: D.lang }); speechSynthesis.speak(u);
 }
 function paint() {
-  const h = D.heroes[$('h').value]; $('tone').textContent = `${h.tone}（音高 ${h.voice.pitch}・語速 ${h.voice.rate}）`;
+  const h = D.heroes[$('h').value]; $('tone').textContent = `${h.persona}（音高 ${h.voice.pitch}・語速 ${h.voice.rate}）`;
   $('sfx').textContent = '🔊 技能音效：' + h.sfx.name; $('L').textContent = '';
   for (const k in h.lines) {
-    const t = document.createElement('h2'); t.textContent = D.situations[k]; $('L').append(t);
+    const t = document.createElement('h2'); t.textContent = D.scenes[k]; $('L').append(t);
     for (const s of h.lines[k]) { const b = document.createElement('button'); b.type = 'button'; b.className = 'l'; b.textContent = s; b.onclick = () => say(h, s); $('L').append(b); }
   }
 }
