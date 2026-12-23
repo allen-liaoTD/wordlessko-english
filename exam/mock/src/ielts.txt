@@ -15,6 +15,11 @@ P|Honeybees play a crucial role in global agriculture. Around one third of the f
 R|What does the passage say about the importance of bees?|They help produce a large share of our food.|They produce most of the world's honey.|They protect crops from parasites.|They are the only insects that pollinate.|文章怎麼說明蜜蜂的重要性？|文中提到：Around one third of the food we eat depends on pollination by insects, mainly bees。
 R|According to the passage, what causes colony collapse disorder?|A combination of several factors|A single new virus|Rooftop beekeeping|Too many flowers|根據文章，蜂群崩壞症候群的成因是什麼？|several factors are involved：多種因素共同造成。
 R|How have some city residents responded?|By keeping bees on rooftops|By banning pesticides themselves|By planting only one type of flower|By moving bees to the countryside|有些城市居民如何回應？|文中提到：urban residents are increasingly keeping bees on rooftops。
+R|What is the writer mainly trying to do in this passage?|To describe a threat to bees and how people are responding|To teach readers how to keep bees at home|To argue that all pesticides must be banned|To compare honey production in Europe and Asia|作者在這篇文章中主要想做什麼？|文章先說蜜蜂很重要，再說明蜂群消失的問題和各方的因應，所以是在描述威脅與回應。
+V|The charity relies on volunteers to ______ food to families in need.|distribute|disturb|dispute|distort|這個慈善團體靠志工把食物分送給有需要的家庭。|distribute＝分發。disturb 是打擾，dispute 是爭論，distort 是扭曲。
+V|The professor gave a ______ explanation of a very complicated theory.|lucid|lurid|livid|liquid|教授把一個非常複雜的理論解釋得很清楚。|lucid＝清楚易懂的。lurid 是駭人聽聞的，livid 是暴怒的。
+G|The lecture was so dull that most students fell asleep ______ it ended.|before|unless|whereas|so that|演講太無聊，大部分學生在結束前就睡著了。|表示時間先後「在……之前」，用 before。
+G|She would rather her children ______ more time outdoors than in front of screens.|spent|spend|spending|had spend|她寧願孩子多花時間在戶外，而不是盯著螢幕。|would rather＋主詞＋過去式，表示對現在或未來的希望。
 #2
 V|The new policy aims to ______ the gap between rich and poor.|narrow|narrate|nourish|navigate|新政策旨在縮小貧富差距。|narrow the gap＝縮小差距。narrate 是敘述。
 V|The data ______ that online learning can be as effective as classroom teaching.|suggest|digest|ingest|congest|數據顯示，線上學習可以和課堂教學一樣有效。|data suggest that＝數據顯示。data 在學術寫作常當複數用。
@@ -32,6 +37,11 @@ P|In recent decades, the four-day working week has moved from a radical idea to 
 R|What happened in the UK trial?|Companies cut hours but kept pay the same.|Companies reduced both hours and pay.|Workers were asked to work longer days.|The government closed offices on Fridays.|英國的試驗中發生了什麼事？|reduced working hours without cutting pay：減少工時但不減薪。
 R|What were the results for most companies?|Productivity did not fall.|Productivity dropped sharply.|Many employees quit.|Costs doubled.|大多數公司的結果如何？|productivity stayed the same or improved：生產力持平或提升。
 R|What concern do critics raise?|The model may not work in every industry.|Workers will become lazy.|Salaries will be too high.|Companies will lose customers abroad.|批評者提出什麼疑慮？|文中提到：the model may not suit every industry, particularly ... healthcare。
+R|The word "burnout" in the passage is closest in meaning to|extreme tiredness caused by work|a fire in the office|a higher salary|a longer holiday|文中 burnout 的意思最接近哪一個？|burnout 指長期工作壓力造成的身心俱疲，和前面的 stress 並列。
+V|The factory had to ______ production because of a shortage of parts.|suspend|suspect|suspense|sustain|因為零件短缺，工廠只好暫停生產。|suspend＝暫停。suspect 是懷疑，sustain 是維持，suspense 是名詞（懸疑）。
+V|Her argument was ______; nobody could find a single weakness in it.|watertight|airborne|lightweight|heartfelt|她的論點無懈可擊，沒有人找得到任何弱點。|watertight 形容論點＝無懈可擊的。heartfelt 是衷心的。
+G|Many newcomers are not used to ______ in such a noisy environment.|working|work|worked|have worked|許多新進員工不習慣在這麼吵的環境工作。|be used to＋V-ing＝習慣於；這裡的 to 是介系詞。
+G|The advisory committee consists ______ twelve members from different fields.|of|in|with|from|這個諮詢委員會由十二位來自不同領域的成員組成。|consist of＝由……組成。consist in 是「在於」。
 #3
 V|Rising sea levels ______ a serious threat to coastal communities.|pose|pause|poise|posture|海平面上升對沿海社區構成嚴重威脅。|pose a threat＝構成威脅。
 V|The study was ______ in scope, focusing only on one small town.|limited|liberal|literal|lively|這項研究範圍有限，只聚焦在一個小鎮。|只研究一個小鎮，表示範圍 limited（有限的）。literal 是字面上的。
@@ -49,6 +59,11 @@ P|Coral reefs cover less than one percent of the ocean floor, yet they support a
 R|What is surprising about coral reefs?|They support many species despite their small area.|They cover most of the ocean floor.|They grow fastest in warm water.|They are found only near coastlines.|關於珊瑚礁，什麼令人驚訝？|文中提到：cover less than one percent ... yet they support about a quarter of all marine species。
 R|What causes coral bleaching?|Corals expel algae due to rising temperatures.|Pollution from ships|Storms damaging the reefs|Too many fish eating the corals|珊瑚白化的成因是什麼？|文中提到：rising ocean temperatures cause corals to expel the tiny algae ... a process called bleaching。
 R|What are scientists doing to help?|Growing heat-resistant corals|Cooling the ocean artificially|Moving reefs to colder seas|Banning fishing everywhere|科學家正在做什麼來幫忙？|文中提到：experimenting with growing heat-resistant corals in laboratories。
+R|What can be inferred about repeated bleaching events?|They leave corals too little time to recover.|They make corals grow back stronger.|They only happen in cold water.|They have no effect on marine species.|關於反覆白化，可以推論出什麼？|文中說水溫回穩後珊瑚能復原，但反覆白化常導致死亡，可推知珊瑚來不及復原。
+V|Scientists warned that the glacier could ______ completely within fifty years.|vanish|varnish|vanquish|vandalize|科學家警告這座冰河可能在五十年內完全消失。|vanish＝消失。varnish 是上漆，vanquish 是征服，vandalize 是蓄意破壞。
+V|The two laboratories agreed to ______ their resources to develop a new vaccine.|pool|pull|poll|pole|兩間實驗室同意集結資源，共同開發新疫苗。|pool resources＝把資源集中起來。poll 是民調、投票。
+G|The new law, ______ next year, will ban single-use plastic bags.|taking effect|taken effect|to take effect by|takes effect|明年生效的新法律將禁止一次性塑膠袋。|分詞片語修飾 law；法律主動「生效」，用 taking effect。
+G|Neither of the two proposals ______ acceptable to the local residents.|was|were|are being|have|兩個提案都不被當地居民接受。|Neither of＋複數名詞，在正式寫作中動詞用單數 was。
 #4
 V|The government has ______ a campaign to reduce smoking among young people.|launched|lunched|lunged|lounged|政府發起一項活動，減少年輕人吸菸。|launch a campaign＝發起活動。lunge 是猛衝。
 V|The new evidence ______ the original theory.|contradicts|contracts|contributes|constructs|新證據和原本的理論互相矛盾。|contradict＝與……矛盾。contract 是收縮、簽約。
@@ -66,6 +81,11 @@ P|Language learning apps have attracted hundreds of millions of users worldwide.
 R|How do language apps keep learners motivated?|By using game-like features|By offering cash prizes|By connecting learners with teachers|By testing learners every hour|語言 app 如何維持學習動機？|文中提到：use game-like features such as points, levels, and daily streaks。
 R|What do studies show about app users?|Few reach an advanced level with apps alone.|Most become fluent within a year.|They learn grammar faster than vocabulary.|They stop using apps after one day.|研究對 app 使用者有什麼發現？|文中提到：few users reach an advanced level using apps alone。
 R|What is the experts' view of apps?|They should be used alongside other methods.|They should replace classroom teaching.|They are useless for beginners.|They are only suitable for children.|專家怎麼看語言 app？|work best as a supplement rather than a replacement：適合當輔助，而非取代。
+R|Which statement would the experts most likely agree with?|Apps should be combined with real conversation.|Apps alone can make learners fluent.|Films are less useful than apps.|Beginners should avoid using apps.|專家最可能同意哪個說法？|專家認為 app 適合當輔助，真正的進步需要和人對話、接觸真實材料。
+V|The heavy rain caused the river to ______ its banks.|overflow|overlook|overthrow|overtake|大雨讓河水溢出河岸。|overflow＝溢出、氾濫。overlook 是忽略，overthrow 是推翻，overtake 是超車。
+V|The manager asked for a ______ estimate of the project's total cost.|rough|tough|rugged|rude|經理要一份專案總成本的粗略估計。|rough estimate＝粗估。rugged 是崎嶇的，rude 是無禮的。
+G|Hardly anyone ______ the answer, so the teacher explained it again.|knew|didn't know|not knew|knowing|幾乎沒有人知道答案，所以老師又解釋了一次。|Hardly 本身就是否定，不能再加 didn't；主詞 anyone 後接過去式 knew。
+G|He apologized for ______ the meeting without telling anyone.|having missed|to have missed|have missed|missed|他為了沒告訴任何人就缺席會議而道歉。|apologize for＋V-ing；缺席發生在道歉之前，用完成式動名詞 having missed。
 #5
 V|The government has pledged to ______ carbon emissions by 50% by 2030.|cut|cute|cue|cud|政府承諾在 2030 年前將碳排放減半。|cut emissions＝減少排放。
 V|The professor's lecture was so ______ that students struggled to follow it.|complex|compact|compliant|complacent|教授的講課太複雜，學生很難跟上。|很難跟上，是因為內容 complex（複雜的）。complacent 是自滿的。
@@ -83,6 +103,11 @@ P|Microplastics, tiny plastic particles less than five millimeters long, have be
 R|What are microplastics?|Very small plastic particles|A type of ocean animal|Plastic used in medicine|Large pieces of floating waste|微塑膠是什麼？|文中提到：tiny plastic particles less than five millimeters long。
 R|Which is mentioned as a source of microplastics?|Synthetic clothing|Glass bottles|Paper bags|Metal cans|文中提到哪一個是微塑膠的來源？|文中提到：synthetic clothing, which releases fibers when washed。
 R|What is said about the health effects?|They are not yet fully understood.|They have been proven harmless.|They only affect children.|They were solved by new laws.|文中怎麼說明健康影響？|文中提到：the long-term health effects are not yet fully understood。
+R|Which place is given as an example of how widespread microplastics are?|Mountain snow|City parks|Desert sand|Farm soil|文中舉哪個地方說明微塑膠分布之廣？|文中提到：from deep ocean trenches to mountain snow。
+V|The company offered a full ______ to customers who received damaged goods.|refund|refuge|refusal|reform|公司提供全額退款給收到損壞商品的顧客。|refund＝退款。refuge 是避難所，refusal 是拒絕，reform 是改革。
+V|Lack of sleep can seriously ______ your ability to concentrate.|impair|impart|impose|import|睡眠不足會嚴重損害專注力。|impair＝損害、削弱。impart 是傳授，impose 是強加。
+G|The students were made ______ the essay again after the deadline.|to write|write|writing|written|截止後，學生被要求把作文重寫一遍。|make 主動時接原形動詞；改成被動 be made 時要加 to。
+G|So far, only half of the research budget ______ spent.|has been|have been|was being|is|到目前為止，研究預算只花掉一半。|So far 用現在完成式；half of＋單數名詞 budget，動詞用單數；預算是「被花」，用被動 has been spent。
 #6
 V|The policy has been ______ criticized by environmental groups.|heavily|heavenly|hardly|happily|這項政策遭到環保團體強烈批評。|heavily criticized＝被嚴厲批評。hardly 是幾乎不。
 V|The company is trying to ______ its dependence on fossil fuels.|reduce|redeem|refer|repeat|公司正努力降低對化石燃料的依賴。|reduce dependence＝降低依賴。redeem 是兌換、彌補。
@@ -100,6 +125,11 @@ P|Every year, Arctic terns travel from the Arctic to the Antarctic and back agai
 R|What makes the Arctic tern remarkable?|It has the longest known migration.|It is the largest seabird.|It never stops flying.|It lives only in the Antarctic.|北極燕鷗有什麼了不起？|文中提到：This is the longest known migration of any animal。
 R|Why do the terns see so much daylight?|They experience summer in both polar regions.|They fly only during the day.|They live near the equator.|They sleep very little.|燕鷗為什麼能看到那麼多日光？|文中提到：Because they experience summer in both polar regions。
 R|What did tracking devices show?|The terns follow wind patterns.|The terns fly in a straight line.|The terns stop in Africa every year.|The terns travel at night only.|追蹤裝置顯示了什麼？|文中提到：do not fly in a straight line but follow wind patterns, which saves energy。
+R|The phrase "three round trips to the Moon" is used to|emphasize how far the birds fly|describe how high the birds fly|explain how the birds navigate|compare the birds with astronauts|作者用「往返月球三次」這個說法是為了什麼？|用往返月球的距離做比喻，強調燕鷗一生飛行的距離非常遠。
+V|The athlete's ______ to training impressed her coach.|dedication|dedicated|deduction|delegation|這位運動員對訓練的投入讓教練印象深刻。|dedication to＝對……的投入。deduction 是扣除，delegation 是代表團；dedicated 是形容詞，不能接在所有格後當名詞。
+V|The population of the island has ______ from 5,000 to just 800.|dwindled|dazzled|dwelled|doodled|島上人口已從五千人減少到只剩八百人。|dwindle＝逐漸減少。dazzle 是使目眩，dwell 是居住，doodle 是塗鴉。
+G|Scientists are still uncertain ______ the birds find their way home.|how|what|which|that|科學家還不確定這些鳥是怎麼找到回家的路。|後面子句完整，缺的是「方法」，用 how。
+G|It is the first time that she ______ abroad on her own.|has travelled|travels|travelled|is travelling|這是她第一次獨自出國旅行。|It is the first time that＋現在完成式。
 #7
 V|The new law ______ smoking in all public buildings.|prohibits|promotes|prolongs|proclaims|新法禁止在所有公共建築內吸菸。|prohibit＝禁止。promote 是推廣，意思相反。
 V|Researchers have ______ a link between diet and mental health.|established|estimated|esteemed|escorted|研究人員確立了飲食與心理健康之間的關聯。|establish a link＝確立關聯。esteemed 是受尊敬的。
@@ -117,6 +147,11 @@ P|For most of human history, people slept in two separate periods each night, ac
 R|What did historical records describe?|Sleeping in two periods at night|Sleeping only during the day|Sleeping for less than four hours|Sleeping outdoors in summer|歷史紀錄描述了什麼？|a "first sleep" ... followed by a period of wakefulness ... and then a "second sleep"：一晚分兩段睡。
 R|What did people do during the waking period?|Prayed, read, or visited neighbors|Worked in the fields|Cooked breakfast|Traveled to other towns|清醒的那段時間人們做什麼？|文中提到：people prayed, read, or visited neighbors。
 R|According to Ekirch, why did this pattern disappear?|Artificial lighting became common.|Doctors advised against it.|Working hours became shorter.|People moved to the countryside.|根據 Ekirch，這種模式為什麼消失？|文中提到：disappeared with the spread of artificial lighting in the 19th century。
+R|Which title best summarizes the passage?|A change in human sleep patterns over history|Modern sleep disorders|How to fall asleep faster|The invention of the light bulb|哪個標題最能概括這篇文章？|全文說明人類過去分兩段睡，後來因人工照明變成一整段，重點是睡眠模式的歷史變化。
+V|The witness gave a detailed ______ of what happened that night.|account|amount|accent|ascent|目擊者詳細描述了那晚發生的事。|give an account of＝敘述、說明。accent 是口音，ascent 是上升。
+V|Researchers are trying to ______ the exact cause of the outbreak.|pinpoint|pinch|pierce|ping|研究人員正試著找出疫情爆發的確切原因。|pinpoint＝精確找出。pinch 是捏，pierce 是刺穿。
+G|Weather ______, the outdoor concert will take place on Sunday.|permitting|permitted|permits|to permit|天氣允許的話，戶外音樂會將在星期日舉行。|Weather permitting 是獨立分詞構句的固定用法。
+G|By the time the ambulance arrived, the man ______ consciousness.|had lost|has lost|loses|was losing|救護車到達時，那名男子已經失去意識。|By the time＋過去式，主要子句用過去完成式 had lost。
 #8
 V|The rapid growth of tourism has ______ the local environment.|damaged|danced|dated|dazzled|觀光業的快速成長破壞了當地環境。|damage the environment＝破壞環境。
 V|The committee will ______ the proposals and announce a decision next month.|evaluate|evacuate|elevate|evaporate|委員會將評估這些提案，並在下個月公布決定。|evaluate proposals＝評估提案。evacuate 是撤離。
@@ -134,6 +169,11 @@ P|Cities around the world are experimenting with "green roofs"—roofs partly or
 R|How do green roofs help reduce flooding?|Plants absorb rainwater.|They direct water into rivers.|They make buildings taller.|They prevent rain from falling.|綠屋頂如何幫助減少淹水？|文中提到：Plants absorb rainwater, which reduces flooding。
 R|Which benefit is NOT mentioned?|Producing food for residents|Cooling buildings|Providing habitats for wildlife|Reducing energy costs|哪一項好處文中「沒有」提到？|文中提到降溫、省能源、提供棲地，沒有提到為居民生產糧食。
 R|What is one disadvantage of green roofs?|Older buildings may need strengthening.|They attract dangerous animals.|They make buildings hotter.|They cannot be used in cities.|綠屋頂有什麼缺點？|文中提到：older buildings may need to be strengthened to support the extra weight。
+R|What is the author's overall view of green roofs?|They have benefits but also some drawbacks.|They are useless in most cities.|They should be required by law.|They are cheaper than ordinary roofs.|作者對綠屋頂的整體看法是什麼？|文章先列好處，最後用 However 說明費用和承重的問題，屬於優缺點並陳。
+V|The old building was ______ to make it safer during earthquakes.|reinforced|reinvented|reimbursed|rehearsed|這棟老建築經過補強，地震時更安全。|reinforce＝補強。reimburse 是補償費用，rehearse 是排練。
+V|The new medicine had several unpleasant side ______.|effects|affects|efforts|errors|這種新藥有幾個令人不舒服的副作用。|side effects＝副作用；affect 是動詞，不能當名詞用。
+G|Since the district is ______ by concrete, it gets extremely hot in summer.|surrounded|surrounding|surround|to surround|因為這個區域被水泥包圍，夏天非常熱。|區域是「被包圍」，用被動 is surrounded。
+G|There is no point ______ about the past; focus on the future instead.|worrying|to worry|worry|worried|擔心過去沒有意義，不如專注在未來。|There is no point (in)＋V-ing＝做……沒有意義。
 #9
 V|Access to the internet is now considered a basic ______ by many people.|necessity|necessary|nationality|neutrality|許多人現在認為上網是基本必需品。|a basic necessity＝基本必需品，要用名詞。
 V|The government plans to ______ public transport to reduce traffic.|upgrade|uproot|upload|upset|政府計畫升級大眾運輸以減少交通量。|upgrade public transport＝升級大眾運輸。uproot 是連根拔起。
@@ -151,6 +191,11 @@ P|Many universities now offer massive open online courses, or MOOCs, which anyon
 R|What did some people predict about MOOCs?|They would replace traditional universities.|They would become very expensive.|They would disappear quickly.|They would be only for children.|有些人對 MOOCs 做了什麼預測？|文中提到：some predicted they would replace traditional universities。
 R|What problem do MOOCs have?|Low completion rates|Too many teachers|Slow internet connections|High fees|MOOCs 有什麼問題？|文中提到：completion rates have proven to be very low。
 R|Who is most likely to finish a MOOC?|Learners with a clear goal|Learners who join for fun|Students under 18|People who sign up late|誰最可能完成 MOOC？|文中提到：learners with a clear goal ... are much more likely to complete their courses。
+R|What does the passage suggest about the early predictions?|They turned out to be wrong.|They were completely accurate.|They were made by students.|They focused on certificates.|文章對早期的預測有什麼暗示？|有人預測 MOOCs 會取代大學，但 However 後面說完課率很低，顯示預測沒有成真。
+V|Applicants must ______ a copy of their passport with the form.|enclose|enclave|encore|endorse|申請人必須隨表格附上護照影本。|enclose＝隨信附上。endorse 是背書、支持，encore 是安可。
+V|The tour guide gave us a ______ history of the castle before we went in.|brief|grief|brisk|bribe|進去之前，導遊簡短介紹了城堡的歷史。|brief＝簡短的。brisk 是輕快的，bribe 是賄賂，grief 是悲傷。
+G|You had better take an umbrella ______ it rains later.|in case|unless|so that|even if|你最好帶把傘，以防等一下下雨。|in case＝以防萬一。
+G|I would appreciate it if you ______ reply by Friday.|could|can|will|had|如果你能在星期五前回覆，我會很感激。|I would appreciate it if＋過去式助動詞 could，語氣比較禮貌。
 #10
 V|The government introduced strict rules to ______ the spread of the disease.|contain|obtain|retain|detain|政府實施嚴格規定以控制疾病傳播。|contain the spread＝控制擴散。detain 是拘留。
 V|There is ______ evidence that regular exercise improves mood.|compelling|competing|complaining|compiling|有強而有力的證據顯示規律運動能改善心情。|compelling evidence＝令人信服的證據。compiling 是編纂。
@@ -168,3 +213,8 @@ P|The Mediterranean diet is based on the traditional eating habits of countries 
 R|Which food is eaten only in small amounts in this diet?|Red meat|Olive oil|Vegetables|Whole grains|這種飲食中哪一種食物只吃少量？|文中提到：only small amounts of red meat。
 R|What has the diet been linked to?|A lower risk of heart disease|Faster weight gain|Better eyesight|Higher stress levels|這種飲食和什麼有關？|文中提到：linked this diet to a lower risk of heart disease and longer life。
 R|According to researchers, where do the benefits come from?|Both the food and the lifestyle|Only olive oil|Only physical exercise|Expensive ingredients|根據研究人員，好處從何而來？|文中提到：not only from the food itself but also from the lifestyle that accompanies it。
+R|Which conclusion is best supported by the passage?|Healthy habits beyond food also matter.|Red meat is the key to a long life.|Only Greeks can benefit from this diet.|Olive oil increases the risk of heart disease.|哪個結論最能被文章支持？|研究人員認為好處也來自生活方式，例如一起用餐和規律運動，表示飲食以外的習慣也很重要。
+V|The festival attracts visitors from all over the country, ______ the local economy.|boosting|boasting|booking|bossing|這個節慶吸引全國各地的遊客，帶動當地經濟。|boost＝提振。boast 是自誇，boss 是指使。
+V|Please keep your answers ______ and to the point.|concise|concave|concede|conceit|請讓你的答案簡潔扼要。|concise＝簡潔的。concave 是凹的，concede 是承認，conceit 是自負。
+G|Mary, together with her classmates, ______ visiting the museum tomorrow.|is|are|were|have|瑪莉和同學們明天要去參觀博物館。|主詞是 Mary；together with 引導的片語不影響動詞，用單數 is。
+G|You should have told me earlier; I ______ you.|could have helped|can help|could help|would help|你應該早點告訴我的，我本來可以幫你。|過去可以做卻沒做，用 could have p.p.。
