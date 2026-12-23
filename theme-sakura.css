@@ -1,0 +1,3 @@
+/* 春季櫻花：粉藍天空。只有開啟主題時才生效 */
+.hxt-sakura{--hxt-sky:linear-gradient(#86bff0,#bfdcf7 34%,#fde3ec 62%,#ffd3e0);--hxt-floor:#f3b6ca}
+body[data-hxt=sakura]{--ai:light-dark(#b8326a,#9c2757);--ai2:light-dark(#fff0f5,#2e1620);--shu:#ffc2d6;--line:light-dark(#f6d6e1,#472634);--rd:light-dark(#b0285f,#ff9dbd)}

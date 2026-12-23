@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>英日跨服對戰示範｜詞窮必敗</title>
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}
+body{margin:0;background:#fff3df;color:#2b1408;font:16px/1.5 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+header{background:#c2410c;color:#fff;border-bottom:5px solid #ffc61a;padding:10px 16px}h1{margin:0;font-size:20px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;padding:12px 16px 0;max-width:900px;margin:auto}
+.ctl button{font:inherit;font-weight:700;min-height:44px;padding:4px 12px;border:2px solid #2b1408;border-radius:12px;background:#fff;color:#2b1408;cursor:pointer}
+.ctl button[aria-pressed=true]{background:#2b1408;color:#fff}.ctl button:focus-visible{outline:3px solid #0b6fa4;outline-offset:2px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,410px));justify-content:center;gap:32px;padding:16px}
+.two h2.t{margin:0 0 8px;font-size:16px}
+#tabs{display:none}
+@media(max-width:760px){#tabs{display:flex}.two{grid-template-columns:minmax(0,1fr);padding:12px 16px 32px}.two>section:not(.on){display:none}.two h2.t{display:none}}
+</style>
+</head>
+<body>
+<header><h1>英日跨服對戰示範</h1></header>
+<div class="ctl" id="tabs" role="group" aria-label="看哪一位玩家"><button type="button" data-t="en" aria-pressed="true">看英文玩家</button><button type="button" data-t="ja" aria-pressed="false">看日文玩家</button></div>
+<div class="ctl"><button type="button" id="auto" aria-pressed="true">對手自動作答</button><button type="button" id="cut" aria-pressed="false">模擬對手斷線</button><button type="button" id="reset">重新開始</button></div>
+<div class="two"><section id="en" class="on"><h2 class="t">英文玩家的手機</h2><div class="m"></div></section><section id="ja"><h2 class="t">日文玩家的手機</h2><div class="m"></div></section></div>
+<script src="hero-art.js"></script>
+<script src="hero-poses.js"></script>
+<script src="guest-battle.js"></script>
+<script src="cross-battle.js"></script>
+<script>
+{
+/* 示範用的假 Supabase，訊息延遲 60～200 毫秒；兩邊各自跑真正的 guest-battle.js 和 cross-battle.js。
+   網址加 ?db=1 改走登入玩家的備用路線（資料庫房間，規則照 battle_room_enter_cross 寫） */
+const DB = /[?&]db=1/.test(location.search);
+const ROOMS = [], CH = [], CUT = {}, wait = ms => new Promise(r => setTimeout(r, ms));
+const fake = uid => ({
+  rpc: async (n, a) => {
+    await wait(120); if (CUT[uid]) return { error: { message: 'Failed to fetch' } };
+    if (n === 'battle_room_close') { const r = ROOMS.find(x => x.id === a.p_room_id && (x.host === uid || x.guest === uid)); if (r) r.st = 'finished'; return { data: null }; }
+    if (n === 'battle_room_clock') { const r = ROOMS.find(x => x.id === a.p_room_id); return { data: [{ start_at_ms: r.at || null, server_now_ms: Date.now() }] }; }
+    const out = r => ({ data: [{ room_id: r.id, room_code: r.code, role: r.host === uid ? 'host' : 'guest', status: r.st, peer_lang: r.host === uid ? r.gl : r.hl }] }), live = ROOMS.filter(r => r.st === 'waiting' || r.st === 'playing');
+    let r = live.find(x => x.host === uid || x.guest === uid); if (r) return out(r);
+    r = a.p_matchmaking ? live.find(x => x.st === 'waiting' && x.mm) : live.find(x => x.code === a.p_room_code);
+    if (r && r.guest) return { error: { message: '房間已滿或已結束' } };
+    if (r) { Object.assign(r, { guest: uid, gl: a.p_lang, st: 'playing', at: Date.now() + 4000 }); return out(r); }
+    r = { id: crypto.randomUUID(), code: a.p_room_code || Math.random().toString(36).slice(2, 10).toUpperCase(), host: uid, hl: a.p_lang, gl: null, guest: null, st: 'waiting', mm: a.p_matchmaking }; ROOMS.push(r); return out(r);
+  },
+  channel: name => { const h = {}, ch = { name, topic: 'realtime:' + name, uid, on(t, f, cb) { h[f.event] = cb; return ch; }, subscribe(cb) { setTimeout(() => { CH.push(ch); cb('SUBSCRIBED'); }, 150); return ch; },
+    async send(m) { if (CUT[uid]) return; const s = JSON.stringify(m.payload); for (const c of CH) if (c !== ch && c.name === name) setTimeout(() => !CUT[c.uid] && CH.includes(c) && c.get(m.event, JSON.parse(s)), 60 + Math.random() * 140); }, get: (e, p) => h[e] && h[e]({ payload: p }) }; return ch; },
+  removeChannel: c => { const i = CH.indexOf(c); if (i >= 0) CH.splice(i, 1); }
+});
+const BANK = {
+  en: [['improve', '改善'], ['borrow', '借入'], ['ancient', '古老的'], ['reduce', '減少'], ['journey', '旅程'], ['polite', '有禮貌的'], ['discover', '發現'], ['weather', '天氣'], ['customer', '顧客'], ['protect', '保護'], ['schedule', '行程表'], ['confident', '有自信的']].map(x => [x[0], '', x[1]]),
+  ja: [['経済', 'けいざい', '經濟'], ['約束', 'やくそく', '約定'], ['届ける', 'とどける', '送達'], ['静か', 'しずか', '安靜的'], ['天気', 'てんき', '天氣'], ['準備', 'じゅんび', '準備'], ['忘れる', 'わすれる', '忘記'], ['大切', 'たいせつ', '重要的'], ['旅行', 'りょこう', '旅行'], ['選ぶ', 'えらぶ', '選擇'], ['丁寧', 'ていねい', '有禮貌的'], ['増える', 'ふえる', '增加']] };
+const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+const question = l => () => { const [x, ...rest] = shuffle(BANK[l]), opts = shuffle([x[2], ...rest.slice(0, 3).map(y => y[2])]); return { w: x[0], after: x[1], opts, ans: opts.indexOf(x[2]) }; };
+const me = { en: { n: '小安', h: 'h1', lv: 12 }, ja: { n: 'ゆき', h: 'h5', lv: 9 } }, X = {}, other = { en: 'ja', ja: 'en' };
+let auto = true, eye = 'en', bot = 0;
+function start() {
+  for (const l of ['en', 'ja']) { if (X[l]) X[l].destroy(); CUT[l] = false; }
+  $('cut').setAttribute('aria-pressed', false); $('cut').textContent = '模擬對手斷線';
+  for (const l of ['en', 'ja']) { const c = fake(l); X[l] = HX_CROSS.mount(document.querySelector(`#${l} .m`), { lang: l, client: () => c, gb: DB ? null : () => HX_GB, me: () => me[l], levels: [['my', '我的難度'], ['easy', '簡單'], ['hard', '困難']], question: question(l) }); }
+}
+function $(i) { return document.getElementById(i); }
+/* 自動操作「沒在看」的那位玩家：跟著配對，約 2～4 秒答一題，八成答對 */
+let nextAt = 0;
+setInterval(() => {
+  const l = other[eye], x = X[l], root = $(l), mine = X[eye]; if (!auto || !x || CUT[l]) return;
+  if (x.stage === 'lobby' && mine.stage === 'wait' && (!DB || mine.state.room)) { if (mine.state.mm) root.querySelector('[data-x=mm]').click(); else { const i = root.querySelector('input'); i.value = mine.state.code; i.dispatchEvent(new Event('input', { bubbles: true })); root.querySelector('form').requestSubmit(); } }
+  if (x.stage === 'end' && mine.stage !== 'end') (root.querySelector('[data-x=lobby]') || root.querySelector('[data-x=again]')).click();
+  if (x.stage === 'fight' && Date.now() > nextAt) { nextAt = Date.now() + 2000 + Math.random() * 2000; const s = x.state; if (s.me.hp <= 40) root.querySelector('[data-x=heal]').click(); const b = [...root.querySelectorAll('[data-o]')]; if (b.length && !b[0].disabled) b[Math.random() < .8 ? s.q.ans : (s.q.ans + 1) % 4].click(); }
+}, 300);
+document.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { eye = b.dataset.t; for (const l of ['en', 'ja']) { $(l).classList.toggle('on', l === eye); document.querySelector(`[data-t=${l}]`).setAttribute('aria-pressed', l === eye); } });
+for (const l of ['en', 'ja']) $(l).addEventListener('pointerdown', () => { eye = l; });
+$('auto').onclick = () => { auto = !auto; $('auto').setAttribute('aria-pressed', auto); };
+$('cut').onclick = () => { const l = other[eye]; CUT[l] = !CUT[l]; $('cut').setAttribute('aria-pressed', CUT[l]); $('cut').textContent = CUT[l] ? '恢復對手連線' : '模擬對手斷線'; };
+$('reset').onclick = start; start(); window.__X = X;
+}
+</script>
+</body>
+</html>
