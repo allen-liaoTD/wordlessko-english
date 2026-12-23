@@ -1,0 +1,170 @@
+#1
+V|The government introduced new measures to ______ air pollution in major cities.|curb|curve|curl|curse|政府推出新措施，遏止大城市的空氣污染。|curb＝抑制、遏止。curve 是彎曲，curse 是詛咒。
+V|There is a growing ______ among scientists that climate change is caused by human activity.|consensus|census|consent|conscience|科學家之間越來越有共識：氣候變遷是人類活動造成的。|consensus＝共識。census 是人口普查，conscience 是良心。
+V|Urban areas are expanding ______, putting pressure on natural habitats.|rapidly|rarely|randomly|reluctantly|城市地區快速擴張，對自然棲地造成壓力。|對棲地造成壓力，表示擴張得很快，用 rapidly。
+V|The study's findings have significant ______ for public health policy.|implications|applications|complications|publications|這項研究的發現對公共衛生政策有重大影響。|implications for＝對……的影響、意涵。
+V|Access to clean water remains a ______ problem in many developing countries.|persistent|personal|persuasive|perishable|在許多開發中國家，取得乾淨的水仍是長期存在的問題。|remains＋persistent＝一直存在的。persuasive 是有說服力的。
+V|The researchers attempted to ______ the effects of sleep deprivation on memory.|investigate|instigate|invigorate|invalidate|研究人員試圖探究睡眠不足對記憶的影響。|investigate the effects＝探究影響。instigate 是煽動。
+G|Not until the 19th century ______ the importance of hygiene in hospitals.|did doctors fully understand|doctors fully understood|doctors did fully understand|fully understood doctors|直到 19 世紀，醫生才完全了解醫院衛生的重要。|Not until 放句首，主要子句要倒裝：did doctors understand。
+G|The number of international students in the UK ______ steadily since 2010.|has risen|have risen|rose|is rising up|英國的國際學生人數自 2010 年起穩定成長。|The number 是單數；since＋起點用現在完成式 has risen。
+G|______ the evidence, the committee decided to reject the proposal.|Having reviewed|Reviewed|Being reviewed|To be reviewed|委員會審閱證據後，決定否決這項提案。|委員會先審閱、後決定，主動且先完成，用 Having reviewed。
+G|If governments had invested more in renewable energy, emissions ______ lower today.|would be|would have been|will be|had been|如果政府當初多投資再生能源，現在的排放量就會更低。|混合假設：過去的條件（had invested）影響現在的結果（today），主要子句用 would be。
+G|It is widely believed that the ancient city ______ by a volcanic eruption.|was destroyed|destroyed|has destroyed|was destroying|一般認為這座古城是被火山爆發摧毀的。|城市是「被摧毀」，用被動 was destroyed。
+G|Children who read regularly tend to develop larger vocabularies than ______ who do not.|those|that|them|these ones|經常閱讀的孩子，詞彙量往往比不閱讀的孩子大。|代替前面的複數名詞 children，並接 who 子句，用 those。
+P|Honeybees play a crucial role in global agriculture. Around one third of the food we eat depends on pollination by insects, mainly bees. Since the early 2000s, however, beekeepers in North America and Europe have reported large losses of their colonies, a phenomenon known as colony collapse disorder. Scientists believe several factors are involved, including pesticides, parasites, and a lack of diverse flowers. Some countries have responded by restricting certain pesticides, while urban residents are increasingly keeping bees on rooftops to support local populations.|蜜蜂在全球農業中扮演關鍵角色。我們吃的食物約有三分之一仰賴昆蟲授粉，主要是蜜蜂。然而自 2000 年代初期起，北美和歐洲的養蜂人陸續回報大量蜂群消失，這種現象稱為「蜂群崩壞症候群」。科學家認為這牽涉多種因素，包括農藥、寄生蟲，以及花種不夠多樣。有些國家已限制某些農藥，而城市居民也越來越常在屋頂養蜂，以支持當地的蜂群。
+R|What does the passage say about the importance of bees?|They help produce a large share of our food.|They produce most of the world's honey.|They protect crops from parasites.|They are the only insects that pollinate.|文章怎麼說明蜜蜂的重要性？|文中提到：Around one third of the food we eat depends on pollination by insects, mainly bees。
+R|According to the passage, what causes colony collapse disorder?|A combination of several factors|A single new virus|Rooftop beekeeping|Too many flowers|根據文章，蜂群崩壞症候群的成因是什麼？|several factors are involved：多種因素共同造成。
+R|How have some city residents responded?|By keeping bees on rooftops|By banning pesticides themselves|By planting only one type of flower|By moving bees to the countryside|有些城市居民如何回應？|文中提到：urban residents are increasingly keeping bees on rooftops。
+#2
+V|The new policy aims to ______ the gap between rich and poor.|narrow|narrate|nourish|navigate|新政策旨在縮小貧富差距。|narrow the gap＝縮小差距。narrate 是敘述。
+V|The data ______ that online learning can be as effective as classroom teaching.|suggest|digest|ingest|congest|數據顯示，線上學習可以和課堂教學一樣有效。|data suggest that＝數據顯示。data 在學術寫作常當複數用。
+V|Many species are on the ______ of extinction due to habitat loss.|verge|merge|purge|surge|許多物種因棲地消失而瀕臨滅絕。|on the verge of＝瀕臨。surge 是激增。
+V|The museum houses an ______ collection of ancient pottery.|extensive|extinct|expressive|explosive|這座博物館收藏大量古代陶器。|extensive collection＝大量的收藏。explosive 是爆炸性的。
+V|The scientist's theory was initially met with ______.|skepticism|optimism|patriotism|tourism|這位科學家的理論起初受到質疑。|was met with skepticism＝受到懷疑。optimism 是樂觀。
+V|The two variables are closely ______; when one increases, so does the other.|correlated|corrected|corroded|corrupted|這兩個變數密切相關，一個增加，另一個也增加。|correlated＝相關的。corroded 是被腐蝕的。
+G|The more people use public transport, ______ congestion there will be.|the less|the fewer|less|fewer|越多人搭大眾運輸，交通壅塞就越少。|the＋比較級；congestion 是不可數名詞，用 the less。
+G|Rarely ______ such a dramatic change in public opinion.|has there been|there has been|there was|was there being|輿論很少出現這麼劇烈的轉變。|Rarely 放句首要倒裝：has there been。
+G|The research, ______ was funded by the university, took three years to complete.|which|that|what|whose|這項由大學資助的研究花了三年才完成。|非限定子句指物用 which，不能用 that。
+G|Many experts recommend that students ______ regular breaks while studying.|take|takes|took|taking|許多專家建議學生讀書時要定時休息。|recommend that 子句用原形動詞。
+G|______ its small size, the country has a remarkably strong economy.|Despite|Although|However|Even|儘管國土不大，這個國家的經濟卻非常強。|後面是名詞片語 its small size，用 Despite。
+G|By 2050, the global population ______ nearly 10 billion.|will have reached|will reach to|has reached|reached|到 2050 年，全球人口將達到近 100 億。|By＋未來時間，用未來完成式；reach 是及物動詞，不加 to。
+P|In recent decades, the four-day working week has moved from a radical idea to a policy tested by companies and even governments. In a large trial in the UK, 61 companies reduced working hours without cutting pay. After six months, most reported that productivity stayed the same or improved, and employees reported less stress and burnout. Critics, however, argue that the model may not suit every industry, particularly those such as healthcare, where services must be available every day.|近幾十年來，每週工作四天已從激進的想法，變成企業甚至政府實際試行的政策。在英國一項大型試驗中，61 家公司減少工時但不減薪。六個月後，大多數公司表示生產力持平或提升，員工也表示壓力和倦怠感減少。不過批評者認為，這種模式未必適合所有產業，特別是醫療這類每天都必須提供服務的行業。
+R|What happened in the UK trial?|Companies cut hours but kept pay the same.|Companies reduced both hours and pay.|Workers were asked to work longer days.|The government closed offices on Fridays.|英國的試驗中發生了什麼事？|reduced working hours without cutting pay：減少工時但不減薪。
+R|What were the results for most companies?|Productivity did not fall.|Productivity dropped sharply.|Many employees quit.|Costs doubled.|大多數公司的結果如何？|productivity stayed the same or improved：生產力持平或提升。
+R|What concern do critics raise?|The model may not work in every industry.|Workers will become lazy.|Salaries will be too high.|Companies will lose customers abroad.|批評者提出什麼疑慮？|文中提到：the model may not suit every industry, particularly ... healthcare。
+#3
+V|Rising sea levels ______ a serious threat to coastal communities.|pose|pause|poise|posture|海平面上升對沿海社區構成嚴重威脅。|pose a threat＝構成威脅。
+V|The study was ______ in scope, focusing only on one small town.|limited|liberal|literal|lively|這項研究範圍有限，只聚焦在一個小鎮。|只研究一個小鎮，表示範圍 limited（有限的）。literal 是字面上的。
+V|Governments should ______ incentives for companies that reduce emissions.|provide|provoke|profess|prolong|政府應該提供誘因給減少排放的企業。|provide incentives＝提供誘因。provoke 是激怒。
+V|The ancient manuscript was ______ preserved in a dry cave.|remarkably|remotely|reluctantly|repeatedly|這份古代手稿在乾燥的洞穴中保存得非常完好。|remarkably＝非常、驚人地。remotely 是遙遠地。
+V|Social media has ______ the way people communicate.|transformed|transferred|transmitted|transcribed|社群媒體徹底改變了人們溝通的方式。|transform the way＝改變方式。transcribe 是抄寫。
+V|The economy is expected to ______ next year after a period of decline.|recover|uncover|discover|cover up|經歷一段衰退後，經濟預計明年將復甦。|經濟衰退後 recover（復甦）。uncover 是揭露。
+G|Hardly had the lecture begun ______ the fire alarm went off.|when|than|then|that|演講才剛開始，火災警報就響了。|Hardly ... when ...（一……就……）是固定搭配。
+G|The bridge is believed ______ over 500 years ago.|to have been built|to build|to be building|having built|這座橋據信建於 500 多年前。|be believed to have been p.p. 表示「據信過去被……」。
+G|Were the government ______ taxes, many small businesses would close.|to raise|raising|raised|raises|如果政府要調高稅率，很多小型企業會倒閉。|Were＋主詞＋to V 是對未來假設的倒裝（＝If the government were to raise）。
+G|Not only ______ pollution, but cars also contribute to noise in cities.|do cars cause|cars cause|cars do cause|cause cars|汽車不只造成污染，也是城市噪音的來源。|Not only 放句首倒裝：do cars cause。
+G|The proportion of elderly people ______ expected to increase over the next decade.|is|are|have been|were|未來十年，老年人的比例預計會增加。|主詞是 The proportion（比例），單數，用 is。
+G|Such ______ the demand that tickets sold out within minutes.|was|were|did|had|需求太大了，票在幾分鐘內就賣光。|Such＋be＋主詞＋that 是倒裝強調句，主詞 the demand 是單數，用 was。
+P|Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of all marine species. They also protect coastlines from storms and provide food and income for millions of people. Unfortunately, rising ocean temperatures cause corals to expel the tiny algae living in their tissues, which turns them white, a process called bleaching. Although corals can recover if temperatures return to normal, repeated bleaching events often lead to their death. Scientists are now experimenting with growing heat-resistant corals in laboratories.|珊瑚礁覆蓋的海底面積不到百分之一，卻支撐了約四分之一的海洋物種。珊瑚礁也能保護海岸免受暴風侵襲，並為數百萬人提供食物和收入。不幸的是，海水溫度上升會使珊瑚排出住在組織裡的微小藻類，讓珊瑚變白，這個過程稱為「白化」。雖然水溫恢復正常後珊瑚可以復原，但反覆白化往往會導致珊瑚死亡。科學家目前正嘗試在實驗室培育耐熱的珊瑚。
+R|What is surprising about coral reefs?|They support many species despite their small area.|They cover most of the ocean floor.|They grow fastest in warm water.|They are found only near coastlines.|關於珊瑚礁，什麼令人驚訝？|文中提到：cover less than one percent ... yet they support about a quarter of all marine species。
+R|What causes coral bleaching?|Corals expel algae due to rising temperatures.|Pollution from ships|Storms damaging the reefs|Too many fish eating the corals|珊瑚白化的成因是什麼？|文中提到：rising ocean temperatures cause corals to expel the tiny algae ... a process called bleaching。
+R|What are scientists doing to help?|Growing heat-resistant corals|Cooling the ocean artificially|Moving reefs to colder seas|Banning fishing everywhere|科學家正在做什麼來幫忙？|文中提到：experimenting with growing heat-resistant corals in laboratories。
+#4
+V|The government has ______ a campaign to reduce smoking among young people.|launched|lunched|lunged|lounged|政府發起一項活動，減少年輕人吸菸。|launch a campaign＝發起活動。lunge 是猛衝。
+V|The new evidence ______ the original theory.|contradicts|contracts|contributes|constructs|新證據和原本的理論互相矛盾。|contradict＝與……矛盾。contract 是收縮、簽約。
+V|The results were ______, so the experiment had to be repeated.|inconclusive|inclusive|incurable|inconsiderate|結果無法下定論，所以實驗必須重做。|要重做實驗，是因為結果 inconclusive（無定論的）。inclusive 是包容的。
+V|Effective communication is ______ to successful teamwork.|fundamental|fundraising|fungal|funeral|有效的溝通是團隊合作成功的基礎。|be fundamental to＝對……是基本的。
+V|Many cities are ______ bicycle lanes to encourage cycling.|constructing|constricting|consulting|consuming|許多城市正在興建自行車道，鼓勵騎單車。|construct lanes＝興建車道。constrict 是收縮。
+V|The disease spread ______ across the region within weeks.|rapidly|rapturously|rationally|rarely|這種疾病在幾週內迅速擴散到整個地區。|within weeks 表示擴散得很快，用 rapidly。
+G|The report highlights the fact ______ many students struggle with mental health.|that|which|what|whether|報告強調一個事實：許多學生在心理健康上掙扎。|the fact that＋完整子句（同位語）。
+G|Scarcely ______ the station when the train departed.|had we reached|we had reached|did we reached|we reached|我們剛到車站，火車就開走了。|Scarcely 放句首倒裝，搭配過去完成式：had we reached。
+G|The longer the drought lasts, ______ the impact on agriculture will be.|the greater|the greatest|greater|great|乾旱持續越久，對農業的衝擊就越大。|the＋比較級 ..., the＋比較級。
+G|The scientists, most of ______ were from Europe, met in Geneva.|whom|who|them|which|那些科學家大多來自歐洲，他們在日內瓦開會。|介系詞 of 後面的關係代名詞用受格 whom。
+G|It was in 1969 ______ humans first landed on the Moon.|that|when it|which|where|人類首次登陸月球是在 1969 年。|強調句型 It was＋被強調部分＋that。
+G|Had the warning been issued earlier, many lives ______.|could have been saved|could be saved|can be saved|could have saved|如果警告早點發布，就能救更多人命。|與過去事實相反，主要子句用 could have been p.p.；生命是「被拯救」。
+P|Language learning apps have attracted hundreds of millions of users worldwide. They use game-like features such as points, levels, and daily streaks to keep learners motivated. Research suggests these apps can help beginners build basic vocabulary. However, studies also show that few users reach an advanced level using apps alone. Experts argue that real progress requires speaking with other people and being exposed to authentic materials, such as films and newspapers. Apps, they say, work best as a supplement rather than a replacement for traditional learning.|語言學習 app 已在全球吸引數億名使用者。它們運用點數、等級和連續天數等遊戲化設計，讓學習者保持動力。研究顯示，這些 app 能幫助初學者建立基礎詞彙。然而研究也指出，只靠 app 就達到進階程度的使用者很少。專家認為，真正的進步需要和別人對話，並接觸電影、報紙等真實素材。他們說，app 最適合當作輔助，而不是取代傳統學習。
+R|How do language apps keep learners motivated?|By using game-like features|By offering cash prizes|By connecting learners with teachers|By testing learners every hour|語言 app 如何維持學習動機？|文中提到：use game-like features such as points, levels, and daily streaks。
+R|What do studies show about app users?|Few reach an advanced level with apps alone.|Most become fluent within a year.|They learn grammar faster than vocabulary.|They stop using apps after one day.|研究對 app 使用者有什麼發現？|文中提到：few users reach an advanced level using apps alone。
+R|What is the experts' view of apps?|They should be used alongside other methods.|They should replace classroom teaching.|They are useless for beginners.|They are only suitable for children.|專家怎麼看語言 app？|work best as a supplement rather than a replacement：適合當輔助，而非取代。
+#5
+V|The government has pledged to ______ carbon emissions by 50% by 2030.|cut|cute|cue|cud|政府承諾在 2030 年前將碳排放減半。|cut emissions＝減少排放。
+V|The professor's lecture was so ______ that students struggled to follow it.|complex|compact|compliant|complacent|教授的講課太複雜，學生很難跟上。|很難跟上，是因為內容 complex（複雜的）。complacent 是自滿的。
+V|Many young people are ______ to move to cities in search of better jobs.|inclined|declined|reclined|incised|許多年輕人傾向搬到城市尋找更好的工作。|be inclined to V＝傾向於。declined 是下降、拒絕。
+V|The museum offers free admission to ______ more visitors.|attract|attain|attach|attempt|博物館提供免費入場以吸引更多遊客。|attract visitors＝吸引遊客。
+V|Deforestation has had a ______ impact on local wildlife.|devastating|devoted|decorative|delicious|森林砍伐對當地野生動物造成毀滅性的影響。|devastating impact＝毀滅性的影響。
+V|There is a ______ shortage of qualified nurses in rural areas.|severe|sincere|serene|secure|鄉村地區合格護理師嚴重短缺。|severe shortage＝嚴重短缺。serene 是寧靜的。
+G|______ by the results, the team decided to continue the research.|Encouraged|Encouraging|Having encouraged|To encourage|研究團隊受到結果鼓舞，決定繼續研究。|團隊是「被鼓舞」，用過去分詞 Encouraged 開頭的分詞構句。
+G|It is essential that the issue ______ immediately.|be addressed|is addressed|was addressed|addresses|這個問題必須立刻處理。|It is essential that 子句用原形動詞；問題是被處理，用 be addressed。
+G|Neither the teachers nor the principal ______ aware of the problem.|was|were|are|have been|老師們和校長都不知道這個問題。|neither A nor B 的動詞和 B（the principal，單數）一致，用 was。
+G|The book, ______ author won the Nobel Prize, has been translated into 40 languages.|whose|which|who's|that|這本書的作者得過諾貝爾獎，已被譯成 40 種語言。|author 屬於 the book，用所有格 whose。who's 是 who is 的縮寫。
+G|Only after the war ______ the full extent of the damage.|did people realize|people realized|people did realize|realized people|直到戰後，人們才了解損害的全部範圍。|Only after＋名詞放句首，主要子句要倒裝。
+G|The temperature has been rising, ______ has led to more frequent heatwaves.|which|that|what|it|氣溫持續上升，導致熱浪更頻繁。|which 可以指前面整個子句；用 it 會變成兩個句子沒有連接詞。
+P|Microplastics, tiny plastic particles less than five millimeters long, have been found almost everywhere on Earth, from deep ocean trenches to mountain snow. They come from larger plastic items that break down over time, as well as from products such as synthetic clothing, which releases fibers when washed. Researchers have even detected microplastics in human blood. While the long-term health effects are not yet fully understood, scientists are concerned that the particles may carry harmful chemicals into the body.|微塑膠是長度小於五公釐的微小塑膠顆粒，從深海海溝到高山積雪，幾乎在地球各處都找得到。它們來自隨時間分解的大型塑膠製品，也來自合成纖維衣物等產品，這類衣物清洗時會釋出纖維。研究人員甚至在人類血液中檢測到微塑膠。雖然長期的健康影響尚未完全釐清，科學家擔心這些顆粒可能把有害化學物質帶進人體。
+R|What are microplastics?|Very small plastic particles|A type of ocean animal|Plastic used in medicine|Large pieces of floating waste|微塑膠是什麼？|文中提到：tiny plastic particles less than five millimeters long。
+R|Which is mentioned as a source of microplastics?|Synthetic clothing|Glass bottles|Paper bags|Metal cans|文中提到哪一個是微塑膠的來源？|文中提到：synthetic clothing, which releases fibers when washed。
+R|What is said about the health effects?|They are not yet fully understood.|They have been proven harmless.|They only affect children.|They were solved by new laws.|文中怎麼說明健康影響？|文中提到：the long-term health effects are not yet fully understood。
+#6
+V|The policy has been ______ criticized by environmental groups.|heavily|heavenly|hardly|happily|這項政策遭到環保團體強烈批評。|heavily criticized＝被嚴厲批評。hardly 是幾乎不。
+V|The company is trying to ______ its dependence on fossil fuels.|reduce|redeem|refer|repeat|公司正努力降低對化石燃料的依賴。|reduce dependence＝降低依賴。redeem 是兌換、彌補。
+V|There has been a ______ increase in the number of people working from home.|substantial|substitute|submarine|suburban|在家工作的人數大幅增加。|substantial increase＝大幅增加。substitute 是替代品。
+V|The researchers found no ______ evidence to support the claim.|reliable|reluctant|relentless|religious|研究人員找不到可靠的證據支持這個說法。|reliable evidence＝可靠的證據。relentless 是不間斷的。
+V|Exercise has been shown to ______ the risk of heart disease.|lower|lowly|lowest|low-key|研究顯示運動能降低心臟病風險。|lower 當動詞是「降低」。to 後面要接動詞。
+V|The festival ______ thousands of tourists to the small town each year.|draws|drowns|drains|drags|這個節慶每年吸引數千名觀光客到小鎮。|draw tourists＝吸引遊客。drain 是排水、耗盡。
+G|Governments should do more to protect the environment, ______ they face serious consequences.|or|so|for|and|政府應該多保護環境，否則會面臨嚴重後果。|祈使或建議句＋or＝否則。
+G|The issue is not ______ we can afford it, but whether we can afford not to act.|whether|that|what|which|問題不在我們負擔得起與否，而是我們能否承擔不行動的代價。|not whether A but whether B 前後對稱，用 whether。
+G|So successful ______ that it was extended for another year.|was the program|the program was|did the program|the program did|這個計畫非常成功，於是延長了一年。|So＋形容詞放句首要倒裝：So successful was the program that ...。
+G|The researchers are investigating ______ the virus spreads so quickly.|why|what|which|that|研究人員正在調查這種病毒為什麼傳播得這麼快。|間接問句問原因，用 why；後面是直述句語序。
+G|Students ______ attend fewer than 80% of classes will not be allowed to take the exam.|who|which|whose|whom|出席率低於 80% 的學生不能參加考試。|指人當主詞用 who。
+G|It is high time governments ______ serious action on plastic waste.|took|take|will take|have taken|政府早該對塑膠垃圾採取實際行動了。|It is high time＋過去式。
+P|Every year, Arctic terns travel from the Arctic to the Antarctic and back again, a journey of around 70,000 kilometers. This is the longest known migration of any animal. Because they experience summer in both polar regions, these birds see more daylight than any other creature on Earth. Tracking devices have revealed that the terns do not fly in a straight line but follow wind patterns, which saves energy. Over its lifetime of about 30 years, a single tern may fly a distance equal to three round trips to the Moon.|北極燕鷗每年從北極飛到南極再飛回來，旅程約七萬公里，是已知動物中最長的遷徙。因為牠們在兩個極地都過夏天，所以看到的日光比地球上任何生物都多。追蹤裝置顯示，燕鷗不是直線飛行，而是順著風向飛，藉此節省體力。一隻燕鷗約 30 年的一生中，飛行距離可能相當於往返月球三趟。
+R|What makes the Arctic tern remarkable?|It has the longest known migration.|It is the largest seabird.|It never stops flying.|It lives only in the Antarctic.|北極燕鷗有什麼了不起？|文中提到：This is the longest known migration of any animal。
+R|Why do the terns see so much daylight?|They experience summer in both polar regions.|They fly only during the day.|They live near the equator.|They sleep very little.|燕鷗為什麼能看到那麼多日光？|文中提到：Because they experience summer in both polar regions。
+R|What did tracking devices show?|The terns follow wind patterns.|The terns fly in a straight line.|The terns stop in Africa every year.|The terns travel at night only.|追蹤裝置顯示了什麼？|文中提到：do not fly in a straight line but follow wind patterns, which saves energy。
+#7
+V|The new law ______ smoking in all public buildings.|prohibits|promotes|prolongs|proclaims|新法禁止在所有公共建築內吸菸。|prohibit＝禁止。promote 是推廣，意思相反。
+V|Researchers have ______ a link between diet and mental health.|established|estimated|esteemed|escorted|研究人員確立了飲食與心理健康之間的關聯。|establish a link＝確立關聯。esteemed 是受尊敬的。
+V|The population of the city has more than ______ over the past twenty years.|doubled|dubbed|doubted|dumbed|這座城市的人口在過去二十年增加了一倍以上。|more than doubled＝增加超過一倍。doubted 是懷疑。
+V|Living in a foreign country can broaden your ______.|horizons|horizontals|harmonies|hostilities|在外國生活可以開闊你的視野。|broaden one's horizons＝開闊眼界。
+V|The project was abandoned because it was not financially ______.|viable|visible|virtual|vivid|這個計畫被放棄，因為財務上不可行。|financially viable＝財務上可行的。visible 是看得見的。
+V|The government should ______ more funds to education.|allocate|allocation|alleviate|allege|政府應該撥更多經費給教育。|allocate funds to＝分配經費給。alleviate 是減輕。
+G|Under no circumstances ______ students use their phones during the exam.|may|they may|may not|they can|無論如何，學生考試期間都不得使用手機。|否定片語 Under no circumstances 放句首，倒裝成 may students use。
+G|The film was so ______ that many viewers left early.|disappointing|disappointed|disappointment|disappoint|那部電影很令人失望，許多觀眾提早離場。|描述電影「令人失望」用 -ing。
+G|She is said ______ the best surgeon in the country.|to be|being|be|to being|據說她是國內最好的外科醫生。|be said to V＝據說。
+G|In spite of ______ hard, he failed the exam.|studying|study|he studied|studied|儘管很用功，他還是考不及格。|In spite of 是介系詞，後接 V-ing 或名詞。
+G|This is the area ______ the new hospital will be built.|where|which|what|that is|這就是新醫院要蓋的地方。|先行詞 the area 是地點，子句完整，用 where。
+G|The professor recommended that each student ______ a short essay.|write|writes|wrote|written|教授建議每位學生寫一篇短文。|recommend that 子句用原形動詞。
+P|For most of human history, people slept in two separate periods each night, according to historian Roger Ekirch. Historical records from Europe describe a "first sleep" beginning soon after dark, followed by a period of wakefulness lasting an hour or more, and then a "second sleep" until morning. During the waking period, people prayed, read, or visited neighbors. Ekirch argues that this pattern disappeared with the spread of artificial lighting in the 19th century, which allowed people to stay up later and sleep in one continuous block.|歷史學家 Roger Ekirch 指出，人類歷史上大部分時間，人們每晚都分成兩段睡眠。歐洲的歷史紀錄描述，天黑後不久開始「第一段睡眠」，接著清醒一小時以上，然後再「第二段睡眠」到天亮。清醒的時候，人們會禱告、閱讀或拜訪鄰居。Ekirch 認為，這種模式在 19 世紀人工照明普及後消失了，因為照明讓人們可以晚睡，並一次睡完整段。
+R|What did historical records describe?|Sleeping in two periods at night|Sleeping only during the day|Sleeping for less than four hours|Sleeping outdoors in summer|歷史紀錄描述了什麼？|a "first sleep" ... followed by a period of wakefulness ... and then a "second sleep"：一晚分兩段睡。
+R|What did people do during the waking period?|Prayed, read, or visited neighbors|Worked in the fields|Cooked breakfast|Traveled to other towns|清醒的那段時間人們做什麼？|文中提到：people prayed, read, or visited neighbors。
+R|According to Ekirch, why did this pattern disappear?|Artificial lighting became common.|Doctors advised against it.|Working hours became shorter.|People moved to the countryside.|根據 Ekirch，這種模式為什麼消失？|文中提到：disappeared with the spread of artificial lighting in the 19th century。
+#8
+V|The rapid growth of tourism has ______ the local environment.|damaged|danced|dated|dazzled|觀光業的快速成長破壞了當地環境。|damage the environment＝破壞環境。
+V|The committee will ______ the proposals and announce a decision next month.|evaluate|evacuate|elevate|evaporate|委員會將評估這些提案，並在下個月公布決定。|evaluate proposals＝評估提案。evacuate 是撤離。
+V|The decline in bird populations is ______ linked to the use of pesticides.|closely|closingly|closed|closure|鳥類數量下降與農藥使用密切相關。|closely linked＝密切相關，修飾過去分詞用副詞 closely。
+V|Volunteers play a ______ role in disaster relief.|vital|volcanic|vague|vacant|志工在救災中扮演至關重要的角色。|play a vital role＝扮演重要角色。vacant 是空的。
+V|The ______ of the new drug was tested on 2,000 patients.|effectiveness|affection|effigy|infection|這款新藥的療效在 2,000 名病患身上做了測試。|effectiveness＝效果、療效。infection 是感染。
+V|Many traditional crafts are in danger of being ______.|lost|lust|lent|list|許多傳統工藝面臨失傳的危機。|in danger of being lost＝面臨失傳。
+G|Little ______ that the experiment would change the course of medicine.|did they know|they knew|knew they|they did know|他們完全沒想到這項實驗會改變醫學的發展。|否定詞 Little 放句首要倒裝：did they know。
+G|The policy will be effective only if it ______ by the public.|is supported|supports|will support|is supporting|只有得到民眾支持，這項政策才會有效。|條件子句用現在式；政策是「被支持」，用被動。
+G|The amount of waste produced by households ______ significantly in recent years.|has increased|have increased|increase|are increasing|近年來家戶產生的垃圾量大幅增加。|主詞 The amount 是單數；in recent years 搭配現在完成式。
+G|Were it not for vaccines, millions more people ______ each year.|would die|will die|would have died|died|要是沒有疫苗，每年會多死數百萬人。|與現在事實相反的倒裝假設，主要子句用 would＋原形。
+G|______ it may seem simple, the task requires great skill.|Although|Despite|Because|Unless|這項工作看似簡單，其實需要高超的技巧。|後面接子句，表示讓步用 Although。
+G|The conference attracted participants from over 50 countries, ______ was a record.|which|that|what|who|這場研討會吸引了來自 50 多國的與會者，創下紀錄。|which 指前面整個子句。
+P|Cities around the world are experimenting with "green roofs"—roofs partly or completely covered with plants. Supporters say they offer many benefits. Plants absorb rainwater, which reduces flooding, and they cool buildings in summer, cutting energy costs. Green roofs also provide habitats for insects and birds in otherwise concrete-filled areas. However, they are more expensive to install than ordinary roofs, and older buildings may need to be strengthened to support the extra weight of soil and water.|世界各地的城市正在嘗試「綠屋頂」，也就是部分或全部種滿植物的屋頂。支持者說綠屋頂好處很多：植物會吸收雨水，減少淹水；夏天能讓建築降溫，節省能源費用；在滿是水泥的地區，也能為昆蟲和鳥類提供棲地。不過，綠屋頂的安裝費用比一般屋頂高，老舊建築可能還需要補強，才撐得住土壤和水的額外重量。
+R|How do green roofs help reduce flooding?|Plants absorb rainwater.|They direct water into rivers.|They make buildings taller.|They prevent rain from falling.|綠屋頂如何幫助減少淹水？|文中提到：Plants absorb rainwater, which reduces flooding。
+R|Which benefit is NOT mentioned?|Producing food for residents|Cooling buildings|Providing habitats for wildlife|Reducing energy costs|哪一項好處文中「沒有」提到？|文中提到降溫、省能源、提供棲地，沒有提到為居民生產糧食。
+R|What is one disadvantage of green roofs?|Older buildings may need strengthening.|They attract dangerous animals.|They make buildings hotter.|They cannot be used in cities.|綠屋頂有什麼缺點？|文中提到：older buildings may need to be strengthened to support the extra weight。
+#9
+V|Access to the internet is now considered a basic ______ by many people.|necessity|necessary|nationality|neutrality|許多人現在認為上網是基本必需品。|a basic necessity＝基本必需品，要用名詞。
+V|The government plans to ______ public transport to reduce traffic.|upgrade|uproot|upload|upset|政府計畫升級大眾運輸以減少交通量。|upgrade public transport＝升級大眾運輸。uproot 是連根拔起。
+V|The research team ______ data from over 10,000 participants.|collected|corrected|connected|convicted|研究團隊蒐集了一萬多名參與者的資料。|collect data＝蒐集資料。convicted 是被定罪。
+V|The new technology could ______ the way we produce energy.|revolutionize|revolve|revolt|rebel|這項新技術可能徹底改變我們生產能源的方式。|revolutionize＝徹底改變。revolve 是旋轉。
+V|The city has a ______ population, with people from over 100 countries.|diverse|diverted|divine|divorced|這座城市人口多元，居民來自 100 多個國家。|diverse population＝多元人口。
+V|Children should be ______ to read from an early age.|encouraged|enforced|enclosed|endangered|應該從小鼓勵孩子閱讀。|be encouraged to V＝被鼓勵做某事。
+G|Only when the data had been analyzed ______ publish the results.|could the researchers|the researchers could|could researchers have|the researchers can|直到資料分析完畢，研究人員才能發表結果。|Only when 子句放句首，主要子句要倒裝。
+G|The museum, ______ in 1850, is the oldest in the country.|founded|founding|was founded|which founded|這座 1850 年創立的博物館是國內最古老的。|博物館是「被創立」，用過去分詞 founded 修飾。
+G|The government needs to ensure that every child ______ access to education.|has|have|having|had been|政府必須確保每個孩子都能受教育。|every child 是單數，用 has。
+G|The more renewable energy we use, ______ we will depend on fossil fuels.|the less|the fewer|less|fewer|我們用越多再生能源，就越不依賴化石燃料。|the＋比較級；depend 是程度，用 the less。
+G|It was not until the 1990s ______ the internet became widely available.|that|when|which|then|直到 1990 年代，網路才普及。|文中提到：It was not until ... that ...。
+G|______ to the public in 2010, the bridge has become a famous landmark.|Opened|Opening|Having opened|Being opened|這座橋 2010 年開放後，已成為著名地標。|橋是「被開放」，用過去分詞 Opened 開頭的分詞構句。
+P|Many universities now offer massive open online courses, or MOOCs, which anyone with an internet connection can join for free. When MOOCs first appeared around 2012, some predicted they would replace traditional universities. However, completion rates have proven to be very low; often fewer than 10 percent of those who sign up finish the course. Researchers have found that learners with a clear goal, such as earning a certificate for a job, are much more likely to complete their courses.|許多大學現在都開設大規模開放式線上課程（MOOCs），任何能上網的人都可以免費參加。MOOCs 在 2012 年左右出現時，有人預測它們會取代傳統大學。然而事實證明完課率非常低，報名的人往往不到一成會讀完。研究人員發現，有明確目標的學習者，例如想拿證書找工作的人，完成課程的機率高得多。
+R|What did some people predict about MOOCs?|They would replace traditional universities.|They would become very expensive.|They would disappear quickly.|They would be only for children.|有些人對 MOOCs 做了什麼預測？|文中提到：some predicted they would replace traditional universities。
+R|What problem do MOOCs have?|Low completion rates|Too many teachers|Slow internet connections|High fees|MOOCs 有什麼問題？|文中提到：completion rates have proven to be very low。
+R|Who is most likely to finish a MOOC?|Learners with a clear goal|Learners who join for fun|Students under 18|People who sign up late|誰最可能完成 MOOC？|文中提到：learners with a clear goal ... are much more likely to complete their courses。
+#10
+V|The government introduced strict rules to ______ the spread of the disease.|contain|obtain|retain|detain|政府實施嚴格規定以控制疾病傳播。|contain the spread＝控制擴散。detain 是拘留。
+V|There is ______ evidence that regular exercise improves mood.|compelling|competing|complaining|compiling|有強而有力的證據顯示規律運動能改善心情。|compelling evidence＝令人信服的證據。compiling 是編纂。
+V|The museum's collection ______ over 5,000 years of history.|spans|spins|spills|spoils|這座博物館的收藏橫跨五千多年歷史。|span＝橫跨（時間、空間）。spoil 是破壞。
+V|Many people are ______ about the impact of artificial intelligence on jobs.|concerned|concerted|conceited|concealed|許多人擔心人工智慧對工作的影響。|be concerned about＝擔心。conceited 是自負的。
+V|The scientist was awarded a prize in ______ of her research.|recognition|recognizing|reconciliation|recreation|這位科學家因研究受到肯定而獲獎。|in recognition of＝為表揚……。recreation 是娛樂。
+V|Traffic congestion is a ______ problem in large cities.|common|commons|comical|commuter|交通壅塞是大城市常見的問題。|a common problem＝常見問題。
+G|No sooner had the government announced the plan ______ protests began.|than|when|then|that|政府一宣布計畫，抗議就開始了。|文中提到：No sooner ... than ...。
+G|It is widely accepted that education ______ a key role in reducing poverty.|plays|play|playing|have played|普遍認為教育在減少貧窮上扮演關鍵角色。|education 是不可數名詞當主詞，動詞用 plays。
+G|______ more time, the researchers could have produced better results.|Given|Giving|To give|Having given|如果有更多時間，研究人員本可以做出更好的結果。|研究人員是「被給予」時間，用過去分詞 Given 表示條件。
+G|The book is aimed at readers ______ first language is not English.|whose|who|which|whom|這本書的讀者對象是母語不是英語的人。|first language 屬於 readers，用 whose。
+G|Should you require further information, ______ contact our office.|please|you please|to please|pleasing|如需更多資訊，請聯絡我們辦公室。|Should you require 是 If you should require 的倒裝；主要子句是祈使句 please contact。
+G|The proportion of renewable energy rose ______ 15% to 30% over the decade.|from|by|at|between|十年間再生能源的比例從 15% 增加到 30%。|from A to B＝從 A 到 B。
+P|The Mediterranean diet is based on the traditional eating habits of countries such as Greece and Italy. It emphasizes vegetables, fruits, whole grains, beans, nuts, and olive oil, with moderate amounts of fish and only small amounts of red meat. Numerous studies have linked this diet to a lower risk of heart disease and longer life. Researchers believe its benefits come not only from the food itself but also from the lifestyle that accompanies it, including shared meals and regular physical activity.|地中海飲食源自希臘、義大利等國的傳統飲食習慣。它以蔬菜、水果、全穀、豆類、堅果和橄欖油為主，適量吃魚，紅肉則只吃少量。許多研究發現，這種飲食與較低的心臟病風險和較長的壽命有關。研究人員認為，好處不只來自食物本身，也來自伴隨的生活方式，包括一起用餐和規律運動。
+R|Which food is eaten only in small amounts in this diet?|Red meat|Olive oil|Vegetables|Whole grains|這種飲食中哪一種食物只吃少量？|文中提到：only small amounts of red meat。
+R|What has the diet been linked to?|A lower risk of heart disease|Faster weight gain|Better eyesight|Higher stress levels|這種飲食和什麼有關？|文中提到：linked this diet to a lower risk of heart disease and longer life。
+R|According to researchers, where do the benefits come from?|Both the food and the lifestyle|Only olive oil|Only physical exercise|Expensive ingredients|根據研究人員，好處從何而來？|文中提到：not only from the food itself but also from the lifestyle that accompanies it。
