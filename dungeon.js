@@ -61,7 +61,7 @@ const figCls = f => f.fog ? ' mob fogb' : f.h ? ' dk dk-' + f.k : ' mob';
 const foeArt = (f, side) => f.fog ? FOG : f.mob ? mobSvg(f.mob, f.c1, f.c2) : bossArt(f.h, side);
 function bossArt(h, side) {
   const H = A().heroes(), bot = H[h] && H[h][3] && H[h][3].bot, y = bot ? 44 : 50, x = bot ? [50, 70] : [49, 71];
-  return `${ART0(H, side || 'r', 'atk', bot, h, { sk: ['#b9a5ee', '#7b66bd'] })}<svg class="dkE" viewBox="0 0 120 140" aria-hidden="true">${x.map(v => `<ellipse cx="${v}" cy="${y}" rx="9" ry="8" fill="#ff1744" opacity=".35"/><ellipse cx="${v}" cy="${y}" rx="5" ry="4.6" fill="#ff1744"/><circle cx="${v}" cy="${y}" r="1.9" fill="#fff3c4"/>`).join('')}<path d="M${x[0] - 8} ${y - 10}l14 5M${x[1] + 8} ${y - 10}l-14 5" stroke="#1a0010" stroke-width="3.4" stroke-linecap="round"/></svg>`;
+  return `${ART0(H, side || 'r', 'atk', bot, h, { sk: ['#b9a5ee', '#7b66bd'] }).replace(/<g class="hx-eN">.*?<\/g>/, '')}<svg class="dkE" viewBox="0 0 120 140" aria-hidden="true">${x.map(v => `<ellipse cx="${v}" cy="${y}" rx="9" ry="8" fill="#ff1744" opacity=".35"/><ellipse cx="${v}" cy="${y}" rx="5" ry="4.6" fill="#ff1744"/><circle cx="${v}" cy="${y}" r="1.9" fill="#fff3c4"/>`).join('')}<path d="M${x[0] - 8} ${y - 10}l14 5M${x[1] + 8} ${y - 10}l-14 5" stroke="#1a0010" stroke-width="3.4" stroke-linecap="round"/></svg>`;
 }
 
 /* ---------- 存檔 ---------- */
@@ -123,8 +123,8 @@ function sc(k) {
 }
 const todo = ks => ks.filter(k => !sv().p[k]).map(sc).filter(Boolean);
 /* __HXSK＝這張圖不加聖誕帽和圍巾：劇情裡黑化前後要是同一個樣子，剪影也才認得出來 */
-const vnArt = (w, p) => { const old = window.__HXSK; window.__HXSK = 1; try { return vnArt0(w, p); } finally { window.__HXSK = old; } };
-const vnArt0 = (w, p) => { const k = w.replace(/[!?]$/, ''); return k === 'fog' ? FOG : /!$/.test(w) ? bossArt(k, 'l') : window.HX_POSE ? window.HX_POSE(A().heroes(), k, p) : face(k); };
+const vnArt = (w, p, x) => { const old = window.__HXSK; window.__HXSK = 1; try { return vnArt0(w, p, x); } finally { window.__HXSK = old; } };
+const vnArt0 = (w, p, x) => { const k = w.replace(/[!?]$/, ''); return k === 'fog' ? FOG : window.HX_EXPR ? window.HX_EXPR(k, x, { H: A().heroes(), pose: p, dark: /!$/.test(w) }) : /!$/.test(w) ? bossArt(k, 'l') : window.HX_POSE ? window.HX_POSE(A().heroes(), k, p) : face(k); };
 /* 播放劇情；沒有劇情或對話系統沒載入時直接往下走，不會擋住遊戲 */
 function tell(L, then) {
   const end = () => { if (then) then(); }; if (!L.length || !window.HX_VN) return end();

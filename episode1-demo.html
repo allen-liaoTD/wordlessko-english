@@ -32,6 +32,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 <main id="end" hidden><h1 id="eh">弓箭，對準了梅拉。</h1><p id="ep">安娜為什麼會忘記自己的名字？<br>第 6 關，追上安娜！</p><button type="button" id="re">從頭再看一次</button><a href="./">去玩遊戲</a></main>
 <script src="hero-art.js"></script>
 <script src="hero-poses.js"></script>
+<script src="hero-expr.js"></script>
 <script src="dungeon-bg.js"></script>
 <script src="vn-dialogue.js"></script>
 <script src="dungeon.js"></script>
@@ -44,10 +45,9 @@ const $ = i => document.getElementById(i), NAME = { h0: '梅拉', h1: '亞瑟', 
 const fail = () => { $('end').hidden = false; $('eh').textContent = '動畫載入失敗'; $('ep').textContent = '請檢查網路，再重新整理一次。'; $('re').hidden = true; };
 let H, V; try { [H, V] = await Promise.all(['heroes', 'vn-scenes'].map(f => fetch(`data/${f}.json`).then(r => { if (!r.ok) throw Error(f); return r.json(); }))); } catch (e) { fail(); return; }
 H = Object.fromEntries(Object.entries(H).map(([k, h]) => [k, [h.name, h.price, h.desc, h.style || {}]]));
-window.HX_DAPI = { heroes: () => H, hero: () => 'h0' };                       // dungeon.js 畫黑化角色時要查角色表
 const FOE = { 1: ['slime', '史萊姆'], 2: ['bat', '蝙蝠'], 3: ['ghost', '小幽靈'], 4: ['shroom', '毒菇'] }, WORD = { 1: ['bread', '麵包'], 2: ['footprint', '腳印'], 3: ['silence', '安靜'], 4: ['wind', '風'], 5: ['protect', '守護'] };
 /* 交戰過場：遊戲裡這裡是答題，動畫用兩拍帶過 */
-const fight = n => { const [w, z] = WORD[n], a = V.scenes[`c1-${n}a`], hit = ['h0', `${w}！${z}！`, 'attack', 'l', 'hit']; return { ch: `第 ${n} 關`, title: '交戰', bg: 'c1', tone: a.tone, fog: a.fog, card: 700, lines: n === 5 ? [hit, ['h1!', '……！', 'idle', 'r', 'red']] : [[`foe${n}`, `${FOE[n][1]}擋住了去路！`, 'shake', 'r'], hit] }; };
+const fight = n => { const [w, z] = WORD[n], a = V.scenes[`c1-${n}a`], hit = ['h0', `${w}！${z}！`, 'attack/brave', 'l', 'hit']; return { ch: `第 ${n} 關`, title: '交戰', bg: 'c1', tone: a.tone, fog: a.fog, card: 700, lines: n === 5 ? [hit, ['h1!', '……！', 'idle', 'r', 'red']] : [[`foe${n}`, `${FOE[n][1]}擋住了去路！`, 'shake', 'r'], hit] }; };
 const L = [], CH = [];                                                       // 播放順序；每一章從第幾段開始
 CH.push(0); L.push({ ...V.scenes.op, ch: '第一部', card: 2600 });
 for (let n = 1; n <= 5; n++) { const a = V.scenes[`c1-${n}a`], b = V.scenes[`c1-${n}b`]; CH.push(L.length); L.push({ ...a, ch: `第 ${n} 關` }, fight(n), { ...b, ch: `第 ${n} 關・戰後` }); }
@@ -87,7 +87,7 @@ function start(from) {
   nx.onclick = () => { const i = HX_VN.at[0] + 1; if (i < L.length) HX_VN.to(i); else { HX_VN.close(); finish(); } };
   HX_VN.play(L, {
     ui: { top, bottom }, card: 1500, name: k => NAME[k] || (FOE[k.slice(3)] || ['', ''])[1], bg: HX_DGBG.full,
-    art: (w, p) => { const k = w.replace(/[!?]$/, ''); return /^foe/.test(k) ? HX_DG.mobSvg(FOE[k.slice(3)][0], '#4caf50', '#b9f6ca') : /!$/.test(w) ? HX_DG.art({ h: k }, 'l') : HX_POSE(H, k, p); },
+    art: (w, p, x) => { const k = w.replace(/[!?]$/, ''); return /^foe/.test(k) ? HX_DG.mobSvg(FOE[k.slice(3)][0], '#4caf50', '#b9f6ca') : HX_EXPR(k, x, { H, pose: p, dark: /!$/.test(w) }); },
     cue: k => { if (CUE[k]) CUE[k](); },
     scene: si => { const c = chap(si); top.querySelectorAll('[data-c]').forEach((b, i) => b.setAttribute('aria-current', i === c)); nx.textContent = si + 1 < L.length ? '下一段' : '看結尾'; },
     auto: on => { pl.innerHTML = on ? STOP + '暫停' : PLAY + '自動播放'; pl.setAttribute('aria-label', on ? '暫停' : '自動播放'); },

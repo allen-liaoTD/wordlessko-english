@@ -13,6 +13,8 @@ html.vnOn{overflow:hidden}
 .vnC .fig.dk::before{inset:4% 2% 0}
 .vnC.say .fig{animation:vnTalk 2.6s ease-in-out infinite}.vnC.in .fig{animation:vnInL .35s ease-out}.vnC.r.in .fig{animation-name:vnInR}
 .vnC.p-attack .fig{animation:vnLunge .5s ease-out}.vnC.r.p-attack .fig{animation-name:vnLungeR}.vnC.p-win .fig{animation:vnHop .5s ease-out}.vnC.p-hurt .fig{animation:vnHurt .45s ease-out}.vnC.r.p-hurt .fig{animation-name:vnHurtR}.vnC.p-lose .fig{animation:vnLose .6s ease-out}
+/* 表情的小動作（只動一下）：驚訝跳一下、害怕發抖 */
+.vnC.x-surprised .fig{animation:vnHop .4s ease-out}.vnC.x-scared .fig{animation:vnShiver .5s linear}
 .vnC.in.dark .fig{animation:vnRise .9s ease-out}.vnC.in.sil .fig{animation:vnRise 1.4s ease-out}.vnC.out{opacity:0;transform:translateY(-3%) scale(.94);filter:brightness(2) blur(3px);transition:opacity .7s,transform .7s,filter .7s}
 .vnC.sil,.vnC.sil.say{filter:brightness(0) drop-shadow(0 0 7px #cfd3e6)}
 /* 演出效果。霧＝三層漸層慢慢飄；閃光都只閃一次 */
@@ -22,7 +24,7 @@ html.vnOn{overflow:hidden}
 .vnFog i{position:absolute;left:-60%;width:220%;height:46%;border-radius:50%;background:radial-gradient(closest-side,rgba(150,152,182,.62),rgba(108,108,146,.34) 55%,transparent);animation:vnFogA 13s ease-in-out infinite alternate}.vnFog i:nth-child(1){bottom:8%}.vnFog i:nth-child(2){bottom:26%;opacity:.7;animation-duration:19s;animation-direction:alternate-reverse}.vnFog i:nth-child(3){top:2%;opacity:.45;animation-duration:23s}
 .vnFx{z-index:4;opacity:0}.vnFx.red{background:radial-gradient(ellipse at 50% 55%,rgba(255,30,60,.12) 20%,rgba(190,0,40,.78));animation:vnFlash 1s ease-out}.vnFx.white{background:#fff;animation:vnFlash .8s ease-out}
 .vnFx.hit{background:linear-gradient(115deg,transparent 47%,#fff 49.5%,#ffe9a0 50.5%,transparent 53%);animation:vnSlash .5s ease-out}
-.vn .dkE{transition:opacity 1.3s ease-in}.vn.noeye .dkE{opacity:0}.vnC.dark.in .dkE,.vn.eyes .dkE{animation:vnEye 1.5s ease-out}
+.vnC.dark.in .dkE,.vn.eyes .dkE{animation:vnEye 1.5s ease-out}
 .dbg-castle path[fill="#ffd98a"]{transition:opacity .5s}.vn.lights .dbg-castle path[fill="#ffd98a"]{opacity:.06}.vn.lights .dbg-castle path:nth-of-type(2n){transition-delay:.5s}.vn.lights .dbg-castle path:nth-of-type(3n){transition-delay:1s}
 .vnPetal::before{content:'';position:absolute;top:22%;left:66%;width:22px;height:17px;border-radius:80% 10% 80% 20%;background:linear-gradient(135deg,#ff6b8b,#b3123c);opacity:0}.vnPetal{z-index:2}.vnPetal.go::before{animation:vnPetal 4.2s ease-in-out forwards}
 /* 旁白說話時兩邊都會變暗；紅眼亮起的那句要看得清楚 */
@@ -39,7 +41,7 @@ html.vnOn{overflow:hidden}
 .vnN{position:absolute;top:calc(-17px*var(--z));left:14px;padding:0 18px;border-radius:999px;border:1.5px solid var(--c);background:#1a1233;color:var(--c);font-size:calc(16px*var(--z));line-height:calc(32px*var(--z));font-weight:800;letter-spacing:.06em;white-space:nowrap;text-shadow:0 0 10px var(--c);box-shadow:0 0 14px -2px var(--c)}.vnN.r{left:auto;right:14px}.vnN[hidden]{display:none}
 .vnV{position:absolute;right:18px;bottom:11px;border:7px solid transparent;border-top:9px solid #ffd98a;border-bottom:0;opacity:0;text-decoration:none}.vn.done .vnV{opacity:1;animation:vnTip .9s ease-in-out infinite}
 .vn.shake .vnSt,.vn.shake .vnBg{animation:vnShake .45s linear}
-@keyframes vnFlash{0%{opacity:0}18%{opacity:.85}100%{opacity:0}}@keyframes vnSlash{0%{opacity:0;transform:translateX(-40%)}30%{opacity:1}100%{opacity:0;transform:translateX(40%)}}@keyframes vnEye{0%{opacity:0}35%{opacity:1;filter:drop-shadow(0 0 16px #ff1744) brightness(1.9)}100%{opacity:1}}
+@keyframes vnShiver{0%,100%{transform:none}15%,45%,75%{transform:translateX(-1.2%)}30%,60%,90%{transform:translateX(1.2%)}}@keyframes vnFlash{0%{opacity:0}18%{opacity:.85}100%{opacity:0}}@keyframes vnSlash{0%{opacity:0;transform:translateX(-40%)}30%{opacity:1}100%{opacity:0;transform:translateX(40%)}}@keyframes vnEye{0%{opacity:0}35%{opacity:1;filter:drop-shadow(0 0 16px #ff1744) brightness(1.9)}100%{opacity:1}}
 @keyframes vnFogA{from{transform:translateX(-12%)}to{transform:translateX(12%)}}@keyframes vnPetal{0%{opacity:0;transform:none}12%{opacity:1}30%{transform:translate(-60px,90px) rotate(120deg)}60%{transform:translate(-10px,210px) rotate(260deg)}90%{opacity:1}100%{opacity:1;transform:translate(-70px,330px) rotate(400deg)}}
 @keyframes vnCut{0%{opacity:1}100%{opacity:0}}@keyframes vnCardA{0%{opacity:1}70%{opacity:1}100%{opacity:0}}@keyframes vnCardT{0%{opacity:0;transform:translateY(12px)}28%{opacity:1;transform:none}100%{opacity:1}}
 @keyframes vnHurt{25%{transform:translateX(-6%) rotate(-3deg)}55%{transform:translateX(3%)}}@keyframes vnHurtR{25%{transform:translateX(6%) rotate(3deg)}55%{transform:translateX(-3%)}}@keyframes vnLose{from{transform:translateY(-4%)}60%{transform:translateY(1.5%)}}@keyframes vnRise{from{transform:translateY(9%) scale(.93);opacity:0}}

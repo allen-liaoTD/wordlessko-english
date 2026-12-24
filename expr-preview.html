@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>角色表情總覽｜詞窮必敗</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="dungeon.css">
+<style>
+:root{--bg:#fff7ec;--card:#fff;--ink:#3b2416;--sub:#7a5a44;--line:#f0d9bf;--on:#d9480f}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1410;--card:#5a4636;--ink:#fff3e4;--sub:#d9bfa8;--line:#6b5443;--on:#d9480f}}
+*{box-sizing:border-box}html{scroll-padding-top:128px}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,sans-serif}
+header{padding:18px 16px 8px;max-width:980px;margin:auto}h1{margin:0;font-size:25px}header p{margin:4px 0 0;color:var(--sub);font-size:15px;line-height:1.6}header a{color:inherit;font-weight:700}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 12px}nav>div{display:flex;gap:6px;overflow-x:auto;max-width:956px;margin:auto;scrollbar-width:none}nav>div+div{margin-top:7px}nav>div::-webkit-scrollbar{display:none}
+button{font:inherit;color:inherit;cursor:pointer}nav button{flex:none;min-height:44px;padding:0 13px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-weight:700;font-size:15px}nav .m{flex:1}nav button[aria-pressed=true]{background:var(--on);border-color:var(--on);color:#fff}button:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+main{max-width:980px;margin:auto;padding:6px 12px 40px}h2{font-size:20px;margin:20px 2px 9px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:9px}
+.c{border:1.5px solid var(--line);border-radius:15px;background:var(--card);padding:7px 4px 8px;text-align:center;width:100%}.c b{display:block;font-size:15px;line-height:1.35}.c .fig{height:132px;position:relative}.c .fig>svg{height:100%;width:100%;display:block}
+.c .fig.dk>svg.dkE{width:100%;height:100%}
+.face .fig{overflow:hidden;height:auto;aspect-ratio:1;border-radius:10px}.face .fig>svg,.face .fig.dk>svg.dkE{position:absolute;inset:auto;margin:0;left:-26%;top:-8%;width:152%;height:auto;aspect-ratio:120/140}
+dialog{border:0;border-radius:22px;padding:18px;width:min(360px,calc(100vw - 32px));background:var(--card);color:var(--ink);text-align:center}dialog::backdrop{background:rgba(20,10,5,.65)}dialog .fig{height:min(340px,55vh);position:relative}dialog .fig>svg{width:100%;height:100%}dialog b{display:block;font-size:20px;margin-bottom:12px}dialog button{width:100%;min-height:48px;border:0;border-radius:14px;background:var(--on);color:#fff;font-weight:700;font-size:16px}
+</style>
+</head>
+<body>
+<header><h1>角色表情總覽</h1><p>13 隻角色，每隻 10 種表情，加上劇情用的 5 種。點圖片可以放大。<br><a href="episode1-demo.html">看第一部動畫</a></p></header>
+<nav><div id="mode" role="group" aria-label="顯示方式"></div><div id="pick" role="group" aria-label="選擇"></div></nav>
+<main id="out"></main>
+<dialog id="big" aria-labelledby="bn"><div id="bp"></div><b id="bn"></b><button type="button" id="bx">關閉</button></dialog>
+<script src="hero-art.js"></script>
+<script src="hero-poses.js"></script>
+<script src="hero-expr.js"></script>
+<script>
+(async () => {
+'use strict';
+const $ = i => document.getElementById(i); let H = HX_POSE.heroes;
+try { const r = await fetch('data/heroes.json'); if (r.ok) H = Object.fromEntries(Object.entries(await r.json()).map(([k, h]) => [k, [h.name, h.price, h.desc, h.style || {}]])); } catch (e) {}
+const ks = Object.keys(HX_POSE.heroes), nm = k => HX_POSE.heroes[k][0].split(' ')[0], X = HX_EXPR.list, ALL = X.concat(HX_EXPR.extra), xn = Object.fromEntries(ALL);
+let by = 'hero', face = true;
+const fig = (k, x) => `<div class="fig${/corrupted|hollow/.test(x) ? ' dk dk-hard' : ''}">${HX_EXPR(k, x, { H })}</div>`;
+const card = (k, x, t) => `<button type="button" class="c" data-k="${k}" data-x="${x}" aria-label="放大：${nm(k)} ${xn[x]}">${fig(k, x)}<b>${t}</b></button>`;
+function show() {
+  $('mode').innerHTML = [['hero', '看角色', by === 'hero'], ['expr', '比表情', by === 'expr'], ['face', face ? '臉部特寫' : '全身', face]].map(([v, t, on]) => `<button type="button" class="m" data-m="${v}" aria-pressed="${on}">${t}</button>`).join('');
+  $('pick').innerHTML = (by === 'hero' ? ks.map(k => [k, nm(k)]) : ALL).map(([v, t]) => `<button type="button" data-go="${v}">${t}</button>`).join('');
+  $('out').className = face ? 'face' : '';
+  $('out').innerHTML = by === 'hero' ? ks.map(k => `<section id="s-${k}"><h2>${nm(k)}</h2><div class="g">${ALL.map(([x, t]) => card(k, x, t)).join('')}</div></section>`).join('') : ALL.map(([x, t]) => `<section id="s-${x}"><h2>${t}</h2><div class="g">${ks.map(k => card(k, x, nm(k))).join('')}</div></section>`).join('');
+}
+$('mode').onclick = e => { const m = e.target.closest('[data-m]'); if (!m) return; if (m.dataset.m === 'face') face = !face; else by = m.dataset.m; show(); };
+$('pick').onclick = e => { const b = e.target.closest('[data-go]'); if (b) $('s-' + b.dataset.go).scrollIntoView(); };
+$('out').onclick = e => { const c = e.target.closest('.c'); if (!c) return; const { k, x } = c.dataset; $('bp').innerHTML = fig(k, x); $('bn').textContent = nm(k) + '・' + xn[x]; $('big').showModal(); };
+$('bx').onclick = () => $('big').close(); $('big').onclick = e => { if (e.target === $('big')) $('big').close(); };
+show();
+})();
+</script>
+</body>
+</html>
