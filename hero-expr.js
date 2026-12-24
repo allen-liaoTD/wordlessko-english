@@ -72,7 +72,7 @@ function draw(hk, expr, o) {
     if (!p.bot) p.acc = '<!--A-->' + p.acc.replace(/<path d="M42 42q7-5 13 0M65 42[^>]*>/, '') + '<!--B-->';
   } });
   if (!s.includes('<!--H-->')) return s;                                                                  // 作者自訂、拆不開的角色：用原圖
-  const idle = !/<g transform="[^"]*"><!--h-->/.test(s), pose = s.match(/<g transform="([^"]*)"><g transform="([^"]*)"><!--h-->/), face = x => `<g class="hx-face" data-expr="${expr}">${x}</g>`;
+  const idle = (o.pose || 'idle') === 'idle', pose = s.match(/<g transform="([^"]*)"><g transform="([^"]*)">(?:\s*<(?:path|circle|line)[^>]*>)*\s*<!--h-->/), face = x => `<g class="hx-face" data-expr="${expr}">${x}</g>`;
   /* 其他動作自帶的表情在 H～A 之間、B 之後（到頭部群組結束），一起清掉 */
   if (bot) s = idle ? s.replace('<!--H-->', () => face(under) + end) : s.replace(/<!--H-->.*?<\/g>/s, () => face(under) + end + '</g>');
   else { s = s.replace(/<!--H-->.*?<!--A-->/s, () => face(under)); s = idle ? s.replace('<!--B-->', () => over + end) : s.replace(/<!--B-->.*?<\/g>/s, () => over + end + '</g>'); }
