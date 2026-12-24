@@ -136,6 +136,7 @@ function start(id, n) {
     hpx: Math.round(hp0 * cfg().bless.hp.v / 100 * cnt(id, 'hp')), pot: cfg().bless.pot.v * cnt(id, 'pot') };
   const lv = { mob: 0, hard: 2, xhard: 3, hell: 4 }[f.k];   // 頭上的難度牌子跟怪物級數一致
   A().start(dg, { n: f.name, h: f.h || '', f: 'fr0', ai: 1, lv: n, diff: lv, hp: f.hp, mx: f.hp, mode: 'atk', ef: {}, pn: f.T.potions, fl: f.k === 'mob' ? 1 : 0, sh: f.aff.includes('shield') ? pick2(cfg().affixes.shield.layers, f) : 0, art: foeArt(f, 'r'), cls: figCls(f) }, cfg().bless.shield.v * cnt(id, 'shield'), talkInit(dg));
+  if (dg.egg) setTimeout(() => { const g = A().bt(); if (g && g.dg === dg && !g.over) A().render(); }, LINE_MS + 20);   // 準時換到第二句
 }
 const pick2 = (a, f) => a[f.T.strong ? 1 : 0];
 /* 中文意思拆開比對：選項裡不放跟正解同義的字（例如「那麼」和「那麼（口語）」） */
@@ -261,5 +262,5 @@ const MOB = {
 };
 const mobSvg = (k, a, b) => `<svg viewBox="0 0 120 140" aria-hidden="true"><ellipse cx="60" cy="131" rx="36" ry="6" fill="rgba(0,0,0,.25)"/>${(MOB[k] || MOB.slime)(a, b)}</svg>`;
 
-window.HX_DG = { next, answer, hit, atk, miss, settle, merge, view, result, title, bar, talkH, egg, story, start, floors, words, foe, tier, starsOf, choose, offers, mobSvg, mobs: Object.keys(MOB) };
+window.HX_DG = { next, answer, hit, atk, miss, settle, merge, view, result, title, bar, talkH, egg, story, start, floors, words, foe, tier, starsOf, choose, offers, mobSvg, art: foeArt, cls: figCls, face, mobs: Object.keys(MOB) };   // art／cls／face 給 dungeon-preview.html 用
 })();
