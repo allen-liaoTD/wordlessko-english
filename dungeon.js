@@ -97,12 +97,12 @@ function egg(f) {
   return L.find(x => x.b === b && x.h === h) || L.find(x => x.b === b && x.h === '*') || (b === 'h0' ? L.find(x => x.id === 'E42') : null) || null;
 }
 const LINE_MS = 2800;
-/* 開場對話在倒數之前播，不佔答題時間；回傳要多等的毫秒數。沒有彩蛋的 Boss 只在倒數時放一句登場臺詞 */
+/* 開場對話在倒數之前播，不佔答題時間；回傳要多等的毫秒數。沒有彩蛋的 Boss 放一句登場臺詞；都播完才接 Boss 進場動畫 */
 function talkInit(d) {
   const f = d.f; if (f.mob) return 0; const g = egg(f); d.egg = g;
   if (g) { d.talk = [[f.name, g.open[0], 'r'], [who(g.h), g.open[1], 'l']]; return LINE_MS * 2; }
   let t = ''; try { t = window.HX_VOICE && HX_VOICE.line ? HX_VOICE.line(A().hero(), 'enter') : ''; } catch (err) {}
-  if (t) { d.talk = [[who(A().hero()), t, 'l']]; d.solo = 1; } return 0;
+  if (t) { d.talk = [[who(A().hero()), t, 'l']]; return LINE_MS; } return 0;
 }
 /* 氣泡疊在對戰圖上面（絕對定位），題目和選項的位置完全不受影響 */
 function talkH(g) {
@@ -262,5 +262,8 @@ const MOB = {
 };
 const mobSvg = (k, a, b) => `<svg viewBox="0 0 120 140" aria-hidden="true"><ellipse cx="60" cy="131" rx="36" ry="6" fill="rgba(0,0,0,.25)"/>${(MOB[k] || MOB.slime)(a, b)}</svg>`;
 
-window.HX_DG = { next, answer, hit, atk, miss, settle, merge, view, result, title, bar, talkH, egg, story, start, floors, words, foe, tier, starsOf, choose, offers, mobSvg, art: foeArt, cls: figCls, face, mobs: Object.keys(MOB) };   // art／cls／face 給 dungeon-preview.html 用
+/* Boss 關進場動畫用的標籤：種類（小怪／精英／魔王）、詞綴、AI 難度 */
+function vs(d) { const f = d.f, z = zone(d.id), c = cfg().affixes; const lab = { mob: '小怪', hard: '精英', xhard: '魔王', hell: '大魔王' }[f.k];
+  return { tag: `${z.icon} ${z.label}・第 ${d.n} 關`, ai: { mob: '簡單', hard: '困難', xhard: '極難', hell: '地獄' }[f.k] || '', tags: [[f.fog ? '最終魔王' : lab, f.k === 'hard' ? 'elite' : f.k === 'mob' ? '' : 'boss'], ...f.aff.map(k => [`${c[k].icon} ${c[k].name}`, ''])] }; }
+window.HX_DG = { next, vs, answer, hit, atk, miss, settle, merge, view, result, title, bar, talkH, egg, story, start, floors, words, foe, tier, starsOf, choose, offers, mobSvg, art: foeArt, cls: figCls, face, mobs: Object.keys(MOB) };   // art／cls／face 給 dungeon-preview.html 用
 })();
