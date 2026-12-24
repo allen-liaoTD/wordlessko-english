@@ -402,6 +402,7 @@ body.btOn header,body.lvOn header{display:none}body.btOn main,body.lvOn main{pad
 .nbQ{display:flex;align-items:center;gap:8px}.nbQ .tt{flex:1;min-width:0}.nbQ .xp{flex:none;text-align:right}.nbQ .xp button{min-height:40px;padding:2px 12px}.nbQ.box{background:#fff7db;color:#3b2a05}.nbQ.box .note{color:#6b5310}.nbP{display:block;height:7px;margin:6px 0 2px;border-radius:4px;background:rgba(0,0,0,.1);overflow:hidden}.nbP i{display:block;height:100%;background:#2f9e5b}
 </style>
 <link rel="stylesheet" href="dungeon.css">
+<link rel="stylesheet" href="vn-dialogue.css">
 <link rel="stylesheet" href="xmas.css">
 <link rel="stylesheet" href="gacha.css">
 </head>
@@ -442,6 +443,8 @@ body.btOn header,body.lvOn header{display:none}body.btOn main,body.lvOn main{pad
 <div class="toast" id="toast"></div><div id="pops" aria-live="polite"></div><div id="tutHole" hidden></div><div id="tut" role="dialog" aria-modal="false" aria-labelledby="tutT" hidden></div><span id="buildTag" title="頁面版本">v2.36</span>
 <script src="cross-leaderboard.js"></script>
 <script src="hero-art.js"></script>
+<script src="dungeon-bg.js"></script>
+<script src="vn-dialogue.js"></script>
 <script src="dungeon.js"></script>
 <script src="word-report.js"></script>
 <script src="guest-battle.js"></script>
@@ -1195,7 +1198,7 @@ function heroTap(btn){const now=Date.now();heroTaps=heroTaps.filter(t=>now-t<250
   const talkMs=Math.max(1100,en.length*(own?230:75));setTimeout(()=>{if(btn.isConnected)btn.classList.remove('talk')},talkMs);
   heroT=setTimeout(()=>{if(btn.isConnected)btn.className='fig herob';if(bub&&bub.isConnected)bub.hidden=true},talkMs+2200)}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#heroB');if(b)heroTap(b)});
-function go(v){if(v==='admin'&&!STAGE){location.href=hxRel('admin.html');return}if(BT&&BT.dg&&BT.over)BT=null;if(v==='quiz'&&view!=='quiz'&&!qz)qzTab='dg';skClose();if(window.HX_BAG)HX_BAG.leave();view=v;window.scrollTo(0,0);render()}
+function go(v){if(window.HX_VN)HX_VN.close();if(v==='admin'&&!STAGE){location.href=hxRel('admin.html');return}if(BT&&BT.dg&&BT.over)BT=null;if(v==='quiz'&&view!=='quiz'&&!qz)qzTab='dg';skClose();if(window.HX_BAG)HX_BAG.leave();view=v;window.scrollTo(0,0);render()}
 /* v2.20：可拖曳的回首頁浮動按鈕；答題與主畫面隱藏，放開後吸附左右邊並記住高度 */
 /* 懸浮鈕看情境：對戰、關卡中和主畫面＝靜音鈴鐺（bgm.js）；其他頁面＝房子，點開選「靜音」或「回主畫面」 */
 function fhSync(){const c=document.body.classList,lv=!!document.querySelector('#main .lvTop'),hide=view==='home'||c.contains('btOn')||lv||!nick(),b=$('floatHome');c.toggle('lvOn',lv);c.toggle('fhOn',!hide);if(b){b.hidden=hide;if(hide)fhMenu(false)}}
@@ -2709,7 +2712,7 @@ function btFx(type,who,dmg){btAnimSet(type==='atk'&&who==='me'?'attack':(type===
   else{src.classList.remove('lunge');void src.offsetWidth;src.classList.add('lunge');setTimeout(()=>src.classList.remove('lunge'),600)}
   setTimeout(()=>{if(dst){dst.classList.remove('hit');void dst.offsetWidth;dst.classList.add('hit');btFloat(who==='me'?'opp':'me',dmg);if(hk==='h9'){const w=document.createElement('span');w.className='plus splash';w.textContent='💦';dst.appendChild(w);setTimeout(()=>w.remove(),900)}}},sh?450:250)}catch(e){console.warn('btFx',e)}},30)}
 /* 戰場背景：自己裝備的背景；真人對戰用等級較高那個人的背景 */
-function btBg(){const me=level(st.xp),o=BT&&BT.opp;const k=o&&!BT.bot&&o.lv>me&&o.b?o.b:st.eq.b;return bgSvg(BGS[k]?k:'b0').replace('<svg class="bg"','<svg class="abg"')}
+function btBg(){if(BT&&BT.dg&&window.HX_DGBG)return HX_DGBG.arena(BT.dg.id);/* 劇情闖關：每個副本有自己的背景 */const me=level(st.xp),o=BT&&BT.opp;const k=o&&!BT.bot&&o.lv>me&&o.b?o.b:st.eq.b;return bgSvg(BGS[k]?k:'b0').replace('<svg class="bg"','<svg class="abg"')}
 /* 對手是誰：對戰中不顯示，結束才公開（真人／AI 難度／練習） */
 const btKind=()=>!BT?'':BT.bot?(BT.opp&&BT.opp.ai?'AI・'+BOT[BT.bot][0]:'練習・'+BOT[BT.bot][0]):'真人';
 let btHistOpen=false,btHistTab='match',btWEdit='';

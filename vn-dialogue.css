@@ -1,0 +1,31 @@
+/* 劇情對話（vn-dialogue.js）。--z＝玩家設定的字型倍數 */
+.vn{position:fixed;inset:0;z-index:95;overflow:hidden;overflow:clip;display:flex;flex-direction:column;background:#120b22;color:#fff;cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;outline:0;font-family:"Noto Sans TC",system-ui,sans-serif;animation:vnFade .3s}
+html.vnOn{overflow:hidden}
+.vnBg,.vnBg svg{position:absolute;inset:0;width:100%;height:100%}.vnBg::after{content:'';position:absolute;inset:0;background:linear-gradient(rgba(10,6,24,.38),transparent 22%,transparent 55%,rgba(10,6,24,.5))}
+.vnTop{position:relative;z-index:3;flex:none;display:flex;justify-content:space-between;align-items:flex-start;gap:8px;padding:max(10px,env(safe-area-inset-top)) 10px 0}
+.vnCh{min-width:0;padding:5px 13px 6px;border-radius:13px;background:rgba(14,10,30,.62);line-height:1.35}.vnCh b{display:block;font-size:calc(12px*var(--z));color:#ffd98a;font-weight:700}.vnCh span{display:block;font-size:calc(15px*var(--z));font-weight:700}
+.vn .vnSkip{flex:none;min-height:46px;padding:0 15px;border-radius:999px;border:1.5px solid rgba(255,255,255,.65);background:rgba(14,10,30,.72);color:#fff;font:700 calc(14px*var(--z))/1 "Noto Sans TC",system-ui,sans-serif;white-space:nowrap;cursor:pointer}.vnSkip i{font-style:normal;font-size:.72em;letter-spacing:-.12em}.vnSkip:focus-visible{outline:3px solid #ffd34d;outline-offset:2px}
+/* 立繪：說話的人放大變亮，另一個縮小變暗 */
+.vnSt{position:relative;z-index:1;flex:1;min-height:0;width:100%;max-width:720px;margin:0 auto}
+.vnC{position:absolute;bottom:0;height:min(100%,340px);aspect-ratio:120/140;max-width:62%;transform-origin:50% 100%;transform:scale(.86);filter:brightness(.5) saturate(.75);transition:transform .28s ease,filter .28s ease}
+.vnC.l{left:-3%}.vnC.r{right:-3%}.vnC.say{transform:scale(1);filter:brightness(1.05);z-index:2}
+.vnC .fig{position:absolute;inset:0;width:auto;height:auto;margin:0;padding:0;background:none;border-radius:0}.vnC .fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.vnC.r .fig svg{transform:scaleX(-1)}
+.vnC .fig.dk::before{inset:4% 2% 0}
+.vnC.say .fig{animation:vnTalk 2.6s ease-in-out infinite}.vnC.in .fig{animation:vnInL .35s ease-out}.vnC.r.in .fig{animation-name:vnInR}
+.vnC.p-attack .fig{animation:vnLunge .5s ease-out}.vnC.r.p-attack .fig{animation-name:vnLungeR}.vnC.p-win .fig{animation:vnHop .5s ease-out}
+.vnC.sil,.vnC.sil.say{filter:brightness(0) drop-shadow(0 0 7px #cfd3e6)}
+/* 毛玻璃對話框：高度固定，換句時不會跳 */
+.vnBox{position:relative;z-index:3;flex:none;box-sizing:border-box;width:calc(100% - 20px);max-width:720px;height:calc(146px*var(--z));margin:0 auto calc(12px + env(safe-area-inset-bottom));padding:calc(25px*var(--z)) 18px 12px;border-radius:18px;border:1px solid rgba(255,255,255,.3);background:linear-gradient(160deg,rgba(30,22,58,.8),rgba(12,8,28,.88));-webkit-backdrop-filter:blur(14px) saturate(1.3);backdrop-filter:blur(14px) saturate(1.3);box-shadow:0 8px 30px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.18)}
+.vnT,.vnA{margin:0}.vnT{font-size:calc(17px*var(--z));line-height:1.6;font-weight:500;text-shadow:0 1px 2px rgba(0,0,0,.6);overflow-wrap:anywhere}.vnT i{font-style:normal;color:transparent;text-shadow:none}.vnBox.nar .vnT{color:#e9e2ff;text-align:center}
+.vnA{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.vnN{position:absolute;top:calc(-17px*var(--z));left:14px;padding:0 18px;border-radius:999px;border:1.5px solid var(--c);background:#1a1233;color:var(--c);font-size:calc(16px*var(--z));line-height:calc(32px*var(--z));font-weight:800;letter-spacing:.06em;white-space:nowrap;text-shadow:0 0 10px var(--c);box-shadow:0 0 14px -2px var(--c)}.vnN.r{left:auto;right:14px}.vnN[hidden]{display:none}
+.vnV{position:absolute;right:18px;bottom:11px;border:7px solid transparent;border-top:9px solid #ffd98a;border-bottom:0;opacity:0;text-decoration:none}.vn.done .vnV{opacity:1;animation:vnTip .9s ease-in-out infinite}
+.vn.shake .vnSt,.vn.shake .vnBg{animation:vnShake .45s linear}
+@keyframes vnFade{from{opacity:0}}@keyframes vnTip{50%{transform:translateY(4px)}}@keyframes vnTalk{50%{transform:translateY(-1.2%)}}
+@keyframes vnInL{from{transform:translateX(-22%);opacity:0}}@keyframes vnInR{from{transform:translateX(22%);opacity:0}}
+@keyframes vnLunge{35%{transform:translateX(9%)}}@keyframes vnLungeR{35%{transform:translateX(-9%)}}@keyframes vnHop{30%{transform:translateY(-7%)}60%{transform:none}80%{transform:translateY(-2.5%)}}
+@keyframes vnShake{20%{transform:translate(-7px,3px)}40%{transform:translate(6px,-3px)}60%{transform:translate(-5px,2px)}80%{transform:translate(4px,-1px)}}
+@media(max-width:350px){.vnBox{height:calc(158px*var(--z));padding-left:14px;padding-right:14px}.vnT{font-size:calc(16px*var(--z))}}
+@media(prefers-reduced-motion:reduce){.vn,.vn *{animation:none!important;transition:none!important}}
+/* 重看劇情的清單 */
+.dgRe{display:grid;gap:8px;margin:0;overflow:auto;min-height:0}.dgRe button{min-height:50px;text-align:start;font-size:15px;line-height:1.35}.dgRe small{display:block;font-size:12.5px}
