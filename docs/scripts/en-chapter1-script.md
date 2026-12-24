@@ -1,7 +1,9 @@
-# 英文版・第一章完整分鏡劇本：王城遠征隊
+# 英文版・第一章第一幕完整分鏡劇本：王城遠征隊
 
 > 範圍：序幕＋第 1～15 關＋章末彩蛋。這份是劇本，還沒接進遊戲。
 > 日文版平行劇本：[jp-chapter1-script.md](jp-chapter1-script.md)｜短台詞配音表：[voice-lines-master.md](voice-lines-master.md)
+>
+> **2026-12-24 更新**：每一章固定在第 50 關完結，所以這份是第一章的**第一幕**，後面的關卡大綱在 [chapter-50-structure.md](chapter-50-structure.md)。
 
 - [1. 怎麼讀這份劇本](#1-怎麼讀這份劇本)
 - [2. 第一章在演什麼](#2-第一章在演什麼)
@@ -612,14 +614,14 @@
 | 02 | 旁白 | — | — | 燈塔亮著，一次都沒有閃。 | The lighthouse was shining. It never blinked, not once. |
 | 03 | 墮落・瑪莉亞 `h9!` | 右 | `idle` | 啦……啦……下一句，是什麼？ | [eerie singing] La... la... [whispers] What comes next? |
 | 04 | 克洛 `h10` | 左 | `idle` | 撐住。很吵的人，已經上路了。 | [calm] Hold on. The noisy one is on the way. |
-| 05 | 旁白 | — | — | 第一章　完 | End of Chapter One. |
+| 05 | 旁白 | — | — | 第一幕　完 | End of Act One. |
 
 ---
 
 ## 5. 接進遊戲時要注意
 
 1. **序幕和第 1～5 關**：以分支 `claude/vn-story-bg-voice` 的 `data/vn-scenes.json` 為準，補上英文配音。中文只動了 4 句超過 25 字的旁白（拆成兩句或縮短）：序幕 3 句、第 3 關戰後 1 句。
-2. **Boss 和小怪**：照 `data/dungeon.json` 現在的規則寫的（第 5、15 關亞瑟，第 10 關安娜），不用改關卡資料。
+2. **Boss 和小怪**：第 5、15 關亞瑟，第 10 關安娜，跟分支 `claude/vn-story-bg-voice` 的 `data/dungeon.json` 一致。**main 目前還是舊順序**（第 5、15 關安娜，第 10 關亞瑟），合併那個分支後才會對上。
 3. **章末彩蛋 `c1-end`**：背景要換成港灣城，所以是獨立一段。現在的程式只認得 `a`（開場）和 `b`（戰後），接的時候要讓它接在 `c1-15b` 後面播。
 4. **夜晚**：`c1` 背景只有白天。第 6～9 關是晚上，建議加一層深藍色濾鏡；不加也能播，只是氣氛差一點。
 5. **黑化角色的動作**：目前黑化圖只有一個姿勢，表格裡的 `lose` 等動作先寫好，等有圖再用。
