@@ -39,7 +39,7 @@ if (!window.HX_POSE) return;
 const K = HX_POSE.kit, G = '#fbbf24', D = '#92400e';
 const SKINS = {
   /* 財神國王：官帽＋長鬚＋金元寶紅袍，手拿玉如意 */
-  cny_h8: { hk: 'h8', name: '黃金國王・財神駕到', ov: { c1: '#b3121d', c2: '#ef4444', hair: '#2a1a12', cape: '#7a0d16', em: G, acc: '' }, meta: { a: 4, atk: 'cast', fx: 'gold', em: 'gold', my: 67 },
+  cny_h8: { hk: 'h8', name: '亞歷山大・財神駕到', ov: { c1: '#b3121d', c2: '#ef4444', hair: '#2a1a12', cape: '#7a0d16', em: G, acc: '' }, meta: { a: 4, atk: 'cast', fx: 'gold', em: 'gold', my: 67 },
     mod(p) {
       p.back = p.back + `<path d="M36 122q24 8 48 0" stroke="${G}" stroke-width="3" fill="none"/>`;
       p.torso += `<path d="M39 76q21-10 42 0l-5 8q-16-6-32 0z" fill="${G}" stroke="${D}" stroke-width="1"/><circle cx="60" cy="92" r="8.5" fill="#7a0d16" stroke="${G}" stroke-width="2"/><path d="M53.5 91q1.5 5 6.5 5t6.5-5q-2.5 2-4 .5q-1-3-2.5-3t-2.5 3q-1.5 1.5-4-.5z" fill="${G}"/><path d="M35 107q25 9 50 0" stroke="${G}" stroke-width="3.4" fill="none"/>`;

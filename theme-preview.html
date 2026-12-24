@@ -72,7 +72,7 @@ header b{font-size:20px;line-height:1.2;display:block}header span{font-size:13px
 const $ = i => document.getElementById(i);
 /* 主題清單直接問核心，之後加新主題，這裡會自動多一顆按鈕 */
 const TH = HX_THEME.list().flatMap(t => t.variants.length ? t.variants.map(([v, n]) => ({ id: t.id, v, n: `${v === 'aqua' ? '🐠' : t.icon} ${n}`, when: t.when })) : [{ id: t.id, v: '', n: `${t.icon} ${t.name}`, when: t.when }]);
-const HR = [['h0', '橘色勇者', s => HX_POSE(null, 'h0', s)], ['h5', '愛子', s => HX_POSE(null, 'h5', s)], ['cny_h8', '財神國王', s => HX_CNYSKIN('cny_h8', s)], ['cny_h5', '小羊愛子', s => HX_CNYSKIN('cny_h5', s)]];
+const HR = [['h0', '梅拉', s => HX_POSE(null, 'h0', s)], ['h5', '愛子', s => HX_POSE(null, 'h5', s)], ['cny_h8', '財神國王', s => HX_CNYSKIN('cny_h8', s)], ['cny_h5', '小羊愛子', s => HX_CNYSKIN('cny_h5', s)]];
 let t = 0, on = true, view = 'home', h = 0;
 const IC = [['📋', '任務'], ['⚔️', '對戰'], ['📖', '學習'], ['📕', '錯題本'], ['📚', '單字本'], ['🛒', '商店'], ['🏅', '成就'], ['🎰', '抽獎'], ['🤝', '好友'], ['🏆', '排行榜'], ['👤', '我的資料'], ['💬', '回報建議']];
 const bg = '<svg class="bg" viewBox="0 0 400 450" preserveAspectRatio="xMidYMid slice"><rect width="400" height="450" fill="#8cc9ff"/><path d="M0 300Q70 230 150 280T300 260T400 270V450H0z" fill="#8fd18b"/><path d="M0 340Q100 290 200 330T400 320V450H0z" fill="#5fb86a"/><path d="M0 395Q120 360 240 392T400 385V450H0z" fill="#4a9e56"/></svg>';
