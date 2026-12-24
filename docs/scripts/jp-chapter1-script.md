@@ -4,6 +4,8 @@
 > 英文版平行劇本：[en-chapter1-script.md](en-chapter1-script.md)｜短台詞配音表：[voice-lines-master.md](voice-lines-master.md)
 >
 > **2026-12-24 更新**：每一章固定在第 50 關完結，所以這份是第一章的**第一幕**，後面的關卡大綱在 [chapter-50-structure.md](chapter-50-structure.md)。
+>
+> **日文版主角改為亞瑟**：序幕和第 1～5 關由 [jp-arthur-arc.md](jp-arthur-arc.md) 取代，第 6 關以後的用法也寫在那份。
 
 - [1. 怎麼讀這份劇本](#1-怎麼讀這份劇本)
 - [2. 第一章在演什麼](#2-第一章在演什麼)
