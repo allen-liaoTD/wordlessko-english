@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f1733">
+<title>第一部　詞窮之霧｜詞窮必敗</title>
+<meta name="description" content="詞窮必敗第一部動畫：序幕到第 5 關，手機打開就能看。">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="dungeon.css">
+<link rel="stylesheet" href="dungeon-bg.css">
+<link rel="stylesheet" href="vn-dialogue.css">
+<style>
+*{box-sizing:border-box}html,body{margin:0;height:100%;background:#07040f;color:#fff;font-family:"Noto Sans TC",system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible{outline:3px solid #ffd34d;outline-offset:2px}
+.eT{display:flex;gap:5px;align-items:center;max-width:720px;width:100%;margin:0 auto}
+.eT button{flex:1;min-width:0;height:44px;padding:0;border-radius:12px;border:1.5px solid rgba(255,255,255,.35);background:rgba(14,10,30,.72);font-size:16px;font-weight:700}
+.eT button:first-child{flex:1.55;font-size:15px}.eT button[aria-current=true]{background:#ffd34d;border-color:#ffd34d;color:#2a1a00}.eT #mu{flex:none;width:46px;margin-left:3px;border-radius:50%;height:46px;display:grid;place-items:center}
+.eT svg,.eB svg{width:22px;height:22px;display:block}
+.eB{display:grid;grid-template-columns:1fr 1.7fr 1fr;gap:8px;width:calc(100% - 20px);max-width:720px;margin:0 auto calc(10px + env(safe-area-inset-bottom))}
+.eB button{height:50px;padding:0 4px;border-radius:15px;border:1.5px solid rgba(255,255,255,.4);background:rgba(14,10,30,.78);font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
+.eB #pl{background:#ffd34d;border-color:#ffd34d;color:#2a1a00;font-size:17px}
+.vn.ui .vnBox{height:calc(132px*var(--z))}
+.vnC .mob{animation:none}
+#end{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:32px 24px;text-align:center}#end h1{margin:0;font-size:30px;line-height:1.4}#end p{margin:0;font-size:17px;line-height:1.7;color:#d9d3ee}
+#end button,#end a{display:block;width:min(320px,100%);padding:15px;border-radius:16px;border:1.5px solid rgba(255,255,255,.45);background:none;color:#fff;font-size:17px;font-weight:700;text-decoration:none}#end button{background:#ffd34d;border-color:#ffd34d;color:#2a1a00;margin-top:10px}
+[hidden]{display:none!important}
+@media(max-height:620px){.vn.ui .vnBox{height:calc(118px*var(--z))}.eB button{height:44px}.vn.ui .vnCh{padding:3px 11px}}
+</style>
+</head>
+<body>
+<main id="end" hidden><h1 id="eh">弓箭，對準了梅拉。</h1><p id="ep">安娜為什麼會忘記自己的名字？<br>第 6 關，追上安娜！</p><button type="button" id="re">從頭再看一次</button><a href="./">去玩遊戲</a></main>
+<script src="hero-art.js"></script>
+<script src="hero-poses.js"></script>
+<script src="dungeon-bg.js"></script>
+<script src="vn-dialogue.js"></script>
+<script src="dungeon.js"></script>
+<script>
+/* 第一部動畫展示頁：序幕＋第 1～5 關。台詞在 data/vn-scenes.json，畫面和演出在 vn-dialogue.js；這裡只有控制列、交戰過場和音效。
+   不讀也不寫遊戲存檔，沒有任何語音。 */
+(async () => {
+'use strict';
+const $ = i => document.getElementById(i), NAME = { h0: '梅拉', h1: '亞瑟', h2: '安娜', h8: '亞歷山大', h10: '克洛', h12: '洛倫' };
+const fail = () => { $('end').hidden = false; $('eh').textContent = '動畫載入失敗'; $('ep').textContent = '請檢查網路，再重新整理一次。'; $('re').hidden = true; };
+let H, V; try { [H, V] = await Promise.all(['heroes', 'vn-scenes'].map(f => fetch(`data/${f}.json`).then(r => { if (!r.ok) throw Error(f); return r.json(); }))); } catch (e) { fail(); return; }
+H = Object.fromEntries(Object.entries(H).map(([k, h]) => [k, [h.name, h.price, h.desc, h.style || {}]]));
+window.HX_DAPI = { heroes: () => H, hero: () => 'h0' };                       // dungeon.js 畫黑化角色時要查角色表
+const FOE = { 1: ['slime', '史萊姆'], 2: ['bat', '蝙蝠'], 3: ['ghost', '小幽靈'], 4: ['shroom', '毒菇'] }, WORD = { 1: ['bread', '麵包'], 2: ['footprint', '腳印'], 3: ['silence', '安靜'], 4: ['wind', '風'], 5: ['protect', '守護'] };
+/* 交戰過場：遊戲裡這裡是答題，動畫用兩拍帶過 */
+const fight = n => { const [w, z] = WORD[n], a = V.scenes[`c1-${n}a`], hit = ['h0', `${w}！${z}！`, 'attack', 'l', 'hit']; return { ch: `第 ${n} 關`, title: '交戰', bg: 'c1', tone: a.tone, fog: a.fog, card: 700, lines: n === 5 ? [hit, ['h1!', '……！', 'idle', 'r', 'red']] : [[`foe${n}`, `${FOE[n][1]}擋住了去路！`, 'shake', 'r'], hit] }; };
+const L = [], CH = [];                                                       // 播放順序；每一章從第幾段開始
+CH.push(0); L.push({ ...V.scenes.op, ch: '第一部', card: 2600 });
+for (let n = 1; n <= 5; n++) { const a = V.scenes[`c1-${n}a`], b = V.scenes[`c1-${n}b`]; CH.push(L.length); L.push({ ...a, ch: `第 ${n} 關` }, fight(n), { ...b, ch: `第 ${n} 關・戰後` }); }
+
+/* ---------- 音效：很小聲的合成音，沒有語音 ---------- */
+let ac = null, quiet = false; try { quiet = localStorage.getItem('ep1Mute') === '1'; } catch (e) {}
+document.addEventListener('pointerdown', () => { try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state !== 'running') ac.resume().catch(() => {}); } catch (e) {} }, true);
+function tone(f0, f1, d, g, type, t = 0) {
+  if (quiet || !ac || ac.state !== 'running') return; const s = ac.currentTime + t, v = ac.createGain(); let o;
+  if (type === 'noise') { const b = ac.createBuffer(1, ac.sampleRate * d, ac.sampleRate), x = b.getChannelData(0); for (let i = 0; i < x.length; i++) x[i] = Math.random() * 2 - 1; o = ac.createBufferSource(); o.buffer = b; const q = ac.createBiquadFilter(); q.type = 'bandpass'; q.frequency.setValueAtTime(f0, s); q.frequency.exponentialRampToValueAtTime(f1, s + d); o.connect(q); q.connect(v); }
+  else { o = ac.createOscillator(); o.type = type; o.frequency.setValueAtTime(f0, s); o.frequency.exponentialRampToValueAtTime(f1, s + d); o.connect(v); }
+  v.gain.setValueAtTime(.0001, s); v.gain.exponentialRampToValueAtTime(g, s + Math.min(.02, d / 4)); v.gain.exponentialRampToValueAtTime(.0001, s + d); v.connect(ac.destination); o.start(s); o.stop(s + d + .02);
+}
+const CUE = {
+  key: () => tone(1150, 1050, .025, .008, 'triangle'), tap: () => tone(760, 900, .05, .025, 'triangle'), scene: () => tone(300, 1400, .55, .035, 'noise'),
+  attack: () => tone(2600, 500, .2, .07, 'noise'), hit: () => { tone(3200, 400, .28, .1, 'noise', .05); tone(880, 1320, .25, .05, 'triangle', .1); }, hurt: () => tone(240, 110, .16, .06, 'triangle'),
+  win: () => [523, 659, 784].forEach((f, i) => tone(f, f, .13, .035, 'triangle', i * .07)), shake: () => tone(95, 42, .5, .13, 'triangle'), fog: () => tone(180, 420, 1.4, .06, 'noise'),
+  red: () => { tone(72, 50, 1.1, .12, 'sawtooth'); tone(300, 90, .7, .04, 'noise'); }, eyes: () => tone(130, 260, 1.2, .035, 'sawtooth'), white: () => tone(1050, 2100, .5, .03, 'sine'), petal: () => tone(1400, 900, .7, .02, 'sine')
+};
+
+/* ---------- 控制列 ---------- */
+const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>', STOP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"/></svg>';
+const SPK = on => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/>${on ? '<path d="M16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/>' : '<path d="M17 9l5 6M22 9l-5 6"/>'}</svg>`;
+const mk = (c, h) => { const d = document.createElement('div'); d.className = c; d.innerHTML = h; return d; };
+const chap = si => { let c = 0; CH.forEach((x, i) => { if (si >= x) c = i; }); return c; };
+let run = true;                                                             // 自動播放開著嗎（跳段、重播都沿用）
+function start(from) {
+  $('end').hidden = true;
+  const top = mk('eT', CH.map((_, i) => `<button type="button" data-c="${i}" aria-label="${i ? `第 ${i} 關` : '序幕'}">${i || '序幕'}</button>`).join('') + '<button type="button" id="mu"></button>'),
+    bottom = mk('eB', '<button type="button" id="rp">重播本段</button><button type="button" id="pl"></button><button type="button" id="nx">下一段</button>');
+  const mu = top.querySelector('#mu'), pl = bottom.querySelector('#pl'), nx = bottom.querySelector('#nx');
+  const mute = () => { mu.innerHTML = SPK(!quiet); mu.setAttribute('aria-label', quiet ? '開啟音效' : '關閉音效'); mu.setAttribute('aria-pressed', quiet); };
+  mu.onclick = () => { quiet = !quiet; try { localStorage.setItem('ep1Mute', quiet ? '1' : '0'); } catch (e) {} mute(); }; mute();
+  top.querySelectorAll('[data-c]').forEach(b => { b.onclick = () => HX_VN.to(CH[b.dataset.c]); });
+  pl.onclick = () => { run = !run; HX_VN.auto(run); };
+  bottom.querySelector('#rp').onclick = () => HX_VN.to(HX_VN.at[0]);
+  nx.onclick = () => { const i = HX_VN.at[0] + 1; if (i < L.length) HX_VN.to(i); else { HX_VN.close(); finish(); } };
+  HX_VN.play(L, {
+    ui: { top, bottom }, card: 1500, name: k => NAME[k] || (FOE[k.slice(3)] || ['', ''])[1], bg: HX_DGBG.full,
+    art: (w, p) => { const k = w.replace(/[!?]$/, ''); return /^foe/.test(k) ? HX_DG.mobSvg(FOE[k.slice(3)][0], '#4caf50', '#b9f6ca') : /!$/.test(w) ? HX_DG.art({ h: k }, 'l') : HX_POSE(H, k, p); },
+    cue: k => { if (CUE[k]) CUE[k](); },
+    scene: si => { const c = chap(si); top.querySelectorAll('[data-c]').forEach((b, i) => b.setAttribute('aria-current', i === c)); nx.textContent = si + 1 < L.length ? '下一段' : '看結尾'; },
+    auto: on => { pl.innerHTML = on ? STOP + '暫停' : PLAY + '自動播放'; pl.setAttribute('aria-label', on ? '暫停' : '自動播放'); },
+    done: finish
+  });
+  if (from) HX_VN.to(from); HX_VN.auto(run);
+}
+function finish() { $('end').hidden = false; $('re').focus({ preventScroll: true }); }
+$('re').onclick = () => { run = true; start(0); };
+start(0);
+})().catch(e => { console.error(e); });
+</script>
+</body>
+</html>
