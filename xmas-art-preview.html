@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1030">
+<meta name="robots" content="noindex">
+<title>聖誕主視覺預覽｜詞窮必敗</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1030;color:#fff;font-family:"Noto Sans TC",system-ui,sans-serif;font-size:16px;line-height:1.5}
+main{max-width:1000px;margin:0 auto;padding:14px 12px calc(24px + env(safe-area-inset-bottom))}h1{font-size:22px;margin:0 0 10px}
+.bar{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}button,a.b{font:inherit;font-weight:700;min-height:48px;border-radius:14px;border:2px solid #5b6bb5;background:#1a2255;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;text-decoration:none;padding:6px 8px;text-align:center;touch-action:manipulation}button[aria-pressed=true]{background:#ffd34d;border-color:#ffd34d;color:#2a1a00}:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.art{position:relative;container-type:inline-size;border-radius:16px;overflow:hidden;margin:0 auto;background:#1a2255}.art.p{aspect-ratio:9/16;max-width:560px}.art.l{aspect-ratio:16/9}.art img{display:block;width:100%;height:100%}
+.ov{position:absolute;inset:0;text-align:center;pointer-events:none}.ov[hidden]{display:none}.ov b{position:absolute;left:0;right:0;top:4.5%;font-size:13cqw;line-height:1.15;font-weight:900;color:#fff;text-shadow:0 .5cqw 0 #b91c1c,0 1cqw 3cqw rgba(0,0,0,.6)}.ov span{position:absolute;left:0;right:0;top:14.5%;font-size:5cqw;font-weight:700;color:#ffe08a;text-shadow:0 .4cqw 1.2cqw rgba(0,0,0,.7)}.ov i{position:absolute;left:18%;right:18%;bottom:5%;height:2.6cqw;border-radius:9cqw;background:rgba(11,16,48,.55);overflow:hidden}.ov i::after{content:'';display:block;width:62%;height:100%;border-radius:9cqw;background:#ffd34d}
+.l .ov b{top:3.5%;right:auto;left:3%;font-size:5.6cqw}.l .ov span{top:15.5%;right:auto;left:3.4%;font-size:2.3cqw}.l .ov i{left:36%;right:36%;height:1.1cqw;bottom:3%}
+.bar.d{margin:12px auto 0;max-width:560px}
+</style>
+</head>
+<body><main>
+<h1>聖誕主視覺：洛倫 對 福德</h1>
+<div class="bar"><button type="button" data-v="portrait">直式（載入畫面）</button><button type="button" data-v="landscape">橫式（宣傳頁）</button><button type="button" data-o="">純圖</button><button type="button" data-o="1">放上標題看看</button></div>
+<div class="art" id="a"><img id="i" alt="聖誕雪夜，洛倫與福德武器交鋒，梅拉、亞瑟、波波、安娜、喵丸在後方應援"><div class="ov" id="o" aria-hidden="true"><b>詞窮必敗</b><span>聖誕對決</span><i></i></div></div>
+<div class="bar d"><a class="b" id="d1" target="_blank" rel="noopener">開啟高清大圖</a><a class="b" id="d2" download>下載高清大圖</a></div>
+</main>
+<script>
+let v = 'portrait', o = '';
+const $ = i => document.getElementById(i), draw = () => { const f = 'assets/xmas/showdown-' + v; $('a').className = 'art ' + v[0]; if (!$('i').src.endsWith(f + '.jpg')) $('i').src = f + '.jpg'; $('o').hidden = !o; $('d1').href = $('d2').href = f + '@2x.jpg'; document.querySelectorAll('[data-v]').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v)); document.querySelectorAll('[data-o]').forEach(b => b.setAttribute('aria-pressed', b.dataset.o === o)); };
+document.querySelector('.bar').onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.v) v = b.dataset.v; else o = b.dataset.o; draw(); };
+draw();
+</script></body>
+</html>
