@@ -1,7 +1,7 @@
 /* 詞窮必敗｜抽獎轉盤＋兌換商店（草稿，只給 gacha-preview.html 用；正式版尚未載入）
    全部 class 以 gc- 開頭，之後接進 index.html 不會撞到現有樣式。手機直向優先。 */
 .gc{--gc-a:#7c3aed;--gc-b:#22d3ee;--gc-ink:#1e1b4b;--gc-card:#fff;--gc-bg1:#ede9fe;--gc-bg2:#e0f2fe;
-  position:relative;max-width:480px;margin:0 auto;padding:12px 12px 20px;border-radius:22px;overflow:hidden;isolation:isolate;
+  position:relative;max-width:480px;margin:0 auto;padding:12px 12px 20px;border-radius:22px;overflow:hidden;overflow:clip;isolation:isolate;
   background:radial-gradient(120% 80% at 50% 0%,var(--gc-bg1),var(--gc-bg2));color:var(--gc-ink);font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif}
 .gc *,.gc-modal,.gc-modal *{box-sizing:border-box}
 .gc button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
