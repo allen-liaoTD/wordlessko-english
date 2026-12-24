@@ -32,6 +32,7 @@ const puzzle = (a, b, edge, gid) => `<svg class="gc-ico" viewBox="0 0 26 26" ari
 const ICO = {
   frag_epic: puzzle('#d8b4fe', '#7e22ce', '#581c87', 'gcPzE'),
   frag_legend: puzzle('#fef08a', '#f59e0b', '#92400e', 'gcPzL'),
+  frag_rare: puzzle('#bfdbfe', '#2563eb', '#1e3a8a', 'gcPzR'),                                 // 稀有造型碎片（skin-slot.js）
   frag_xmas: '🎄'
 };
 const fragIco = k => ICO[k] || '🎄';
@@ -183,7 +184,7 @@ function buyTickets(n) { const s = st(), g = G(), c = CFG.tickets.buy_with_diamo
   commit(); draw(); okBox('購買成功', tIco(), `抽獎券 ×${n}（💎 -${c}）`); }
 function view() { return `<div class="gc" id="gc"><div class="gc-snow" aria-hidden="true"></div><div id="gcBody"></div></div><div class="gc-modal" id="gcModal" hidden role="dialog" aria-modal="true" aria-label="抽獎結果"><div class="gc-box" id="gcBox"></div></div>`; }
 function draw() { const g = $('gc'); if (!g) return; g.classList.toggle('gc-xmas', tab === 'xmas'); g.classList.toggle('spinning', spinning);
-  $('gcBody').innerHTML = `<div class="gc-tabs" role="tablist">${[['normal', '🎡 一般抽獎'], ['xmas', '🎄 聖誕限定'], ['shop', '🏪 兌換商店']].map(([k, t]) => `<button type="button" role="tab" class="gc-tab${tab === k ? ' on' : ''}" data-t="${k}" aria-selected="${tab === k}">${t}</button>`).join('')}</div>${barH()}${tab === 'shop' ? shopH() : poolH(tab)}`; }
+  $('gcBody').innerHTML = `<div class="gc-tabs${window.HX_SLOT ? ' four' : ''}" role="tablist">${[['normal', '🎡 一般抽獎'], ...(window.HX_SLOT ? [['skin', '👗 造型拉霸']] : []), ['xmas', '🎄 聖誕限定'], ['shop', '🏪 兌換商店']].map(([k, t]) => `<button type="button" role="tab" class="gc-tab${tab === k ? ' on' : ''}" data-t="${k}" aria-selected="${tab === k}">${t}</button>`).join('')}</div>${tab === 'skin' && window.HX_SLOT ? HX_SLOT.html() : barH() + (tab === 'shop' ? shopH() : poolH(tab === 'skin' ? 'normal' : tab))}`; }
 setInterval(() => { const c = $('gcCd'); if (c) c.textContent = cdText(); }, 1000);
 function commit() { try { API().save(); API().header(); } catch (e) {} }
 
@@ -266,6 +267,8 @@ if (A0 && window.HX_XSKIN) window.HX_ART = function (H, kind, mode, bot, hk, ov)
   try { const a = API(), s = a && a.st(); if (s && s.gacha && hk && !ov && kind === 'l' && s.eq && s.eq.h === hk && s.gacha.skinOn && s.gacha.skinOn[hk] && s.gacha.skins.includes('xmas_' + hk)) { const v = HX_XSKIN('xmas_' + hk, (a.anim && a.anim()) || 'idle'); if (v) return v; } } catch (e) {}
   return A0.apply(this, arguments); };
 
-window.HX_GACHA = { free: n => freeGive(Math.max(0, n | 0), API().today()), freeLeft: () => Math.max(0, FREE_MAX() - freeUsed(API().today())), open: t => { tab = t; pick = ''; }, frag: () => G().frag, view, draw, tick, icon: k => k === 'ticket' ? tIco() : fragIco(k), regCos };
+const setSkip = v => { try { localStorage.setItem('gcSkip', v ? '1' : '0'); } catch (e) {} };
+/* core：給 skin-slot.js 共用的零件 */
+window.HX_GACHA = { core: { G, commit, draw, skip, setSkip, esc, sfx: SFX, ok: okBox, spin: v => { spinning = v; }, icon: k => k === 'ticket' ? tIco() : fragIco(k) }, free: n => freeGive(Math.max(0, n | 0), API().today()), freeLeft: () => Math.max(0, FREE_MAX() - freeUsed(API().today())), open: t => { tab = t; pick = ''; }, frag: () => G().frag, view, draw, tick, icon: k => k === 'ticket' ? tIco() : fragIco(k), regCos };
 try { if (API()) { regCos(); if (typeof render === 'function') render(); } } catch (e) {}
 })();

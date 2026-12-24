@@ -318,6 +318,8 @@ body.homev .home .tip{position:absolute;left:0;right:0;bottom:0;padding:8px 12px
 .hdet .hdk{text-align:left;margin:8px 0}.hdet .hdk div{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}.hdet .hdk button{min-height:36px;padding:0 12px;border-radius:999px}
 .hdet .hdk button.on{background:#f59e0b;color:#fff;border-color:#f59e0b}.hdet .hdk small{color:var(--mute);font-size:12px}
 .skT{pointer-events:none}.hfree.skT.own{background:#166534;color:#fff}.skb small{display:block;font-size:12px;font-weight:700}.skg .good{position:relative}
+.good .skR{position:absolute;top:6px;right:6px;z-index:3}.skR{display:inline-block;padding:2px 7px;border-radius:8px;font-size:12px;font-weight:800;line-height:1.35;color:#fff;background:#1d4ed8}.skR.epic{background:#7e22ce}.skR.legend{background:linear-gradient(135deg,#b91c1c,#b45309)}
+.skb.slot{background:#c2410c;border-color:#c2410c;color:#fff}.skb.make{background:#7e22ce;border-color:#7e22ce;color:#fff}.skb.soon:disabled{background:#fef3c7;border-color:#b45309;color:#7c2d12}.skfr{display:block;width:100%;margin-top:auto;font-size:13px;line-height:1.5}.skfr~.skb{margin-top:0}
 .skhs{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 6px;scrollbar-width:none}.skhs button{flex:none;width:66px;min-height:0;padding:4px 2px;border-radius:12px;font-size:12px;line-height:1.25;display:flex;flex-direction:column;align-items:center}.skhs button span{width:42px;height:46px;overflow:hidden}.skhs button svg{width:100%;height:100%;display:block}.skhs button.on{outline:3px solid var(--shu);outline-offset:-3px;font-weight:800}
 .skg .good{min-width:0;padding:6px;gap:4px}.skg .skp{padding:0;border:0;background:none;box-shadow:none;min-height:0;width:100%;max-width:150px;margin:0 auto}.skg .pv{width:100%}.skg .nm{font-size:14px;line-height:1.3}.skg .htg{display:inline-block;margin:0 auto;padding:1px 8px;border-radius:999px;background:#fef3c7;color:#92400e;font-size:12px;font-weight:800}
 .skb{width:100%;min-height:44px;padding:2px 6px;margin-top:auto;border-radius:12px;font-size:14px;font-weight:800;white-space:normal;line-height:1.2}.skb.buy{background:#c2410c;border-color:#c2410c;color:#fff}.skb.arm{background:#b91c1c;border-color:#b91c1c}.skb.own{background:#166534;border-color:#166534;color:#fff}.skb:disabled{opacity:1;background:#f1f5f9;border-color:#cbd5e1;color:#475569}.skb.on:disabled{background:#dcfce7;border-color:#166534;color:#166534}
@@ -1898,15 +1900,19 @@ function fragBarH(){if(!window.HX_GACHA||!HX_GACHA.frag)return '';const f=HX_GAC
 /* ---------- 造型（hero-poses.js＋skins-pack1/2.js 畫圖，這裡管擁有、購買、換裝） ----------
    存檔：st.own.s＝擁有的造型代號（雲端合併取聯集）；st.sk＝{角色:造型代號}，'base'＝預設。
    聖誕永久造型仍存在 st.gacha.skins／skinOn，同一隻角色只會穿其中一套。
-   定價：共用造型買一次全部角色都能穿；專屬造型依角色稀有度。
-   限免體驗：SKFREE_TO 當天（含）以前，沒買也能穿；過了那天，沒擁有的自動變回預設造型（skWorn 即時判斷，不改存檔）。
-   gacha／shard 是預留給抽獎池和碎片兌換的欄位，現在都沒有開放；以後抽到造型，把代號加進 st.own.s 就算擁有 */
-const SKPR={shared:1000,common:1500,epic:1500,legend:2000},SKFREE_TO='2026-12-30',SKFREE=()=>today()<=SKFREE_TO,skD=()=>SKFREE_TO.slice(5).replace('-','/'),skN=n=>n.toLocaleString('en-US');
-function skItems(){const S=window.HX_SKIN,o={};if(!S)return o;for(const [k,v] of Object.entries(S.themes))o[k]={name:v.name,sty:'全角色共用',shared:1,pr:SKPR.shared,rar:'shared',gacha:false,shard:0};
-  for(const [k,v] of Object.entries(S.skins))o[k]={name:v.name,sty:v.style||'專屬造型',hk:v.hk,pr:SKPR[HTIER[v.hk]||'common'],rar:HTIER[v.hk]||'common',gacha:false,shard:0};return o}
+   稀有度 SKRAR：rare 稀有、epic 史詩＝用造型碎片合成（碎片在 st.gacha.sf，從 skin-slot.js 的造型拉霸機抽）；
+   legend 傳說／期間限定＝還沒開放，顯示「敬請期待」。不能用鑽石直接買；以前買過的（st.own.s）永久保留。
+   限免體驗：SKFREE_TO 當天（含）以前，沒擁有也能穿；過了那天自動變回預設造型（skWorn 即時判斷，不改存檔）。
+   SKLEGF＝傳說造型要不要一起開放限免體驗 */
+const SKRAR={dark:'epic',gold:'epic',star:'rare',ocean:'rare',
+  h0_space:'rare',h0_matsuri:'legend',h1_dragon:'epic',h1_viking:'rare',h2_elf:'epic',h2_cowboy:'rare',h3_sweet:'rare',h3_pumpkin:'legend',h4_cyber:'epic',h4_fox:'rare',h5_miko:'legend',h5_idol:'legend',
+  h6_empress:'epic',h6_kimono:'rare',h7_steam:'rare',h7_chef:'rare',h8_dragon:'legend',h8_lion:'epic',h9_pearl:'epic',h9_jelly:'rare',h10_pharaoh:'epic',h10_detective:'rare',h11_immortal:'epic',h11_astral:'epic',h12_wuxia:'epic',h12_academy:'rare'},
+SKNEED={rare:12,epic:25},SKRN={legend:'傳說',epic:'史詩',rare:'稀有'},SKRO={legend:0,epic:1,rare:2},SKLEGF=true,SKFREE_TO='2026-12-30',SKFREE=()=>today()<=SKFREE_TO,skD=()=>SKFREE_TO.slice(5).replace('-','/');
+function skItems(){const S=window.HX_SKIN,o={};if(!S)return o;for(const [k,v] of Object.entries(S.themes))o[k]={name:v.name,sty:'全角色共用',shared:1,rar:SKRAR[k]||'legend'};
+  for(const [k,v] of Object.entries(S.skins))o[k]={name:v.name,sty:v.style||'專屬造型',hk:v.hk,rar:SKRAR[k]||'legend'};return o}
 const skX=id=>/^xmas_/.test(id),skOwn=id=>!id||(skX(id)?!!(st.gacha&&(st.gacha.skins||[]).includes(id)):ownK('s').includes(id)),skFit=(hk,id)=>{const x=skItems()[id];return !!x&&(x.shared||x.hk===hk)},
 /* 現在能不能穿：擁有，或限免體驗中 */
-skCan=id=>skOwn(id)||SKFREE()&&!skX(id)&&!!skItems()[id];
+skCan=id=>skOwn(id)||SKFREE()&&!skX(id)&&!!skItems()[id]&&(SKLEGF||skItems()[id].rar!=='legend');
 /* 這隻角色現在穿哪一套（''＝預設） */
 function skWorn(hk){if(st.gacha&&st.gacha.skinOn&&st.gacha.skinOn[hk]&&skOwn('xmas_'+hk))return 'xmas_'+hk;const id=st.sk&&Object.prototype.hasOwnProperty.call(st.sk,hk)?st.sk[hk]:'';return id&&id!=='base'&&skCan(id)&&skFit(hk,id)?id:''}
 function skSvg(hk,id,state){try{if(skX(id))return window.HX_XSKIN?HX_XSKIN(id,state):'';window.__HXSK=id?1:0;return id?HX_SKIN(id,hk,state,HEROES):HX_POSE(HEROES,hk,state)}catch(e){return ''}finally{window.__HXSK=0}}
@@ -1914,35 +1920,36 @@ const skHero=hk=>ownK('h').includes(hk)||hk==='h0';
 function skWear(hk,id){if(!HEROES[hk]||id&&!skCan(id)||!(skHero(hk)||heroTry(hk)))return false;const x=skX(id);if(st.gacha&&st.gacha.skinOn&&(x||st.gacha.skinOn[hk]))st.gacha.skinOn={...st.gacha.skinOn,[hk]:x};if(!x)st.sk={...(st.sk||{}),[hk]:id||'base'};arm='';save();render();return true}
 let skH='',skDet=null;
 const skSel=()=>HEROES[skH]?skH:heroOK(st.eq.h),skName=id=>id?skX(id)?'聖誕造型':(skItems()[id]||{}).name||'':'預設造型';
-function skBtn(hk,id){const it=skItems()[id],own=skOwn(id),on=skWorn(hk)===id,he=skHero(hk)||heroTry(hk),ak='buys'+hk+id;
+const skRar=id=>skX(id)?'legend':(skItems()[id]||{}).rar||'',skRtag=id=>skRar(id)?`<span class="skR ${skRar(id)}">${skX(id)?'期間限定':SKRN[skRar(id)]}</span>`:'';
+function skBtn(hk,id){const it=skItems()[id],own=skOwn(id),on=skWorn(hk)===id,he=skHero(hk)||heroTry(hk),r=skRar(id);
   const go=on?`<button type="button" class="skb on" disabled>✓ ${own?'使用中':'體驗中'}</button>`:!skCan(id)?'':he?`<button type="button" class="skb own" data-skgo="${hk}:${id}">${own?'換上':'免費體驗'}</button>`:'<button type="button" class="skb" disabled>🔒 先擁有角色</button>';
   if(own)return go;
-  return go+(!it.shared&&!skHero(hk)?`<button type="button" class="skb" disabled>💎 ${skN(it.pr)}<small>先擁有角色才能買</small></button>`:`<button type="button" class="skb buy${arm===ak?' arm':''}" data-skbuy="${hk}:${id}">${arm===ak?`確定 💎${skN(it.pr)}？`:`💎 ${skN(it.pr)} 買下`}</button>`)}
-function skinsH(){const hk=skSel(),I=skItems(),own=ownK('s').filter(k=>I[k]).length,ids=['',...Object.keys(I).filter(k=>I[k].hk===hk),...(window.HX_XSKIN&&skOwn('xmas_'+hk)?['xmas_'+hk]:[]),...Object.keys(I).filter(k=>I[k].shared)];
+  if(r==='legend')return go+'<button type="button" class="skb soon" disabled>敬請期待</button>';
+  if(!window.HX_SLOT)return go;
+  if(!it.shared&&!skHero(hk))return go+'<button type="button" class="skb" disabled>🧩 集碎片合成<small>要先擁有角色</small></button>';
+  const n=SKNEED[r],h=Math.min(n,HX_SLOT.have(id));
+  return go+`<span class="skfr r-${r}"><span class="skf"><i style="width:${h/n*100}%"></i></span><b>🧩 ${h} / ${n}</b></span>`+(h>=n?`<button type="button" class="skb make" data-skmk="${hk}:${id}">✨ 合成</button>`:`<button type="button" class="skb slot" data-skslot="${id}">🎰 去抽碎片</button>`)}
+function skinsH(){const hk=skSel(),I=skItems(),own=ownK('s').filter(k=>I[k]).length,ids=['',...[...Object.keys(I).filter(k=>I[k].hk===hk||I[k].shared),...(window.HX_XSKIN&&(hk==='h11'||hk==='h12')?['xmas_'+hk]:[])].sort((a,b)=>SKRO[skRar(a)]-SKRO[skRar(b)])];/* 傳說 → 史詩 → 稀有 */
   if(!window.HX_SKIN)return '<p class="note">造型載入失敗，重新整理再試一次。</p>';
   setTimeout(()=>{const r=document.querySelector('.skhs'),b=r&&r.querySelector('.on');if(b)r.scrollLeft=b.offsetLeft-r.offsetLeft-(r.clientWidth-b.offsetWidth)/2},0);
-  return `<p class="note" style="margin:8px 0 6px">先選角色，點圖片可以看 5 種動作。已擁有 ${own} / ${Object.keys(I).length} 套。</p>${SKFREE()?`<div class="banner" style="margin:0 0 8px">🎁 <b>造型限免體驗到 ${skD()}！</b>沒買也能直接穿去對戰。活動結束後，沒買的會變回預設造型；買過的永久保留。</div>`:''}
+  return `<p class="note" style="margin:8px 0 6px">先選角色，點圖片可以看 5 種動作。已擁有 ${own} / ${Object.keys(I).length} 套。</p>${SKFREE()?`<div class="banner" style="margin:0 0 8px">🎁 <b>造型限免體驗到 ${skD()}！</b>沒擁有也能直接穿去對戰。活動結束後，沒擁有的會變回預設造型；已擁有的永久保留。</div>`:''}
   <div class="skhs" role="group" aria-label="選角色">${Object.keys(HEROES).map(k=>`<button type="button" data-skh="${k}" class="${k===hk?'on':''}" aria-pressed="${k===hk}"><span>${HX_ART(HEROES,'a','atk',HEROES[k][3].bot,k)}</span>${esc(HEROES[k][0].split(' ').pop())}</button>`).join('')}</div>
-  <div class="goods skg">${ids.map(id=>{const x=I[id];return `<div class="good${skWorn(hk)===id?' on':''}"><button type="button" class="skp" data-skpv="${hk}:${id}" aria-label="預覽 ${esc(skName(id))}"><span class="pv">${bgSvg(st.eq.b)}<span class="hf">${skSvg(hk,id,'idle')}</span></span></button>${skTag(id)}<span class="nm">${esc(skName(id))}</span><span class="htg">${x?esc(x.sty):id?'抽獎限定':'原版'}</span>${skBtn(hk,id)}</div>`}).join('')}</div>
-  <p class="note">「全角色共用」買一次，所有角色都能穿。專屬造型要先擁有那隻角色才能買。買過的造型永久保留，隨時免費換，會跟著帳號存檔。</p>${skDet?skDetH():''}`}
+  <div class="goods skg">${ids.map(id=>{const x=I[id];return `<div class="good${skWorn(hk)===id?' on':''}"><button type="button" class="skp" data-skpv="${hk}:${id}" aria-label="預覽 ${esc(skName(id))}"><span class="pv">${bgSvg(st.eq.b)}<span class="hf">${skSvg(hk,id,'idle')}</span></span></button>${skTag(id)}${skRtag(id)}<span class="nm">${esc(skName(id))}</span><span class="htg">${x?esc(x.sty):id?'抽獎限定':'原版'}</span>${skBtn(hk,id)}</div>`}).join('')}</div>
+  <p class="note"><b>稀有</b>集滿 ${SKNEED.rare} 片、<b>史詩</b>集滿 ${SKNEED.epic} 片碎片就能合成，碎片從「抽獎 → 造型拉霸」抽。「全角色共用」合成一次，所有角色都能穿。已擁有的造型永久保留，隨時免費換，會跟著帳號存檔。</p>${skDet?skDetH():''}`}
 /* 卡片左上角的狀態：已擁有／限免 */
 const skTag=id=>!id||!skItems()[id]?'':skOwn(id)?'<span class="hfree skT own">已擁有</span>':SKFREE()?'<span class="hfree skT">限免</span>':'';
 function skDetH(){const {hk,id,p}=skDet,x=skItems()[id];return `<div class="hdet skdet" id="skDet" role="dialog" aria-modal="true" aria-label="${esc(skName(id))} 預覽"><div class="hdb"><button type="button" class="hdx" data-skpv="" aria-label="關閉">✕</button>
-  <div style="position:absolute;left:6px;top:6px">${skTag(id)}</div><div class="hdp" id="skArt">${skSvg(hk,id,p)}</div><h3>${esc(skName(id))}</h3><p class="note" style="margin:0">${esc(HEROES[hk][0])}・${x?esc(x.sty):id?'抽獎限定':'原版'}</p>
+  <div style="position:absolute;left:6px;top:6px">${skTag(id)}</div><div class="hdp" id="skArt">${skSvg(hk,id,p)}</div><h3>${esc(skName(id))}</h3><p class="note" style="margin:0">${skRtag(id)} ${esc(HEROES[hk][0])}・${x?esc(x.sty):id?'抽獎限定':'原版'}</p>
   <div class="skps" role="group" aria-label="看動作">${[['idle','待機'],['attack','攻擊'],['hurt','防禦'],['win','勝利'],['lose','失敗']].map(([k,n])=>`<button type="button" data-skps="${k}" class="${k===p?'on':''}" aria-pressed="${k===p}">${n}</button>`).join('')}</div>${skBtn(hk,id)}</div></div>`}
-function skGo(hk,id,buy){const it=skItems()[id];if(!HEROES[hk]||id&&!skX(id)&&(!it||!skFit(hk,id)))return;
-  if(skOwn(id)||!buy&&skCan(id)){if(skWear(hk,id))toast(`「${HEROES[hk][0]}」${skOwn(id)?'換上':'限免體驗'}「${skName(id)}」`);return}
-  if(!buy)return;
-  if(!it||!it.shared&&!skHero(hk))return;
-  if((st.dia||0)<it.pr){toast(`鑽石不夠，還差 ${skN(it.pr-(st.dia||0))} 顆`);return}
-  const ak='buys'+hk+id;if(arm!==ak){arm=ak;render();setTimeout(()=>{if(arm===ak){arm='';render()}},4000);return}
-  arm='';st.dia-=it.pr;st.own={...st.own,s:[...ownK('s'),id]};const w=skHero(hk)||heroTry(hk);if(!w||!skWear(hk,id)){save();render()}pop('👗',`買到「${it.name}」`,`${w?'已經換上了・':''}永久保留・💎 -${skN(it.pr)}`)}
-document.addEventListener('click',e=>{if(!e.target.closest)return;if(e.target.id==='skDet'){skDet=null;arm='';render();return}const b=e.target.closest('[data-skh],[data-skpv],[data-skps],[data-skgo],[data-skbuy],[data-skall]');if(!b)return;const D=b.dataset;
+function skGo(hk,id){const it=skItems()[id];if(!HEROES[hk]||id&&!skX(id)&&(!it||!skFit(hk,id)))return;
+  if(skCan(id)&&skWear(hk,id))toast(`「${HEROES[hk][0]}」${skOwn(id)?'換上':'限免體驗'}「${skName(id)}」`)}
+document.addEventListener('click',e=>{if(!e.target.closest)return;if(e.target.id==='skDet'){skDet=null;arm='';render();return}const b=e.target.closest('[data-skh],[data-skpv],[data-skps],[data-skgo],[data-skmk],[data-skslot],[data-skall]');if(!b)return;const D=b.dataset;
   if(D.skh){skH=D.skh;arm='';render()}
   else if(D.skpv!=null){const [hk,id]=D.skpv.split(':');skDet=hk?{hk,id:id||'',p:'idle'}:null;arm='';render();if(skDet)setTimeout(()=>{const x=document.querySelector('#skDet .hdx');x&&x.focus()},0)}
   else if(D.skps&&skDet){skDet.p=D.skps;const a=$('skArt');if(a)a.innerHTML=skSvg(skDet.hk,skDet.id,skDet.p);document.querySelectorAll('[data-skps]').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)})}
   else if(D.skgo){const [hk,id]=D.skgo.split(':');skGo(hk,id||'')}
-  else if(D.skbuy){const [hk,id]=D.skbuy.split(':');skGo(hk,id,true)}
+  else if(D.skmk){const [hk,id]=D.skmk.split(':');if(window.HX_SLOT&&HX_SLOT.craft(id)){if(!skWear(hk,id))render();pop('👗',`合成「${skName(id)}」`,'永久擁有，已經換上了')}}
+  else if(D.skslot&&window.HX_SLOT){HX_SLOT.wish(D.skslot);save();skDet=null;HX_GACHA.open('skin');go('gacha')}
   else if(D.skall){hDet='';skH=D.skall;shopTab='s';go('shop')}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&skDet){skDet=null;arm='';render()}});
 function vShop(){if(shopTab==='t')shopTab='h';const T=shopTab==='v'?null:SHOPK[shopTab][1](),keys=T?Object.keys(T):[];
@@ -3210,7 +3217,7 @@ window.__HXEV=(c)=>eval(c);
     render()}};
  const _sp=sbPaint;sbPaint=function(){_sp();if(window.HX_WR)HX_WR.paint()};render()}
 /* 抽獎模組（gacha.js）讀寫存檔用的介面 */
-{window.HX_GAPI={worn:skWorn,skArt:skSvg,anim:()=>view==='battle'&&BT&&BT.anim||window.__SBA||'idle',bgs:BGS,st:()=>st,save,header,pop,toast,nick,today,day:()=>st.days&&st.days[today()]||{},heroes:()=>HEROES,shop:k=>SHOPK[k][1](),avbuy:AVBUY,fr:FR};const b=$('buildTag');if(b&&STAGE)b.textContent='v2.29 測試'}
+{window.HX_GAPI={worn:skWorn,skArt:skSvg,skin:{items:skItems,own:skOwn,hero:skHero,svg:skSvg,name:skName,who:h=>HEROES[h][0].split(' ').pop(),cur:()=>heroOK(st.eq.h),NEED:SKNEED,need:id=>SKNEED[skItems()[id].rar],grant:id=>{if(!ownK('s').includes(id))st.own={...st.own,s:[...ownK('s'),id]}}},anim:()=>view==='battle'&&BT&&BT.anim||window.__SBA||'idle',bgs:BGS,st:()=>st,save,header,pop,toast,nick,today,day:()=>st.days&&st.days[today()]||{},heroes:()=>HEROES,shop:k=>SHOPK[k][1](),avbuy:AVBUY,fr:FR};const b=$('buildTag');if(b&&STAGE)b.textContent='v2.29 測試'}
 /* 作者測試模式 ?stage=1：管理員登入後，每次打開把鑽石補到 100000（這個模式不寫雲端，存檔只在這台裝置） */
 function gcTestLoad(){if(!TESTQ||STAGE||gcTestLoad.on)return;gcTestLoad.on=1;window.HX_GTEST=1;const b=$('buildTag');if(b)b.textContent='v2.29 測試';render()}
 }
@@ -3226,6 +3233,7 @@ function gcTestLoad(){if(!TESTQ||STAGE||gcTestLoad.on)return;gcTestLoad.on=1;win
 <script src="xmas-skins.js"></script>
 <script src="hero-stats.js"></script>
 <script src="gacha.js"></script>
+<script src="skin-slot.js"></script>
 <script src="bgm.js"></script>
 <script src="hero-voice-player.js"></script>
 </body>
