@@ -1,6 +1,6 @@
 {
  "v": 1,
- "note": "劇情對話（vn-dialogue.js 播放、dungeon.js 決定時機）。代號：op＝第一次進劇情闖關的序幕；c1-3a＝新手村第 3 關開場、c1-3b＝戰後。每句＝[誰, 台詞, 動作/表情, 位置, 演出]，演出的種類寫在 vn-dialogue.js 開頭；tone＝整段的色調，fog＝整段都有霧；誰後面加 ! 是黑化、加 ? 是剪影、空字串是旁白。其他區域的序幕在 story.json",
+ "note": "劇情對話（vn-dialogue.js 播放、dungeon.js 決定時機）。代號：op＝第一次進劇情闖關的序幕；c1-3a＝新手村第 3 關開場、c1-3b＝戰後。每句＝[誰, 台詞, 動作/表情, 位置, 演出]，演出的種類寫在 vn-dialogue.js 開頭；tone＝整段的色調，fog＝整段都有霧；誰後面加 ! 是黑化、加 ? 是剪影、空字串是旁白。en／ja＝外語台詞，一句對一句（取自 docs/scripts/en-chapter1-script.md）；台詞裡的 {HERO} 會換成玩家的名字。其他區域的序幕在 story.json",
  "scenes": {
   "op": {"zone": "c1", "ch": "序幕", "title": "詞窮之霧", "bg": "castle", "lines": [
    ["", "深夜。王城的招牌、路標、書頁——"],
@@ -21,6 +21,25 @@
    ["h1!", "……此路不通。", "idle/corrupted", "r", "red"],
    ["h0", "亞瑟……你的眼睛，為什麼是紅色的？", "idle/scared"],
    ["", "失蹤的洛倫，與黑化的亞瑟——究竟藏著什麼秘密？", "", "", "dim"]
+  ], "en": [
+   "Deep in the night. The signs, the streets, the pages of every book...",
+   "One by one, every word disappeared.",
+   "Everyone's here. The Wordless Fog crossed the walls tonight.",
+   "First you lose your words. Then names. Then yourself.",
+   "Then we'll cut it open with words! Watch this—",
+   "...Huh? That word... how do you say it again?",
+   "Mera's mouth opened. No sound came out.",
+   "The gates shook, and gray fog came pouring in.",
+   "Mera, don't stop! Wherever my arrows go, you run!",
+   "Get behind me. ...And tie your shoes.",
+   "Arthur! You have to run too!",
+   "Someone has to hold the shield. Go. I'll see you in the village.",
+   "Just before the gates closed, a figure with a slender sword stood in the fog.",
+   "...Too late.",
+   "That sword... Loren? Loren, who vanished three years ago?",
+   "...None shall pass.",
+   "Arthur... why are your eyes red?",
+   "The missing Loren. The fallen Arthur. What are they hiding?"
   ]},
   "c1-1a": {"zone": "c1", "n": 1, "when": "開場", "bg": "c1", "title": "招牌上沒有字", "lines": [
    ["h0", "早安！我要一個……呃，那個圓圓的！", "win/happy", "l"],
@@ -28,18 +47,34 @@
    ["h0", "太好了，不是我的問題！……等等，更糟吧？", "idle/confused"],
    ["h2", "前面有東西在吃招牌。念對單字，字就會發光。", "idle/serious"],
    ["h0", "懂了！先衝再說！", "attack/brave"]
+  ], "en": [
+   "Morning! I'll have one... uh... round thing!",
+   "That's called bread. The whole village lost its words last night.",
+   "Phew, it's not just me! ...Wait. Isn't that worse?",
+   "Something's eating the signs. Say a word right, and it lights up.",
+   "Got it! Charge first, talk later!"
   ]},
   "c1-1b": {"zone": "c1", "n": 1, "when": "戰後", "bg": "c1", "title": "盾牌的刮痕", "lines": [
    ["h0", "亮了！「麵包」回來了！老闆，來十個！", "win/happy", "l", "white"],
    ["h2", "等等。招牌背面有刮痕……是盾牌刮的。", "idle/serious", "r"],
    ["h0", "亞瑟來過？那怎麼不等我們？", "idle/confused"],
    ["h2", "不只沒等。腳印是往森林最深處走的。", "idle/serious", "", "l=surprised"]
+  ], "en": [
+   "It's glowing! \"Bread\" is back! Ten, please!",
+   "Wait. Scratches on the back... from a shield.",
+   "Arthur was here? Then why didn't Arthur wait for us?",
+   "Worse. The footprints lead into the deepest part of the forest."
   ]},
   "c1-2a": {"zone": "c1", "n": 2, "when": "開場", "bg": "c1", "title": "停下來的腳印", "lines": [
    ["h2", "你看地上。亞瑟的腳印，停下來十次。", "idle/serious", "r"],
    ["h0", "十次？是鞋帶掉了嗎？", "idle/confused", "l"],
    ["h2", "每一次，都朝著我們的方向。像是想回頭，又不敢。", "idle/sad", "", "l=surprised"],
    ["h0", "……前面的，別擋路！我趕時間！", "attack/angry"]
+  ], "en": [
+   "Look at the ground. Arthur stopped ten times.",
+   "Ten times? Loose shoelaces?",
+   "Facing us, every time. Like Arthur wanted to turn back, but didn't dare.",
+   "...Hey, you! Out of the way! I'm in a hurry!"
   ]},
   "c1-2b": {"zone": "c1", "n": 2, "when": "戰後", "bg": "c1", "title": "半張紙條", "lines": [
    ["", "怪物散開，掉下一張紙條。字跡很工整，卻只剩半句。"],
@@ -47,6 +82,12 @@
    ["h2", "是亞瑟的字。", "idle/surprised", "r"],
    ["h0", "因為什麼？我……做錯了什麼嗎？", "idle/scared"],
    ["h2", "別亂想。你哭起來很大聲，會嚇到我的箭。", "idle/shy"]
+  ], "en": [
+   "The monster scattered. A note fell. Neat handwriting, but only half a sentence.",
+   "\"Don't let Mera come, because—\" The fog ate the rest.",
+   "That's Arthur's handwriting.",
+   "Because of what? Did I... do something wrong?",
+   "Don't overthink it. You cry so loud, you'll scare my arrows."
   ]},
   "c1-3a": {"zone": "c1", "n": 3, "when": "開場", "bg": "c1", "title": "安娜迷路了", "fog": 1, "lines": [
    ["", "森林裡很安靜。連鳥，都忘了怎麼叫。"],
@@ -54,6 +95,12 @@
    ["h0", "安娜也會迷路？今天要下雨了吧！", "idle/smug", "l"],
    ["h2", "霧太濃而已。走了，那個……誰。", "idle/tired", "", "l=confused"],
    ["h0", "「那個誰」？我是梅拉啊！", "idle/surprised"]
+  ], "en": [
+   "The forest was silent. Even the birds had forgotten how to sing.",
+   "Left. ...No. Right.",
+   "You're lost, Anna? It's going to rain today!",
+   "It's just the fog. Come on... um... you.",
+   "\"Um, you\"? It's Mera!"
   ]},
   "c1-3b": {"zone": "c1", "n": 3, "when": "戰後", "bg": "c1", "title": "來自明天的警告", "lines": [
    ["h10", "一秒不差。梅拉，時間不多了。", "idle/serious", "r"],
@@ -62,6 +109,13 @@
    ["h10", "記住——那面盾，不是對著你們的。", "idle/serious", "", "l=confused"],
    ["", "懷錶一響，克洛不見了。", "", "", "white outr l=surprised"],
    ["", "安娜看著自己的箭，很久沒有說話。", "", "", "dim"]
+  ], "en": [
+   "Not a second off. Mera, there isn't much time.",
+   "Chronos? What are you doing here?",
+   "I've seen how today ends. Someone is waiting at the fifth crossroads.",
+   "Remember. That shield is not raised against you.",
+   "The pocket watch chimed, and Chronos was gone.",
+   "Anna looked down at the arrows and said nothing for a long time."
   ]},
   "c1-4a": {"zone": "c1", "n": 4, "when": "開場", "bg": "c1", "title": "沒有風的森林", "fog": 1, "lines": [
    ["h0", "「不是對著我們」是什麼意思？安娜，你覺得呢？", "idle/confused", "l"],
@@ -69,6 +123,12 @@
    ["h0", "安娜？", "idle/sad"],
    ["h2", "喔。有敵人，我來。……射偏了，風太大。", "attack/tired"],
    ["h0", "可是……今天，沒有風啊。", "idle/scared"]
+  ], "en": [
+   "\"Not against us\"? What does that mean? Anna, what do you think?",
+   "...",
+   "Anna?",
+   "Oh. Enemy. I'll do it. ...Missed. Too windy.",
+   "But... there's no wind today."
   ]},
   "c1-4b": {"zone": "c1", "n": 4, "when": "戰後", "bg": "c1", "title": "第一個忘記名字的人", "lines": [
    ["h12", "站住。再往前，你們會少一個人。", "idle/serious", "r"],
@@ -77,6 +137,13 @@
    ["h12", "而且，第一個忘記名字的……從來就不是亞瑟。", "idle/sad", "", "l=surprised"],
    ["h0", "那是誰？喂！別走啊！", "idle/angry"],
    ["", "一片玫瑰花瓣落在地上。洛倫已經不見了。", "", "", "outr petal l=confused"]
+  ], "en": [
+   "Stop. Take one more step, and you'll lose someone.",
+   "Loren! What did you do to Arthur?",
+   "Arthur walked into the fog alone. To buy you time.",
+   "And the first one to forget a name... was never Arthur.",
+   "Then who? Hey! Don't just leave!",
+   "A single rose petal lay on the ground. Loren was gone."
   ]},
   "c1-5a": {"zone": "c1", "n": 5, "when": "開場", "bg": "c1", "title": "此路不通", "tone": "dusk", "fog": 1, "lines": [
    ["", "第五個路口。一面盾牌，立在霧的正中央。"],
@@ -85,6 +152,13 @@
    ["h1!", "不能……過來。再近一步，就來不及了……", "attack/corrupted"],
    ["h0", "盾牌背面的字……是我最常忘記的那十個。", "idle/sad"],
    ["h0", "好！我一個一個念給你聽，念到你醒！", "attack/brave"]
+  ], "en": [
+   "The fifth crossroads. A shield stood in the heart of the fog.",
+   "None... shall pass.",
+   "Arthur! It's me! Your lunch is still in my bag!",
+   "Don't... come closer. One more step, and it's too late...",
+   "The words on your shield... they're the ten I always forget.",
+   "Fine! I'll read them to you, one by one, until you wake up!"
   ]},
   "c1-5b": {"zone": "c1", "n": 5, "when": "戰後", "bg": "c1", "title": "盾牌擋住的東西", "tone": "dusk", "fog": 1, "lines": [
    ["h1", "好吵……這個音量，只會是梅拉。", "lose/tired", "r", "white clear"],
@@ -93,6 +167,13 @@
    ["h0", "我後面？我後面只有安娜——", "idle/confused"],
    ["h2!", "安娜……是誰？", "idle/hollow", "r", "fog l=surprised"],
    ["", "弓弦拉滿，對準了梅拉。安娜的眼睛，慢慢變成紅色。", "shake", "", "eyes red r=corrupted l=scared"]
+  ], "en": [
+   "So loud... That could only be Mera.",
+   "Arthur! You're awake!",
+   "Listen. I wasn't blocking you. I was blocking the fog behind you.",
+   "Behind me? There's only Anna behind—",
+   "Anna... Who is that?",
+   "The bow was drawn, aimed at Mera. Slowly, Anna's eyes turned red."
   ]}
  }
 }

@@ -1,0 +1,190 @@
+{
+ "v": 1,
+ "note": "新手引導（onboarding-demo.html）。中文取自 docs/scripts/onboarding-story.md；en／ja＝外語台詞，和 lines 一句對一句；{HERO}＝玩家名字（沒取名：英文版梅拉、日文版亞瑟）。bubbles＝[誰, 表情, 中文, 外語]，quiz／fix＝[單字, 正解, 四個選項]",
+ "en": {
+  "scenes": {
+   "ob-1": {"ch": "新手訓練", "title": "椅子上寫什麼", "bg": "c1", "lines": [
+    ["h0", "歡迎光臨！先坐，這張椅子超漂亮！", "win/happy", "l"],
+    ["h1", "梅拉。椅子上寫著「Wet Paint」。", "idle/tired", "r"],
+    ["h0", "油漆未乾？！難怪它一直抱著我！", "hurt/surprised", "l"],
+    ["h7", "更正：看懂兩個字，可省一條褲子。", "idle/smug", "r"],
+    ["h0", "咳。你的名字，會刻進這場冒險！", "idle/shy", "l"]
+   ], "en": [
+    "Welcome, welcome! Have a seat. Isn't this chair beautiful?",
+    "Mera. The chair says \"Wet Paint\".",
+    "Wet paint?! No wonder it keeps hugging me!",
+    "Correction: reading two words saves one pair of pants.",
+    "Ahem. Your name will be carved into this adventure!"
+   ]},
+   "ob-2": {"ch": "新手訓練", "title": "必殺技沒有子彈", "bg": "c1", "lines": [
+    ["h0", "看我的必殺技！喝啊——呃……那個……嘿！", "attack/angry", "l"],
+    ["h2", "想不出單字，魔法就只剩口水。", "idle/tired", "r"],
+    ["h7", "單字就是彈藥。梅拉目前剩三發。", "idle/normal", "r"],
+    ["h0", "三發？哪三發？", "idle/confused", "l"],
+    ["h7", "「Rice」「Meat」「More」。全是吃的。", "idle/smug", "r"]
+   ], "en": [
+    "Behold, my ultimate move! Haaah... um... the... hey!",
+    "No word, no magic. All you get is spit.",
+    "Words are ammo. Mera has three shots left.",
+    "Three? Which three?",
+    "\"Rice\", \"meat\", \"more\". All food."
+   ]},
+   "ob-3": {"ch": "新手訓練", "title": "四瓶藥水的真相", "bg": "c1", "lines": [
+    ["", "史萊姆跳起來，一屁股坐在梅拉頭上。", "shake"],
+    ["h0", "血變少了！怎麼辦怎麼辦怎麼辦！", "hurt/scared", "l"],
+    ["h1", "冷靜。按「回血」，喝一瓶藥水。", "idle/normal", "r"],
+    ["h0", "嘿嘿，我有四瓶！別人只有三瓶！", "idle/smug", "l"],
+    ["h2", "因為你最常受傷。", "idle/smug", "r"]
+   ], "en": [
+    "The slime jumped up and sat right on Mera's head.",
+    "My HP went down! What do I do, what do I do?!",
+    "Calm down. Press \"Heal\" and drink a potion.",
+    "Hehe, I have four! Everyone else has only three!",
+    "That's because you get hurt the most."
+   ]},
+   "ob-4": {"ch": "新手訓練", "title": "沙漠裡沒有蛋糕", "bg": "c1", "lines": [
+    ["h0", "這題我會！「Dessert」，沙漠！", "win/happy", "l"],
+    ["h7", "更正：是甜點。沙漠少一個 s。", "idle/normal", "r"],
+    ["h0", "難怪那次去沙漠，沒有吃到蛋糕……", "lose/sad", "l"],
+    ["h2", "記進錯題本。那是你的祕密修煉筆記。", "idle/normal", "r"],
+    ["h1", "連續答對兩次就克服。第一次還有鑽石。", "idle/happy", "r"]
+   ], "en": [
+    "I know this one! \"Dessert\" is the place with all the sand!",
+    "Correction: it's a sweet treat. The sandy one, desert, has one less S.",
+    "No wonder there was no cake when I went to the desert...",
+    "Put it in the mistake book. Those are your secret training notes.",
+    "Get it right twice in a row to beat it. The first time earns gems."
+   ]},
+   "ob-5": {"ch": "新手訓練", "title": "推了十分鐘的門", "bg": "c1", "lines": [
+    ["h1", "修煉完成。轉盤的獎品，記得帶上。", "idle/happy", "r"],
+    ["h0", "出發！……咦？這扇門，推不開！", "attack/angry", "l"],
+    ["h7", "更正：門上寫「Pull」。你推了十分鐘。", "idle/tired", "r"],
+    ["h2", "看得懂字，路就會開。走吧，{HERO}。", "idle/smug", "r"],
+    ["h0", "我、我是在暖身啦！先衝再說！", "win/shy", "l"]
+   ], "en": [
+    "Training complete. Don't forget your prize from the wheel.",
+    "Let's go! ...Huh? This door won't open!",
+    "Correction: the door says \"Pull\". You pushed for ten minutes.",
+    "Read the words, and the road opens. Let's go, {HERO}.",
+    "I, I was just warming up! Charge first, talk later!"
+   ]}
+  },
+  "bubbles": {
+   "name": ["h1", "happy", "{HERO}，好名字。我寫在盾牌背面了。", "{HERO}. A good name. I wrote it on the back of my shield."],
+   "noname": ["h0", "confused", "沒有名字，我要怎麼喊你？", "Without a name, what do I call you?"],
+   "skip": ["h7", "normal", "暫存為「神祕新人」。隨時可以改。", "Saved as \"Mysterious Newbie\". You can change it anytime."],
+   "q1": ["h2", "normal", "看清楚單字，點對的意思。", "Look at the word. Tap the right meaning."],
+   "hit1": ["h0", "surprised", "哇！真的射出去了！", "Whoa! It really worked!"],
+   "q2": ["h7", "normal", "沒聽清楚？點一下單字，再唸一次。", "Missed it? Tap the word to hear it again."],
+   "combo": ["h0", "happy", "三連擊！我來配音：砰砰砰！", "Triple hit! I'll do the sound: bang, bang, bang!"],
+   "slow": ["h1", "normal", "不急。史萊姆還在打呵欠。", "No rush. The slime is still yawning."],
+   "heal": ["h1", "normal", "{HERO}，就是現在，按下去。", "Now, {HERO}. Press it."],
+   "healed": ["h0", "happy", "活過來了！有一點草莓味！", "I'm alive! And it tastes like strawberry!"],
+   "cool": ["h7", "smug", "冷卻三秒。喝太快會打嗝。", "Three seconds to cool down. Drink too fast and you'll burp."],
+   "win": ["h2", "smug", "有些角色，喝藥水還會放出技能。", "For some heroes, a potion also sets off a skill."],
+   "book": ["h0", "shy", "這本……封面是我睡覺壓皺的。", "This book... I slept on it. Sorry about the cover."],
+   "fixed": ["h7", "surprised", "一次就對。比梅拉快二十二次。", "Right on the first try. Twenty-two tries faster than Mera."],
+   "fixed2": ["h7", "normal", "更正完成。比梅拉快很多次。", "Fixed. Still many tries faster than Mera."],
+   "again": ["h0", "happy", "沒關係！這個字我錯過十次！", "It's okay! I got this one wrong ten times!"],
+   "gem": ["h1", "happy", "答錯不丟臉，還能賺鑽石。", "Mistakes are nothing to be ashamed of. They even earn gems."],
+   "spin": ["h0", "scared", "拜託拜託！不要是洗碗券！", "Please, please! Not the dishwashing ticket!"],
+   "prize": ["h2", "happy", "運氣不錯。分我一點。", "Lucky you. Share some with me."],
+   "go": ["h1", "normal", "{HERO}，記得，鞋帶。", "{HERO}. Remember, your shoelaces."]
+  },
+  "quiz": [["rice", "米飯", ["石頭", "米飯", "雨傘", "眼鏡"]], ["meat", "肉", ["肉", "月亮", "信", "鞋子"]], ["more", "更多", ["昨天", "左邊", "更多", "便宜"]], ["water", "水", ["窗戶", "火", "水", "朋友"]], ["help", "幫助", ["幫助", "睡覺", "唱歌", "等待"]]],
+  "fix": ["dessert", "甜點", ["沙漠", "甜點", "蛋糕店", "天氣"]]
+ },
+ "ja": {
+  "scenes": {
+   "ob-1": {"ch": "新手訓練", "title": "椅子上寫什麼", "bg": "c1", "lines": [
+    ["h0", "歡迎光臨！先坐，這張椅子超漂亮！", "win/happy", "l"],
+    ["h1", "梅拉。椅子上寫著「ペンキぬりたて」。", "idle/tired", "r"],
+    ["h0", "油漆未乾？！難怪它一直抱著我！", "hurt/surprised", "l"],
+    ["h7", "更正：看懂那幾個字，可省一條褲子。", "idle/smug", "r"],
+    ["h0", "咳。你的名字，會刻進這場冒險！", "idle/shy", "l"]
+   ], "ja": [
+    "いらっしゃい！まずは座って。このイス、すごくきれいでしょ！",
+    "メラ。イスに「ペンキぬりたて」と書いてある。",
+    "ペンキぬりたて？！どうりでくっついてくるわけだ！",
+    "訂正。その文字が読めれば、ズボンが一本助かる。",
+    "コホン。きみの名前は、この冒険に刻まれるよ！"
+   ]},
+   "ob-2": {"ch": "新手訓練", "title": "必殺技沒有子彈", "bg": "c1", "lines": [
+    ["h0", "看我的必殺技！喝啊——呃……那個……嘿！", "attack/angry", "l"],
+    ["h2", "想不出單字，魔法就只剩口水。", "idle/tired", "r"],
+    ["h7", "單字就是彈藥。梅拉目前剩三發。", "idle/normal", "r"],
+    ["h0", "三發？哪三發？", "idle/confused", "l"],
+    ["h7", "「ごはん」「にく」「おかわり」。全是吃的。", "idle/smug", "r"]
+   ], "ja": [
+    "必殺技を見よ！ハアーッ……えっと……その……えい！",
+    "単語が出ないと、魔法はただのつばよ。",
+    "単語は弾。メラの残りは三発。",
+    "三発？どの三発？",
+    "「ごはん」「にく」「おかわり」。全部食べ物。"
+   ]},
+   "ob-3": {"ch": "新手訓練", "title": "四瓶藥水的真相", "bg": "c1", "lines": [
+    ["", "史萊姆跳起來，一屁股坐在梅拉頭上。", "shake"],
+    ["h0", "血變少了！怎麼辦怎麼辦怎麼辦！", "hurt/scared", "l"],
+    ["h1", "冷靜。按「回血」，喝一瓶藥水。", "idle/normal", "r"],
+    ["h0", "嘿嘿，我有四瓶！別人只有三瓶！", "idle/smug", "l"],
+    ["h2", "因為你最常受傷。", "idle/smug", "r"]
+   ], "ja": [
+    "スライムが飛び上がり、メラの頭にどすんと座った。",
+    "HPが減った！どうしよう、どうしよう、どうしよう！",
+    "落ち着け。「回復」を押して、ポーションを飲むんだ。",
+    "へへっ、わたしは四本！みんなは三本だけ！",
+    "いちばんよくケガをするからよ。"
+   ]},
+   "ob-4": {"ch": "新手訓練", "title": "老虎不太高興", "bg": "c1", "lines": [
+    ["h0", "這題我會！「こわい」，可愛！", "win/happy", "l"],
+    ["h7", "更正：是可怕。可愛是「かわいい」。", "idle/normal", "r"],
+    ["h0", "難怪我稱讚那隻老虎，牠不太高興……", "lose/sad", "l"],
+    ["h2", "記進錯題本。那是你的祕密修煉筆記。", "idle/normal", "r"],
+    ["h1", "連續答對兩次就克服。第一次還有鑽石。", "idle/happy", "r"]
+   ], "ja": [
+    "これ知ってる！「こわい」は、すてきって意味！",
+    "訂正。おそろしいという意味。すてきなのは「かわいい」。",
+    "どうりで、あのトラをほめたとき、うれしそうじゃなかった……",
+    "まちがいノートに書いて。それはあなたの秘密の修行ノートよ。",
+    "二回続けて正解すれば克服だ。初めてなら宝石ももらえる。"
+   ]},
+   "ob-5": {"ch": "新手訓練", "title": "推了十分鐘的門", "bg": "c1", "lines": [
+    ["h1", "修煉完成。轉盤的獎品，記得帶上。", "idle/happy", "r"],
+    ["h0", "出發！……咦？這扇門，推不開！", "attack/angry", "l"],
+    ["h7", "更正：門上寫「引く」。你推了十分鐘。", "idle/tired", "r"],
+    ["h2", "看得懂字，路就會開。走吧，{HERO}。", "idle/smug", "r"],
+    ["h0", "我、我是在暖身啦！先衝再說！", "win/shy", "l"]
+   ], "ja": [
+    "修行完了。ルーレットの賞品を忘れるなよ。",
+    "出発！……あれ？このドア、開かない！",
+    "訂正。ドアには「引く」とある。十分間も押していた。",
+    "文字が読めれば、道は開く。行こう、{HERO}。",
+    "い、今のは準備運動！まずは突撃、話はあと！"
+   ]}
+  },
+  "bubbles": {
+   "name": ["h1", "happy", "{HERO}，好名字。我寫在盾牌背面了。", "{HERO}。いい名前だ。盾の裏に書いておいた。"],
+   "noname": ["h0", "confused", "沒有名字，我要怎麼喊你？", "名前がないと、なんて呼べばいいの？"],
+   "skip": ["h7", "normal", "暫存為「神祕新人」。隨時可以改。", "「なぞの新人」として保存。いつでも変更できます。"],
+   "q1": ["h2", "normal", "看清楚單字，點對的意思。", "単語をよく見て、正しい意味を押して。"],
+   "hit1": ["h0", "surprised", "哇！真的射出去了！", "わあ！本当に出た！"],
+   "q2": ["h7", "normal", "沒聽清楚？點一下單字，再唸一次。", "聞こえなかった？単語を押すと、もう一度聞けます。"],
+   "combo": ["h0", "happy", "三連擊！我來配音：砰砰砰！", "三連続！効果音はまかせて。バンバンバン！"],
+   "slow": ["h1", "normal", "不急。史萊姆還在打呵欠。", "あわてるな。スライムはまだあくびをしている。"],
+   "heal": ["h1", "normal", "{HERO}，就是現在，按下去。", "{HERO}、今だ。押せ。"],
+   "healed": ["h0", "happy", "活過來了！有一點草莓味！", "生き返った！ちょっとイチゴ味！"],
+   "cool": ["h7", "smug", "冷卻三秒。喝太快會打嗝。", "三秒待機。飲みすぎると、げっぷが出ます。"],
+   "win": ["h2", "smug", "有些角色，喝藥水還會放出技能。", "ポーションで技が出る仲間もいるのよ。"],
+   "book": ["h0", "shy", "這本……封面是我睡覺壓皺的。", "このノート……表紙は寝てたらしわになっちゃった。"],
+   "fixed": ["h7", "surprised", "一次就對。比梅拉快二十二次。", "一回で正解。メラより二十二回早い。"],
+   "fixed2": ["h7", "normal", "更正完成。比梅拉快很多次。", "訂正完了。それでもメラよりずっと早い。"],
+   "again": ["h0", "happy", "沒關係！這個字我錯過十次！", "だいじょうぶ！わたしは十回まちがえたよ！"],
+   "gem": ["h1", "happy", "答錯不丟臉，還能賺鑽石。", "まちがいは恥じゃない。宝石までもらえる。"],
+   "spin": ["h0", "scared", "拜託拜託！不要是洗碗券！", "お願いお願い！皿洗い券だけはやめて！"],
+   "prize": ["h2", "happy", "運氣不錯。分我一點。", "運がいいわね。少し分けて。"],
+   "go": ["h1", "normal", "{HERO}，記得，鞋帶。", "{HERO}、くつひもを忘れるな。"]
+  },
+  "quiz": [["ごはん", "米飯", ["石頭", "米飯", "雨傘", "眼鏡"]], ["にく", "肉", ["肉", "月亮", "信", "鞋子"]], ["おかわり", "再來一份", ["昨天", "左邊", "再來一份", "便宜"]], ["みず", "水", ["窗戶", "火", "水", "朋友"]], ["たすけて", "救命", ["救命", "睡覺", "唱歌", "等一下"]]],
+  "fix": ["こわい", "可怕的", ["可愛的", "可怕的", "便宜的", "有趣的"]]
+ }
+}

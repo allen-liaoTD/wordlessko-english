@@ -28,7 +28,7 @@ html.vnOn{overflow:hidden}
 .dbg-castle path[fill="#ffd98a"]{transition:opacity .5s}.vn.lights .dbg-castle path[fill="#ffd98a"]{opacity:.06}.vn.lights .dbg-castle path:nth-of-type(2n){transition-delay:.5s}.vn.lights .dbg-castle path:nth-of-type(3n){transition-delay:1s}
 .vnPetal::before{content:'';position:absolute;top:22%;left:66%;width:22px;height:17px;border-radius:80% 10% 80% 20%;background:linear-gradient(135deg,#ff6b8b,#b3123c);opacity:0}.vnPetal{z-index:2}.vnPetal.go::before{animation:vnPetal 4.2s ease-in-out forwards}
 /* 旁白說話時兩邊都會變暗；紅眼亮起的那句要看得清楚 */
-.vn.eyes .vnC.dark{filter:none;transform:scale(1.06)}
+.vn.eyes .vnC.dark{filter:none;transform:scale(1.06)}@media(max-height:620px){.vn.eyes .vnC.dark{transform:none}}
 /* 換段：黑畫面淡入；有標題卡時先顯示標題 */
 .vnCard{z-index:5;background:#07040f;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:0 24px}.vnCard b{color:#ffd98a;font-size:calc(15px*var(--z))}.vnCard span{font-size:calc(30px*var(--z));font-weight:900;letter-spacing:.08em;line-height:1.35}
 .vn.cut .vnCard{animation:vnCut .7s ease-out}.vn.cut:not(.card) .vnCard>*{visibility:hidden}.vn.cut.card .vnCard{animation:vnCardA var(--card) ease-in-out}.vn.cut.card .vnCard>*{animation:vnCardT var(--card) ease-out}
@@ -51,5 +51,9 @@ html.vnOn{overflow:hidden}
 @keyframes vnShake{20%{transform:translate(-7px,3px)}40%{transform:translate(6px,-3px)}60%{transform:translate(-5px,2px)}80%{transform:translate(4px,-1px)}}
 @media(max-width:350px){.vnBox{height:calc(158px*var(--z));padding-left:14px;padding-right:14px}.vnT{font-size:calc(16px*var(--z))}}
 @media(prefers-reduced-motion:reduce){.vn *,.vnPetal::before{animation-duration:.01s!important;animation-iteration-count:1!important}.vn.card .vnCard,.vn.card .vnCard>*{animation-duration:var(--card)!important}.vnFx{display:none}.vn,.vn *{transition:none!important}}
+/* 語言切換膠囊：在對話框左下角，看起來 30px 高，實際可點 46px */
+.vn.lg .vnBox{padding-bottom:calc(40px*var(--z));height:calc(172px*var(--z))}.vn.ui.lg .vnBox{height:calc(166px*var(--z))}
+.vn .vnLg{position:absolute;left:12px;bottom:9px;display:flex;padding:2px;border-radius:99px;border:1.5px solid rgba(255,255,255,.5);background:rgba(8,5,20,.75);cursor:pointer;font:700 calc(13px*var(--z))/calc(23px*var(--z)) "Noto Sans TC",system-ui,sans-serif;color:#d9d3ee}.vn .vnLg[hidden]{display:none}.vnLg::after{content:'';position:absolute;inset:-9px -8px}.vnLg i{font-style:normal;min-width:calc(30px*var(--z));padding:0 6px;border-radius:99px;text-align:center}.vnLg .on{background:#ffd34d;color:#2a1a00}.vnLg:focus-visible{outline:3px solid #ffd34d;outline-offset:2px}
+.vnBox.la .vnT{font-size:calc(16px*var(--z));line-height:1.5;overflow-wrap:break-word}
 /* 重看劇情的清單 */
 .dgRe{display:grid;gap:8px;margin:0;overflow:auto;min-height:0}.dgRe button{min-height:50px;text-align:start;font-size:15px;line-height:1.35}.dgRe small{display:block;font-size:12.5px}

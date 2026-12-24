@@ -20,12 +20,11 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 .eB{display:grid;grid-template-columns:1fr 1.7fr 1fr;gap:8px;width:calc(100% - 20px);max-width:720px;margin:0 auto calc(10px + env(safe-area-inset-bottom))}
 .eB button{height:50px;padding:0 4px;border-radius:15px;border:1.5px solid rgba(255,255,255,.4);background:rgba(14,10,30,.78);font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center;gap:6px;white-space:nowrap}
 .eB #pl{background:#ffd34d;border-color:#ffd34d;color:#2a1a00;font-size:17px}
-.vn.ui .vnBox{height:calc(132px*var(--z))}
 .vnC .mob{animation:none}
 #end{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:32px 24px;text-align:center}#end h1{margin:0;font-size:30px;line-height:1.4}#end p{margin:0;font-size:17px;line-height:1.7;color:#d9d3ee}
 #end button,#end a{display:block;width:min(320px,100%);padding:15px;border-radius:16px;border:1.5px solid rgba(255,255,255,.45);background:none;color:#fff;font-size:17px;font-weight:700;text-decoration:none}#end button{background:#ffd34d;border-color:#ffd34d;color:#2a1a00;margin-top:10px}
 [hidden]{display:none!important}
-@media(max-height:620px){.vn.ui .vnBox{height:calc(118px*var(--z))}.eB button{height:44px}.vn.ui .vnCh{padding:3px 11px}}
+@media(max-height:620px){.vn.ui.lg .vnBox{height:calc(150px*var(--z))}.eB button{height:44px}.vn.ui .vnCh{padding:3px 11px}}
 </style>
 </head>
 <body>
@@ -34,6 +33,7 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
 <script src="hero-poses.js"></script>
 <script src="hero-expr.js"></script>
 <script src="dungeon-bg.js"></script>
+<script src="vn-blips.js"></script>
 <script src="vn-dialogue.js"></script>
 <script src="dungeon.js"></script>
 <script>
@@ -41,19 +41,20 @@ button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:tra
    不讀也不寫遊戲存檔，沒有任何語音。 */
 (async () => {
 'use strict';
+const EN = { h0: 'Mera', h1: 'Arthur', h2: 'Anna', h8: 'Alexander', h10: 'Chronos', h12: 'Loren', foe1: 'Slime', foe2: 'Bat', foe3: 'Little Ghost', foe4: 'Toadstool' };
 const $ = i => document.getElementById(i), NAME = { h0: '梅拉', h1: '亞瑟', h2: '安娜', h8: '亞歷山大', h10: '克洛', h12: '洛倫' };
 const fail = () => { $('end').hidden = false; $('eh').textContent = '動畫載入失敗'; $('ep').textContent = '請檢查網路，再重新整理一次。'; $('re').hidden = true; };
 let H, V; try { [H, V] = await Promise.all(['heroes', 'vn-scenes'].map(f => fetch(`data/${f}.json`).then(r => { if (!r.ok) throw Error(f); return r.json(); }))); } catch (e) { fail(); return; }
 H = Object.fromEntries(Object.entries(H).map(([k, h]) => [k, [h.name, h.price, h.desc, h.style || {}]]));
 const FOE = { 1: ['slime', '史萊姆'], 2: ['bat', '蝙蝠'], 3: ['ghost', '小幽靈'], 4: ['shroom', '毒菇'] }, WORD = { 1: ['bread', '麵包'], 2: ['footprint', '腳印'], 3: ['silence', '安靜'], 4: ['wind', '風'], 5: ['protect', '守護'] };
 /* 交戰過場：遊戲裡這裡是答題，動畫用兩拍帶過 */
-const fight = n => { const [w, z] = WORD[n], a = V.scenes[`c1-${n}a`], hit = ['h0', `${w}！${z}！`, 'attack/brave', 'l', 'hit']; return { ch: `第 ${n} 關`, title: '交戰', bg: 'c1', tone: a.tone, fog: a.fog, card: 700, lines: n === 5 ? [hit, ['h1!', '……！', 'idle', 'r', 'red']] : [[`foe${n}`, `${FOE[n][1]}擋住了去路！`, 'shake', 'r'], hit] }; };
+const fight = n => { const [w, z] = WORD[n], a = V.scenes[`c1-${n}a`], hit = ['h0', `${w}！${z}！`, 'attack/brave', 'l', 'hit']; return { ch: `第 ${n} 關`, title: '交戰', bg: 'c1', en: n === 5 ? [w[0].toUpperCase() + w.slice(1) + '!', '...!'] : [`${EN['foe' + n]} blocks the way!`, w[0].toUpperCase() + w.slice(1) + '!'], tone: a.tone, fog: a.fog, card: 700, lines: n === 5 ? [hit, ['h1!', '……！', 'idle', 'r', 'red']] : [[`foe${n}`, `${FOE[n][1]}擋住了去路！`, 'shake', 'r'], hit] }; };
 const L = [], CH = [];                                                       // 播放順序；每一章從第幾段開始
 CH.push(0); L.push({ ...V.scenes.op, ch: '第一部', card: 2600 });
 for (let n = 1; n <= 5; n++) { const a = V.scenes[`c1-${n}a`], b = V.scenes[`c1-${n}b`]; CH.push(L.length); L.push({ ...a, ch: `第 ${n} 關` }, fight(n), { ...b, ch: `第 ${n} 關・戰後` }); }
 
 /* ---------- 音效：很小聲的合成音，沒有語音 ---------- */
-let ac = null, quiet = false; try { quiet = localStorage.getItem('ep1Mute') === '1'; } catch (e) {}
+let ac = null, quiet = false, lang = 'zh'; try { lang = localStorage.getItem('vnLang') === 'en' ? 'en' : 'zh'; } catch (e) {} try { quiet = localStorage.getItem('ep1Mute') === '1'; } catch (e) {}
 document.addEventListener('pointerdown', () => { try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); if (ac.state !== 'running') ac.resume().catch(() => {}); } catch (e) {} }, true);
 function tone(f0, f1, d, g, type, t = 0) {
   if (quiet || !ac || ac.state !== 'running') return; const s = ac.currentTime + t, v = ac.createGain(); let o;
@@ -62,12 +63,13 @@ function tone(f0, f1, d, g, type, t = 0) {
   v.gain.setValueAtTime(.0001, s); v.gain.exponentialRampToValueAtTime(g, s + Math.min(.02, d / 4)); v.gain.exponentialRampToValueAtTime(.0001, s + d); v.connect(ac.destination); o.start(s); o.stop(s + d + .02);
 }
 const CUE = {
-  key: () => tone(1150, 1050, .025, .008, 'triangle'), tap: () => tone(760, 900, .05, .025, 'triangle'), scene: () => tone(300, 1400, .55, .035, 'noise'),
+  tap: () => tone(760, 900, .05, .025, 'triangle'), scene: () => tone(300, 1400, .55, .035, 'noise'),
   attack: () => tone(2600, 500, .2, .07, 'noise'), hit: () => { tone(3200, 400, .28, .1, 'noise', .05); tone(880, 1320, .25, .05, 'triangle', .1); }, hurt: () => tone(240, 110, .16, .06, 'triangle'),
   win: () => [523, 659, 784].forEach((f, i) => tone(f, f, .13, .035, 'triangle', i * .07)), shake: () => tone(95, 42, .5, .13, 'triangle'), fog: () => tone(180, 420, 1.4, .06, 'noise'),
   red: () => { tone(72, 50, 1.1, .12, 'sawtooth'); tone(300, 90, .7, .04, 'noise'); }, eyes: () => tone(130, 260, 1.2, .035, 'sawtooth'), white: () => tone(1050, 2100, .5, .03, 'sine'), petal: () => tone(1400, 900, .7, .02, 'sine')
 };
 
+HX_BLIP.muted = () => quiet;
 /* ---------- 控制列 ---------- */
 const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z" fill="currentColor"/></svg>', STOP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor"/></svg>';
 const SPK = on => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/>${on ? '<path d="M16.500 9a4 4 0 0 1 0 6M19 6.500a8 8 0 0 1 0 11"/>' : '<path d="M17 9l5 6M22 9l-5 6"/>'}</svg>`;
@@ -86,7 +88,7 @@ function start(from) {
   bottom.querySelector('#rp').onclick = () => HX_VN.to(HX_VN.at[0]);
   nx.onclick = () => { const i = HX_VN.at[0] + 1; if (i < L.length) HX_VN.to(i); else { HX_VN.close(); finish(); } };
   HX_VN.play(L, {
-    ui: { top, bottom }, card: 1500, name: k => NAME[k] || (FOE[k.slice(3)] || ['', ''])[1], bg: HX_DGBG.full,
+    ui: { top, bottom }, card: 1500, langs: ['zh', 'en'], lang, onLang: x => { lang = x; try { localStorage.setItem('vnLang', x); } catch (e) {} }, muted: () => quiet, name: (k, l) => l === 'en' && EN[k] || NAME[k] || (FOE[k.slice(3)] || ['', ''])[1], bg: HX_DGBG.full,
     art: (w, p, x) => { const k = w.replace(/[!?]$/, ''); return /^foe/.test(k) ? HX_DG.mobSvg(FOE[k.slice(3)][0], '#4caf50', '#b9f6ca') : HX_EXPR(k, x, { H, pose: p, dark: /!$/.test(w) }); },
     cue: k => { if (CUE[k]) CUE[k](); },
     scene: si => { const c = chap(si); top.querySelectorAll('[data-c]').forEach((b, i) => b.setAttribute('aria-current', i === c)); nx.textContent = si + 1 < L.length ? '下一段' : '看結尾'; },
