@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>劇情闖關圖鑑・Wordless KO</title><meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🏰%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="dungeon.css">
+<style>
+/* 圖鑑預覽頁：只看不玩，不讀寫任何存檔。圖和文字都來自遊戲本身的 dungeon.js、data/dungeon.json、data/story.json */
+:root{color-scheme:light dark;--ai:#c2410c;--bg:#fff8f1;--card:#fff;--ink:#2b1a10;--sub:#75594a;--line:#efd9c8;--sky:#cfe8ff}
+@media(prefers-color-scheme:dark){:root{--bg:#17110d;--card:#241a14;--ink:#f8ece3;--sub:#cbb2a2;--line:#49372b;--sky:#2b4562}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:62px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Noto Sans TC","PingFang TC",sans-serif}
+button,select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:12px;min-height:44px;padding:4px 12px;cursor:pointer}
+button.on{background:var(--ai);border-color:var(--ai);color:#fff;font-weight:700}:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+header{padding:18px 16px 10px}h1{margin:0;font-size:24px;line-height:1.3}header p{margin:4px 0 0;color:var(--sub);font-size:14px}header a{color:var(--ai);font-weight:700}@media(prefers-color-scheme:dark){header a{color:#ffa266}}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:0;justify-content:safe center;overflow-x:auto;padding:6px 6px;background:var(--bg);border-bottom:1px solid var(--line);scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 clamp(4px,1.9vw,14px);border-radius:99px;color:inherit;text-decoration:none;font-size:clamp(13px,3.8vw,15px);font-weight:700}
+main{max-width:760px;margin:0 auto;padding:0 14px 60px}h2{margin:30px 0 4px;font-size:21px}.n{margin:0 0 10px;color:var(--sub);font-size:14px}
+.sw{display:flex;gap:6px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}.sw::-webkit-scrollbar{display:none}.sw button{flex:none;white-space:nowrap}
+.dot{display:inline-block;width:16px;height:16px;border-radius:50%;vertical-align:-2px;margin-right:6px;border:1px solid rgba(0,0,0,.25)}
+.sum{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sum div{padding:10px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:14px}.sum b{display:block;font-size:26px;line-height:1.2;font-variant-numeric:tabular-nums}
+.zs{display:grid;gap:8px;margin-top:8px}.z{padding:10px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--zc)}.z h3{margin:0;display:flex;justify-content:space-between;gap:8px;font-size:17px}.z h3 span{white-space:nowrap;font-variant-numeric:tabular-nums}
+.bar{display:flex;height:12px;margin:7px 0 5px;border-radius:6px;overflow:hidden;gap:2px}.bar i{display:block}.k-m{background:#8a9a5b}.k-h{background:#7c3aed}.k-x{background:#db2777}.k-l{background:#dc2626}
+.lg{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:13.5px;color:var(--sub)}.lg span{white-space:nowrap}.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:4px}
+.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.g>*{min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 4px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:center;font-size:14.5px;line-height:1.35;font-weight:700}
+.g small{font-weight:400;font-size:12.5px;color:var(--sub)}@media(min-width:620px){.g{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.st{display:flex;justify-content:center;width:100%;padding:10px 0 4px;border-radius:10px;background:linear-gradient(var(--sky),transparent)}
+.fig{position:relative;width:78px;height:91px}.fig svg{width:100%;height:100%;display:block}.big .fig{width:150px;height:175px}
+.last{display:flex;flex-direction:column;align-items:center;padding:12px;border-radius:18px;background:linear-gradient(#26304a,#0f1424);color:#eef2ff;text-align:center}.last .big{padding:6px}.last h3{margin:4px 0;font-size:21px}.last p{margin:2px 0;font-size:14.5px}
+.dgO div{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px 4px;min-width:0;text-align:center;font-size:13.5px;line-height:1.4;border:2px solid #d4a017;border-radius:14px;background:var(--card)}
+details{margin:6px 0;border-radius:14px;background:var(--card);border:1px solid var(--line);overflow:hidden}summary{display:flex;align-items:center;gap:8px;min-height:50px;padding:6px 12px;cursor:pointer;list-style:none;font-weight:700}summary::-webkit-details-marker{display:none}summary::after{content:'▾';margin-left:auto;color:var(--sub)}details[open]>summary::after{transform:rotate(180deg)}
+summary small{font-weight:400;color:var(--sub);font-size:13px}.id{flex:none;padding:1px 8px;border-radius:99px;background:var(--ai);color:#fff;font-size:13px}.in{padding:2px 12px 12px}.in p{margin:4px 0 8px}
+.zh{margin:16px 0 4px;font-size:16px}
+.hx-eH,.hx-eW,.hx-mo,.hx-ml,.hx-ms{display:none}   /* 備用表情，跟 index.html 一樣先藏起來 */
+/* 對話氣泡 */
+.c{display:flex;align-items:flex-end;gap:12px;margin:9px 0}.c.r{flex-direction:row-reverse}.c .fig{flex:none;width:50px;height:58px}.c p{position:relative;margin:0!important;max-width:76%;padding:7px 12px;border-radius:14px;border:2px solid #1b1b2f;background:#fffdf5;color:#1b1b2f;font-size:16px;line-height:1.45;overflow-wrap:anywhere}
+.c p b{display:block;font-size:12.5px;color:#a13c00}.c.r p{border-color:#6d28d9}.c.r p b{color:#6d28d9}.c p::before{content:'';position:absolute;bottom:14px;left:-11px;border:7px solid transparent;border-left:0;border-right:9px solid #1b1b2f}.c.r p::before{left:auto;right:-11px;border-left:9px solid #6d28d9;border-right:0}
+.w{margin:12px 0 0;padding-top:8px;border-top:1px dashed var(--line);font-size:13px;color:var(--sub)}.cd{display:inline-block;padding:3px 10px;border-radius:10px;background:#ffe8d1;color:#4a2100;font-size:14px}
+.fl{display:flex;gap:8px;margin-bottom:6px}.fl select{flex:1;min-width:0}.fl button{flex:none}
+@media(max-width:350px){.fig{width:66px;height:77px}.g{gap:6px}}
+</style></head><body>
+<header><h1>🏰 劇情闖關圖鑑</h1><p>關卡、小怪、Boss、祝福和對話一次看完。這頁只能看，不會動到任何人的進度。<a href="./">去玩遊戲</a></p></header>
+<nav aria-label="快速跳到"><a href="#z">總覽</a><a href="#m">小怪</a><a href="#b">Boss</a><a href="#f">最終關</a><a href="#s">祝福</a><a href="#p">序幕</a><a href="#e">彩蛋</a></nav>
+<main id="main"><p class="n" style="margin-top:20px">載入中…</p></main>
+<script src="hero-art.js"></script>
+<script src="dungeon.js"></script>
+<script>
+(async()=>{'use strict';const $=q=>document.querySelector(q),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let D,S,HR;try{[D,S,HR]=await Promise.all(['dungeon','story','heroes'].map(n=>fetch(`data/${n}.json`).then(r=>{if(!r.ok)throw Error(n);return r.json()})))}catch(e){$('#main').innerHTML='<p>讀不到關卡資料，請重新整理一次。</p>';return}
+HR=Object.fromEntries(Object.entries(HR).map(([k,h])=>[k,[h.name,h.price,h.desc,h.style||{}]]));   // 跟 index.html 的 HEROES 同一種格式
+window.HX_DAPI={heroes:()=>HR,hero:()=>'h0',data:n=>n==='story.json'?S:n==='dungeon.json'?D:null,raw:()=>[],allRef:()=>[],st:()=>({}),key:x=>x,esc};
+const G=window.HX_DG,NM=h=>h==='fog'?'詞窮之霧':h==='*'?'任何角色':HR[h][0],HS=Object.keys(HR).filter(h=>/^h\d+$/.test(h)).sort((a,b)=>a.slice(1)-b.slice(1)).slice(0,13);
+/* 同一隻角色會畫很多次，漸層 id 要各自不同，不然藏在收合區塊裡的那份會讓其他份掉色 */
+let un=0;const uq=t=>{const u='u'+(++un);return t.replace(/\bid="([^"]+)"/g,`id="$1${u}"`).replace(/url\(#([^)]+)\)/g,`url(#$1${u})`)};
+const fig=f=>`<div class="fig${G.cls(f)}">${uq(G.art(f,'r'))}</div>`,face=h=>`<div class="fig">${uq(G.face(h==='*'?'h0':h))}</div>`;
+const T=['mob','hard','xhard','hell'],TC=['k-m','k-h','k-x','k-l'],TN=['小怪','困難','極難','地獄'],count=n=>{const o=[0,0,0,0];for(let i=1;i<=n;i++)o[T.indexOf(G.tier(i))]++;return o};
+/* 各區關數：由遊戲的切關程式算出（2026-12-24）。英文之後加新字，會接在深淵殿後面 */
+const EN=[125,125,125,124,120],JP=[['N5',70],['N4',65],['N3',178],['N2',183],['N1',347]],JC=['#2e7d32','#00687a','#0f56a8','#4a4fa8','#5b2a86'],sum=a=>a.reduce((x,y)=>x+y,0);
+const zc=(t,n,c)=>{const k=count(n);return `<div class="z" style="--zc:${c}"><h3>${t}<span>${n} 關</span></h3><div class="bar" aria-hidden="true">${k.map((v,i)=>`<i class="${TC[i]}" style="flex:${v}"></i>`).join('')}</div><div class="lg">${k.map((v,i)=>`<span><i class="${TC[i]}"></i>${TN[i]} ${v}</span>`).join('')}</div></div>`};
+const ZH=v=>(v==='en'?EN.map((n,i)=>zc(`${D.zones[i].icon} ${esc(D.zones[i].label)}`,n,D.zones[i].color)):JP.map(([t,n],i)=>zc(t,n,JC[i]))).join('');
+const zoneOf=b=>b==='fog'?4:D.zones.findIndex(z=>z.bosses.includes(b)),bub=(h,t,s,dark,n)=>`<div class="c ${s}">${dark?fig(h==='fog'?{fog:1}:{h,k:'hard'}):face(h)}<p><b>${esc(n||NM(h))}</b>${esc(t)}</p></div>`;
+const tn=D.tints,ti=D.mobs.map(()=>0),mob=i=>{const m=D.mobs[i],q=tn[ti[i]];return `${`<span class="st">${fig({mob:m[0],c1:q[1],c2:q[2]})}</span>`}${esc(q[0]+m[1])}`};
+let lv='hard';const boss=()=>HS.map(h=>{const z=zoneOf(h);return `<div><span class="st">${fig({h,k:lv})}</span>${esc(D.tiers[lv].prefix+NM(h))}<small>${D.zones[z].icon} ${esc(D.zones[z].label)}</small></div>`}).join('');
+const TI=t=>{const x=D.tiers[t];return `${x.name}：每 ${t==='hard'?5:t==='xhard'?10:30} 關 1 隻・血量 ${x.hp}・${x.affix?`${x.affix} 個特殊能力`:'沒有特殊能力'}・首通 💎${x.dia}${x.ticket?'＋🎟️1':''}`};
+$('#main').innerHTML=`
+<section id="z"><h2>五大區域總覽</h2><p class="n">每關 10 個字。每一區都能直接從第 1 關開始。</p>
+<div class="sum"><div>🇬🇧 英文版<b>${sum(EN)} 關</b>6,183 個字</div><div>🇯🇵 日文版<b>${sum(JP.map(x=>x[1]))} 關</b>8,430 個字</div></div>
+<div class="sw" style="margin-top:10px"><button type="button" data-l="en" class="on" aria-pressed="true">英文五區</button><button type="button" data-l="jp" aria-pressed="false">日文五區</button></div><div class="zs" id="zs">${ZH('en')}</div></section>
+<section id="m"><h2>小怪 ${D.mobs.length} 種 × ${tn.length} 色</h2><p class="n">選顏色會一次換全部。點單一隻，只換那一隻。</p><div class="sw" id="mt">${tn.map((q,i)=>`<button type="button" data-t="${i}" aria-pressed="${!i}"${i?'':' class="on"'}><span class="dot" style="background:${q[1]}"></span>${q[0]||'原色'}</button>`).join('')}</div>
+<div class="g" id="mg">${D.mobs.map((_,i)=>`<button type="button" data-m="${i}">${mob(i)}</button>`).join('')}</div></section>
+<section id="b"><h2>黑化英雄 Boss ${HS.length} 隻</h2><p class="n" id="bt">${TI(lv)}</p><div class="sw" id="bl">${['hard','xhard','hell'].map(k=>`<button type="button" data-k="${k}" aria-pressed="${k===lv}"${k===lv?' class="on"':''}>${D.tiers[k].prefix}</button>`).join('')}</div><div class="g" id="bg">${boss()}</div>
+<p class="n" style="margin-top:8px">特殊能力：${Object.values(D.affixes).map(a=>`${a.icon} ${esc(a.name)}（${esc(a.desc)}）`).join('、')}</p><p class="n">如果玩家用的角色剛好跟 Boss 同一隻，Boss 會改叫「霧之分身」。</p></section>
+<section id="f"><h2>最終 Boss</h2><div class="last"><div class="big">${fig({fog:1})}</div><h3>詞窮之霧</h3><p>深淵殿第 ${D.zones[4].final} 關・${D.tiers.hell.name}</p><p>血量 ${D.tiers.hell.hp}・打倒為止・首通 💎${D.tiers.hell.dia}＋🎟️1</p></div></section>
+<section id="s"><h2>三選一祝福</h2><p class="n">打贏每 5 關的 Boss，從隨機 3 張選 1 張。每一區最多 ${D.blessMax} 個，各區分開算。</p><div class="dgO">${Object.values(D.bless).map(b=>`<div><span class="i">${b.icon}</span><b>${esc(b.name)}</b>${esc(b.desc)}<small>最多 ${b.cap} 層</small></div>`).join('')}</div></section>
+<section id="p"><h2>五段區域序幕</h2><p class="n">第一次進入該區時播放。點一下展開。</p>${S.zones.map((z,i)=>`<details><summary><span>${D.zones[i].icon} ${esc(z.ch)}　${esc(z.name)}<br><small>${esc(z.title)}</small></span></summary><div class="in"><p>${esc(z.intro)}</p>${z.lines.map(([h,t],j)=>bub(h,t,j&&h!==z.lines[0][0]?'r':'l')).join('')}</div></details>`).join('')}</section>
+<section id="e"><h2>彩蛋對話 ${S.eggs.length} 組</h2><p class="n">用特定角色打特定 Boss 才會出現。</p><div class="sw" id="ez"><button type="button" data-z="-1" class="on" aria-pressed="true">全部</button>${D.zones.map((z,i)=>`<button type="button" data-z="${i}" aria-pressed="false">${z.icon} ${esc(z.label)}</button>`).join('')}</div>
+<div class="fl"><select id="eh" aria-label="出戰角色"><option value="">所有出戰角色</option>${HS.map(h=>`<option value="${h}">${esc(NM(h))}</option>`).join('')}</select><button type="button" id="ea">全部展開</button></div><div id="el"></div></section>`;
+let ez=-1,open=false;const egg=g=>{const b=g.b,bn=b==='fog'?'詞窮之霧':'黑化'+NM(b);return `<details class="egg"${open?' open':''}><summary><span class="id">${g.id}</span><span>${esc(NM(g.h))} → ${esc(bn)}</span></summary><div class="in">${bub(b,g.open[0],'r',1,bn)}${bub(g.h,g.open[1],'l')}<div class="w">過關後</div>${bub(b,g.win,'r')}${g.card?`<span class="cd">📇 ${esc(g.card)}</span>`:''}</div></details>`};
+const eggs=()=>{const h=$('#eh').value,L=S.eggs.filter(g=>(ez<0||zoneOf(g.b)===ez)&&(!h||g.h===h||g.h==='*'));$('#el').innerHTML=D.zones.map((z,i)=>{const X=L.filter(g=>zoneOf(g.b)===i);return X.length?`<h3 class="zh">${z.icon} ${esc(z.label)}（${X.length} 組）</h3>${X.map(egg).join('')}`:''}).join('')||'<p class="n">這個角色在這一區沒有專屬彩蛋。</p>';$('#ea').textContent=open?'全部收合':'全部展開'};eggs();
+const mark=(box,b)=>$(box).querySelectorAll('button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(d.l){b.parentNode.querySelectorAll('button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});$('#zs').innerHTML=ZH(d.l)}
+ else if(d.t){ti.fill(+d.t);mark('#mt',b);document.querySelectorAll('[data-m]').forEach(x=>x.innerHTML=mob(+x.dataset.m))}
+ else if(d.m){const i=+d.m;ti[i]=(ti[i]+1)%tn.length;b.innerHTML=mob(i);mark('#mt',null)}
+ else if(d.k){lv=d.k;mark('#bl',b);$('#bg').innerHTML=boss();$('#bt').textContent=TI(lv)}
+ else if(d.z){ez=+d.z;mark('#ez',b);eggs()}else if(b.id==='ea'){open=!open;eggs()}});
+$('#eh').addEventListener('change',eggs)})();
+</script></body></html>

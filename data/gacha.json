@@ -10,8 +10,8 @@
   "tickets": {
     "daily_quest": { "per": 2, "chance": 1.0, "note": "每日任務每完成 1 項必得 2 張（每日任務不再送鑽石）" },
     "login_streak": { "cycle": 7, "odd": 5, "even": 10, "day7": 20, "note": "連續登入 7 天一輪：第 1、3、5 天 5 張；第 2、4、6 天 10 張；第 7 天 20 張（登入不再送鑽石）" },
-    "daily_free_cap": { "max": 100, "note": "遊玩掉落＋每日任務＋登入獎勵，每天最多 100 張（00:00 重置）；鑽石購買不算" },
-    "drop_on_finish": { "per": 1, "chance": 0.2, "sources": ["battle", "quiz_level", "wrong_quiz", "learn_10"], "daily_cap": "daily_free_cap", "note": "對戰／測驗關卡／錯題關卡／背單字 10 個，每完成 1 場 20% 掉 1 張（算進每日免費上限 100 張）" },
+    "daily_free_cap": { "max": 50, "note": "遊玩掉落＋每日任務＋登入獎勵，每天最多 50 張（00:00 重置）；鑽石購買不算" },
+    "drop_on_finish": { "per": 1, "chance": 0.2, "sources": ["battle", "quiz_level", "wrong_quiz", "learn_10"], "daily_cap": "daily_free_cap", "note": "對戰／測驗關卡／錯題關卡／背單字 10 個，每完成 1 場 20% 掉 1 張（算進每日免費上限 50 張）" },
     "buy_with_diamond": { "price": 30, "per": 1, "note": "不算進每日免費上限，也不受上限限制" }
   },
   "rarity": {
@@ -55,7 +55,7 @@
       "cost": { "ticket": 1 },
       "multi": 10,
       "items": [
-        { "id": "x_skin", "name": "聖誕永久造型（洛倫／火焰老爺）", "icon": "🎅", "rarity": "xmas", "pct": 1, "give": { "type": "skin", "from": ["xmas_h12", "xmas_h11"], "preferUnowned": true }, "dup": { "diamond": 250 } },
+        { "id": "x_skin", "name": "聖誕永久造型（洛倫／福德）", "icon": "🎅", "rarity": "xmas", "pct": 1, "give": { "type": "skin", "from": ["xmas_h12", "xmas_h11"], "preferUnowned": true }, "dup": { "diamond": 250 } },
         { "id": "x_cosmetic", "name": "聖誕限定外觀", "icon": "🎁", "rarity": "epic", "pct": 8, "give": { "type": "cosmetic", "from": ["av_gingerbread", "av_snowman", "av_reindeer", "fr_lights", "fr_snowsilver", "fr_hollygold", "bg_xmas_snow"] }, "dup": { "diamond": 20 } },
         { "id": "x_frag10", "name": "聖誕造型碎片 ×10", "icon": "🎄", "rarity": "epic", "pct": 6, "give": { "frag_xmas": 10 } },
         { "id": "x_frag5", "name": "聖誕造型碎片 ×5", "icon": "🎄", "rarity": "rare", "pct": 15, "give": { "frag_xmas": 5 } },
@@ -76,7 +76,7 @@
     { "id": "ex_epic", "name": "史詩角色（任選 1 隻）", "icon": "🦸", "cost": { "frag_epic": 30 }, "give": { "type": "hero", "tier": "epic", "choose": true } },
     { "id": "ex_legend", "name": "傳說角色（任選 1 隻）", "icon": "👑", "cost": { "frag_legend": 50 }, "give": { "type": "hero", "tier": "legend", "choose": true } },
     { "id": "ex_xmas_h12", "name": "洛倫 聖誕永久造型", "icon": "🎅", "cost": { "frag_xmas": 60 }, "give": { "type": "skin", "id": "xmas_h12" } },
-    { "id": "ex_xmas_h11", "name": "火焰老爺 聖誕永久造型", "icon": "🎅", "cost": { "frag_xmas": 60 }, "give": { "type": "skin", "id": "xmas_h11" } },
+    { "id": "ex_xmas_h11", "name": "福德 聖誕永久造型", "icon": "🎅", "cost": { "frag_xmas": 60 }, "give": { "type": "skin", "id": "xmas_h11" } },
     { "id": "ex_ticket", "name": "抽獎券 ×1", "icon": "🎟️", "cost": { "diamond": 30 }, "give": { "ticket": 1 } }
   ],
   "cosmetics": {
@@ -88,12 +88,12 @@
     "fr_hollygold": { "name": "冬青花圈金頭像框", "icon": "🌿", "kind": "frame" },
     "bg_xmas_snow": { "name": "聖誕節雪花背景（永久）", "icon": "🏰", "kind": "background" },
     "xmas_h12": { "name": "洛倫 聖誕永久造型", "icon": "🎅", "kind": "skin" },
-    "xmas_h11": { "name": "火焰老爺 聖誕永久造型", "icon": "🎅", "kind": "skin" }
+    "xmas_h11": { "name": "福德 聖誕永久造型", "icon": "🎅", "kind": "skin" }
   },
   "integrationNotes": [
     "取消角色限免（FREEH）：已用鑽石或限免拿到的角色維持永久擁有；之後不再免費試用，改由抽獎／碎片取得",
     "聖誕雪花背景改成聖誕池獎品，抽到永久擁有；未擁有者在 12/30 後不再自動套用",
-    "抽獎券：每日任務完成 1 項 +1；對戰、測驗關卡、錯題關卡、背單字 10 個完成時 20% 掉 1 張，無每日上限；30 鑽石換 1 張",
+    "抽獎券：每日任務完成 1 項 +1；對戰、測驗關卡、錯題關卡、背單字 10 個完成時 20% 掉 1 張，算進每日免費上限 50 張；30 鑽石換 1 張",
     "保底計數分池記錄；大保底觸發或抽到對應大獎後歸零"
   ]
 }
