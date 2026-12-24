@@ -11,7 +11,7 @@ SIMP=set((R/'tools/enrich/simplified_chars.txt').read_text('utf8').strip())
 BAD=re.compile(r'[\ufffd\ue000-\uf8ff\x00-\x08\x0b-\x1f\x7f-\x9f\u200b-\u200f\ufeff]|[ÃÂâ][\x80-\xbf€™œ]|锟斤拷')
 BASE={'english':'f2f1a966112a48d344ae8e979f634296e2c77ea4','japanese':'908ebc727186996f64e0358212929d8701277e8e'}['japanese' if (R/'data/words_n1.json').exists() else 'english']
 # 這次有意修改的原有檔案；其他原有檔案有變動就算錯誤
-ALLOW=re.compile(r"(index\.html|data/words_\w+\.json|README\.md|admin\.html|staging/index\.html|bgm\.js|gacha\.(css|js)|data/gacha\.json|docs/data-workflow\.md|tools/sync-data\.mjs)$") # 後面幾個是整合時其他功能改的
+ALLOW=re.compile(r"(index\.html|data/words_\w+\.json|README\.md|admin\.html|staging/index\.html|bgm\.js|gacha\.(css|js)|data/gacha\.json|docs/data-workflow\.md|tools/sync-data\.mjs|data/heroes\.json|hero-studio\.html|gacha-preview\.html|xmas-skins(-preview\.html|\.js))$") # 後面幾個是整合時其他功能改的
 err=[];warn=[];out=[]
 def E(m):err.append(m)
 def dup(p):
@@ -32,7 +32,7 @@ def text(s,at,zh):
         if x:E(f'{at}：簡體字 {"".join(x)}')
 # ---------- 1. 單字 ----------
 FXF=R/'tools/enrich/ja_fixes.json';FX={(g['f'],g['old']['w']):g for g in (load(FXF) if FXF.exists() else [])};nfix=[0,0]
-cnt=collections.Counter();per=[];tot=tag=0;multi=collections.Counter();oldsimp=[]
+rew=[0,0];cnt=collections.Counter();per=[];tot=tag=0;multi=collections.Counter();oldsimp=[]
 for f in sorted((R/'data').glob('words_*.json')):
     b=load(f)
     if not b:continue
@@ -50,7 +50,14 @@ for f in sorted((R/'data').glob('words_*.json')):
     c=collections.Counter();n=0
     for i,(x,y) in enumerate(zip(a['words'],b['words'])):
         at=f"{f.name}#{i} {x['w']}"
-        if list(x)!=list(y) or any(x[k]!=y[k] for k in x if k!='tags'):E(at+'：tags 以外的欄位被改動')
+        if list(x)!=list(y) or any(x[k]!=y[k] for k in x if k not in('tags','ex','exz')):E(at+'：tags、例句以外的欄位被改動')
+        # 原創例句改寫：只允許換 ex／exz，新句不可空白、不可和舊句相同、不可有簡體字或亂碼
+        if (x['ex'],x['exz'])!=(y['ex'],y['exz']):
+            rew[0]+=1;rew[1]+=y['ex'].strip()==x['ex'].strip()
+            if not y['ex'].strip() or not y['exz'].strip():E(at+'：新例句或中譯是空的')
+            if y['ex'].strip()==x['ex'].strip():E(at+'：新例句和舊例句相同')
+            text(y['ex'],at,False);text(y['exz'],at,True)
+            if not re.search('[一-鿿]',y['exz']):E(at+'：例句中譯沒有中文')
         o,t=x['tags'],y['tags'];add=t[len(o):]
         if t[:len(o)]!=o:E(at+'：原有標籤被刪除或改順序')
         if any(s not in TOPICS for s in add) or len(set(t))!=len(t):E(at+'：新增標籤不合法或重複')
@@ -58,6 +65,7 @@ for f in sorted((R/'data').glob('words_*.json')):
         if set(x['zh']+x['exz'])&SIMP:oldsimp.append(x['w'])
         if BAD.search(json.dumps(x,ensure_ascii=False)):warn.append(at+'：原檔就有異常字元')
     per.append((f.name,len(b['words']),n,c));cnt.update(c);tot+=len(b['words']);tag+=n
+if rew[0]:out+=['## 0. 例句改寫','',f'改寫例句 {rew[0]} 筆，和舊句完全相同 {rew[1]} 筆。','']
 out+=['## 1. 單字主題標籤','',f'總字數 {tot}，有主題的字 {tag}（{tag/tot:.1%}），其餘是抽象字或功能字，不硬貼標籤。',f'一個字可以有多個主題：1 個 {multi[1]} 字、2 個 {multi[2]} 字、3 個以上 {sum(v for k,v in multi.items() if k>2)} 字。','','| 主題 | 合計 | '+' | '.join(p[0][6:-5] for p in per)+' |','|---|---|'+'---|'*len(per)]
 out+=[f'| {t} | **{cnt[t]}** | '+' | '.join(str(p[3][t]) for p in per)+' |' for t in TOPICS]
 out+=['| 有主題的字／總字數 | '+f'**{tag}/{tot}** | '+' | '.join(f'{p[2]}/{p[1]}' for p in per)+' |','']
