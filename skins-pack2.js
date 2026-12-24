@@ -59,7 +59,7 @@ function petals(c, L) { return L.map(([x, y, s, r]) => `<path ${T(x, y, s, r)} d
 
 /* ---------- 造型 ---------- */
 Object.assign(HX_SKIN.skins, {
-  /* 橘色勇者・星際拓荒者：透明頭盔、白橘太空衣、背後氧氣筒，光劍 */
+  /* 梅拉・星際拓荒者：透明頭盔、白橘太空衣、背後氧氣筒，光劍 */
   h0_space: { hk: 'h0', name: '星際拓荒者', style: '太空科幻', ov: { c1: '#e2e8f0', c2: '#ffffff', cape: '#64748b', em: '#fb923c', nocape: 1, boot: '#94a3b8', shLine: '#7c2d12' }, meta: { a: 0, atk: 'swing', fx: 's2_laser', em: 's2_rocket' },
     mod(p) {
       p.back = both('<rect x="24" y="70" width="18" height="38" rx="8" fill="#94a3b8" stroke="#475569" stroke-width="1.4"/><rect x="24" y="80" width="18" height="6" fill="#ea580c"/><path d="M28 108h10l2 7h-14z" fill="#475569"/>');
@@ -68,7 +68,7 @@ Object.assign(HX_SKIN.skins, {
       p.acc = `<path d="M34 68q26 16 52 0l2 6q-28 15-56 0z" fill="#cbd5e1" stroke="#475569" stroke-width="1.3"/><circle cx="60" cy="44" r="34" fill="#bae6fd" fill-opacity=".06" stroke="#f8fafc" stroke-width="3.4"/><circle cx="60" cy="44" r="35.8" fill="none" stroke="#64748b" stroke-width="1"/><path d="M34 34Q39 20 52 15" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M32 45v0.1" stroke="#fff" stroke-width="4" stroke-linecap="round"/>${both('<rect x="22" y="38" width="8" height="15" rx="4" fill="#ea580c" stroke="#7c2d12"/>')}`;
       p.wpn = '<rect x="89" y="13" width="12" height="70" rx="6" fill="#22d3ee" opacity=".35"/><rect x="91.5" y="15" width="7" height="68" rx="3.5" fill="#67e8f9"/><rect x="93.6" y="18" width="2.8" height="62" rx="1.4" fill="#fff"/><rect x="87" y="82" width="16" height="5" rx="2" fill="#ea580c" stroke="#7c2d12"/><rect x="91" y="87" width="8" height="20" rx="3" fill="#475569" stroke="#0f172a"/><path d="M91 93h8M91 98h8" stroke="#cbd5e1" stroke-width="1.4"/><circle cx="95" cy="108" r="3" fill="#ea580c"/>';
     } },
-  /* 橘色勇者・夏祭少年：藍白法被、扭頭巾、側戴狐面，三色糰子巨串 */
+  /* 梅拉・夏祭少年：藍白法被、扭頭巾、側戴狐面，三色糰子巨串 */
   h0_matsuri: { hk: 'h0', name: '夏祭少年', style: '和風祭典', ov: { c1: '#1d4ed8', c2: '#60a5fa', nocape: 1, em: '#ffffff', boot: '#f6c39a' }, meta: { a: 0, atk: 'swing', fx: 's2_matsuri', em: 's2_matsuri', bare: 1 },
     mod(p) {
       p.back = '<circle cx="60" cy="88" r="31" fill="#fff" stroke="#1e3a8a" stroke-width="2"/><path d="M60 88L60 57A31 31 0 0 1 87 103zM60 88L33 103A31 31 0 0 1 33 73z" fill="#ef4444"/>';
@@ -77,7 +77,7 @@ Object.assign(HX_SKIN.skins, {
       p.acc = `<path d="M33 35q27-13 54 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M38 36l5-6M48 32l5-6M58 31l5-6M69 32l4-6M79 35l4-6" stroke="#2563eb" stroke-width="2.4"/><path d="M82 28q6-13 11-10q3 4-7 12zM85 31q14-4 14 2q-3 5-14 1z" fill="#fff" stroke="#94a3b8" stroke-width="1"/>` + at(33, 27, .95, -22, foxMask);
       p.wpn = '<rect x="93.4" y="12" width="3.2" height="98" rx="1.6" fill="#e0b878" stroke="#92400e" stroke-width=".8"/><path d="M95 10l1.8 6h-3.6z" fill="#e0b878"/><circle cx="95" cy="26" r="10" fill="#f9a8d4" stroke="#be185d" stroke-width="1.2"/><circle cx="95" cy="45" r="10" fill="#fffbeb" stroke="#a8a29e" stroke-width="1.2"/><circle cx="95" cy="64" r="10" fill="#86c55a" stroke="#3f6212" stroke-width="1.2"/><g fill="#fff" opacity=".8"><circle cx="91.5" cy="22" r="2.2"/><circle cx="91.5" cy="60" r="2.2"/></g><path d="M87 48q8 6 16 0" stroke="#e7e5e4" stroke-width="1.6" fill="none"/>';
     } },
-  /* 藍色騎士・赤龍騎士：龍角龍翼頭盔、紅黑鱗甲，龍牙騎槍 */
+  /* 亞瑟・赤龍騎士：龍角龍翼頭盔、紅黑鱗甲，龍牙騎槍 */
   h1_dragon: { hk: 'h1', name: '赤龍騎士', style: '龍族鎧甲', ov: { c1: '#a11d1d', c2: '#f87171', cape: '#450a0a', em: G, hair: '#1c1917', acc: '', boot: '#450a0a' }, meta: { a: 0, atk: 'thrust', fx: 's2_dragonfire', em: 's2_dragon' },
     mod(p) {
       p.back = both('<path d="M40 82Q28 56 10 58Q16 66 12 76Q19 75 18 87Q26 84 28 97Q34 90 42 98z" fill="#7f1d1d" stroke="#f59e0b" stroke-width="1.4" stroke-linejoin="round"/><path d="M39 84L12 59M39 88L14 76M40 92L20 86" stroke="#f59e0b" stroke-width="1"/>') + '<path d="M36 74q-10 34 0 52h48q10-18 0-52z" fill="#450a0a"/>';
@@ -86,7 +86,7 @@ Object.assign(HX_SKIN.skins, {
       p.acc = `<path d="M30 52Q27 16 60 14Q93 16 90 52L83 44Q82 30 70 33L60 40L50 33Q38 30 37 44z" fill="#a11d1d" stroke="#450a0a" stroke-width="1.6" stroke-linejoin="round"/><path d="M60 12L65 24L60 37L55 24z" fill="${G}" stroke="${GD}" stroke-width="1"/>${both(`<path d="M38 26Q20 22 21 5Q30 15 45 17z" fill="#fde9c4" stroke="${GD}" stroke-width="1.3" stroke-linejoin="round"/><path d="M27 17l6-3M33 22l5-4" stroke="${GD}" stroke-width="1"/><path d="M33 46l-7 6 6 2-3 7 8-6z" fill="#7f1d1d" stroke="${G}" stroke-width=".9"/><circle cx="46" cy="25" r="2.6" fill="#fde047" stroke="#450a0a"/>`)}`;
       p.wpn = `<rect x="92.5" y="50" width="5" height="60" rx="2.5" fill="#450a0a" stroke="${G}" stroke-width="1"/><path d="M95 10L102 34L98 52H92L88 34z" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4" stroke-linejoin="round"/><path d="M95 13v37" stroke="#94a3b8" stroke-width="1.6"/><path d="M95 50Q83 52 84 38Q88 44 93 45zM95 50Q107 52 106 38Q102 44 97 45z" fill="#c92a2a" stroke="${G}" stroke-width="1.2" stroke-linejoin="round"/><circle cx="95" cy="52" r="4" fill="#22c55e" stroke="${G}" stroke-width="1.4"/><path d="M92 58q-8 4-5 13q4-2 6-8z" fill="#ef4444"/><path d="M95 107l3.5 4-3.5 3-3.5-3z" fill="${G}"/>`;
     } },
-  /* 藍色騎士・北境維京：角盔、毛皮披肩、辮子鬍，雙刃戰斧 */
+  /* 亞瑟・北境維京：角盔、毛皮披肩、辮子鬍，雙刃戰斧 */
   h1_viking: { hk: 'h1', name: '北境維京王', style: '北歐維京', ov: { c1: '#33658a', c2: '#a8d0e6', cape: '#5c4033', em: '#e2e8f0', hair: '#d97b29', acc: '', shLine: '#1e293b' }, meta: { a: 0, atk: 'swing', fx: 's2_quake', em: 's2_axe', my: 65.5 },
     mod(p, P, st) {
       p.back = '<path d="M33 74q-14 34-5 52l8-4 8 6 8-5 8 5 8-5 8 5 8-6 8 4q9-18-5-52z" fill="#5c4033" stroke="#3b2416" stroke-width="1.2"/>';
@@ -95,7 +95,7 @@ Object.assign(HX_SKIN.skins, {
       p.acc = `<path d="M36 57q1 24 13 29l3 11h16l3-11q12-5 13-29l-7 5q-2-5-8-5-5 0-9 3-4-3-9-3-6 0-8 5z" fill="#d97b29" stroke="#8a4a10" stroke-width="1.2" stroke-linejoin="round"/><path d="M52 66h16q0 8-8 8t-8-8z" fill="#f6c39a"/>${st === 'idle' ? '<path d="M55 65q5 4 10 0" stroke="#7a3b1f" stroke-width="2.2" fill="none" stroke-linecap="round"/>' : ''}<path d="M53 84l14 4M53 90l13 4" stroke="#8a4a10" stroke-width="1.4"/><rect x="52" y="94" width="16" height="4.5" rx="2" fill="#e2b04a" stroke="${GD}" stroke-width=".8"/>${both('<path d="M37 30Q17 32 15 9Q24 20 41 18z" fill="#fdf6e3" stroke="#8a7350" stroke-width="1.4" stroke-linejoin="round"/><path d="M19 19l6-3M25 26l5-5" stroke="#8a7350" stroke-width="1.1"/>')}<path d="M32 36Q32 10 60 9Q88 10 88 36Q60 25 32 36z" fill="#94a3b8" stroke="#475569" stroke-width="1.5"/><path d="M57 9h6v21h-6z" fill="#e2b04a" stroke="${GD}" stroke-width=".9"/><path d="M31 37Q60 25 89 37l0-6Q60 19 31 31z" fill="#e2b04a" stroke="${GD}" stroke-width="1"/>${[38, 49, 71, 82].map(x => dot(x, x < 45 || x > 75 ? 30.5 : 27, 1.5, '#7c4a10')).join('')}`;
       p.wpn = `<rect x="92.5" y="18" width="5" height="92" rx="2.5" fill="#7c4a24" stroke="#3b2416" stroke-width="1.1"/><path d="M92 29Q86 27 82 14Q74 33 82 54Q86 43 92 41zM98 29Q104 27 108 14Q116 33 108 54Q104 43 98 41z" fill="#dbe4ee" stroke="#475569" stroke-width="1.5" stroke-linejoin="round"/><path d="M82 21Q79 34 82 47M108 21Q111 34 108 47" stroke="#fff" stroke-width="2" fill="none"/><rect x="90" y="23" width="10" height="24" rx="2" fill="#64748b" stroke="#334155"/><path d="M92 30l6 4-6 4 6 4" stroke="#7dd3fc" stroke-width="1.5" fill="none"/><path d="M95 11l3 8h-6z" fill="#dbe4ee" stroke="#475569"/><path d="M92 86h6M92 98h6M92 102h6" stroke="#d6c3a5" stroke-width="2"/>`;
     } },
-  /* 森林弓手・精靈王儲：鹿角花冠、尖耳、白金綠葉禮服，活木長弓 */
+  /* 安娜・精靈王儲：鹿角花冠、尖耳、白金綠葉禮服，活木長弓 */
   h2_elf: { hk: 'h2', name: '精靈王儲', style: '森林精靈', ov: { c1: '#3f8f5b', c2: '#f3f7dc', cape: '#dcecc0', em: '#f0c94d', hair: '#f1d58a', acc: '', long: 1, boot: '#6b4a24' }, meta: { a: 0, atk: 'bow', fx: 's2_leafarrow', em: 's2_antler' },
     mod(p) {
       p.legs = boots('#6b4a24', '#f0c94d', '#4a3216');
@@ -104,7 +104,7 @@ Object.assign(HX_SKIN.skins, {
       p.acc = both('<path d="M42 24Q33 20 31 9M35 17Q27 17 24 12M32 13Q35 10 35 7" stroke="#6b4a24" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M42 24Q33 20 31 9M35 17Q27 17 24 12M32 13Q35 10 35 7" stroke="#a9794a" stroke-width="2.8" fill="none" stroke-linecap="round"/>') + `<path d="M35 31q25-15 50 0" stroke="#3f7d3a" stroke-width="3" fill="none"/>${[[38, 28, -50], [47, 23, -25], [73, 23, 25], [82, 28, 50]].map(([x, y, r]) => `<path ${T(x, y, 1, r)} d="M0 5q-6-6 0-12q6 6 0 12z" fill="#5fae4e" stroke="#24563a" stroke-width=".8"/>`).join('')}${flower(60, 21, 1.3, '#fff', '#f0c94d')}${flower(43, 25, .7, '#fde68a', '#d97706')}${flower(77, 25, .7, '#fde68a', '#d97706')}`;
       p.wpn = '<path d="M99 28q22 44 0 92" stroke="#5a3d1c" stroke-width="6.5" fill="none" stroke-linecap="round"/><path d="M99 28q22 44 0 92" stroke="#a9794a" stroke-width="3.6" fill="none" stroke-linecap="round"/><path d="M99 28V120" stroke="#f0c94d" stroke-width="1.3"/><path d="M99 29q-5-7 1-10q5 4-1 10zM106 46q8-3 9-9q-9 0-9 9zM107 100q8 3 8 9q-8-1-8-9z" fill="#5fae4e" stroke="#24563a" stroke-width=".8"/><path d="M78 94h26" stroke="#8a6d1d" stroke-width="2.4"/><path d="M106 94l-7-4v8z" fill="#f0c94d" stroke="#8a6d1d" stroke-width=".8"/>';
     }, post: s => swap(s, { '#7a4a1a': '#a9794a', '#f5f5f5': '#f0c94d', '#9e9e9e': '#f0c94d' }) },
-  /* 森林弓手・荒野牛仔：寬邊帽、紅領巾、流蘇披風、星形警徽，套索 */
+  /* 安娜・荒野牛仔：寬邊帽、紅領巾、流蘇披風、星形警徽，套索 */
   h2_cowboy: { hk: 'h2', name: '荒野牛仔', style: '西部拓荒', ov: { c1: '#b45309', c2: '#f3c77b', cape: '#7c4a1e', em: '#fde68a', hair: '#6b3a17', acc: '', nocape: 1, boot: '#5b3416' }, meta: { a: 0, atk: 'swing', fx: 's2_dust', em: 's2_shoe' },
     mod(p) {
       p.back = '<path d="M34 76Q18 92 16 108L22 106L24 112L31 107L34 113L42 106H78L86 113L89 107L96 112L98 106L104 108Q102 92 86 76z" fill="#8a4f1f" stroke="#4a2a10" stroke-width="1.3" stroke-linejoin="round"/>';
@@ -113,7 +113,7 @@ Object.assign(HX_SKIN.skins, {
       p.acc = `<path d="M38 28Q38 5 50 7Q60 13 70 7Q82 5 82 28z" fill="#a8632a" stroke="#4a2a10" stroke-width="1.5"/><path d="M60 11v9" stroke="#7c4a1e" stroke-width="2"/><path d="M38 22q22 7 44 0v7q-22 7-44 0z" fill="#4a2a10"/>${star(60, 26, .7, G)}<path d="M15 24Q24 33 38 29Q60 36 82 29Q96 33 105 24Q104 38 82 37Q60 41 38 37Q16 38 15 24z" fill="#a8632a" stroke="#4a2a10" stroke-width="1.5" stroke-linejoin="round"/>`;
       p.wpn = '<ellipse cx="95" cy="33" rx="13" ry="20" fill="none" stroke="#7c4a1e" stroke-width="5"/><ellipse cx="95" cy="33" rx="13" ry="20" fill="none" stroke="#e7c78f" stroke-width="2.8" stroke-dasharray="4 1.4"/><path d="M95 53V84" stroke="#7c4a1e" stroke-width="5"/><path d="M95 53V84" stroke="#e7c78f" stroke-width="2.8" stroke-dasharray="4 1.4"/><circle cx="95" cy="55" r="4" fill="#7c4a1e"/><g fill="none" stroke="#7c4a1e" stroke-width="4.6"><ellipse cx="95" cy="98" rx="10" ry="12"/></g><g fill="none" stroke="#e7c78f" stroke-width="2.6" stroke-dasharray="4 1.4"><ellipse cx="95" cy="98" rx="10" ry="12"/></g>';
     } },
-  /* 星光魔法師・甜點魔法師：杯子蛋糕帽、草莓、糖霜圍裙，棒棒糖法杖 */
+  /* 依娜・甜點魔法師：杯子蛋糕帽、草莓、糖霜圍裙，棒棒糖法杖 */
   h3_sweet: { hk: 'h3', name: '甜點魔法師', style: '夢幻甜點', ov: { c1: '#f472b6', c2: '#ffe4f1', cape: '#fbcfe8', em: '#fff7ed', hair: '#fff1f7', acc: '', shLine: '#9d174d', boot: '#7a3e24' }, meta: { a: 0, atk: 'cast', fx: 's2_candy', em: 's2_cake' },
     mod(p) {
       p.back = `<path d="M33 72q-17 32-7 52h68q10-20-7-52z" fill="#fbcfe8" stroke="#ec8fbf" stroke-width="1.3"/><path d="M26 120q6 9 11 0 6 9 12 0 5 9 11 0 6 9 11 0 6 9 12 0 5 9 11 0" fill="#fff" stroke="#ec8fbf" stroke-width="1.2"/>`;
@@ -122,7 +122,7 @@ Object.assign(HX_SKIN.skins, {
       p.acc = `<path d="M35 33L31 20H89L85 33Q60 25 35 33z" fill="#e7a25c" stroke="#8b4a2b" stroke-width="1.3" stroke-linejoin="round"/><path d="M40 21l2 9M50 20l1 7M60 20v6M70 20l-1 7M80 21l-2 9" stroke="#8b4a2b" stroke-width="1.2"/><path d="M27 22Q24 12 36 13Q36 4 48 7Q52-1 60 3Q70-2 73 7Q85 4 84 13Q96 12 93 22Q86 27 79 22Q70 27 60 22Q50 27 41 22Q34 27 27 22z" fill="#fff5fa" stroke="#ec8fbf" stroke-width="1.3"/>${[[38, 17, '#60a5fa', 20], [47, 12, '#fbbf24', -30], [54, 18, '#4ade80', 40], [69, 11, '#f472b6', 10], [76, 17, '#60a5fa', -40], [84, 17, '#fbbf24', 30]].map(([x, y, c, r]) => `<rect ${T(x, y, 1, r)} x="-2.5" y="-1" width="5" height="2" rx="1" fill="${c}"/>`).join('')}<circle cx="60" cy="8" r="5.5" fill="#e11d48" stroke="#881337"/><circle cx="58" cy="6" r="1.5" fill="#fff"/>`;
       p.wpn = `<rect x="92.8" y="46" width="4.4" height="64" rx="2.2" fill="#fff" stroke="#d6a5bd" stroke-width="1"/><path d="M93 56l4 4M93 66l4 4M93 76l4 4M93 100l4 4" stroke="#f472b6" stroke-width="2"/><circle cx="95" cy="30" r="17" fill="#f9a8d4" stroke="#be185d" stroke-width="1.4"/><g fill="none" stroke-linecap="round"><path d="M95 30q4-5 8 0t-6 9q-10 1-11-9t10-13q14-1 14 13" stroke="#fff" stroke-width="4"/></g><path d="M85 21q3-4 6-5" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".8"/><path d="M95 52q-12-7-12 0t12 0q12-7 12 0t-12 0z" fill="#8b5cf6" stroke="#5b21b6"/>`;
     } },
-  /* 星光魔法師・南瓜夜巫師：破帽、蛛網長袍、蝙蝠，南瓜燈法杖 */
+  /* 依娜・南瓜夜巫師：破帽、蛛網長袍、蝙蝠，南瓜燈法杖 */
   h3_pumpkin: { hk: 'h3', name: '南瓜夜巫師', style: '萬聖節', ov: { c1: '#4c1d95', c2: '#fb923c', cape: '#1e1033', em: '#fdba74', hair: '#d9f99d', acc: '', boot: '#1e1033' }, meta: { a: 0, atk: 'cast', fx: 's2_spook', em: 's2_pumpkin' },
     mod(p) {
       p.back = '<path d="M33 72q-17 34-8 54l6-6 6 7 7-7 8 7 8-7 8 7 8-7 7 7 6-7 6 6q9-20-8-54z" fill="#1e1033" stroke="#7c3aed" stroke-width="1.3" stroke-linejoin="round"/>';
@@ -131,7 +131,7 @@ Object.assign(HX_SKIN.skins, {
       p.acc = `<path d="M34 31Q42 24 47 11Q55-1 72 4Q83 7 80 15Q74 9 70 14Q78 20 86 31z" fill="#2a1547" stroke="#7c3aed" stroke-width="1.2"/><ellipse cx="60" cy="31" rx="41" ry="7" fill="#3b1d6e" stroke="#7c3aed" stroke-width="1.4"/><path d="M39 25q21 7 42 0l3 5q-24 7-48 0z" fill="#fb923c"/>${at(60, 24, .72, 0, pumpkin)}<path d="M80 14v7" stroke="#e5e7eb" stroke-width=".9"/><circle cx="80" cy="23" r="2.4" fill="#111827" stroke="#a78bfa" stroke-width=".8"/><path d="M53 13l6 4M59 13l-6 4" stroke="#fb923c" stroke-width="1.4"/>`;
       p.wpn = `<path d="M95 110q-3-20 0-38t-1-22" stroke="#1c1108" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M95 110q-3-20 0-38t-1-22" stroke="#6b4423" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M94 62q8-1 11-8M94 74q-7-2-9-8" stroke="#6b4423" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="95" cy="32" r="17" fill="#fde047" opacity=".28"/>${at(95, 34, 1.15, 0, pumpkin)}`;
     } },
-  /* 貓耳忍者・赤狐浪人：狐面、紅黑和服羽織、白狐尾，武士刀 */
+  /* 喵丸・赤狐浪人：狐面、紅黑和服羽織、白狐尾，武士刀 */
   h4_fox: { hk: 'h4', name: '赤狐浪人', style: '和風浪人', ov: { c1: '#7f1d1d', c2: '#f87171', cape: '#1c1917', em: '#ffffff', hair: '#e7e5e4', acc: '', nocape: 1, shLine: '#450a0a', boot: '#292524' }, meta: { a: 0, atk: 'swing', fx: 's2_crimson', em: 's2_fox', small: 0 },
     mod(p) {
       p.back = '<path d="M78 104Q104 108 108 88Q111 72 100 62Q101 74 92 78Q82 84 76 96z" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1.4"/><path d="M108 84Q110 71 100 62Q101 70 97 75Q102 80 108 84z" fill="#dc2626"/>';
@@ -140,7 +140,7 @@ Object.assign(HX_SKIN.skins, {
       p.acc = both('<path d="M35 31L31 6L52 20z" fill="#f5f5f4" stroke="#a8a29e" stroke-width="1.3" stroke-linejoin="round"/><path d="M38 25L35 12L46 20z" fill="#dc2626"/>') + `<path d="M34 34q26-10 52 0" stroke="#dc2626" stroke-width="4" fill="none"/><path d="M86 34q10 2 12 12M87 35q5 6 3 15" stroke="#dc2626" stroke-width="3" fill="none" stroke-linecap="round"/>${at(82, 27, 1.05, 18, foxMask)}<path d="M39 60l7 1M81 60l-7 1" stroke="#dc2626" stroke-width="1.8" stroke-linecap="round"/>`;
       p.wpn = `<path d="M92 80Q90 40 98 12Q103 38 98 80z" fill="#eef2f7" stroke="#57534e" stroke-width="1.3" stroke-linejoin="round"/><path d="M98 16Q94 44 95 79" stroke="#a8a29e" stroke-width="1.3" fill="none"/><ellipse cx="95" cy="82" rx="9" ry="3.4" fill="${G}" stroke="${GD}" stroke-width="1.2"/><rect x="91.8" y="85" width="6.4" height="24" rx="2.4" fill="#7f1d1d" stroke="#450a0a"/><path d="M92 89l6 4M98 89l-6 4M92 97l6 4M98 97l-6 4" stroke="#fff" stroke-width="1.1"/><path d="M98 106q7 2 6 9" stroke="#dc2626" stroke-width="2" fill="none" stroke-linecap="round"/>`;
     } },
-  /* 貓耳忍者・霓虹駭客：貓耳耳機、護目鏡推在額頭、發光電路帽 T，雙色光刃 */
+  /* 喵丸・霓虹駭客：貓耳耳機、護目鏡推在額頭、發光電路帽 T，雙色光刃 */
   h4_cyber: { hk: 'h4', name: '霓虹駭客', style: '賽博龐克', ov: { c1: '#1e1b4b', c2: '#7c3aed', cape: '#0f0a2a', em: '#22d3ee', hair: '#ec4899', acc: '', nocape: 1, boot: '#312e81' }, meta: { a: 0, atk: 'swing', fx: 's2_glitch', em: 's2_chip', small: 0 },
     mod(p) {
       p.back = '<path d="M35 72Q24 82 26 106H94Q96 82 85 72z" fill="#0f0a2a" stroke="#e879f9" stroke-width="1.4"/><path d="M29 90l-8 6v10M91 90l8 6v10" stroke="#22d3ee" stroke-width="2" fill="none"/><circle cx="21" cy="108" r="2.4" fill="#22d3ee"/><circle cx="99" cy="108" r="2.4" fill="#22d3ee"/>';
@@ -166,7 +166,7 @@ Object.assign(HX_SKIN.skins, {
       p.acc = `<path d="M34 34q9-13 26-13t26 13q-7-5-12-4-3 5-14 5t-14-5q-5-1-12 4z" fill="#4a2a3a"/><path d="M34 30q26-20 52 0" stroke="#fdf2f8" stroke-width="3.6" fill="none"/>${at(38, 20, 1, -22, '<path d="M0 0Q-17-13-16 0T0 2Q17 15 16 0T0 0z" fill="#ec4899" stroke="#9d174d" stroke-width="1.2"/><circle r="3.6" fill="#fde047" stroke="#a16207"/>')}${star(76, 21, .9, '#fde047')}<rect x="82" y="42" width="8" height="14" rx="4" fill="#8b5cf6" stroke="#5b21b6"/><path d="M85 56Q83 69 73 70" stroke="#5b21b6" stroke-width="1.8" fill="none"/><circle cx="72" cy="70" r="2.6" fill="#1f2937"/>`;
       p.wpn = `<rect x="93" y="38" width="4" height="66" rx="2" fill="#cbd5e1" stroke="#64748b"/><path d="M84 110q11-8 22 0z" fill="#64748b"/><rect x="90.5" y="32" width="9" height="16" rx="3" fill="#ec4899" stroke="#9d174d" stroke-width="1.2"/><circle cx="95" cy="23" r="11" fill="#e5e7eb" stroke="#64748b" stroke-width="1.5"/><path d="M85 19h20M84 24h22M86 29h18M91 13v20M95 12v22M99 13v20" stroke="#94a3b8" stroke-width="1"/><path d="M87 18q3-5 7-5" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/><path d="M95 52q-11-7-11 0t11 1q11-8 11 0t-11-1z" fill="#8b5cf6" stroke="#5b21b6"/>${star(95, 53, .5, '#fde047')}`;
     } },
-  /* 單字機器人・蒸氣紳士：黃銅機身、禮帽護目鏡、齒輪壓力錶，巨型扳手 */
+  /* 波波・蒸氣紳士：黃銅機身、禮帽護目鏡、齒輪壓力錶，巨型扳手 */
   h7_steam: { hk: 'h7', name: '蒸氣紳士', style: '蒸氣龐克', ov: { c1: '#a8652a', c2: '#f3cd8a', em: '#fde68a' }, meta: { a: 0, atk: 'swing', fx: 's2_steam', em: 's2_gear' },
     mod(p) {
       const shell = s => swap(s, { '#4a5866': '#5b3416' });
@@ -176,7 +176,7 @@ Object.assign(HX_SKIN.skins, {
       p.head = shell(p.head) + `<path d="M34 26h52" stroke="#5b3416" stroke-width="2" stroke-dasharray="1 5" stroke-linecap="round"/><path d="M39 25L41 3H79L81 25z" fill="#3b2416" stroke="#1c1108" stroke-width="1.4"/><path d="M40 18h40v6H40z" fill="#7f1d1d"/><ellipse cx="60" cy="26" rx="32" ry="4.6" fill="#3b2416" stroke="#1c1108" stroke-width="1.4"/><path d="M41 18h38" stroke="#d08a3c" stroke-width="2.6"/>${[51, 69].map(x => `<circle cx="${x}" cy="16" r="7" fill="#d08a3c" stroke="#5b3416" stroke-width="1.4"/><circle cx="${x}" cy="16" r="4.4" fill="#67e8f9"/><path d="M${x - 2} 14l2-2" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/>`).join('')}<g transform="translate(86 14)">${gear(3.6, 8, '#d08a3c', '#5b3416')}</g>`;
       p.wpn = '<path d="M91 104V44q-9-4-9-15 0-9 7-14v14l6 4 6-4V15q7 5 7 14 0 11-9 15v60q0 4-4 4t-4-4z" fill="#d9a05b" stroke="#5b3416" stroke-width="1.6" stroke-linejoin="round"/><path d="M93.5 48v50" stroke="#f6d79b" stroke-width="2" stroke-linecap="round"/><circle cx="95" cy="102" r="2.6" fill="#5b3416"/><path d="M91 76h8M91 82h8M91 88h8" stroke="#7f1d1d" stroke-width="3"/>';
     }, post: s => swap(s, { '#dfe7ef': '#f6d79b', '#8a99a8': '#a8652a', '#64748b': '#8a4f1f', '#5b6b7a': '#6b3f18', '#4dd0e1': '#fdba4d', '#162033': '#2b1a0c' }) },
-  /* 單字機器人・星級主廚：高帽、紅領巾、雙排釦廚師服，巨型打蛋器 */
+  /* 波波・星級主廚：高帽、紅領巾、雙排釦廚師服，巨型打蛋器 */
   h7_chef: { hk: 'h7', name: '星級主廚', style: '美食料理', ov: { c1: '#dc2626', c2: '#ffffff', em: '#ffffff', shLine: '#7f1d1d' }, meta: { a: 0, atk: 'swing', fx: 's2_cook', em: 's2_chef' },
     mod(p) {
       p.torso += `<path d="M37 72h46v34q-23 9-46 0z" fill="#fff" stroke="#a8a29e" stroke-width="1.4"/><path d="M60 80v26" stroke="#d6d3d1" stroke-width="1.4"/>${[84, 91, 98].map(y => dot(53, y, 1.9, '#dc2626') + dot(67, y, 1.9, '#dc2626')).join('')}<path d="M39 99q21 8 42 0v8q-21 8-42 0z" fill="#dc2626"/><path d="M74 92h7v6h-7z" fill="#fef3c7" stroke="#a8a29e" stroke-width=".8"/><path d="M42 69q18 9 36 0l-4 8-9 1-5 8-5-8-9-1z" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2" stroke-linejoin="round"/>`;
@@ -184,7 +184,7 @@ Object.assign(HX_SKIN.skins, {
       p.head += `<path d="M39 25V15Q28 12 33 6Q38 2 45 6Q52 2 60 5Q68 2 75 6Q82 2 87 6Q92 12 81 15V25Q60 30 39 25z" fill="#fff" stroke="#a8a29e" stroke-width="1.5" stroke-linejoin="round"/><path d="M47 12l1 7M60 11v8M73 12l-1 7" stroke="#d6d3d1" stroke-width="1.6"/><path d="M38 20q22 5 44 0v7q-22 5-44 0z" fill="#dc2626"/>${star(60, 24.5, .55, '#fde047')}${star(51, 24, .4, '#fde047')}${star(69, 24, .4, '#fde047')}`;
       p.wpn = '<g fill="none" stroke="#475569" stroke-width="3.6"><path d="M95 62Q76 38 88 18Q95 10 102 18Q114 38 95 62z"/></g><g fill="none" stroke="#e5e7eb" stroke-width="1.9"><path d="M95 62Q76 38 88 18Q95 10 102 18Q114 38 95 62zM95 62Q84 36 92 15M95 62Q106 36 98 15M95 62V13"/></g><rect x="91" y="60" width="8" height="8" rx="2" fill="#94a3b8" stroke="#475569"/><rect x="90.5" y="67" width="9" height="40" rx="4" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2"/><path d="M93 72v28" stroke="#fca5a5" stroke-width="1.8" stroke-linecap="round"/><path d="M89 20q-5 6 0 12q6-1 8 5q5 3 6-4 5-8-2-14-6-6-12 1z" fill="#fff8dc" opacity=".9"/>';
     }, post: s => swap(s, { '<stop offset="0" stop-color="#dfe7ef"/><stop offset="1" stop-color="#64748b"/>': '<stop offset="0" stop-color="#f87171"/><stop offset="1" stop-color="#b91c1c"/>' }) },
-  /* 時間大師・日晷法老：藍金法老頭巾、金色寬領，安卡沙漏杖 */
+  /* 克洛・日晷法老：藍金法老頭巾、金色寬領，安卡沙漏杖 */
   h10_pharaoh: { hk: 'h10', name: '日晷法老', style: '古埃及', ov: { c1: '#f8efd8', c2: '#fbbf24', cape: '#1e3a8a', em: '#fbbf24', acc: '', long: 0, sk: ['#f1c391', '#dba06a'], boot: '#dba06a', shLine: '#1e3a8a' }, meta: { a: 0, atk: 'cast', fx: 's2_sun', em: 's2_ankh' },
     mod(p) {
       p.back = `<path d="M34 72q-14 34-5 54h62q9-20-5-54z" fill="#1e3a8a" stroke="${G}" stroke-width="1.6"/><path d="M30 118q30 9 60 0" stroke="${G}" stroke-width="2" fill="none"/>`;
@@ -194,7 +194,7 @@ Object.assign(HX_SKIN.skins, {
       p.acc = `<path d="M31 45Q27 9 60 8Q93 9 89 45Q82 31 60 31T31 45z" fill="${G}" stroke="${GD}" stroke-width="1.4"/><path d="M40 30Q42 18 49 11M50 30Q51 18 55 10M70 30Q69 18 65 10M80 30Q78 18 71 11" stroke="#1e3a8a" stroke-width="4" fill="none"/><path d="M32 41Q38 28 60 28T88 41L88 36Q80 24 60 24T32 36z" fill="${G}" stroke="${GD}" stroke-width="1"/><path d="M60 27q-6-6 0-10q-5-6 1-10q6 1 4 7q-2 3 0 6t-5 7z" fill="#22c55e" stroke="#14532d" stroke-width="1.1"/><circle cx="62" cy="11" r="1.1" fill="#dc2626"/><path d="M43 56l-6 3M77 56l6 3" stroke="#1e3a8a" stroke-width="2.2" stroke-linecap="round"/>`;
       p.wpn = `<rect x="92.5" y="50" width="5" height="60" rx="2.5" fill="${G}" stroke="${GD}" stroke-width="1.2"/><path d="M92 60h6M92 68h6M92 76h6M92 102h6" stroke="#1e3a8a" stroke-width="2.6"/><path d="M82 47h26v5H82z" fill="${G}" stroke="${GD}" stroke-width="1.2"/><path d="M95 48Q79 34 84 21Q88 11 95 11T106 21Q111 34 95 48z" fill="none" stroke="${GD}" stroke-width="6.4"/><path d="M95 48Q79 34 84 21Q88 11 95 11T106 21Q111 34 95 48z" fill="#dbeafe" stroke="${G}" stroke-width="4"/><path d="M90 20h10l-5 8 5 8H90l5-8z" fill="#fff" stroke="${GD}" stroke-width="1"/><path d="M92 21h6l-3 5zM91 35l4-4 4 4z" fill="#eab308"/>`;
     } },
-  /* 時間大師・時空偵探：獵鹿帽、格紋風衣斗篷、懷錶鏈，大放大鏡 */
+  /* 克洛・時空偵探：獵鹿帽、格紋風衣斗篷、懷錶鏈，大放大鏡 */
   h10_detective: { hk: 'h10', name: '時空偵探', style: '倫敦偵探', ov: { c1: '#8a6a43', c2: '#e2c89a', cape: '#6b4f31', em: '#e9c46a', acc: '', boot: '#3b2416' }, meta: { a: 0, atk: 'cast', fx: 's2_clue', em: 's2_lens' },
     mod(p) {
       p.legs = boots('#4b5563', '#e2c89a', '#3b2416');
