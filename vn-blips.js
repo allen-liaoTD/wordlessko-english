@@ -1,6 +1,7 @@
 /* 詞窮必敗・角色「文字滴滴聲」：打字機每跳幾個字就響一聲，每隻角色的音色、音高、節奏都不同。
    全部用 Web Audio 即時合成，沒有任何音檔。vn-dialogue.js 會自動使用；單獨用法：
      HX_BLIP.char('h0', '早', 0)   打字時每出現一個字呼叫一次（第 0 個字開始），該響的時候才會響
+     第 5 格＝語氣：bright 清脆（高）、soft 輕柔（小聲）、fast 急促、low 低沉、shaky 顫抖（音高抖動、偶爾漏一聲）、mute 無聲；旁白不受影響
      HX_BLIP.demo('h0')            試聽一小段；HX_BLIP.stop() 停止試聽
      HX_BLIP.muted = () => true    換成自己的靜音判斷（預設看遊戲的鈴鐺 BGM.muted()）
      HX_BLIP.info                  { h0:{ n:'音色名稱', d:'聽起來像什麼' }, … }
@@ -38,16 +39,27 @@ const V = {
 };
 const pick = h => V[h] || (/^h\d/.test(h) ? V.h0 : h ? V.mob : V['']);
 /* 發一聲。dark＝黑化：音高降低、疊一個走音的低音。用字的編碼決定音高，同一句話每次都一樣 */
-function tone(c, out, h, ch, n, t, dark) { const v = pick(h), k = v.fixed ? n : ch.codePointAt(0) + n, f = v.f * Math.pow(2, v.sc[k % v.sc.length] / 12) * (dark ? .62 : 1); v.go(c, out, t, f, n); if (dark) osc(c, out, t, 'sawtooth', Math.max(90, f * .53), .16, .12, { lp: 700, a: .01 }); }
+const MOOD = { bright: [1.25, 1], soft: [1, .6], fast: [1.1, 1.1], low: [.75, 1], shaky: [1.06, .85] };   // 語氣：[音高倍數, 音量倍數]
+function tone(c, out, h, ch, n, t, dark, mood) {
+  const v = pick(h), m = h && MOOD[mood] || [1, 1], k = v.fixed ? n : ch.codePointAt(0) + n, f = v.f * Math.pow(2, v.sc[k % v.sc.length] / 12) * (dark ? .62 : 1) * m[0] * (mood === 'shaky' ? 1 + .09 * (n % 2 ? 1 : -1) : 1);
+  if (m[1] !== 1) { const g = c.createGain(); g.gain.value = m[1]; g.connect(out); out = g; }
+  v.go(c, out, t, f, n); if (dark) osc(c, out, t, 'sawtooth', Math.max(90, f * .53), .16, .12, { lp: 700, a: .01 });
+}
 const muted = () => { try { return window.BGM && BGM.muted ? BGM.muted() : localStorage.getItem('bgmMute') === '1'; } catch (e) { return false; } };
 /* 手機要先點一下才能出聲 */
 function unlock() { try { if (!ac) { ac = new (window.AudioContext || window.webkitAudioContext)(); bus = ac.createDynamicsCompressor(); const g = ac.createGain(); g.gain.value = .62; bus.connect(g); g.connect(ac.destination); } if (ac.state !== 'running') ac.resume().catch(() => {}); } catch (e) {} }
 for (const e of ['pointerdown', 'keydown']) document.addEventListener(e, unlock, true);
 const API = window.HX_BLIP = {
   muted, info: V, count: 0,
-  char(h, ch, i, dark) {
-    if (!/[\p{L}\p{N}]/u.test(ch)) return false; const v = pick(h), ev = Math.round(v.ev * (/[\u0020-\u024f]/.test(ch) ? 1.5 : 1)); if (i % ev) return false;
-    if (API.muted() || !ac || ac.state !== 'running') return false; API.count++; API.last = h; tone(ac, bus, h, ch, i / ev, ac.currentTime + .005, dark); return true;
+  char(h, ch, i, dark, mood) {
+    if (!/[\p{L}\p{N}]/u.test(ch)) return false; const v = pick(h), ev = Math.round(v.ev * (/[\u0020-\u024f]/.test(ch) ? 1.5 : 1)); if (i % ev || h && (mood === 'mute' || mood === 'shaky' && i / ev % 5 === 3)) return false;
+    if (API.muted() || !ac || ac.state !== 'running') return false; API.count++; API.last = h; API.mood = mood || ''; tone(ac, bus, h, ch, i / ev, ac.currentTime + .005, dark, mood); return true;
+  },
+  /* 撞門那一段的音效：steps 越跑越快的腳步聲、bang 砰 */
+  sfx(k) {
+    if (API.muted() || !ac || ac.state !== 'running') return; const t = ac.currentTime + .02;
+    if (k === 'steps') { let x = 0; for (let i = 0; i < 7; i++) { nz(ac, bus, t + x, i % 2 ? 260 : 340, .06, .5, 2); x += .24 - i * .025; } }
+    if (k === 'bang') { osc(ac, bus, t, 'sine', 120, .3, .6, { to: .4 }); nz(ac, bus, t, 500, .16, .7, 1); }
   },
   demo(h, s = '你好呀我們一起去冒險吧出發囉', dark) { API.stop(); unlock(); const C = [...s]; let i = 0; const go = () => { if (i >= C.length) return; API.char(h, C[i], i, dark); i++; demoT = setTimeout(go, 45); }; demoT = setTimeout(go, 40); },
   stop() { clearTimeout(demoT); }, tone

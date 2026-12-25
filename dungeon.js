@@ -1,7 +1,7 @@
 /* 詞窮必敗 英文版・劇情闖關（「測驗關卡」的主畫面）
    - 五大區域各自從第 1 關開始；單字用固定排序切片，每關 10 個，同一關永遠同一組字
    - 戰鬥直接用 index.html 的 AI 對戰引擎；引擎裡只有 BT.dg 存在時才會呼叫這裡
-   - 關卡設定在 data/dungeon.json；序幕和彩蛋對話在 data/story.json（由 docs/story-and-dialogues.md 產生）；前 5 關劇情在 data/vn-scenes.json
+   - 關卡設定在 data/dungeon.json；序幕和彩蛋對話在 data/story.json（由 docs/story-and-dialogues.md 產生）；前 15 關劇情在 data/vn-scenes.json
    - 進度在存檔 st.dg（跟著 localStorage 和雲端存檔走，不用 SQL）：
        st.dg = { s:{c1:"3210…" 每關最高星數}, b:{c1:{L:[祝福…], u:時間, q:還沒選祝福的關卡}}, t:{"c1-30":1 還沒發的券｜2 已發}, p:{op:1, "c1-3a":1 看過的劇情}, z:目前區域 } */
 (function () {
@@ -96,7 +96,7 @@ function payTicket() {
 
 /* ---------- 劇情：序幕、彩蛋 ---------- */
 const who = k => k === 'fog' ? '詞窮之霧' : k === '*' ? nameOf(A().hero()) : nameOf(k);
-const EN_NAME = { h0: 'Mera', h1: 'Arthur', h2: 'Anna', h3: 'Ina', h4: 'Nyamaru', h5: 'Aiko', h6: 'Freya', h7: 'Bobo', h8: 'Alexander', h9: 'Maria', h10: 'Chrono', h11: 'Ford', h12: 'Loren', fog: 'The Wordless Fog' };   // 劇情切到英文台詞時的名牌
+const EN_NAME = { h0: 'Mera', h1: 'Arthur', h2: 'Anna', h3: 'Ina', h4: 'Nekomaru', h5: 'Aiko', h6: 'Freya', h7: 'Bobo', h8: 'Alexander', h9: 'Maria', h10: 'Chronos', h11: 'Ford', h12: 'Loren', fog: 'The Wordless Fog' };   // 劇情切到英文台詞時的名牌
 const nameOf = h => BOSS_NAME[h] || (A().heroes()[h] || ['夥伴'])[0];
 const face = k => { const H = A().heroes(), h = k === '*' ? A().hero() : k; return k === 'fog' ? FOG : ART0(H, 'l', 'atk', H[h] && H[h][3] && H[h][3].bot, h); };
 /* 選彩蛋：出戰角色＋Boss 都符合 → 任何角色都能觸發的（E44）→ 打黑化梅拉時的保底（E42，克洛來幫忙） */
@@ -120,7 +120,8 @@ function talkH(g) {
 }
 function talkNext(g, all) { const rem = g.sa - 3000 - Date.now(); if (g.dg.solo || g.roomStarted || rem <= 0) return; g.sa -= all ? rem : rem % LINE_MS || LINE_MS; A().render(); }
 /* ---------- 視覺小說式劇情（畫面在 vn-dialogue.js，背景在 dungeon-bg.js） ----------
-   op＝第一次點進劇情闖關的序幕；c1-3a／c1-3b＝第 3 關開場／戰後（data/vn-scenes.json）；c2～c5＝區域序幕（一樣在 vn-scenes.json）。
+   op＝第一次點進劇情闖關的序幕；c1-3a／c1-3b＝第 3 關開場／戰後（data/vn-scenes.json），c1-15c＝戰後再接一段的章末彩蛋；c2～c5＝區域序幕（一樣在 vn-scenes.json）。
+   劇情主角 h0 就是玩家：台詞的 {HERO} 和名牌都顯示玩家的名字，沒取名才是梅拉。
    看過或跳過就記在 st.dg.p，不會再自動播；地圖上「重看劇情」隨時可以重看。 */
 let VNS = null, re = false;
 const scenes = () => VNS || (VNS = (A().data('vn-scenes.json') || {}).scenes || {});
@@ -129,17 +130,16 @@ function sc(k) {
   const i = cfg().zones.findIndex(z => z.id === k), S = story().zones[i]; if (i < 1 || !S) return null;
   return { id: k, ch: S.ch + '　' + S.name, title: S.title, bg: k, lines: [['', S.intro], ...S.lines] };
 }
+const after = (id, n) => [`${id}-${n}b`, `${id}-${n}c`];   // 第 n 關打贏後要播的
 const todo = ks => ks.filter(k => !sv().p[k]).map(sc).filter(Boolean);
 /* __HXSK＝這張圖不加聖誕帽和圍巾：劇情裡黑化前後要是同一個樣子，剪影也才認得出來 */
 const vnArt = (w, p, x) => { const old = window.__HXSK; window.__HXSK = 1; try { return vnArt0(w, p, x); } finally { window.__HXSK = old; } };
 const vnArt0 = (w, p, x) => { const k = w.replace(/[!?]$/, ''); return k === 'fog' ? FOG : window.HX_EXPR ? window.HX_EXPR(k, x, { H: A().heroes(), pose: p, dark: /!$/.test(w) }) : /!$/.test(w) ? bossArt(k, 'l') : window.HX_POSE ? window.HX_POSE(A().heroes(), k, p) : face(k); };
-/* 上次選的台詞語言（記在這台裝置，新手引導頁共用） */
-const vnLang = v => { try { if (v) localStorage.setItem('vnLang', v === 'zh' ? 'zh' : 'x'); return localStorage.getItem('vnLang') === 'x' ? 'en' : 'zh'; } catch (err) { return v || 'zh'; } };
 /* 播放劇情；沒有劇情、對話系統沒載入或播放出錯時直接往下走，不會擋住遊戲 */
 function tell(L, then) {
   const end = () => { if (then) then(); }; if (!L.length || !window.HX_VN) return end();
   try { if (window.HX_VOICE) HX_VOICE.stop(); } catch (err) {}
-  try { HX_VN.play(L, { art: vnArt, name: (k, l) => l === 'en' && EN_NAME[k] || who(k), langs: ['zh', 'en'], lang: vnLang(), onLang: vnLang, hero: () => A().st().nick, heroDef: l => l === 'en' ? 'Mera' : '梅拉', muted: () => !!(window.BGM && BGM.muted()), bg: id => window.HX_DGBG ? HX_DGBG.full(id) : '', zoom: +A().st().zoom || 1, sfx: h => window.HX_VOICE && HX_VOICE.sfx(h), done: M => { let n = 0; for (const x of M) if (!sv().p[x.id]) { sv().p[x.id] = 1; n++; } if (n) A().save(); end(); } }); } catch (err) { console.warn('劇情', err); HX_VN.close(); end(); }
+  try { HX_VN.play(L, { art: vnArt, name: (k, l) => k === 'h0' ? '{HERO}' : l === 'en' && EN_NAME[k] || who(k), langs: ['zh', 'en', 'mix'], lang: HX_VN.pref('en'), onLang: l => HX_VN.pref('en', l), hero: () => A().st().nick, heroDef: l => l === 'en' ? 'Mera' : '梅拉', muted: () => !!(window.BGM && BGM.muted()), bg: id => window.HX_DGBG ? HX_DGBG.full(id) : '', zoom: +A().st().zoom || 1, sfx: h => window.HX_VOICE && HX_VOICE.sfx(h), done: M => { let n = 0; for (const x of M) if (!sv().p[x.id]) { sv().p[x.id] = 1; n++; } if (n) A().save(); end(); } }); } catch (err) { console.warn('劇情', err); HX_VN.close(); end(); }
 }
 /* 打開地圖時：先播總序幕，再播這一區的序幕。新手教學進行中先不播 */
 function opening(id) {
@@ -149,7 +149,7 @@ function opening(id) {
 /* 重看清單：[顯示文字, 要播的劇情] */
 function reList(id) {
   if (id !== 'c1') return [['這一區的序幕', [id]]]; const L = [['序幕　詞窮之霧', ['op']]];
-  for (let n = 1; scenes()[`${id}-${n}a`]; n++) { const a = `${id}-${n}a`, b = `${id}-${n}b`, won = star(id, n) > 0; if (sv().p[a] || won) L.push([`第 ${n} 關　${scenes()[a].title}`, won && scenes()[b] ? [a, b] : [a]]); }
+  for (let n = 1; scenes()[`${id}-${n}a`]; n++) { const a = `${id}-${n}a`, won = star(id, n) > 0; if (sv().p[a] || won) L.push([`第 ${n} 關　${scenes()[a].title}`, won ? [a, ...after(id, n).filter(k => scenes()[k])] : [a]]); }
   return L;
 }
 function reH(id) {
@@ -165,7 +165,7 @@ function start(id, n) {
   if (bl(id).q) { A().toast('先選一個祝福再出發'); A().go('dungeon'); return; }
   n = Math.max(1, Math.min(n, next1(id))); sv().z = id; sel = 0;
   /* 上一關的戰後劇情如果還沒看到（按太快、重新整理）先補播，再播這一關的開場；播完才開打，不佔答題時間 */
-  const a = `${id}-${n}a`, b = `${id}-${n - 1}b`, L = todo([...(star(id, n - 1) ? [b] : []), a]); tell(L, () => fight(id, n, L.some(x => x.id === a)));
+  const a = `${id}-${n}a`, L = todo([...(star(id, n - 1) ? after(id, n - 1) : []), a]); tell(L, () => fight(id, n, L.some(x => x.id === a)));
 }
 function fight(id, n, told) {
   const f = foe(id, n), own = words(id, n); let deck = own;
@@ -226,7 +226,7 @@ function settle(g, r) {
       if (n % 5 === 0) { const b = bl(id); if (offers(id, n).length) { b.q = n; b.u = Date.now(); } }
     }
     setStar(id, n, s); A().clear(s); A().save();
-    const L = todo([`${id}-${n}b`]); if (L.length) setTimeout(() => { if (A().bt() === g && g.over && window.HX_VN && !HX_VN.on) tell(L); }, 900);   // 先看到通關畫面，再接戰後劇情
+    const L = todo(after(id, n)); if (L.length) setTimeout(() => { if (A().bt() === g && g.over && window.HX_VN && !HX_VN.on) tell(L); }, 900);   // 先看到通關畫面，再接戰後劇情
   }
   return s ? 'win' : 'lose';
 }

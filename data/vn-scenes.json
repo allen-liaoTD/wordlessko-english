@@ -1,6 +1,6 @@
 {
  "v": 1,
- "note": "劇情對話（vn-dialogue.js 播放、dungeon.js 決定時機）。代號：op＝第一次進劇情闖關的序幕；c1-3a＝新手村第 3 關開場、c1-3b＝戰後。每句＝[誰, 台詞, 動作/表情, 位置, 演出]，演出的種類寫在 vn-dialogue.js 開頭；tone＝整段的色調，fog＝整段都有霧；誰後面加 ! 是黑化、加 ? 是剪影、空字串是旁白。en／ja＝外語台詞，一句對一句（取自 docs/scripts/en-chapter1-script.md）；台詞裡的 {HERO} 會換成玩家的名字。c2～c5＝第 2～5 區的序幕（story.json 裡的同一段只留給圖鑑頁）",
+ "note": "劇情對話（vn-dialogue.js 播放、dungeon.js 決定時機）。代號：op＝第一次進劇情闖關的序幕；c1-3a＝新手村第 3 關開場、c1-3b＝戰後，c1-15c＝接在戰後的章末彩蛋（劇本裡叫 c1-end）。每句＝[誰, 台詞, 動作/表情, 位置, 演出]，演出的種類寫在 vn-dialogue.js 開頭；tone＝整段的色調，fog＝整段都有霧；誰後面加 ! 是黑化、加 ? 是剪影、空字串是旁白。en／ja＝外語台詞，一句對一句（取自 docs/scripts/en-chapter1-script.md）；台詞裡的 {HERO} 會換成玩家的名字。c2～c5＝第 2～5 區的序幕（story.json 裡的同一段只留給圖鑑頁）",
  "scenes": {
   "op": {"zone": "c1", "ch": "序幕", "title": "詞窮之霧", "bg": "castle", "lines": [
    ["", "深夜。王城的招牌、路標、書頁——"],
@@ -9,9 +9,9 @@
    ["h8", "碰到霧的人會先忘詞，再忘名，最後……忘了自己是誰。", "idle/sad"],
    ["h0", "那就用單字把霧劈開！看我的——", "attack/brave", "l"],
    ["h0", "……咦？那個字……怎麼念來著？", "idle/surprised"],
-   ["", "梅拉張著嘴，發不出聲音。", "", "", "l=scared r=surprised"],
+   ["", "{HERO}張著嘴，發不出聲音。", "", "", "l=scared r=surprised"],
    ["", "大門一震，灰霧湧了進來。", "shake", "", "fog l=scared r=serious"],
-   ["h2", "梅拉，別停！我的箭射到哪裡，你就往哪裡跑！", "attack/brave"],
+   ["h2", "{HERO}，別停！我的箭射到哪裡，你就往哪裡跑！", "attack/brave"],
    ["h1", "站到我後面。……還有，鞋帶。", "hurt/brave"],
    ["h0", "亞瑟！你也快走啊！", "idle/scared"],
    ["h1", "盾牌總要有人拿。先走，新手村見。", "idle/normal"],
@@ -28,9 +28,9 @@
    "First you lose your words. Then names. Then yourself.",
    "Then we'll cut it open with words! Watch this—",
    "...Huh? That word... how do you say it again?",
-   "Mera's mouth opened. No sound came out.",
+   "{HERO}'s mouth opened. No sound came out.",
    "The gates shook, and gray fog came pouring in.",
-   "Mera, don't stop! Wherever my arrows go, you run!",
+   "{HERO}, don't stop! Wherever my arrows go, you run!",
    "Get behind me. ...And tie your shoes.",
    "Arthur! You have to run too!",
    "Someone has to hold the shield. Go. I'll see you in the village.",
@@ -78,13 +78,13 @@
   ]},
   "c1-2b": {"zone": "c1", "n": 2, "when": "戰後", "bg": "c1", "title": "半張紙條", "lines": [
    ["", "怪物散開，掉下一張紙條。字跡很工整，卻只剩半句。"],
-   ["h0", "「別讓梅拉過來，因為——」後面被霧吃掉了。", "idle/sad", "l"],
+   ["h0", "「別讓{HERO}過來，因為——」後面被霧吃掉了。", "idle/sad", "l"],
    ["h2", "是亞瑟的字。", "idle/surprised", "r"],
    ["h0", "因為什麼？我……做錯了什麼嗎？", "idle/scared"],
    ["h2", "別亂想。你哭起來很大聲，會嚇到我的箭。", "idle/shy"]
   ], "en": [
    "The monster scattered. A note fell. Neat handwriting, but only half a sentence.",
-   "\"Don't let Mera come, because—\" The fog ate the rest.",
+   "\"Don't let {HERO} come, because—\" The fog ate the rest.",
    "That's Arthur's handwriting.",
    "Because of what? Did I... do something wrong?",
    "Don't overthink it. You cry so loud, you'll scare my arrows."
@@ -94,23 +94,23 @@
    ["h2", "往左。……不對，往右。", "idle/confused", "r"],
    ["h0", "安娜也會迷路？今天要下雨了吧！", "idle/smug", "l"],
    ["h2", "霧太濃而已。走了，那個……誰。", "idle/tired", "", "l=confused"],
-   ["h0", "「那個誰」？我是梅拉啊！", "idle/surprised"]
+   ["h0", "「那個誰」？我是{HERO}啊！", "idle/surprised"]
   ], "en": [
    "The forest was silent. Even the birds had forgotten how to sing.",
    "Left. ...No. Right.",
    "You're lost, Anna? It's going to rain today!",
    "It's just the fog. Come on... um... you.",
-   "\"Um, you\"? It's Mera!"
+   "\"Um, you\"? It's {HERO}!"
   ]},
   "c1-3b": {"zone": "c1", "n": 3, "when": "戰後", "bg": "c1", "title": "來自明天的警告", "lines": [
-   ["h10", "一秒不差。梅拉，時間不多了。", "idle/serious", "r"],
+   ["h10", "一秒不差。{HERO}，時間不多了。", "idle/serious", "r"],
    ["h0", "克洛？你怎麼會在這裡？", "idle/surprised", "l"],
    ["h10", "我看過今天的結局。第五個路口，有人擋著。", "idle/smug"],
    ["h10", "記住——那面盾，不是對著你們的。", "idle/serious", "", "l=confused"],
    ["", "懷錶一響，克洛不見了。", "", "", "white outr l=surprised"],
    ["", "安娜看著自己的箭，很久沒有說話。", "", "", "dim"]
   ], "en": [
-   "Not a second off. Mera, there isn't much time.",
+   "Not a second off. {HERO}, there isn't much time.",
    "Chronos? What are you doing here?",
    "I've seen how today ends. Someone is waiting at the fifth crossroads.",
    "Remember. That shield is not raised against you.",
@@ -161,19 +161,400 @@
    "Fine! I'll read them to you, one by one, until you wake up!"
   ]},
   "c1-5b": {"zone": "c1", "n": 5, "when": "戰後", "bg": "c1", "title": "盾牌擋住的東西", "tone": "dusk", "fog": 1, "lines": [
-   ["h1", "好吵……這個音量，只會是梅拉。", "lose/tired", "r", "white clear"],
+   ["h1", "好吵……這個音量，只會是{HERO}。", "lose/tired", "r", "white clear"],
    ["h0", "亞瑟！你醒了！", "win/happy", "l"],
    ["h1", "聽好。我擋的不是你，是跟在你後面的霧。", "idle/serious", "", "l=surprised"],
    ["h0", "我後面？我後面只有安娜——", "idle/confused"],
    ["h2!", "安娜……是誰？", "idle/hollow", "r", "fog l=surprised"],
-   ["", "弓弦拉滿，對準了梅拉。安娜的眼睛，慢慢變成紅色。", "shake", "", "eyes red r=corrupted l=scared"]
+   ["", "弓弦拉滿，對準了{HERO}。安娜的眼睛，慢慢變成紅色。", "shake", "", "eyes red r=corrupted l=scared"]
   ], "en": [
-   "So loud... That could only be Mera.",
+   "So loud... That could only be {HERO}.",
    "Arthur! You're awake!",
    "Listen. I wasn't blocking you. I was blocking the fog behind you.",
    "Behind me? There's only Anna behind—",
    "Anna... Who is that?",
-   "The bow was drawn, aimed at Mera. Slowly, Anna's eyes turned red."
+   "The bow was drawn, aimed at {HERO}. Slowly, Anna's eyes turned red."
+  ]},
+  "c1-6a": {"zone": "c1", "n": 6, "when": "開場", "bg": "c1", "title": "第十個字", "tone": "night", "lines": [
+   ["", "安娜轉身跑進霧裡。地上只留下一支箭。"],
+   ["h0", "安娜！等等我！你跑太快了！", "hurt/surprised", "l"],
+   ["h1", "{HERO}，先停。有件事不對勁。", "lose/sad", "r"],
+   ["h1", "盾上的十個字，你只念了九個。", "idle/serious", "r"],
+   ["h0", "咦？可是你醒了啊。", "idle/confused", "l"],
+   ["h1", "第十個字，是有人「唱」出來的。", "idle/confused", "r"],
+   ["h0", "那絕對不是我。我唱歌會嚇跑雞。", "win/happy", "l"],
+   ["", "草叢裡，一隻大眼睛睜開了。", "shake", "", "l=scared r=serious"],
+   ["h0", "先別管歌了！讓路！", "attack/brave", "l"]
+  ], "en": [
+   "Anna turned and ran into the fog. Only one arrow was left behind.",
+   "Anna! Wait for me! You're too fast!",
+   "{HERO}, wait. Something isn't right.",
+   "There are ten words on my shield. You only read nine.",
+   "Huh? But you woke up.",
+   "The tenth word... somebody sang it.",
+   "Definitely not me. My singing scares chickens.",
+   "In the bushes, one giant eye opened.",
+   "Forget the song! Move it!"
+  ]},
+  "c1-6b": {"zone": "c1", "n": 6, "when": "戰後", "bg": "c1", "title": "紙條的後半句", "tone": "night", "lines": [
+   ["h1", "王城那晚，霧先碰到的是安娜的手。", "idle/serious", "r"],
+   ["h0", "是安娜叫我別停的時候……？", "lose/sad", "l"],
+   ["h1", "對。安娜替你擋下第一片霧，卻沒有說。", "idle/serious", "r"],
+   ["h1", "紙條的後半句是：「因為安娜病了」。", "idle/sad", "r"],
+   ["h0", "笨蛋。你們兩個，都是笨蛋！", "hurt/cry", "l"],
+   ["h1", "……鞋帶。", "idle/shy", "r"],
+   ["h0", "現在不要管鞋帶啦！", "attack/angry", "l"]
+  ], "en": [
+   "That night at the castle, the fog touched Anna's hand first.",
+   "When Anna told me not to stop...?",
+   "Yes. Anna took the first of the fog for you, and never said a word.",
+   "The rest of my note was, \"because Anna is sick.\"",
+   "Idiots. Both of you are idiots!",
+   "...Shoelaces.",
+   "Forget the shoelaces!"
+  ]},
+  "c1-7a": {"zone": "c1", "n": 7, "when": "開場", "bg": "c1", "title": "少了一支箭", "tone": "night", "lines": [
+   ["", "半夜。三支箭，釘在三棵樹上。"],
+   ["h1", "箭頭都朝外。安娜在趕我們回去。", "idle/serious", "r"],
+   ["h0", "安娜從不射偏。所以是故意的！", "win/happy", "l"],
+   ["h2!", "再往前，就射你。……你是誰？", "attack/corrupted", "r", "red l=surprised"],
+   ["h0", "我是{HERO}！你最嫌吵的那個！", "idle/surprised", "l"],
+   ["h2!", "不認識。……但是，真的很吵。", "idle/hollow", "r"],
+   ["", "第四支箭飛進霧裡，沒有落地的聲音。", "shake", "", "fog l=surprised"],
+   ["h0", "骨頭怪，別擋路！安娜要跑了！", "attack/brave", "l"]
+  ], "en": [
+   "Midnight. Three arrows, in three trees.",
+   "They all point outward. Anna wants us to go back.",
+   "Anna never misses. So it's on purpose!",
+   "One more step and I shoot. ...Who are you?",
+   "I'm {HERO}! The one you always call noisy!",
+   "Never heard of you. ...But you are noisy.",
+   "A fourth arrow flew into the fog. It never landed.",
+   "Out of the way, bones! Anna's getting away!"
+  ]},
+  "c1-7b": {"zone": "c1", "n": 7, "when": "戰後", "bg": "c1", "title": "半截廣播", "tone": "night", "lines": [
+   ["", "村口的舊喇叭，忽然沙沙作響。"],
+   ["h7", "更正：這不是雜訊，是緊急通知。", "idle/normal", "r"],
+   ["h0", "波波！你從雷雲塔打來的？", "win/happy", "l"],
+   ["h7", "霧會偷走記憶，再捏成「霧影」。", "idle/serious", "r"],
+   ["h7", "霧影不是本人，請勿送花或擁抱。", "idle/tired", "r"],
+   ["h7", "把霧影打散之後，那段記憶會——", "idle/serious", "r"],
+   ["", "滋——。喇叭冒煙了。", "shake", "", "outr l=surprised"],
+   ["h0", "會怎樣啦！你講完啊！", "hurt/angry", "l"],
+   ["h1", "後半段，也許別的地方聽得到。", "idle/confused", "r"]
+  ], "en": [
+   "The old speaker at the village gate crackled to life.",
+   "Correction. This is not noise. This is an emergency notice.",
+   "Bobo! Are you calling from Thundercloud Tower?",
+   "The fog steals memories and shapes them into fog shadows.",
+   "A shadow is not the real person. Please do not hug it.",
+   "Once a shadow is freed, that memory will—",
+   "Bzzzt. The speaker started smoking.",
+   "Will what?! Finish the sentence!",
+   "Perhaps someone, somewhere else, heard the other half."
+  ]},
+  "c1-8a": {"zone": "c1", "n": 8, "when": "開場", "bg": "c1", "title": "回家橋", "tone": "night", "lines": [
+   ["", "路斷了。石橋站起來，變成一個巨人。"],
+   ["h0", "好大！胸口有字，「回……回什麼」？", "idle/surprised", "l"],
+   ["h1", "那是橋的名字，「回家橋」。", "idle/normal", "r"],
+   ["h0", "小時候我迷路，安娜都來這裡找我。", "lose/sad", "l"],
+   ["h1", "你每次都迷路？", "idle/confused", "r"],
+   ["h0", "每次！所以我很會等人！", "win/smug", "l"],
+   ["h0", "石頭先生，把「家」字還來！", "attack/brave", "l"]
+  ], "en": [
+   "The road was gone. The stone bridge had stood up and become a giant.",
+   "It's huge! There's a word on its chest. \"Home... Home-something\"?",
+   "The name of the bridge. Homeward Bridge.",
+   "When I got lost as a kid, Anna always found me here.",
+   "You got lost every time?",
+   "Every time! So I'm really good at waiting!",
+   "Mister Stone, give us back our \"home\"!"
+  ]},
+  "c1-8b": {"zone": "c1", "n": 8, "when": "戰後", "bg": "c1", "title": "欄杆上的字", "tone": "night", "lines": [
+   ["", "橋拼回去了。欄杆上，有兩行小小的刻字。", "", "", "white"],
+   ["h0", "「{HERO}在這裡等。」是我六歲刻的。", "idle/shy", "l"],
+   ["h1", "下面那行是……「笨蛋，我找到了。」", "idle/normal", "r"],
+   ["h0", "安娜的字……原來一直都在。", "lose/sad", "l"],
+   ["h1", "霧吃得掉招牌，吃不掉刻進去的字。", "idle/serious", "r"],
+   ["h0", "對了，王城的大家呢？國王呢？", "idle/confused", "l"],
+   ["h1", "陛下帶大家走水門，往海邊去了。", "idle/serious", "r"],
+   ["h1", "霧裡有人替他們開路。我只看到劍光。", "idle/confused", "r"]
+  ], "en": [
+   "The bridge was whole again. Two tiny lines were carved into the rail.",
+   "\"{HERO} is waiting here.\" I carved that when I was six.",
+   "And below it... \"Found you, dummy.\"",
+   "Anna's handwriting... It was here all along.",
+   "The fog can eat a sign. It can't eat what's carved in.",
+   "Hey, what about everyone in the castle? And the king?",
+   "His Majesty led them out the water gate, toward the sea.",
+   "Someone cut a path for them. I only saw the flash of a sword."
+  ]},
+  "c1-9a": {"zone": "c1", "n": 9, "when": "開場", "bg": "c1", "title": "安娜的小抄", "tone": "night", "lines": [
+   ["", "樹林裡，每支箭上都綁著一張紙。"],
+   ["h0", "「{HERO}。很吵。不能弄丟。」……這是？", "idle/confused", "l"],
+   ["h1", "安娜的小抄。安娜怕自己會忘記。", "lose/sad", "r"],
+   ["h0", "「亞瑟。圍巾。假裝不知道。」", "idle/confused", "l"],
+   ["h1", "……這張，請當作沒看到。", "hurt/shy", "r"],
+   ["h0", "全村都知道啦！", "win/happy", "l"],
+   ["", "最後一張紙，被一朵大花咬在嘴裡。", "shake", "", "l=surprised r=serious"],
+   ["h0", "吐出來！那張是我的！", "attack/angry", "l"]
+  ], "en": [
+   "In the woods, a slip of paper was tied to every arrow.",
+   "\"{HERO}. Noisy. Do not lose.\" ...What is this?",
+   "Anna's notes. Anna was afraid of forgetting.",
+   "\"Arthur. The scarf. Pretend not to know.\"",
+   "...Please pretend you never saw that one.",
+   "The whole village knows!",
+   "The last note was stuck in the jaws of a giant flower.",
+   "Spit it out! That one's mine!"
+  ]},
+  "c1-9b": {"zone": "c1", "n": 9, "when": "戰後", "bg": "c1", "title": "送你的三秒", "tone": "night", "lines": [
+   ["", "最後一張紙上，只寫了一個字。"],
+   ["h0", "「Focus」。安娜教我射箭時說的。", "idle/sad", "l"],
+   ["h10", "天快亮了。安娜，只剩最後一支箭。", "idle/serious", "r"],
+   ["h0", "克洛！你又突然冒出來！", "hurt/surprised", "l"],
+   ["h10", "等一下，會有三秒。別浪費。", "idle/serious", "r"],
+   ["h0", "三秒？什麼三秒？", "idle/confused", "l"],
+   ["h10", "一個愛吃布丁的人，送你的三秒。", "win/happy", "r"],
+   ["", "懷錶闔上。霧裡，飄來一點花的香味。", "", "", "petal"]
+  ], "en": [
+   "There was only one word on the last note.",
+   "\"Focus.\" That's what Anna said when I learned to shoot.",
+   "It's almost dawn. Anna has one arrow left.",
+   "Chronos! Stop popping out of nowhere!",
+   "Soon, you will have three seconds. Don't waste them.",
+   "Three seconds? What three seconds?",
+   "A gift, from someone who loves pudding.",
+   "The watch clicked shut. A faint scent of flowers drifted through the fog."
+  ]},
+  "c1-10a": {"zone": "c1", "n": 10, "when": "開場", "bg": "c1", "title": "最後一支箭", "tone": "dusk", "fog": 1, "lines": [
+   ["", "天亮了。安娜站在空地中央，拉滿了弓。"],
+   ["h2!", "目標……確認。名字……沒有。", "idle/corrupted", "r", "red"],
+   ["h1", "安娜。圍巾……快織好了。", "hurt/scared", "l"],
+   ["h2!", "吵。下一個。", "idle/corrupted", "r"],
+   ["h0", "那支箭是歪的！是我們六歲一起削的！", "idle/sad", "l"],
+   ["h2!", "……歪的。為什麼，我沒有丟？", "lose/hollow", "r"],
+   ["", "花瓣蓋住安娜的眼睛。這裡，沒有櫻花樹。", "shake", "", "petal l=surprised r=hollow"],
+   ["h0", "三秒！就是現在！Focus！", "attack/brave", "l", "hit"]
+  ], "en": [
+   "Dawn. Anna stood in the clearing, bow fully drawn.",
+   "Target... confirmed. Name... none.",
+   "Anna. The scarf... it's almost done.",
+   "Noisy. Next.",
+   "That arrow's crooked! We carved it together when we were six!",
+   "...Crooked. Why... didn't I throw it away?",
+   "Petals covered Anna's eyes. There are no cherry trees here.",
+   "Three seconds! Now! Focus!"
+  ]},
+  "c1-10b": {"zone": "c1", "n": 10, "when": "戰後", "bg": "c1", "title": "沒有弄丟", "tone": "dusk", "fog": 1, "lines": [
+   ["", "歪掉的箭飛出去，繞了一圈，掉回腳邊。"],
+   ["h2", "……果然是歪的。削得真爛。", "lose/tired", "r", "white clear"],
+   ["h0", "安娜！我叫什麼名字！", "win/surprised", "l"],
+   ["h2", "{HERO}。很吵。……沒有弄丟。", "idle/happy", "r"],
+   ["h0", "嗚哇啊啊啊——！", "lose/cry", "l"],
+   ["h2", "別哭，會嚇到我的箭。", "hurt/shy", "r"],
+   ["h1", "歡迎回來。我……鞋帶鬆了，先蹲一下。", "idle/shy", "l"],
+   ["h2", "夢裡一直有人唱歌，每次都停在同一句。", "idle/confused", "r"],
+   ["h2", "還有，我少了一支箭。飛得很遠。", "idle/confused", "r"]
+  ], "en": [
+   "The crooked arrow flew out, circled around, and dropped at their feet.",
+   "...Yep. Crooked. We were terrible at this.",
+   "Anna! What's my name?!",
+   "{HERO}. Noisy. ...Not lost.",
+   "Waaaaaah!",
+   "Don't cry. You'll scare my arrows.",
+   "Welcome back. I... need to tie my shoelace.",
+   "Someone kept singing in my dream. It always stopped at the same line.",
+   "And I'm missing an arrow. It flew somewhere far away."
+  ]},
+  "c1-11a": {"zone": "c1", "n": 11, "when": "開場", "bg": "c1", "title": "風裡的鹽味", "lines": [
+   ["", "早晨。招牌的字，一個一個亮回來了。"],
+   ["h0", "麵包！菜包！肉包！全部回來了！", "win/happy", "l"],
+   ["h2", "你只認得吃的。", "idle/tired", "r"],
+   ["h2", "等等。風裡有鹽味。海離這裡要走一天。", "idle/serious", "r"],
+   ["h0", "會不會是誰在煮湯？", "idle/confused", "l"],
+   ["h2", "蜘蛛網上全是海水。有東西從海邊來了。", "idle/serious", "r"],
+   ["h0", "管它是湯還是海，先衝再說！", "attack/brave", "l"]
+  ], "en": [
+   "Morning. One by one, the signs lit up again.",
+   "Bread! Buns! Meat pies! They're all back!",
+   "You only know the food ones.",
+   "Wait. I smell salt. The sea is a whole day's walk away.",
+   "Maybe someone's making soup?",
+   "There's seawater all over that web. Something came from the coast.",
+   "Soup or sea, charge first, talk later!"
+  ]},
+  "c1-11b": {"zone": "c1", "n": 11, "when": "戰後", "bg": "c1", "title": "綠色的毛線", "lines": [
+   ["", "蜘蛛網裡，纏著一團毛線。"],
+   ["h1", "那、那是我的。不重要的東西。", "hurt/shy", "r"],
+   ["h2", "半條圍巾。綠色的，跟我的斗篷一樣。", "idle/smug", "l"],
+   ["h1", "巧合。毛線店只剩綠色。", "lose/shy", "r"],
+   ["h2", "喔。那織好了，借我看一下。", "idle/smug", "l"],
+   ["h1", "……快好了！真的快好了！", "win/surprised", "r"],
+   ["h0", "你們兩個，臉比番茄還紅耶！", "win/happy", "l"]
+  ], "en": [
+   "A ball of yarn was tangled in the web.",
+   "Th-that's mine. It's nothing important.",
+   "Half a scarf. Green. Same as my cloak.",
+   "Coincidence. The shop only had green.",
+   "I see. Well, show me when it's done.",
+   "...Almost done! It's really almost done!",
+   "You're both redder than tomatoes!"
+  ]},
+  "c1-12a": {"zone": "c1", "n": 12, "when": "開場", "bg": "c1", "title": "拿梳子的螃蟹", "lines": [
+   ["", "森林小路上，一隻螃蟹舉著梳子狂奔。"],
+   ["h0", "螃蟹？這裡是森林耶？", "idle/confused", "l"],
+   ["h2", "珍珠做的梳子。這是瑪莉亞的。", "idle/normal", "r"],
+   ["h0", "港灣城的歌姬？牠偷了人家的梳子！", "idle/surprised", "l"],
+   ["h2", "不像逃跑。牠是來找人的。", "idle/confused", "r"],
+   ["", "後面的霧裡，爬出一隻好大的鐵螯蟹。", "shake", "", "l=scared r=serious"],
+   ["h0", "小的別怕！大的交給我！", "attack/brave", "l"]
+  ], "en": [
+   "A tiny crab was racing down the forest path, waving a comb.",
+   "A crab? In a forest?",
+   "A pearl comb. That belongs to Maria.",
+   "The singer from Harbor City? It stole her comb!",
+   "It's not running away. It's looking for someone.",
+   "Behind it, a massive iron-clawed crab crawled out of the fog.",
+   "Don't worry, little one! I'll take the big one!"
+  ]},
+  "c1-12b": {"zone": "c1", "n": 12, "when": "戰後", "bg": "c1", "title": "歌停了", "lines": [
+   ["", "小螃蟹放下梳子，用兩支鉗子比了一個叉。"],
+   ["h0", "叉叉？是叫我們不要去？", "idle/confused", "l"],
+   ["h2", "或是「停」。牠想說，歌停了。", "idle/serious", "r"],
+   ["h0", "亞瑟盾上的第十個字，也是用唱的……", "lose/sad", "l"],
+   ["h2", "我夢裡的歌，也停在同一句。", "idle/sad", "r"],
+   ["h0", "有人一直在幫我們。現在，換那個人停了？", "idle/scared", "l"]
+  ], "en": [
+   "The little crab put down the comb and crossed its claws.",
+   "An X? Does it mean \"don't go\"?",
+   "Or \"stop.\" I think it means the song stopped.",
+   "The tenth word on Arthur's shield was sung, too...",
+   "And the song in my dream stopped at the same line.",
+   "Someone's been helping us all along. And now they've stopped?"
+  ]},
+  "c1-13a": {"zone": "c1", "n": 13, "when": "開場", "bg": "c1", "title": "三個茶杯", "lines": [
+   ["", "路邊有爐火。白鬍子老人，正在倒茶。"],
+   ["h11", "想當年啊……喔，是那個太衝的！", "win/happy", "r"],
+   ["h0", "師父！你怎麼下山了？", "win/happy", "l"],
+   ["h11", "門口的茶葉不見了。那個太悶的，還活著。", "idle/smug", "r"],
+   ["h0", "洛倫嗎？洛倫叫我別再往前走。", "lose/sad", "l"],
+   ["h11", "那傢伙說「別來」，意思就是「快來」。", "idle/smug", "r"],
+   ["", "一隻殼蝸牛，慢慢坐到了爐子上。", "shake", "", "l=surprised r=surprised"],
+   ["h11", "老夫的爐子！太衝的，上！", "attack/angry", "r"]
+  ], "en": [
+   "A fire by the road. An old man with a white beard was pouring tea.",
+   "Back in my day... Oh! It's my reckless one!",
+   "Master! What are you doing down here?",
+   "The tea I left was gone. So my gloomy one's still alive.",
+   "Loren? Loren told me not to go any further.",
+   "When that one says \"stay away,\" it means \"hurry up.\"",
+   "A giant snail slowly sat down on the stove.",
+   "My stove! Reckless one, get it!"
+  ]},
+  "c1-13b": {"zone": "c1", "n": 13, "when": "戰後", "bg": "c1", "title": "涼掉的那一杯", "lines": [
+   ["", "師父擺好三個茶杯。其中一杯，沒有人拿。"],
+   ["h0", "師父，這杯是洛倫的？", "idle/sad", "l"],
+   ["h11", "每天倒，每天涼。習慣啦。", "lose/tired", "r"],
+   ["h0", "我會把洛倫拉回來！用拖的也行！", "attack/brave", "l"],
+   ["h11", "哈！這才像老夫的徒弟！", "win/happy", "r"],
+   ["h11", "往海邊走吧。今天早上，燈塔不閃了。", "idle/serious", "r"],
+   ["h0", "壞掉了嗎？", "idle/confused", "l"],
+   ["h11", "不，一直亮著。像有人不敢讓它熄。", "idle/serious", "r"]
+  ], "en": [
+   "Three cups of tea. No one reached for the third.",
+   "Master, is that one for Loren?",
+   "I pour it every day. It goes cold every day. I'm used to it.",
+   "I'll bring Loren back! Even if I have to drag Loren home!",
+   "Ha! Now that's my student!",
+   "Head for the sea. The lighthouse stopped blinking this morning.",
+   "Is it broken?",
+   "No. It won't stop shining. As if someone's afraid to let it go out."
+  ]},
+  "c1-14a": {"zone": "c1", "n": 14, "when": "開場", "bg": "c1", "title": "少了下一句的歌", "lines": [
+   ["", "空教室裡，一本書正在咬自己的書頁。"],
+   ["h2", "是演唱會節目單。王城出事那晚的。", "idle/normal", "r"],
+   ["h0", "「歌：瑪莉亞。和聲：芙蕾。」", "idle/normal", "l"],
+   ["h0", "「保留席：愛子、喵丸、布丁兩份。」", "idle/confused", "l"],
+   ["h0", "布丁！送我三秒的，就是這個人！", "hurt/surprised", "l"],
+   ["h2", "小聲點。書要咬過來了。", "idle/tired", "r"],
+   ["h0", "把歌詞吐出來！", "attack/brave", "l"]
+  ], "en": [
+   "In an empty classroom, a book was chewing on its own pages.",
+   "It's a concert program. From the night the castle fell.",
+   "\"Vocals, Maria. Harmony, Freya.\"",
+   "\"Reserved seats: Aiko, Nekomaru, and two puddings.\"",
+   "Pudding! That's who gave me the three seconds!",
+   "Keep it down. The book's about to bite.",
+   "Spit out those lyrics!"
+  ]},
+  "c1-14b": {"zone": "c1", "n": 14, "when": "戰後", "bg": "c1", "title": "另一個亞瑟", "tone": "dusk", "lines": [
+   ["", "最後一頁是樂譜。歌詞，只剩一句。"],
+   ["h2", "「忘記也沒關係，——」後面沒有了。", "idle/serious", "r"],
+   ["h0", "沒關係，然後呢？然後怎樣？", "idle/confused", "l"],
+   ["h2", "被咬掉了。也可能，連寫的人都忘了。", "idle/sad", "r"],
+   ["h1", "兩位。村口有個人……拿著我的盾。", "hurt/scared", "l"],
+   ["h0", "可是，盾在你手上啊？", "idle/confused", "r"],
+   ["h1", "對。所以，那是另一個我。", "lose/serious", "l"]
+  ], "en": [
+   "The last page was sheet music. Only one line of lyrics was left.",
+   "\"It's okay to forget—\" That's all there is.",
+   "It's okay, and then? Then what?",
+   "It got bitten off. Or maybe even the writer forgot.",
+   "You two. There's someone at the gate... holding my shield.",
+   "But you're holding your shield.",
+   "Yes. So that must be another me."
+  ]},
+  "c1-15a": {"zone": "c1", "n": 15, "when": "開場", "bg": "c1", "title": "走了一天一夜的影子", "tone": "dusk", "fog": 1, "lines": [
+   ["", "傍晚。一個拿盾的影子，站在村口。"],
+   ["h1!", "此路……不通。……鞋帶。", "idle/hollow", "r", "red"],
+   ["h0", "它叫我綁鞋帶！真的是亞瑟！", "hurt/surprised", "l"],
+   ["h2", "是霧影。腳上全是沙，還有鹽。", "idle/serious", "l"],
+   ["h2", "它從海邊，走了一天一夜才到這裡。", "idle/sad", "l"],
+   ["h1!", "不能……停。要……歸隊。", "attack/corrupted", "r"],
+   ["", "亞瑟走到影子面前，沒有舉盾。", "", "", "l=surprised"],
+   ["h0", "懂了！先幫它把霧拍掉！", "attack/brave", "l"]
+  ], "en": [
+   "Dusk. A shadow with a shield stood at the village gate.",
+   "None... shall pass. ...Shoelaces.",
+   "It told me to tie my shoes! It really is Arthur!",
+   "It's a fog shadow. There's sand on its feet. And salt.",
+   "It walked here from the sea. All day and all night.",
+   "Can't... stop. Must... return.",
+   "Arthur walked up to the shadow, shield lowered.",
+   "Got it! Let's knock that fog right off it!"
+  ]},
+  "c1-15b": {"zone": "c1", "n": 15, "when": "戰後", "bg": "c1", "title": "貝殼裡的歌", "tone": "dusk", "fog": 1, "lines": [
+   ["h1", "辛苦了。歸隊吧。", "idle/happy", "r", "clear"],
+   ["", "影子敬了個禮，走進亞瑟腳下，不見了。", "", "", "white outr"],
+   ["", "地上留下一個貝殼。貼近耳邊，有歌聲。"],
+   ["h9?", "♪忘記也沒關係……下一句，是什麼？", "lose/sad", "l"],
+   ["h2", "是夢裡的聲音。瑪莉亞在求救。", "idle/serious", "l"],
+   ["h0", "她替我們唱了那麼久，換我們去接她！", "attack/brave", "r"],
+   ["h0", "下一站，港灣城！先衝再說！", "win/happy", "r"],
+   ["h2", "……那是回森林的路。", "idle/tired", "l"]
+  ], "en": [
+   "Well done. Welcome back.",
+   "The shadow saluted, stepped into Arthur's own, and was gone.",
+   "It left a seashell behind. Hold it to your ear, and someone is singing.",
+   "It's okay to forget... What comes next?",
+   "That's the voice from my dream. Maria is calling for help.",
+   "She sang for us all this time. Now it's our turn!",
+   "Next stop, Harbor City! Charge first, talk later!",
+   "...That's the way back to the forest."
+  ]},
+  "c1-15c": {"zone": "c1", "n": 15, "when": "章末彩蛋", "bg": "c2", "title": "沒有歌的港口", "tone": "night", "lines": [
+   ["", "同一個傍晚。海的那一邊。"],
+   ["", "燈塔亮著，一次都沒有閃。"],
+   ["h9!", "啦……啦……下一句，是什麼？", "idle/hollow", "r"],
+   ["h10", "撐住。很吵的人，已經上路了。", "idle/serious", "l"],
+   ["", "第一幕　完", "", "", "dim"]
+  ], "en": [
+   "The same evening. On the far side of the sea.",
+   "The lighthouse was shining. It never blinked, not once.",
+   "La... la... What comes next?",
+   "Hold on. The noisy one is on the way.",
+   "End of Act One."
   ]},
   "c2": {"zone": "c2", "ch": "第二章　港灣城", "title": "沒有歌的港口", "bg": "c2", "lines": [
    ["", "燈塔亮著，海面上全是不敢靠岸的船。風裡沒有歌，只有很輕的哼聲，一直停在同一句。"],

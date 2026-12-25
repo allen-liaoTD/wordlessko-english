@@ -25,7 +25,7 @@
     html = html.replace('<script src="cross-leaderboard.js"><\/script>', '<script src="../cross-leaderboard.js"><\/script>');
     html = html.replace('<script src="hero-art.js"><\/script>', '<script src="../hero-art.js"><\/script>');
     html = html.replace('<script src="dungeon.js"><\/script>', '<script src="../dungeon.js"><\/script>');
-    for (const f of ['dungeon-bg.js', 'vn-blips.js', 'vn-dialogue.js']) html = html.replace('<script src="' + f + '"><\/script>', '<script src="../' + f + '"><\/script>');
+    for (const f of ['zh-syn.js', 'dungeon-bg.js', 'vn-blips.js', 'vn-dialogue.js']) html = html.replace('<script src="' + f + '"><\/script>', '<script src="../' + f + '"><\/script>');
     html = html.replace('<link rel="stylesheet" href="dungeon-bg.css">', '<link rel="stylesheet" href="../dungeon-bg.css">');
     html = html.replace('<link rel="stylesheet" href="vn-dialogue.css">', '<link rel="stylesheet" href="../vn-dialogue.css">');
     html = html.replace('<link rel="stylesheet" href="dungeon.css">', '<link rel="stylesheet" href="../dungeon.css">');

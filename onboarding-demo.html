@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#2f86d6">
-<title>梅拉的出糗訓練場｜詞窮必敗</title>
+<title>撞到頭的勇者｜詞窮必敗</title>
 <meta name="description" content="詞窮必敗新手引導預覽：5 段劇情，邊玩邊學。">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="dungeon.css">
@@ -33,7 +33,7 @@ svg.i{width:22px;height:22px;display:block;flex:none}
 .hp{width:100%;background:rgba(255,255,255,.94);color:#1b1b1b;border-radius:10px;padding:4px 8px 6px;font-size:13px;font-weight:700;display:grid;grid-template-columns:1fr auto;gap:3px 6px}.hp i{grid-column:1/-1;height:8px;border-radius:9px;background:#e3d9cf;overflow:hidden}.hp i b{display:block;height:100%;border-radius:9px;background:#2f9e44;transition:width .35s}.hp.low i b{background:#e03131}
 .who.hit{animation:sh .35s}.who.atk{animation:lu .4s}.who.dead{opacity:0;transform:translateY(20%) scale(.6);transition:.6s}@keyframes sh{25%{transform:translateX(-7px)}50%{transform:translateX(7px)}75%{transform:translateX(-4px)}}@keyframes lu{40%{transform:translateX(22%)}}
 .bub{position:relative;width:100%;max-width:560px;margin:0 auto;min-height:72px;display:flex;gap:9px;align-items:center;background:#fff;color:#241a12;border-radius:18px;padding:8px 12px 8px 8px;box-shadow:0 4px 14px rgba(0,0,0,.22);visibility:hidden}.bub.on{visibility:visible;animation:pop .22s}@keyframes pop{from{transform:scale(.94);opacity:0}}
-.bub>span{flex:none;width:56px;height:56px;border-radius:50%;overflow:hidden;background:#ffe8d6;position:relative}.bub>span svg{position:absolute;width:150%;left:-25%;top:-10%}.bub p{margin:0;font-size:16px;line-height:1.45;min-width:0;overflow-wrap:anywhere}.bub p b{display:block;font-size:13px;color:#b03a06}.bub p u{text-decoration:none;color:transparent}
+.bub>span{flex:none;width:56px;height:56px;border-radius:50%;overflow:hidden;background:#ffe8d6;position:relative}.bub>span svg{position:absolute;width:150%;left:-25%;top:-10%}.bub p{margin:0;font-size:16px;line-height:1.45;min-width:0;overflow-wrap:anywhere}.bub p b{display:block;font-size:13px;color:#b03a06}.bub p u{text-decoration:none;color:transparent}.bub p small{display:block;font-size:13px;line-height:1.35;color:#8a4b12}.bub p small:empty{display:none}.vnProp:has(.leaf){height:min(112%,450px)}.vnProp .slime{height:44%;position:absolute;bottom:0;left:50%;margin-left:-60px;width:120px}.vnProp .slime svg{width:100%;height:100%}
 .pan{width:100%;max-width:560px;margin:0 auto;background:#fff8ec;color:#3b2416;border-radius:22px;padding:12px;display:grid;gap:9px;box-shadow:0 5px 0 rgba(60,30,0,.22)}
 .pan h2{margin:0;font-size:18px;text-align:center}.pan p{margin:0;font-size:15px;line-height:1.5;text-align:center;overflow-wrap:anywhere}.pan label{font-weight:700;font-size:16px}.pan input,dialog input{width:100%;height:52px;border-radius:14px;border:2px solid #c98b57;background:#fff;color:#241a12;padding:0 14px;font-size:18px}
 .wd{display:flex;align-items:center;justify-content:center;gap:9px;min-height:54px;border:0;border-radius:14px;background:#ffe8d6;color:#3b1d00;font-size:27px;font-weight:800}.wd.gl{animation:gl .8s ease-in-out 3}@keyframes gl{50%{box-shadow:0 0 0 6px #ffd34d}}
@@ -50,8 +50,8 @@ dialog{border:0;border-radius:22px;padding:16px;width:min(420px,calc(100vw - 24p
 </style>
 </head>
 <body>
-<main id="home" class="scr"><div class="bg"></div><h1>梅拉的出糗訓練場</h1><div class="cast"></div>
-<div class="hc"><p>新手引導預覽，5 段劇情，邊看邊玩。</p><div class="seg" role="group" aria-label="選擇版本"><button type="button" class="b" data-ed="en">英文版</button><button type="button" class="b" data-ed="ja">日文版</button></div><button type="button" class="b go" id="st">開始</button><button type="button" class="b" id="vo">試聽 13 位角色的聲音</button></div></main>
+<main id="home" class="scr"><div class="bg"></div><h1 id="hh"></h1><div class="cast"></div>
+<div class="hc"><p id="hd"></p><div class="seg" role="group" aria-label="選擇版本"><button type="button" class="b" data-ed="en">英文版</button><button type="button" class="b" data-ed="ja">日文版</button></div><button type="button" class="b go" id="st">開始</button><button type="button" class="b" id="vo">試聽 13 位角色的聲音</button></div></main>
 <main id="play" class="scr" hidden><div class="bg"></div><div id="pt"></div><div class="bub" id="bub" role="status"><span></span><p></p></div><div class="sp" id="sp"></div><section class="pan" id="pan"></section></main>
 <dialog id="dn" aria-labelledby="dnh"><h2 id="dnh">改名字</h2><p>最多 12 個字。邊打邊換，對話裡會馬上看到。</p><input id="ni" maxlength="12" placeholder="例如：小明" autocomplete="off" aria-label="你的名字"><p id="np" style="margin-top:10px"></p><button type="button" class="b go" id="nc">完成</button></dialog>
 <dialog id="dv" aria-labelledby="dvh"><h2 id="dvh">13 位角色的聲音</h2><p>點角色聽聽看。說話時，字一個一個跳出來就會發出這個聲音。</p><div class="vs" id="vs"></div><button type="button" class="b go" id="vc">關閉</button></dialog>
@@ -72,11 +72,13 @@ const NM = { zh: { h0: '梅拉', h1: '亞瑟', h2: '安娜', h7: '波波' }, en:
 const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } }, put = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
 let D, H = HX_POSE.heroes; try { const r = await fetch('data/onboarding.json'); if (!r.ok) throw 0; D = await r.json(); } catch (e) { $('st').disabled = true; $('st').textContent = '載入失敗，請重新整理'; return; }
 try { const r = await fetch('data/heroes.json'); if (r.ok) H = Object.fromEntries(Object.entries(await r.json()).map(([k, h]) => [k, [h.name, h.price, h.desc, h.style || {}]])); } catch (e) {}
-let ed = 'en', hero = '', lang = get('vnLang', 'zh') === 'zh' ? 'zh' : 'x', quiet = get('ep1Mute', '0') === '1', run = true, node = 0, tk = 0, wrong = 0;   // lang：zh 或 x（這一版的外語）
-const L = () => lang === 'zh' ? 'zh' : ed, defH = l => ed === 'ja' ? NM[l].h1 : NM[l].h0, fig = (k, x, pose) => HX_EXPR(k, x, { H, pose }), later = (ms, f) => { const t = tk; setTimeout(() => { if (t === tk) f(); }, ms); };
+let ed = 'en', hero = '', quiet = get('ep1Mute', '0') === '1', run = true, node = 0, tk = 0, wrong = 0;
+ed = new URLSearchParams(location.search).get('v') === 'ja' ? 'ja' : 'en';   // 網址加 ?v=ja 直接打開日文版
+const L = () => HX_VN.pref(ed), Z = () => L() === ed ? ed : 'zh', ME = () => D[ed].me, defH = l => NM[l][ME()],   // L＝zh／外語／mix 雙語；Z＝名牌和主要台詞用哪個語言；ME＝主角（英文版梅拉、日文版亞瑟）
+  fig = (k, x, pose) => HX_EXPR(k, x, { H, pose }), later = (ms, f) => { const t = tk; setTimeout(() => { if (t === tk) f(); }, ms); };
 HX_BLIP.muted = () => quiet;
 const ic = p => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">${p}</svg>`, SPK = ic('<path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/>'), OFF = ic('<path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M17 9l5 6M22 9l-5 6"/>');
-const pillH = () => ['zh', 'x'].map(x => `<i class="${x === lang ? 'on' : ''}">${x === 'zh' ? '中' : ed === 'en' ? 'EN' : 'JP'}</i>`).join('');
+const LS = () => ['zh', ed, 'mix'], pillH = () => LS().map(x => `<i class="${x === L() ? 'on' : ''}">${{ zh: '中', en: 'EN', ja: 'JP', mix: '雙語' }[x]}</i>`).join('');
 
 /* ---------- 上方列（劇情和操作畫面共用） ---------- */
 function bar() {
@@ -89,11 +91,20 @@ function sync() {
   document.querySelectorAll('.lgp').forEach(b => { b.innerHTML = pillH(); });
 }
 /* 名字：邊打邊更新 */
-const sample = () => { const l = D[ed].scenes['ob-5'], T = L() === 'zh' ? l.lines[3][1] : l[ed][3]; return `${NM[L()].h2}：${fill(T)}`; };
-const fill = (t, who) => { const l = L(), me = defH(l); if (HX_VN.heroName(hero, '') === '梅拉' && !hero && who && NM[l][who] === me) t = t.replace(/^\{HERO\}[，、,.]\s*/, ''); return t.replace(/\{HERO\}/g, () => HX_VN.heroName(hero, me)); };   // 沒取名、說話的剛好是本人時，不要自己叫自己
+const sample = () => { const l = D[ed].scenes['ob-5'], T = Z() === 'zh' ? l.lines[4][1] : l[ed][4]; return `${NM[Z()].h2}：${fill(T)}`; };
+const fill = (t, l = Z()) => t.replace(/\{HERO\}/g, () => HX_VN.heroName(hero, defH(l)));
 function setName(v) { hero = v.replace(/\s+/g, ' ').trim().slice(0, 12); sync(); if (HX_VN.on) HX_VN.refresh(); else if (last && $('bub').classList.contains('on')) bubble(last, true); for (const i of ['np', 'pv']) if ($(i)) $(i).textContent = sample(); }
 let was = false; function rename() { was = HX_VN.isAuto; if (HX_VN.on) HX_VN.auto(false); $('ni').value = hero; $('np').textContent = sample(); $('dn').showModal(); }
 $('ni').oninput = e => setName(e.target.value); $('nc').onclick = () => $('dn').close(); $('ni').onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) $('dn').close(); }; $('dn').onclose = () => { if (was) HX_VN.auto(true); };
+
+/* 道具：門（節點 1 的字還看不懂，節點 5 看得懂了，最後打開）、史萊姆。字要正著看，所以不翻面 */
+function prop(k) {
+  if (k === 'slime') return '<div class="slime">' + HX_DG.mobSvg('slime', '#4caf50', '#b9f6ca') + '</div>';
+  const ja = ed === 'ja', known = k === 'door', T = (x, y, t, z, c) => `<text x="${x}" y="${y}" font-size="${z}" font-weight="900" text-anchor="middle" fill="${c}" lang="${ed}">${t}</text>`, blot = (x, y) => `<path d="M${x - 15} ${y}q4-9 8 0t8 0 8 0 7-3M${x - 11} ${y + 7}q5-6 10 0t12-2" stroke="#6b4a3a" stroke-width="2.6" fill="none" stroke-linecap="round"/>`;
+  return `<svg viewBox="0 0 130 210" aria-hidden="true"><path d="M8 210V34q0-22 57-26 57 4 57 26v176z" fill="#8d99a8" stroke="#4d5868" stroke-width="3"/><path class="in0" d="M22 210V44h86v166z" fill="#2b2140"/><path class="in" d="M22 210V44h86v166z" fill="#ffe9a8"/>
+  <g class="leaf"><path d="M22 210V44h86v166z" fill="#b97a45" stroke="#6b3f1d" stroke-width="3"/><path d="M51 46v164M80 46v164" stroke="#8a5528" stroke-width="2"/><path d="M22 96h86M22 186h86" stroke="#5b616c" stroke-width="7"/><circle cx="96" cy="132" r="5" fill="#ffd34d" stroke="#8a5b00" stroke-width="2"/><rect x="34" y="48" width="62" height="32" rx="4" fill="#fff6df" stroke="#6b3f1d" stroke-width="2"/>${known ? T(65, 72, ja ? '引く' : 'Pull', 23, '#3b1d00') : blot(65, 61)}</g>
+  ${ja ? `<rect x="27" y="17" width="76" height="22" rx="4" fill="#ffd34d" stroke="#8a5b00" stroke-width="2"/>${known ? T(65, 34, '頭上注意', 16, '#3b1d00') : blot(65, 26)}` : ''}</svg>`;
+}
 
 /* ---------- 劇情 → 操作 ---------- */
 const NEXT = ['', '去取名字', '去對戰', '去回血', '去訂正', '去領獎'];
@@ -101,24 +112,24 @@ function go(n) {
   tk++; node = n; HX_VN.close(); $('home').hidden = true; $('play').hidden = true; if (window.speechSynthesis) speechSynthesis.cancel();
   const s = D[ed].scenes['ob-' + n], b = document.createElement('div'); b.className = 'eB'; b.innerHTML = `<button type="button">重播</button><button type="button" class="pl"></button><button type="button">${NEXT[n]}</button>`; const [r, p, x] = b.children;
   r.onclick = () => HX_VN.to(0); p.onclick = () => { run = !run; HX_VN.auto(run); }; x.onclick = () => { HX_VN.close(); act(n); };
-  HX_VN.play({ ...s, id: 'ob-' + n, ch: `${s.ch} ${n}／5` }, { ui: { top: bar(), bottom: b }, card: 1300, langs: ['zh', ed], lang: L(), onLang: l => { lang = l === 'zh' ? 'zh' : 'x'; put('vnLang', l); sync(); }, muted: () => quiet, hero: () => hero, heroDef: l => defH(l), name: (k, l) => NM[l][k], bg: HX_DGBG.full, art: (w, pose, e) => fig(w, e, pose), auto: on => { p.innerHTML = on ? ic('<path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor" stroke="none"/>') + '暫停' : ic('<path d="M7 4l13 8-13 8z" fill="currentColor" stroke="none"/>') + '自動播放'; }, done: () => act(n) });
+  HX_VN.play({ ...s, id: 'ob-' + n, ch: `${s.ch} ${n}／5` }, { ui: { top: bar(), bottom: b }, card: 1300, langs: LS(), lang: L(), onLang: l => { HX_VN.pref(ed, l); sync(); }, prop, cue: k => { if (n === 1 && k === 'scene') HX_BLIP.sfx('steps'); if (k === 'shake') HX_BLIP.sfx('bang'); }, muted: () => quiet, hero: () => hero, heroDef: l => defH(l), name: (k, l) => k === ME() ? '{HERO}' : NM[l][k], bg: HX_DGBG.full, art: (w, pose, e) => fig(w, e, pose), auto: on => { p.innerHTML = on ? ic('<path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor" stroke="none"/>') + '暫停' : ic('<path d="M7 4l13 8-13 8z" fill="currentColor" stroke="none"/>') + '自動播放'; }, done: () => act(n) });
   sync(); HX_VN.auto(run);
 }
 /* 操作時的小氣泡：打字＋滴滴聲，不擋畫面 */
 let last = null, bt = 0;
 function bubble(k, still) {
-  const [w, x, zh, tr] = D[ed].bubbles[k], C = [...fill(L() === 'zh' ? zh : tr, w)], b = $('bub'), p = b.querySelector('p'); clearTimeout(bt); last = k;
-  b.dataset.k = k; if (!still) { b.querySelector('span').innerHTML = fig(w, x); b.classList.remove('on'); void b.offsetWidth; } b.classList.add('on'); p.lang = { zh: 'zh-Hant', en: 'en', ja: 'ja' }[L()]; p.innerHTML = `<b>${NM[L()][w]}</b><span></span><u></u>`; const [, a, u] = p.children; let i = still ? C.length : 0;
-  const draw = () => { a.textContent = C.slice(0, i).join(''); u.textContent = C.slice(i).join(''); }, step = () => { i++; draw(); HX_BLIP.char(w, C[i - 1], i - 1); if (i < C.length) bt = setTimeout(step, 34); }; draw(); if (!still) step();
+  const [w, x, zh, tr, md] = D[ed].bubbles[k], C = [...fill(Z() === 'zh' ? zh : tr)], mix = L() === 'mix' ? fill(tr, ed) : '', b = $('bub'), p = b.querySelector('p'); clearTimeout(bt); last = k;
+  b.dataset.k = k; if (!still) { b.querySelector('span').innerHTML = fig(w, x); b.classList.remove('on'); void b.offsetWidth; } b.classList.add('on'); p.lang = { zh: 'zh-Hant', en: 'en', ja: 'ja' }[Z()]; p.innerHTML = `<b></b><span></span><u></u><small lang="${ed}">${esc(mix)}</small>`; p.children[0].textContent = w !== ME() ? NM[Z()][w] : k === 'noname' ? '？？？' : HX_VN.heroName(hero, defH(Z())); const [, a, u] = p.children; let i = still ? C.length : 0;
+  const draw = () => { a.textContent = C.slice(0, i).join(''); u.textContent = C.slice(i).join(''); }, step = () => { i++; draw(); HX_BLIP.char(w, C[i - 1], i - 1, false, md); if (i < C.length) bt = setTimeout(step, { fast: 25, low: 42 }[md] || 34); }; draw(); if (!still) step();
 }
 const foot = t => `<div class="foot"><span>${t}</span><button type="button" class="lgp" aria-label="切換台詞語言"></button></div>`;
-function pan(h, t = '預覽用，獎勵不會發到帳號') { $('pan').innerHTML = h + foot(t); $('pan').querySelector('.lgp').onclick = () => { lang = lang === 'zh' ? 'x' : 'zh'; put('vnLang', L()); sync(); if (last && $('bub').classList.contains('on')) bubble(last, true); if ($('pv')) $('pv').textContent = sample(); }; sync(); }
+function pan(h, t = '預覽用，獎勵不會發到帳號') { $('pan').innerHTML = h + foot(t); $('pan').querySelector('.lgp').onclick = () => { const l = LS(); HX_VN.pref(ed, l[(l.indexOf(L()) + 1) % 3]); sync(); if (last && $('bub').classList.contains('on')) bubble(last, true); if ($('pv')) $('pv').textContent = sample(); }; sync(); }
 const on = (id, f) => { $(id).onclick = f; };
 function hpH(n, v, m) { return `<div class="hp${v <= m * .6 && m > 50 ? ' low' : ''}"><span>${n}</span><span>${v}</span><i><b style="width:${v / m * 100}%"></b></i></div>`; }
 const cast = (a, z) => { $('sp').innerHTML = `<div class="who a">${a}</div>${z ? `<div class="who z">${z}</div>` : ''}`; };
 const word = () => { if (quiet || !window.speechSynthesis) return; try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(G.q[0]); u.lang = ed === 'en' ? 'en-US' : 'ja-JP'; u.rate = .9; speechSynthesis.speak(u); } catch (e) {} };   // 只念單字，角色台詞不用語音
 let G = null;
-function field(x = 'normal', pose = 'idle') { cast(hpH('你', G.hp, 100) + fig('h0', x, pose), hpH('史萊姆', G.foe, 50) + HX_DG.mobSvg('slime', '#4caf50', '#b9f6ca')); }
+function field(x = 'normal', pose = 'idle') { cast(hpH(esc(HX_VN.heroName(hero, defH('zh'))), G.hp, 100) + fig(ME(), x, pose), hpH('史萊姆', G.foe, 50) + HX_DG.mobSvg('slime', '#4caf50', '#b9f6ca')); }
 const anim = (s, c) => { const e = $('sp').querySelector(s); if (!e) return; e.classList.remove(c); void e.offsetWidth; e.classList.add(c); };
 function quiz(q, o) {
   G.q = q; let miss = 0, ok = false; const idle = tk;
@@ -135,10 +146,10 @@ function act(n) {
   [null, a1, a2, a3, a4, a5][n]();
 }
 function a1() {
-  cast(fig('h0', 'happy', 'win'), fig('h1', 'normal'));
+  cast(fig(ME(), 'confused'), fig(D[ed].bubbles.name[0], 'normal'));
   pan(`<label for="nn">你叫什麼名字？</label><input id="nn" maxlength="12" placeholder="例如：小明" autocomplete="off"><p id="pv"></p><button type="button" class="b go" id="ok">就叫這個！</button><button type="button" class="b" id="sk">先跳過</button>`);
   $('nn').value = hero; $('pv').textContent = sample(); $('nn').oninput = e => setName(e.target.value);
-  const done = (k, t) => { bubble(k); pan(`<h2>${t}</h2>${nextBtn()}`); on('nx', () => go(2)); };
+  const done = (k, t) => { cast(fig(ME(), 'happy', 'win'), fig(D[ed].bubbles[k][0], 'happy')); bubble(k); pan(`<h2>${t}</h2>${nextBtn()}`); on('nx', () => go(2)); };
   const ok = () => { if (!hero) { bubble('noname'); $('nn').focus(); return; } done('name', '任務完成　💎30'); }; on('ok', ok); $('nn').onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) ok(); };
   on('sk', () => { hero = ''; sync(); done('skip', '先用這個名字出發'); });
 }
@@ -148,26 +159,26 @@ function a2() {
   ask();
 }
 function a3() {
-  G = { hp: 60, foe: 20, lock: true }; field('scared'); let i = 3; const Q = D[ed].quiz, HB = (n, c) => `<button type="button" class="b heal" id="hl"${n === 4 ? '' : ' disabled'}>${c ? `冷卻中 ${c}` : `＋回血 +20（${n}）`}</button>`;
-  const ask = left => quiz(Q[i], { x: HB(3, left), slow: 1, miss: () => anim('.a', 'hit'), ok: () => { i++; shoot(); if (i < 5) later(1000, () => ask(0)); else { later(500, () => { const z = $('sp').querySelector('.z'); if (z) z.classList.add('dead'); }); bubble('win'); later(1300, () => { pan(`<h2>打倒史萊姆　🎟️ ×2</h2>${nextBtn()}`); on('nx', () => go(4)); }); } } });
-  quiz(Q[i], { lock: 1, x: HB(4) }); $('wd').disabled = true; $('hl').classList.add('gl'); bubble('heal');
-  on('hl', () => { G.hp = 80; G.lock = false; field('happy', 'win'); bubble('healed'); ask(3); [2, 1, 0].forEach((s, j) => later((j + 1) * 1000, () => { if ($('hl')) $('hl').textContent = s ? `冷卻中 ${s}` : '＋回血 +20（3）'; })); later(1700, () => { if (last === 'healed') bubble('cool'); }); });
+  G = { hp: 60, foe: 20, lock: true }; field('scared'); let i = 3; const Q = D[ed].quiz, [N, V] = D[ed].potion, HB = (n, c) => `<button type="button" class="b heal" id="hl"${n === N ? '' : ' disabled'}>${c ? `冷卻中 ${c}` : `＋回血 +${V}（${n}）`}</button>`;
+  const ask = left => quiz(Q[i], { x: HB(N - 1, left), slow: 1, miss: () => anim('.a', 'hit'), ok: () => { i++; shoot(); if (i < 5) later(1000, () => ask(0)); else { later(500, () => { const z = $('sp').querySelector('.z'); if (z) z.classList.add('dead'); }); bubble('win'); later(1300, () => { pan(`<h2>打倒史萊姆　🎟️ ×2</h2>${nextBtn()}`); on('nx', () => go(4)); }); } } });
+  quiz(Q[i], { lock: 1, x: HB(N) }); $('wd').disabled = true; $('hl').classList.add('gl'); bubble('heal');
+  on('hl', () => { G.hp += V; G.lock = false; field('happy', 'win'); bubble('healed'); ask(3); [2, 1, 0].forEach((s, j) => later((j + 1) * 1000, () => { if ($('hl')) $('hl').textContent = s ? `冷卻中 ${s}` : `＋回血 +${V}（${N - 1}）`; })); later(1700, () => { if (last === 'healed') bubble('cool'); }); });
 }
 function a4() {
-  G = {}; cast(fig('h0', 'shy'), fig('h2', 'normal')); bubble('book');
-  quiz(D[ed].fix, { t: '<h2>📒 錯題本</h2>', miss: () => { cast(fig('h0', 'happy'), fig('h2', 'normal')); bubble('again'); }, ok: miss => { cast(fig('h0', 'surprised'), fig('h7', 'surprised')); bubble(miss ? 'fixed2' : 'fixed'); later(1500, () => { pan('<h2>訂正 1 題完成</h2><button type="button" class="b go" id="gm">領 💎50</button>'); on('gm', () => { cast(fig('h0', 'happy', 'win'), fig('h1', 'happy')); bubble('gem'); pan(`<h2>拿到 💎50！</h2>${nextBtn()}`); on('nx', () => go(5)); }); }); } });
+  G = {}; cast(fig(ME(), 'shy'), fig('h2', 'normal')); bubble('book');
+  quiz(D[ed].fix, { t: '<h2>📒 錯題本</h2>', miss: () => { cast(fig(ME(), 'happy'), fig(D[ed].bubbles.again[0], 'happy')); bubble('again'); }, ok: miss => { cast(fig(ME(), 'surprised'), fig('h7', 'surprised')); bubble(miss ? 'fixed2' : 'fixed'); later(1500, () => { pan('<h2>訂正 1 題完成</h2><button type="button" class="b go" id="gm">領 💎50</button>'); on('gm', () => { cast(fig(ME(), 'happy', 'win'), fig(D[ed].bubbles.gem[0], 'happy')); bubble('gem'); pan(`<h2>拿到 💎50！</h2>${nextBtn()}`); on('nx', () => go(5)); }); }); } });
 }
 function a5() {
-  cast(fig('h0', 'happy'), fig('h2', 'normal')); const S = ['💎', '草莓藥水', '洗碗券', '💎', '草莓藥水', '洗碗券'], C = ['#ffd34d', '#ff8fab', '#b8c4d8'];
+  cast(fig(ME(), 'happy'), fig('h2', 'normal')); const S = ['💎', '草莓藥水', '洗碗券', '💎', '草莓藥水', '洗碗券'], C = ['#ffd34d', '#ff8fab', '#b8c4d8'];
   const pie = S.map((t, i) => { const a = (i * 60 - 120) * Math.PI / 180, b = a + Math.PI / 3; return `<path d="M50 50L${50 + 48 * Math.cos(a)} ${50 + 48 * Math.sin(a)}A48 48 0 0 1 ${50 + 48 * Math.cos(b)} ${50 + 48 * Math.sin(b)}z" fill="${C[i % 3]}" stroke="#fff" stroke-width="1.5"/><text x="50" y="${t.length > 2 ? 20 : 24}" font-size="${t.length > 2 ? 7.5 : 14}" font-weight="700" fill="#3b1d00" text-anchor="middle" transform="rotate(${i * 60} 50 50)">${t}</text>`; }).join('');
   pan(`<div class="rw"><span>取名字 💎30</span><span>打倒史萊姆 🎟️2</span><span>訂正 💎50</span><span>教學完成 💎20</span></div><div class="wheel"><svg viewBox="0 0 100 100" id="wh" aria-hidden="true"><circle cx="50" cy="50" r="49" fill="#3b1d00"/>${pie}<circle cx="50" cy="50" r="6" fill="#fff"/></svg></div><button type="button" class="b go" id="sn">轉一次（用 🎟️ 1 張）</button>`);
-  on('sn', () => { $('sn').disabled = true; cast(fig('h0', 'scared'), fig('h2', 'normal')); bubble('spin'); $('wh').style.transform = 'rotate(1452deg)'; later(2700, () => { cast(fig('h0', 'happy', 'win'), fig('h2', 'happy')); bubble('prize'); $('sn').outerHTML = '<button type="button" class="b go" id="lv">出發</button>'; on('lv', () => { bubble('go'); $('lv').disabled = true; later(1900, end); }); }); });
+  on('sn', () => { $('sn').disabled = true; cast(fig(ME(), 'scared'), fig(D[ed].bubbles.spin[0] === ME() ? 'h2' : D[ed].bubbles.spin[0], 'scared')); bubble('spin'); $('wh').style.transform = 'rotate(1452deg)'; later(2700, () => { cast(fig(ME(), 'happy', 'win'), fig('h2', 'happy')); bubble('prize'); $('sn').outerHTML = '<button type="button" class="b go" id="lv">出發</button>'; on('lv', () => { bubble('go'); $('lv').disabled = true; later(1900, end); }); }); });
 }
-function end() { cast(fig('h0', 'brave'), fig('h1', 'normal')); pan('<h2>下一幕：序幕《詞窮之霧》</h2><a class="b go" href="episode1-demo.html">看第一部動畫</a><button type="button" class="b" id="ag">從頭再玩一次</button>', '新手引導結束'); on('ag', () => { tk++; $('play').hidden = true; $('home').hidden = false; home(); }); }
+function end() { cast(fig(ME(), 'brave'), fig(ME() === 'h0' ? 'h1' : 'h0', 'happy')); pan((ed === 'en' ? '<h2>下一幕：序幕《詞窮之霧》</h2><a class="b go" href="episode1-demo.html">看後續劇情動畫</a>' : '<h2>日文版的後續劇情製作中</h2>') + '<button type="button" class="b" id="ag">從頭再玩一次</button>', '新手引導結束'); on('ag', () => { tk++; $('play').hidden = true; $('home').hidden = false; home(); }); }
 
 /* ---------- 首頁 ---------- */
-function home() { document.querySelectorAll('[data-ed]').forEach(b => b.setAttribute('aria-pressed', b.dataset.ed === ed)); }
-document.querySelectorAll('.bg').forEach(b => { b.innerHTML = HX_DGBG.full('c1'); }); document.querySelector('.cast').innerHTML = [fig('h0', 'happy', 'win'), fig('h1', 'tired'), fig('h2', 'smug')].map(s => `<div>${s}</div>`).join('');
+function home() { const a = NM.zh[ME()], o = ME() === 'h0' ? 'h1' : 'h0'; $('hh').textContent = '撞到頭的' + a; $('hd').textContent = `5 段劇情，邊看邊玩。主角：${a}`; document.querySelector('.cast').innerHTML = [fig(ME(), 'confused', 'lose'), fig(o, 'surprised'), fig('h2', 'tired')].map(s => `<div>${s}</div>`).join(''); document.querySelectorAll('[data-ed]').forEach(b => b.setAttribute('aria-pressed', b.dataset.ed === ed)); }
+document.querySelectorAll('.bg').forEach(b => { b.innerHTML = HX_DGBG.full('c1'); });
 document.querySelectorAll('[data-ed]').forEach(b => { b.onclick = () => { ed = b.dataset.ed; home(); }; }); on('st', () => go(1));
 $('vs').innerHTML = Object.keys(HX_POSE.heroes).map(k => `<button type="button" data-v="${k}"><span>${fig(k, 'normal')}</span><div><b>${esc(HX_POSE.heroes[k][0].split(' ')[0])}・${HX_BLIP.info[k].n}</b><small>${HX_BLIP.info[k].d}</small></div></button>`).join('');
 $('vs').onclick = e => { const b = e.target.closest('[data-v]'); if (b) { if (quiet) { quiet = false; put('ep1Mute', '0'); sync(); } HX_BLIP.demo(b.dataset.v); } };
