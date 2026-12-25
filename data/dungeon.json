@@ -4,7 +4,7 @@
   "perFloor": 10,
   "seed": "hx-story-en-v1",
   "zones": [
-    { "id": "c1", "label": "新手村", "lv": 0, "icon": "🏡", "color": "#2e7d32", "src": [["words_basic.json", 0, 1250]], "base": 1250, "bosses": ["h2", "h1"] },
+    { "id": "c1", "label": "新手村", "lv": 0, "icon": "🏡", "color": "#2e7d32", "src": [["words_basic.json", 0, 1250]], "base": 1250, "bosses": ["h1", "h2"] },
     { "id": "c2", "label": "港灣城", "lv": 1, "icon": "⚓", "color": "#00687a", "src": [["words_basic.json", 1250, 2099], ["words_exam.json", 0, 401]], "base": 1250, "bosses": ["h6", "h9"] },
     { "id": "c3", "label": "櫻花山", "lv": 2, "icon": "🌸", "color": "#b8336a", "src": [["words_exam.json", 401, 1651]], "base": 1250, "bosses": ["h4", "h5"] },
     { "id": "c4", "label": "雷雲塔", "lv": 3, "icon": "⛈️", "color": "#4a4fa8", "src": [["words_exam.json", 1651, 2042], ["words_adv.json", 0, 849]], "base": 1240, "bosses": ["h7", "h3", "h10"] },

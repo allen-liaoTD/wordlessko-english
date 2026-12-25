@@ -37,3 +37,5 @@
 .dgPc h3{margin:0;font-size:20px}.dgPc h3 small{display:block;font-size:14px;font-weight:400}.dgPb{overflow:auto;min-height:0}.dgPb p{margin:0 0 8px;font-size:15px;line-height:1.7}.dgPc .row{flex:none}.dgPc .row button{min-height:50px;flex:1}
 .dgL,.dgW{display:flex;align-items:center;gap:10px;margin:6px 0;text-align:start}.dgL i,.dgW i{flex:none;width:46px;height:54px}.dgL i svg,.dgW i svg{width:100%;height:100%}.dgL span,.dgW span{flex:1;min-width:0;padding:7px 11px;border-radius:12px;background:rgba(232,89,12,.10);font-size:15px;line-height:1.5}.dgL b,.dgW b{display:block;font-size:13px}
 .dgW{margin:10px 0;padding:8px;border:2px solid #d4a017;border-radius:16px}.dgW i{width:64px;height:75px}.dgW span{font-size:17px}.dgW small{display:block;margin-top:4px;font-size:13px}
+/* 地圖上的「下一關」小視窗：看得到這一區的風景 */
+.dgF .fig{overflow:hidden;border-radius:14px}.dgF .fig>svg.dbg{position:absolute;inset:0;width:100%;height:100%;filter:none;transform:none}.dgF .fig>svg:not(.dbg):not(.dkE){position:relative}

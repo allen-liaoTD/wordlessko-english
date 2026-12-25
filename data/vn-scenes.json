@@ -1,6 +1,6 @@
 {
  "v": 1,
- "note": "劇情對話（vn-dialogue.js 播放、dungeon.js 決定時機）。代號：op＝第一次進劇情闖關的序幕；c1-3a＝新手村第 3 關開場、c1-3b＝戰後。每句＝[誰, 台詞, 動作/表情, 位置, 演出]，演出的種類寫在 vn-dialogue.js 開頭；tone＝整段的色調，fog＝整段都有霧；誰後面加 ! 是黑化、加 ? 是剪影、空字串是旁白。en／ja＝外語台詞，一句對一句（取自 docs/scripts/en-chapter1-script.md）；台詞裡的 {HERO} 會換成玩家的名字。其他區域的序幕在 story.json",
+ "note": "劇情對話（vn-dialogue.js 播放、dungeon.js 決定時機）。代號：op＝第一次進劇情闖關的序幕；c1-3a＝新手村第 3 關開場、c1-3b＝戰後。每句＝[誰, 台詞, 動作/表情, 位置, 演出]，演出的種類寫在 vn-dialogue.js 開頭；tone＝整段的色調，fog＝整段都有霧；誰後面加 ! 是黑化、加 ? 是剪影、空字串是旁白。en／ja＝外語台詞，一句對一句（取自 docs/scripts/en-chapter1-script.md）；台詞裡的 {HERO} 會換成玩家的名字。c2～c5＝第 2～5 區的序幕（story.json 裡的同一段只留給圖鑑頁）",
  "scenes": {
   "op": {"zone": "c1", "ch": "序幕", "title": "詞窮之霧", "bg": "castle", "lines": [
    ["", "深夜。王城的招牌、路標、書頁——"],
@@ -174,6 +174,68 @@
    "Behind me? There's only Anna behind—",
    "Anna... Who is that?",
    "The bow was drawn, aimed at Mera. Slowly, Anna's eyes turned red."
+  ]},
+  "c2": {"zone": "c2", "ch": "第二章　港灣城", "title": "沒有歌的港口", "bg": "c2", "lines": [
+   ["", "燈塔亮著，海面上全是不敢靠岸的船。風裡沒有歌，只有很輕的哼聲，一直停在同一句。"],
+   ["h2", "以前三里外就聽得到瑪莉亞的歌。", "idle/sad", "l"],
+   ["h0", "她是不是在等人接下一句？", "idle/confused", "r"],
+   ["h1", "你會唱？", "idle/serious", "l"],
+   ["h0", "不會！但是我很大聲！", "win/happy"],
+   ["h2", "船要是被嚇跑，我不負責。", "idle/tired"]
+  ], "en": [
+   "The lighthouse is lit, but no ship dares come near. No song in the wind, only a faint hum, stuck on one line.",
+   "You used to hear Maria's song from miles away.",
+   "Is she waiting for someone to sing the next line?",
+   "Can you sing it?",
+   "Nope! But I'm really loud!",
+   "If you scare the ships away, that's not on me."
+  ]},
+  "c3": {"zone": "c3", "ch": "第三章　櫻花山", "title": "停在半空的花瓣", "bg": "c3", "lines": [
+   ["", "滿山的花瓣停在空中，一動也不動。石階盡頭，有個小小的影子坐在門口。"],
+   ["h9", "好安靜……連春天都忘記要往下走了。", "idle/sad", "l"],
+   ["h6", "山上那間點心鋪也關了。這件事非常嚴重。", "idle/serious", "r"],
+   ["h0", "你是來救人的，還是來吃的？", "idle/confused", "l"],
+   ["h6", "……有差別嗎？", "idle/shy", "r"],
+   ["h4", "站住。這裡不准過……雖然我忘了為什麼。", "hurt/hollow", "l"]
+  ], "en": [
+   "Every petal on the mountain hangs still in the air. At the top of the steps, a small shadow sits by the gate.",
+   "So quiet... Even spring forgot to keep going.",
+   "The sweet shop up here is closed too. This is very serious.",
+   "Are you here to save people, or to eat?",
+   "...Is there a difference?",
+   "Stop. No one gets past... though I forgot why."
+  ]},
+  "c4": {"zone": "c4", "ch": "第四章　雷雲塔", "title": "第一百次的今天", "bg": "c4", "lines": [
+   ["", "閃電劈在塔頂，時鐘敲了十三下。整座塔只有一扇窗亮著，已經亮了七個晚上。"],
+   ["h5", "依娜說過，燈亮著就是還在努力。", "idle/sad", "l"],
+   ["h4", "也可能是忘了關，喵。", "idle/tired", "r"],
+   ["h7", "警告。入侵者五名。其中一名……正在綁鞋帶。", "hurt/hollow", "l"],
+   ["h0", "波波！是我啊！", "win/surprised", "r"],
+   ["h7", "查無此人。……查詢時間，異常地久。", "idle/hollow", "l"],
+   ["h10", "歡迎。這句話，我說第一百次了。", "idle/tired", "r"]
+  ], "en": [
+   "Lightning hits the tower. The clock strikes thirteen. Only one window is lit, and it has been for seven nights.",
+   "Ina said if the light is on, she's still trying.",
+   "Or she forgot to turn it off, meow.",
+   "Warning. Five intruders. One of them is... tying a shoe.",
+   "Bobo! It's me!",
+   "No such person found. ...Search time: strangely long.",
+   "Welcome. That's the hundredth time I've said that."
+  ]},
+  "c5": {"zone": "c5", "ch": "第五章　深淵殿", "title": "燈熄掉的地方", "bg": "c5", "lines": [
+   ["", "樓梯一直往下，牆上刻滿了字，越往下越模糊。最後一階旁邊，整齊地放著三十六包茶葉。"],
+   ["h3", "這裡就是萬詞殿……所有的字，本來都住在這裡。", "idle/sad", "l"],
+   ["h0", "這是師父的茶葉。洛倫一包都沒丟。", "idle/surprised", "r"],
+   ["h1", "前面的霧太濃了。這次，請讓我走前面。", "hurt/brave", "l"],
+   ["h0", "不行，我忘東忘西，忘記回頭才不會怕啊。", "win/brave", "r"],
+   ["h2", "笨蛋。那我們就在後面，一直喊你的名字。", "idle/smug", "l"]
+  ], "en": [
+   "The stairs go down and down. The words on the walls fade. By the last step, thirty-six packs of tea sit in a neat row.",
+   "This is the Hall of Words... Every word used to live here.",
+   "That's Master's tea. Loren kept every single pack.",
+   "The fog ahead is thick. This time, let me go first.",
+   "No way. I forget everything, so I'll forget to be scared!",
+   "Dummy. Then we'll be right behind you, calling your name."
   ]}
  }
 }

@@ -429,6 +429,8 @@ body.btOn:has(.btArena,.x-stage) #bgmToggle{top:calc(var(--st) + 6px);width:36px
 body.btOn.btScr main{overflow-y:auto;touch-action:auto}
 </style>
 <link rel="stylesheet" href="dungeon.css">
+<link rel="stylesheet" href="dungeon-bg.css">
+<link rel="stylesheet" href="vn-dialogue.css">
 <link rel="stylesheet" href="xmas.css">
 <link rel="stylesheet" href="gacha.css">
 </head>
@@ -471,6 +473,9 @@ body.btOn.btScr main{overflow-y:auto;touch-action:auto}
 <div class="toast" id="toast"></div><div id="pops" aria-live="polite"></div><div id="tutHole" hidden></div><div id="tut" role="dialog" aria-modal="false" aria-labelledby="tutT" hidden></div><span id="buildTag" title="頁面版本">v2.36</span>
 <script src="cross-leaderboard.js"></script>
 <script src="hero-art.js"></script>
+<script src="dungeon-bg.js"></script>
+<script src="vn-blips.js"></script>
+<script src="vn-dialogue.js"></script>
 <script src="dungeon.js"></script>
 <script src="word-report.js"></script>
 <script src="guest-battle.js"></script>
@@ -1241,7 +1246,7 @@ function heroTap(btn){const now=Date.now();heroTaps=heroTaps.filter(t=>now-t<250
   const talkMs=Math.max(1100,en.length*(own?230:75));setTimeout(()=>{if(btn.isConnected)btn.classList.remove('talk')},talkMs);
   heroT=setTimeout(()=>{if(btn.isConnected)btn.className='fig herob';if(bub&&bub.isConnected)bub.hidden=true},talkMs+2200)}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#heroB');if(b)heroTap(b)});
-function go(v){if(v==='admin'&&!STAGE){location.href=hxRel('admin.html');return}if(BT&&BT.dg&&BT.over)BT=null;if(v==='quiz'&&view!=='quiz'&&!qz)qzTab='dg';skClose();if(window.HX_BAG)HX_BAG.leave();view=v;window.scrollTo(0,0);render()}
+function go(v){if(window.HX_VN)HX_VN.close();if(v==='admin'&&!STAGE){location.href=hxRel('admin.html');return}if(BT&&BT.dg&&BT.over)BT=null;if(v==='quiz'&&view!=='quiz'&&!qz)qzTab='dg';skClose();if(window.HX_BAG)HX_BAG.leave();view=v;window.scrollTo(0,0);render()}
 /* v2.20：可拖曳的回首頁浮動按鈕；答題與主畫面隱藏，放開後吸附左右邊並記住高度 */
 /* 懸浮鈕看情境：對戰、關卡中和主畫面＝靜音鈴鐺（bgm.js）；其他頁面＝房子，點開選「靜音」或「回主畫面」 */
 function fhSync(){const c=document.body.classList,lv=!!document.querySelector('#main .lvTop'),hide=view==='home'||c.contains('btOn')||lv||!nick(),b=$('floatHome');c.toggle('lvOn',lv);c.toggle('fhOn',!hide);if(b){b.hidden=hide;if(hide)fhMenu(false)}}
@@ -2778,7 +2783,7 @@ function btFx(type,who,dmg){btAnimSet(type==='atk'&&who==='me'?'attack':(type===
   else{src.classList.remove('lunge');void src.offsetWidth;src.classList.add('lunge');setTimeout(()=>src.classList.remove('lunge'),600)}
   setTimeout(()=>{if(dst){dst.classList.remove('hit');void dst.offsetWidth;dst.classList.add('hit');btFloat(who==='me'?'opp':'me',dmg);if(hk==='h9'){const w=document.createElement('span');w.className='plus splash';w.textContent='💦';dst.appendChild(w);setTimeout(()=>w.remove(),900)}}},sh?450:250)}catch(e){console.warn('btFx',e)}},30)}
 /* 戰場背景：自己裝備的背景；真人對戰用等級較高那個人的背景 */
-function btBg(){const me=level(st.xp),o=BT&&BT.opp;const k=o&&!BT.bot&&o.lv>me&&o.b?o.b:st.eq.b;return bgSvg(BGS[k]?k:'b0').replace('<svg class="bg"','<svg class="abg"')}
+function btBg(){if(BT&&BT.dg&&window.HX_DGBG)return HX_DGBG.arena(BT.dg.id);/* 劇情闖關：每個副本有自己的背景 */const me=level(st.xp),o=BT&&BT.opp;const k=o&&!BT.bot&&o.lv>me&&o.b?o.b:st.eq.b;return bgSvg(BGS[k]?k:'b0').replace('<svg class="bg"','<svg class="abg"')}
 /* 對手是誰：對戰中不顯示，結束才公開（真人／AI 難度／練習） */
 const btKind=()=>!BT?'':BT.bot?(BT.opp&&BT.opp.ai?'AI・'+BOT[BT.bot][0]:'練習・'+BOT[BT.bot][0]):'真人';
 let btHistOpen=false,btHistTab='match',btWEdit='';
@@ -3408,6 +3413,7 @@ function gcTestLoad(){if(!TESTQ||STAGE||gcTestLoad.on)return;gcTestLoad.on=1;win
 <script>if(HX_XMAS.season()){const A=window.HX_ART;if(A)window.HX_ART=(...a)=>{const r=A(...a);return window.HX_NOXACC&&HX_NOXACC()?r:HX_XMAS.dress(r)};const s=document.createElement('div');s.className='bg-xmas';s.style.cssText='position:fixed;inset:0;background:none;pointer-events:none;z-index:5';document.body.append(s);new MutationObserver(()=>{const b=document.getElementById('homeBg');if(b&&!b.classList.contains('xbg')&&b.querySelector('#gb0')&&!(window.HX_XBGOWN&&HX_XBGOWN()))b.outerHTML=HX_XMAS.bg.replace('<svg class="bg xbg"','<svg class="bg xbg" id="homeBg"');s.hidden=!document.body.classList.contains('homev')||!document.querySelector('#homeBg.xbg')}).observe(document.body,{childList:true,subtree:true});if(typeof render==='function')render()}</script>
 <!-- 角色 5 種動作＋造型。順序固定：聖誕帽（上面）→ 動作與造型 → gacha.js（聖誕永久造型優先）。畫不出來就退回原圖 -->
 <script src="hero-poses.js"></script>
+<script src="hero-expr.js"></script>
 <script src="skins-pack1.js"></script>
 <script src="skins-pack2.js"></script>
 <script>{const A=window.HX_ART;if(A&&window.HX_POSE)window.HX_ART=(H,kind,mode,bot,hk,ov)=>{try{const G=window.HX_GAPI;if(G&&kind==='l'&&hk&&H[hk]&&!ov){const s=G.anim(),id=G.worn(hk),k=id&&!/^xmas_/.test(id)?id:'';/* 血量 30 以下的待機保留原本的減傷盾牌圖（預設造型才有） */if(k||!(s==='idle'&&mode==='def')){const v=G.skArt(hk,k,s);if(v)return v}}}catch(e){}return A(H,kind,mode,bot,hk,ov)}}</script>
