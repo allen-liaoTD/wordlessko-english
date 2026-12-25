@@ -1,6 +1,7 @@
 {
   "v": 1,
   "note": "劇情闖關設定（dungeon.js 讀取）。src＝[檔名, 從第幾個字, 到第幾個字]，null＝到最後；之後在 words_*.json 最後面加的新字都接到深淵殿後面，不會打亂舊關卡。不要改 src、base、seed。final＝詞窮之霧那一關。",
+  "finale": { "floor": 50, "dia": 50, "ticket": 3, "name": "完結 Boss" },
   "perFloor": 10,
   "seed": "hx-story-en-v1",
   "zones": [
