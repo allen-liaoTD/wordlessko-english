@@ -183,7 +183,7 @@
    ["h0", "不會！但是我很大聲！", "win/happy"],
    ["h2", "船要是被嚇跑，我不負責。", "idle/tired"]
   ], "en": [
-   "The lighthouse is lit, but no ship dares come near. No song in the wind, only a faint hum, stuck on one line.",
+   "The lighthouse is lit, but no ship comes near. Only a faint hum, stuck on one line.",
    "You used to hear Maria's song from miles away.",
    "Is she waiting for someone to sing the next line?",
    "Can you sing it?",
@@ -198,7 +198,7 @@
    ["h6", "……有差別嗎？", "idle/shy", "r"],
    ["h4", "站住。這裡不准過……雖然我忘了為什麼。", "hurt/hollow", "l"]
   ], "en": [
-   "Every petal on the mountain hangs still in the air. At the top of the steps, a small shadow sits by the gate.",
+   "Every petal hangs still in the air. A small shadow sits by the gate.",
    "So quiet... Even spring forgot to keep going.",
    "The sweet shop up here is closed too. This is very serious.",
    "Are you here to save people, or to eat?",
@@ -214,7 +214,7 @@
    ["h7", "查無此人。……查詢時間，異常地久。", "idle/hollow", "l"],
    ["h10", "歡迎。這句話，我說第一百次了。", "idle/tired", "r"]
   ], "en": [
-   "Lightning hits the tower. The clock strikes thirteen. Only one window is lit, and it has been for seven nights.",
+   "The clock strikes thirteen. One window has been lit for seven nights.",
    "Ina said if the light is on, she's still trying.",
    "Or she forgot to turn it off, meow.",
    "Warning. Five intruders. One of them is... tying a shoe.",
@@ -230,7 +230,7 @@
    ["h0", "不行，我忘東忘西，忘記回頭才不會怕啊。", "win/brave", "r"],
    ["h2", "笨蛋。那我們就在後面，一直喊你的名字。", "idle/smug", "l"]
   ], "en": [
-   "The stairs go down and down. The words on the walls fade. By the last step, thirty-six packs of tea sit in a neat row.",
+   "The stairs go down and down. By the last step sit thirty-six packs of tea.",
    "This is the Hall of Words... Every word used to live here.",
    "That's Master's tea. Loren kept every single pack.",
    "The fog ahead is thick. This time, let me go first.",
