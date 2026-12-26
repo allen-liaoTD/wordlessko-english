@@ -233,3 +233,5 @@
 .gc-show b{display:block;font-size:max(24px,7cqw);font-weight:900;letter-spacing:.02em;text-shadow:0 2px 0 #b91c1c,0 3px 8px rgba(0,0,0,.65)}
 .gc-show span{display:block;margin-top:3px;font-size:max(14px,4cqw);font-weight:800;color:#fde68a;text-shadow:0 1px 4px rgba(0,0,0,.85)}
 .gc-show+.gc-cdl{position:relative;z-index:1;margin-top:-20px}
+/* 造型拉霸：停格的獎等（小獎 1 格／中獎 2 格／大獎 3 格） */
+.gc .sl-tier{margin:6px 0 0;text-align:center;font-size:15px;font-weight:800;color:#334155}.gc .sl-tier.t2{color:#7e22ce}.gc .sl-tier.t3{color:#b45309}
