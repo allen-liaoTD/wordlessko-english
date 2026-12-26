@@ -122,7 +122,7 @@ function talkNext(g, all) { const rem = g.sa - 3000 - Date.now(); if (g.dg.solo 
 /* ---------- 視覺小說式劇情（畫面在 vn-dialogue.js，背景在 dungeon-bg.js） ----------
    op＝第一次點進劇情闖關的序幕；c1-3a／c1-3b＝第 3 關開場／戰後（data/vn-scenes.json），c1-15c＝戰後再接一段的章末彩蛋；c2～c5＝區域序幕（一樣在 vn-scenes.json）。
    劇情主角 h0 就是玩家：台詞的 {HERO} 和名牌都顯示玩家的名字，沒取名才是梅拉。
-   看過或跳過就記在 st.dg.p，不會再自動播；地圖上「重看劇情」隨時可以重看。 */
+   看過或跳過就記在 st.dg.p，不會再自動播；過關後可以在地圖上按「重播劇情」重看；還沒打過的關卡鎖住。 */
 let VNS = null, re = false;
 const scenes = () => VNS || (VNS = (A().data('vn-scenes.json') || {}).scenes || {});
 function sc(k) {
@@ -143,19 +143,20 @@ function tell(L, then) {
 }
 /* 打開地圖時：先播總序幕，再播這一區的序幕。新手教學進行中先不播 */
 function opening(id) {
-  const go = () => { const T = document.getElementById('tut'); if (!window.HX_VN || HX_VN.on || !document.querySelector('.dgG') || T && !T.hidden || zone(sv().z).id !== id) return; tell(todo(['op', id])); };
+  const go = () => { const T = document.getElementById('tut'); if (!window.HX_VN || HX_VN.on || window.HX_OB && HX_OB.on || !document.querySelector('.dgG') || T && !T.hidden || zone(sv().z).id !== id) return; tell(todo(['op', id])); };
   if (todo(['op', id]).length) setTimeout(go, 200);
 }
-/* 重看清單：[顯示文字, 要播的劇情] */
+/* 重播清單：[顯示文字, 要播的劇情, 鎖住]。每一關的開場和戰後劇情一起重播，還沒通關的鎖住、也不顯示標題（避免爆雷） */
 function reList(id) {
-  if (id !== 'c1') return [['這一區的序幕', [id]]]; const L = [['序幕　詞窮之霧', ['op']]];
-  for (let n = 1; scenes()[`${id}-${n}a`]; n++) { const a = `${id}-${n}a`, won = star(id, n) > 0; if (sv().p[a] || won) L.push([`第 ${n} 關　${scenes()[a].title}`, won ? [a, ...after(id, n).filter(k => scenes()[k])] : [a]]); }
+  const L = (id === cfg().zones[0].id ? ['op'] : [id]).filter(k => sc(k)).map(k => ['序幕　' + sc(k).title, [k], false]);
+  for (let n = 1; scenes()[`${id}-${n}a`]; n++) { const a = `${id}-${n}a`, won = star(id, n) > 0; L.push([won ? `第 ${n} 關　${scenes()[a].title}` : `第 ${n} 關　通關後可以重播`, [a, ...after(id, n).filter(k => scenes()[k])], !won]); }
   return L;
 }
 function reH(id) {
   if (!re) return ''; const L = reList(id);
-  return `<div class="dgPr" role="dialog" aria-modal="true" aria-label="重看劇情"><div class="dgPc"><h3>重看劇情<small>${e(zone(id).label)}・過關後會多出戰後劇情</small></h3><div class="dgRe">${L.map(([t], i) => `<button type="button" data-dgre="${i}">${e(t)}</button>`).join('')}</div><div class="row"><button type="button" data-dgre="x">關閉</button></div></div></div>`;
+  return `<div class="dgPr" role="dialog" aria-modal="true" aria-label="重播劇情"><div class="dgPc"><h3>重播劇情<small>${e(zone(id).label)}・通關的關卡才能重播</small></h3><div class="dgRe">${L.map(([t, , lk], i) => `<button type="button" data-dgre="${i}"${lk ? ' disabled' : ''}>${lk ? '🔒' : '▶'} ${e(t)}</button>`).join('')}</div><div class="row"><button type="button" data-dgre="x">關閉</button></div></div></div>`;
 }
+const reB = id => reList(id).length ? '<button type="button" class="dgRp" data-dgre="r">📜 重播劇情</button>' : '';
 /* 過關後的那句話＋單字梗小卡 */
 function wakeH(d) { const g = d.egg; if (!g || !d.res.s) return ''; return `<div class="dgW"><i>${face(g.b)}</i><span><b>${e(who(g.b))}</b>${e(g.win)}${g.card ? `<small>📇 ${e(g.card)}</small>` : ''}</span></div>`; }
 
@@ -259,9 +260,9 @@ function view() {
   <div class="dgP"><div class="dgF"><div class="fig${figCls(f)}">${window.HX_DGBG ? HX_DGBG.arena(id) : ''}${foeArt(f, 'l')}</div></div><div class="dgI"><small>${z.icon} ${e((story().zones[c.zones.indexOf(z)] || {}).title || z.label)}・共 ${N} 關</small><b class="t">第 ${cur} 關　${e(f.name)}</b><span><span class="dgA k-${f.k}">${T.name}</span>${affH(f)}</span><span class="note">${f.k === 'mob' ? '固定 10 題，答完就結算' : '打倒 Boss 為止，會複習前幾關的字'}</span><span class="note">${s ? `最佳 ${st3(s)}（首通獎勵已領）` : `首通：💎 ${T.dia}${T.ticket ? `＋🎟️ ${T.ticket}` : ''}${fin(cur) && finTtl(id) ? `＋🏅「${e(finTtl(id))}」` : ''}`}</span>${egg(f) ? `<span class="note">💬 ${e(who(egg(f).h))}有話要對${f.fog ? '霧' : e(nameOf(f.h))}說</span>` : ''}</div></div>
   ${blessH(id)}
   <button type="button" class="pri dgGo" data-dggo="${cur}"${bl(id).q || A().wFull() ? ' disabled' : ''}>${bl(id).q ? '先選祝福' : s ? `再挑戰第 ${cur} 關` : `挑戰第 ${cur} 關`}</button>
+  ${reB(id)}
   <div class="dgN"><button type="button" data-dgpg="${pg - 1}"${pg < 1 ? ' disabled' : ''}>◀ 上一頁</button><b>${pg * P + 1}–${Math.min(N, pg * P + P)} 關</b><button type="button" data-dgpg="${pg + 1}"${(pg + 1) * P >= N ? ' disabled' : ''}>下一頁 ▶</button></div>
   <div class="dgG">${cells.join('')}</div>
-  <p><button type="button" data-dgre="r">📜 重看劇情</button></p>
   <p class="note">本區通關 ${cl} / ${N}・${all3} 顆星（前 50 關 ${s50} / 150）。★★★ 全對，★★ 答對 7 成以上，★ 答對 5 成以上；血量歸零或答對不到 5 成就算失敗。進度存在這台裝置，登入帳號後會跟著雲端存檔。</p></div>${warnH() || reH(id)}`;
 }
 function result(g) {
@@ -276,11 +277,16 @@ function result(g) {
 }
 const title = g => `🏰 ${zone(g.dg.id).label} 第 ${g.dg.n} 關 <span class="note">${g.dg.f.T.name}${g.dg.f.aff.map(k => ' ' + cfg().affixes[k].icon).join('')}</span>`;
 const bar = g => { const d = g.dg; return d.k === 'mob' ? `第 ${Math.min(d.tot + (g.picked == null ? 1 : 0), 10)} / 10 題・答對 ${d.ok}` : `⚔️ 打倒 Boss 為止・答對 ${d.ok} / ${d.tot}`; };
+/* 主畫面入口：圓形選單下方一整條 */
+function entry() {
+  if (!cfg()) return ''; const z = zone(sv().z), c = cleared(z.id), N = floors(z.id).length;
+  return `<button type="button" class="dgE" data-dgmap="1"><span class="i">🗺️</span><span class="x"><b>關卡闖關</b><small>${z.icon} ${e(z.label)}・${c >= N ? '全部通關' : `第 ${c + 1} 關`}</small></span>${bl(z.id).q ? '<span class="nw">選祝福</span>' : ''}<span class="go">出發 ▶</span></button>`;
+}
 const zoneTo = id => { sv().z = id; sel = 0; page = -1; re = false; A().save(); A().render(); };
 document.addEventListener('click', ev => {
   const b = ev.target.closest && ev.target.closest('[data-dgz],[data-dgf],[data-dggo],[data-dgpg],[data-dgbl],[data-dgmap],[data-dgw],[data-dgre],[data-dgtk]'); if (!b || b.disabled) return; const D = b.dataset;
   if (D.dgtk) { const g = A().bt(); if (g && g.dg && g.dg.talk) talkNext(g, D.dgtk === 'x'); return; }
-  if (D.dgre) { const L = reList(zone(sv().z).id), one = D.dgre === 'r' && L.length === 1 ? L[0] : L[D.dgre]; re = D.dgre === 'r' && !one; A().render(); if (one) tell(one[1].map(sc).filter(Boolean)); return; }
+  if (D.dgre) { const L = reList(zone(sv().z).id), one = D.dgre === 'r' && L.length === 1 && !L[0][2] ? L[0] : L[D.dgre]; if (one && one[2]) return; re = D.dgre === 'r' && !one; A().render(); if (one) tell(one[1].map(sc).filter(Boolean)); return; }
   if (D.dgmap) { warn = ''; sel = 0; page = -1; A().leave(); A().go('dungeon'); return; }
   if (D.dgw) { const id = warn; warn = ''; if (D.dgw === 'go' && id) { warned.add(id); zoneTo(id); } else A().render(); return; }
   if (D.dgz) { if (D.dgz !== zone(sv().z).id && needWarn(D.dgz)) { warn = D.dgz; A().render(); return; } zoneTo(D.dgz); return; }
@@ -321,5 +327,5 @@ const mobDraw = (k, a, b) => `<svg viewBox="0 0 120 140" aria-hidden="true"><ell
 /* Boss 關進場動畫用的標籤：種類（小怪／精英／魔王）、詞綴、AI 難度 */
 function vs(d) { const f = d.f, z = zone(d.id), c = cfg().affixes; const lab = { mob: '小怪', hard: '精英', xhard: '魔王', hell: '大魔王' }[f.k];
   return { tag: `${z.icon} ${z.label}・第 ${d.n} 關`, ai: { mob: '簡單', hard: '困難', xhard: '極難', hell: '地獄' }[f.k] || '', tags: [[f.fog ? '最終魔王' : lab, f.k === 'hard' ? 'elite' : f.k === 'mob' ? '' : 'boss'], ...f.aff.map(k => [`${c[k].icon} ${c[k].name}`, ''])] }; }
-window.HX_DG = { payTicket, next, vs, answer, hit, atk, miss, settle, merge, view, result, title, bar, talkH, egg, story, start, floors, words, foe, tier, starsOf, choose, offers, mobSvg, art: foeArt, cls: figCls, face, mobs: Object.keys(MOB) };   // art／cls／face 給 dungeon-preview.html 用
+window.HX_DG = { payTicket, next, vs, answer, hit, atk, miss, settle, merge, view, result, title, bar, entry, talkH, egg, story, start, floors, words, foe, tier, starsOf, choose, offers, mobSvg, art: foeArt, cls: figCls, face, mobs: Object.keys(MOB) };   // art／cls／face 給 dungeon-preview.html 用
 })();
