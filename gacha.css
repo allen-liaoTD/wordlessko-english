@@ -36,9 +36,9 @@
   transform:rotate(0deg);will-change:transform;transition:transform 4.6s cubic-bezier(.45,.02,.08,1)}
 .gc-wheel.gc-nospin{transition:none}
 .gc-seg{position:absolute;left:50%;top:50%;width:0;height:0}
-.gc-seg>span{position:absolute;left:-34px;top:0;transform:translateY(calc(var(--r) * -.86));width:68px;text-align:center;font-size:11px;font-weight:900;line-height:1.15;color:#1e1b4b;text-shadow:0 1px 0 rgba(255,255,255,.8)}
+.gc-seg>span{position:absolute;left:-34px;top:0;transform:translateY(calc(var(--r) * -.86));width:68px;text-align:center;font-size:min(11px,calc(var(--r) * .066));font-weight:900;line-height:1.15;color:#1e1b4b;text-shadow:0 1px 0 rgba(255,255,255,.8)}
 .gc-seg.flip>span{transform:translateY(calc(var(--r) * -.86)) rotate(180deg)}
-.gc-seg>span b{display:block;font-size:22px;line-height:1.1;margin-bottom:2px}
+.gc-seg>span b{display:block;font-size:min(22px,calc(var(--r) * .15));line-height:1.1;margin-bottom:2px}
 /* 扇形分隔線：一般池白色、聖誕池金色 */
 .gc-sep{position:absolute;left:50%;top:0;width:3px;height:50%;margin-left:-1.5px;transform-origin:50% 100%;background:linear-gradient(#fff,rgba(255,255,255,.85));box-shadow:0 0 2px rgba(30,27,75,.35);z-index:1;pointer-events:none}
 .gc.gc-xmas .gc-sep{background:linear-gradient(#fde68a,#f59e0b);box-shadow:0 0 3px rgba(120,53,15,.6)}
