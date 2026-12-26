@@ -22,7 +22,7 @@
 'use strict';
 const MS = 32, PAUSE = { '，': 110, '、': 90, '。': 170, '！': 170, '？': 170, '…': 90, '—': 60 };
 /* 名牌的發光顏色 */
-const COL = { h0: '#ff9f43', h1: '#6fb1ff', h2: '#6fdc8c', h3: '#c79bff', h4: '#a7b4c8', h5: '#ff9ec7', h6: '#8fe3ff', h7: '#7fe0d0', h8: '#ffd34d', h9: '#7cc8ff', h10: '#d8c08a', h11: '#ff8a5c', h12: '#ff7d9d', fog: '#b8c4d8' };
+const COL = { h0: '#ff9f43', h1: '#6fb1ff', h2: '#6fdc8c', h3: '#c79bff', h4: '#a7b4c8', h5: '#ff9ec7', h6: '#8fe3ff', h7: '#7fe0d0', h8: '#ffd34d', h9: '#7cc8ff', h10: '#d8c08a', h11: '#ff8a5c', h12: '#ff7d9d', s0: '#8fc0ff', s1: '#8fc0ff', fog: '#b8c4d8' };
 const DARK = '#ff5470', $c = (t, c) => { const x = document.createElement(t); x.className = c; return x; };
 let S = null;
 

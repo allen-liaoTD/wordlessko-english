@@ -37,7 +37,7 @@ const V = {
   mob: { n: '怪物', d: '咕嚕咕嚕', f: 150, ev: 3, sc: [0, 5, -3], go: (c, o, t, f) => osc(c, o, t, 'square', f, .1, .12, { to: 1.6, lp: 900 }) },
   '': { n: '旁白', d: '很輕的打字聲', f: 1100, ev: 3, sc: [0], go: (c, o, t, f) => osc(c, o, t, 'triangle', f, .022, .03) }
 };
-const pick = h => V[h] || (/^h\d/.test(h) ? V.h0 : h ? V.mob : V['']);
+const pick = h => V[/^s\d$/.test(h) ? 'h1' : h] || (/^h\d/.test(h) ? V.h0 : h ? V.mob : V['']);
 /* 發一聲。dark＝黑化：音高降低、疊一個走音的低音。用字的編碼決定音高，同一句話每次都一樣 */
 const MOOD = { bright: [1.25, 1], soft: [1, .6], fast: [1.1, 1.1], low: [.75, 1], shaky: [1.06, .85] };   // 語氣：[音高倍數, 音量倍數]
 function tone(c, out, h, ch, n, t, dark, mood) {
