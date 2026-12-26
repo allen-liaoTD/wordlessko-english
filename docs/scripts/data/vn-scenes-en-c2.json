@@ -1,0 +1,166 @@
+{
+ "v": 1,
+ "note": "英文版港灣城第 1～5 關。格式同 data/vn-scenes.json。",
+ "scenes": {
+  "c2-1a": {"zone": "c2", "n": 1, "when": "開場", "bg": "c2", "title": "不會閃的燈塔", "lines": [
+    ["", "港口到了。燈塔亮著，一秒都沒有閃。"],
+    ["h9?", "♪忘記也沒關係……忘記也沒關係……", "idle/sad", "l"],
+    ["h0", "有人在唱歌！……咦，怎麼一直重來？", "win/happy", "r"],
+    ["h2", "同一句。剛剛是第四十次。", "idle/confused", "l"],
+    ["h1", "船都不敢靠岸。大家在等下一句。", "idle/sad", "r"],
+    ["", "紅色的骷髏水手爬上碼頭，張開空空的嘴。", "shake"],
+    ["h0", "不會唱就別擋路！我們要去找唱歌的人！", "attack/angry", "l"]
+   ], "en": [
+    "They reached the harbor. The lighthouse shone without a single blink.",
+    "It's okay to forget... It's okay to forget...",
+    "Someone's singing! ...Huh? Why does it keep starting over?",
+    "The same line. That was the fortieth time.",
+    "The ships are afraid to dock. Everyone's waiting for the next line.",
+    "Red skeleton sailors climbed onto the dock and opened their empty mouths.",
+    "If you can't sing, move! We're looking for the singer!"
+   ], "mood": ["", "soft", "bright", "low", "low", "", "fast"]},
+  "c2-1b": {"zone": "c2", "n": 1, "when": "戰後", "bg": "c2", "title": "影子下班了", "lines": [
+    ["", "碼頭盡頭，藍色的影子舉著盾，站得筆直。"],
+    ["h1", "辛苦了。換我來站吧。", "idle/happy", "r"],
+    ["", "影子敬了個禮，走回亞瑟腳下，留下一張紙條。", "", "", "white"],
+    ["h0", "「我去找春天的種子。藍色的騎士會來陪我。愛子」", "idle/confused", "l"],
+    ["h2", "昨晚寫的。藍色的騎士……是亞瑟？", "idle/surprised", "r"],
+    ["h1", "可是，我昨晚都在睡覺啊。", "idle/confused", "l"],
+    ["h0", "下面還有。「布丁不可以吃。」……來不及了。", "lose/shy", "r"]
+   ], "en": [
+    "At the end of the dock, a blue shadow stood tall, its shield raised.",
+    "Good work. I'll take it from here.",
+    "The shadow saluted, stepped back under Arthur's feet, and left a note behind.",
+    "\"Gone to find the seed of spring. The blue knight will come with me. --Aiko\"",
+    "She wrote it last night. The blue knight... Arthur?",
+    "But I was asleep all night.",
+    "There's more. \"Don't eat the pudding.\" ...Too late."
+   ], "mood": ["", "soft", "", "soft", "low", "soft", "soft"]},
+  "c2-2a": {"zone": "c2", "n": 2, "when": "開場", "bg": "c2", "title": "只剩一句話的人", "lines": [
+    ["", "市場裡擠滿了人。每個人，都哼著同一句。"],
+    ["h0", "不好意思，請問燈塔怎麼走？", "idle/happy", "l"],
+    ["", "魚販張開嘴：「忘記也沒關係……」就停住了。"],
+    ["h2", "不是不想回答。是只剩這一句能說了。", "idle/scared", "r"],
+    ["h1", "連「你好」，都被歌蓋過去了。", "idle/sad", "l"],
+    ["", "堤防的紅石頭站了起來，把路堵住。", "shake"],
+    ["h0", "那我的下一句是——借過！", "attack/happy", "l"]
+   ], "en": [
+    "The market was packed. Everyone was humming the same line.",
+    "Excuse me, how do we get to the lighthouse?",
+    "The fishmonger opened his mouth. \"It's okay to forget...\" Then he stopped.",
+    "He's not ignoring us. It's the only line he has left.",
+    "The song has covered up even \"hello.\"",
+    "The red stones of the breakwater stood up and blocked the way.",
+    "Then here's my next line: excuse me!"
+   ], "mood": ["", "bright", "", "low", "low", "", "fast"]},
+  "c2-2b": {"zone": "c2", "n": 2, "when": "戰後", "bg": "c2", "title": "接錯的下一句", "lines": [
+    ["h0", "我來接！忘記也沒關係，反正我也忘了！", "win/smug", "l"],
+    ["", "歌聲停了一拍。霧，湧得更高了。", "shake", "", "fog"],
+    ["h2", "停！接錯，霧就會變多！", "hurt/surprised", "r"],
+    ["h0", "對不起……那「明天吃麵包」呢？", "lose/shy", "l"],
+    ["h2", "也不對。不要再唸菜單了。", "idle/tired", "r"],
+    ["h1", "能接這句的，只有唱歌的人。去燈塔吧。", "idle/normal", "l"]
+   ], "en": [
+    "I'll do it! It's okay to forget, because I forgot, too!",
+    "The song skipped a beat. The fog rose even higher.",
+    "Stop! A wrong line makes more fog!",
+    "Sorry... How about \"let's eat bread tomorrow\"?",
+    "Wrong again. Stop reading me the menu.",
+    "Only the singer can finish it. Let's go to the lighthouse."
+   ], "mood": ["bright", "", "fast", "soft", "low", "soft"]},
+  "c2-3a": {"zone": "c2", "n": 3, "when": "開場", "bg": "c2", "title": "冰做的門", "lines": [
+    ["", "燈塔的門，結了一層厚厚的冰。"],
+    ["h0", "我來推！……哇，好冰！手黏住了！", "attack/happy", "l"],
+    ["h2", "門上寫著「Pull」。", "idle/tired", "r"],
+    ["h0", "我有看到！只是手比眼睛快！", "idle/shy", "l"],
+    ["", "門縫鑽出紅色的大花，一口咬掉了「Pull」。", "shake"],
+    ["h0", "那個字我好不容易才學會！還來！", "attack/angry", "l"]
+   ], "en": [
+    "A thick layer of ice covered the lighthouse door.",
+    "I'll push it! ...Whoa, cold! My hand's stuck!",
+    "The door says \"Pull.\"",
+    "I saw it! My hands are just faster than my eyes!",
+    "A giant red flower squeezed out of the door and bit off the word \"Pull.\"",
+    "I worked hard to learn that word! Give it back!"
+   ], "mood": ["", "fast", "low", "soft", "", "fast"]},
+  "c2-3b": {"zone": "c2", "n": 3, "when": "戰後", "bg": "c2", "title": "抱住光的人", "lines": [
+    ["h2", "奇怪。冰，是從裡面往外長的。", "idle/confused", "r"],
+    ["h1", "不是要困住燈。是有人……在抱住它。", "idle/surprised", "l"],
+    ["h2", "燈一閃，就有一秒是黑的。霧在等那一秒。", "idle/normal", "r"],
+    ["h1", "所以那個人，連一秒都不讓它暗下來。", "idle/sad", "l"],
+    ["", "冰的最深處，凍著三顆小小的糖果。", "", "", "white"],
+    ["h0", "愛吃糖的人，一定不是壞人！", "win/happy", "l"]
+   ], "en": [
+    "Strange. The ice grew from the inside out.",
+    "It's not trapping the light. Someone is... holding it.",
+    "When it blinks, it's dark for a second. The fog waits for that second.",
+    "So whoever it is won't let it go dark. Not even for a second.",
+    "Deep in the ice, three tiny candies were frozen.",
+    "Anyone who loves candy can't be bad!"
+   ], "mood": ["low", "soft", "low", "low", "", "bright"]},
+  "c2-4a": {"zone": "c2", "n": 4, "when": "開場", "bg": "c2", "title": "頭盔上的花瓣", "lines": [
+    ["", "天快黑了。紅蜘蛛用網子，把小船全綁在碼頭。"],
+    ["h1", "哈啊……抱歉。昨晚，好像沒有睡好。", "idle/tired", "r"],
+    ["h2", "亞瑟，你的頭盔上有花瓣。", "idle/surprised", "l"],
+    ["h1", "櫻花？這附近，沒有櫻花樹啊……", "idle/confused", "r"],
+    ["", "紅蜘蛛丟出網子，把{HERO}也捆成一包。", "shake"],
+    ["h0", "我不是船！快放我下來！", "hurt/scared", "l"]
+   ], "en": [
+    "Night was falling. Red spiders had tied every boat to the dock.",
+    "Yawn... Sorry. I don't think I slept well.",
+    "Arthur, there's a petal on your helmet.",
+    "Cherry blossom? But there are no cherry trees here...",
+    "A red spider threw its web and wrapped {HERO} up like a package.",
+    "I'm not a boat! Let me down!"
+   ], "mood": ["", "low", "soft", "soft", "", "shaky"]},
+  "c2-4b": {"zone": "c2", "n": 4, "when": "戰後", "bg": "c2", "title": "還差一艘", "lines": [
+    ["h0", "網子剪斷了！船船們，自由啦！", "win/happy", "l"],
+    ["", "沒有一艘船離開。船頭，全都朝著燈塔。"],
+    ["h1", "船也在等。有人還沒回來。", "idle/sad", "r"],
+    ["h9?", "還差……一艘……不能停……", "idle/tired", "l"],
+    ["h0", "她說話了！不是歌詞！", "idle/surprised", "r"],
+    ["h2", "她在等最後一艘船。所以不敢下班。", "idle/normal", "l"]
+   ], "en": [
+    "The webs are gone! You're free, little boats!",
+    "Not one boat left. They were all facing the lighthouse.",
+    "The boats are waiting, too. Someone hasn't come home.",
+    "One more... boat... Can't stop...",
+    "She talked! That wasn't the song!",
+    "She's waiting for the last boat. That's why she won't rest."
+   ], "mood": ["bright", "", "low", "shaky", "fast", "soft"]},
+  "c2-5a": {"zone": "c2", "n": 5, "when": "開場", "bg": "c2", "title": "第三層的布丁", "tone": "night", "lines": [
+    ["", "半夜。燈塔的廚房，傳出湯匙的聲音。"],
+    ["h0", "有小偷！……在吃布丁？", "idle/confused", "l"],
+    ["h6!", "別過來。這是……研究用的。", "idle/corrupted", "r"],
+    ["h1", "是霧影。糖果的主人，就是芙蕾。", "idle/surprised", "l"],
+    ["h6!", "不准上樓。光……不能熄。", "attack/corrupted", "r", "red"],
+    ["h0", "我們不是來關燈的！是來叫你休息的！", "attack/happy", "l"]
+   ], "en": [
+    "Midnight. From the lighthouse kitchen came the clink of a spoon.",
+    "A thief! ...Eating pudding?",
+    "Stay back. This is... for research.",
+    "It's a fog shadow. So the candy belongs to Freya.",
+    "You can't go upstairs. The light... must not go out.",
+    "We're not here to turn it off! We're here to give you a break!"
+   ], "mood": ["", "soft", "mute", "low", "low", "fast"]},
+  "c2-5b": {"zone": "c2", "n": 5, "when": "戰後", "bg": "c2", "title": "給她留的那一口", "tone": "night", "lines": [
+    ["h6", "……這個布丁，是留給瑪莉亞的。", "lose/surprised", "r", "clear"],
+    ["h0", "那你自己呢？", "idle/sad", "l"],
+    ["h6", "我只吃一口。她唱完歌，會肚子餓。", "idle/shy", "r"],
+    ["", "影子把布丁放回第三層，走上樓，回到主人身邊。", "", "", "white outr"],
+    ["h1", "本人就在塔頂。跟光一起，凍住了。", "idle/sad", "r"],
+    ["h2", "和聲的人，一定知道下一句。先把她融化。", "idle/normal", "l"],
+    ["h0", "好！先融化她，再去接唱歌的人下班！", "win/happy", "r"],
+    ["", "塔頂傳來歌聲。這一次，聲音在哭。", "", "", "dim"]
+   ], "en": [
+    "...This pudding is for Maria.",
+    "What about you?",
+    "Only one bite. She gets hungry after she sings.",
+    "The shadow put the pudding back on the third shelf and went upstairs, back to its owner.",
+    "The real Freya is at the top. Frozen together with the light.",
+    "Whoever sings harmony must know the next line. Let's thaw her out first.",
+    "Okay! First we thaw her out, then we take the singer home!",
+    "The song drifted down from the tower. This time, it was crying."
+   ], "mood": ["soft", "soft", "soft", "", "low", "soft", "bright", ""]}
+ }
+}
