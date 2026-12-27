@@ -110,13 +110,13 @@ function talkInit(d) {
   const f = d.f; if (f.mob) return 0; const g = egg(f); d.egg = g;
   if (g) { d.talk = [[f.name, g.open[0], 'r'], [who(g.h), g.open[1], 'l']]; return LINE_MS * 2; }
   let t = ''; try { t = window.HX_VOICE && HX_VOICE.line ? HX_VOICE.line(A().hero(), 'enter') : ''; } catch (err) {}
-  if (t) { d.talk = [[who(A().hero()), t, 'l']]; return LINE_MS; } return 0;
+  if (t) { d.talk = [[who(A().hero()), t, 'l', window.HX_TALK ? HX_TALK.html(t) : '']]; return LINE_MS; } return 0;
 }
 /* 氣泡疊在對戰圖上面（絕對定位），題目和選項的位置完全不受影響 */
 function talkH(g) {
   const d = g.dg; if (!d.talk || g.roomStarted || g.over) return ''; const rem = g.sa - 3000 - Date.now(); if (!d.solo && rem <= 0) return '';
-  const i = d.solo ? 0 : Math.min(d.talk.length - 1, Math.max(0, d.talk.length - Math.ceil(rem / LINE_MS))), [n, t, s] = d.talk[i];
-  return `<div class="dgT ${s}" data-dgtk="n" role="status"><b>${e(n)}</b><span>${e(t)}</span>${d.solo ? '' : '<button type="button" data-dgtk="x">跳過 ▶</button>'}</div>`;
+  const i = d.solo ? 0 : Math.min(d.talk.length - 1, Math.max(0, d.talk.length - Math.ceil(rem / LINE_MS))), [n, t, s, h] = d.talk[i];
+  return `<div class="dgT ${s}" data-dgtk="n" role="status"><b>${e(n)}</b><span>${h || e(t)}</span>${d.solo ? '' : '<button type="button" data-dgtk="x">跳過 ▶</button>'}</div>`;
 }
 function talkNext(g, all) { const rem = g.sa - 3000 - Date.now(); if (g.dg.solo || g.roomStarted || rem <= 0) return; g.sa -= all ? rem : rem % LINE_MS || LINE_MS; A().render(); }
 /* ---------- 視覺小說式劇情（畫面在 vn-dialogue.js，背景在 dungeon-bg.js） ----------
