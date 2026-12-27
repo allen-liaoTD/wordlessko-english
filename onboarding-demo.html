@@ -60,6 +60,7 @@ dialog{border:0;border-radius:22px;padding:16px;width:min(420px,calc(100vw - 24p
 <script src="hero-expr.js"></script>
 <script src="dungeon-bg.js"></script>
 <script src="vn-blips.js"></script>
+<script src="story-bgm.js"></script>
 <script src="vn-dialogue.js"></script>
 <script src="dungeon.js"></script>
 <script>
@@ -112,7 +113,7 @@ function go(n) {
   tk++; node = n; HX_VN.close(); $('home').hidden = true; $('play').hidden = true; if (window.speechSynthesis) speechSynthesis.cancel();
   const s = D[ed].scenes['ob-' + n], b = document.createElement('div'); b.className = 'eB'; b.innerHTML = `<button type="button">重播</button><button type="button" class="pl"></button><button type="button">${NEXT[n]}</button>`; const [r, p, x] = b.children;
   r.onclick = () => HX_VN.to(0); p.onclick = () => { run = !run; HX_VN.auto(run); }; x.onclick = () => { HX_VN.close(); act(n); };
-  HX_VN.play({ ...s, id: 'ob-' + n, ch: `${s.ch} ${n}／5` }, { ui: { top: bar(), bottom: b }, card: 1300, langs: LS(), lang: L(), onLang: l => { HX_VN.pref(ed, l); sync(); }, prop, cue: k => { if (n === 1 && k === 'scene') HX_BLIP.sfx('steps'); if (k === 'shake') HX_BLIP.sfx('bang'); }, muted: () => quiet, hero: () => hero, heroDef: l => defH(l), name: (k, l) => k === ME() ? '{HERO}' : NM[l][k], bg: HX_DGBG.full, art: (w, pose, e) => fig(w, e, pose), auto: on => { p.innerHTML = on ? ic('<path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor" stroke="none"/>') + '暫停' : ic('<path d="M7 4l13 8-13 8z" fill="currentColor" stroke="none"/>') + '自動播放'; }, done: () => act(n) });
+  HX_VN.play({ ...s, id: 'ob-' + n, ch: `${s.ch} ${n}／5` }, { keepBgm: true, ui: { top: bar(), bottom: b }, card: 1300, langs: LS(), lang: L(), onLang: l => { HX_VN.pref(ed, l); sync(); }, prop, cue: k => { if (n === 1 && k === 'scene') HX_BLIP.sfx('steps'); if (k === 'shake') HX_BLIP.sfx('bang'); }, muted: () => quiet, hero: () => hero, heroDef: l => defH(l), name: (k, l) => k === ME() ? '{HERO}' : NM[l][k], bg: HX_DGBG.full, art: (w, pose, e) => fig(w, e, pose), auto: on => { p.innerHTML = on ? ic('<path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor" stroke="none"/>') + '暫停' : ic('<path d="M7 4l13 8-13 8z" fill="currentColor" stroke="none"/>') + '自動播放'; }, done: () => act(n) });
   sync(); HX_VN.auto(run);
 }
 /* 操作時的小氣泡：打字＋滴滴聲，不擋畫面 */
