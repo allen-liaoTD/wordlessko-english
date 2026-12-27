@@ -5,7 +5,7 @@
   "me": "h0",
   "potion": [4, 20],
   "scenes": {
-   "ob-1": {
+   "ob-1": {"bgm": "daily", 
     "ch": "新手訓練",
     "title": "撞上去的是門",
     "bg": "c1",
@@ -21,7 +21,7 @@
     "anon": "h0",
     "prop": "door0"
    },
-   "ob-2": {
+   "ob-2": {"bgm": "daily", 
     "ch": "新手訓練",
     "title": "連魔法也忘光了",
     "bg": "c1",
@@ -36,7 +36,7 @@
     "mood": ["low", "fast", "low", "soft", "low"],
     "prop": "slime"
    },
-   "ob-3": {
+   "ob-3": {"bgm": "daily", 
     "ch": "新手訓練",
     "title": "四瓶藥水的真相",
     "bg": "c1",
@@ -51,7 +51,7 @@
     "mood": ["", "shaky", "soft", "soft", "bright"],
     "prop": "slime"
    },
-   "ob-4": {
+   "ob-4": {"bgm": "daily", 
     "ch": "新手訓練",
     "title": "沙漠裡沒有蛋糕",
     "bg": "c1",
@@ -65,7 +65,7 @@
     "en": ["I remember! \"Dessert\"! That's the place with all the sand!", "Correction: it's a sweet treat. The sandy one has one less S.", "No wonder there was no cake in the desert...", "Put it in the mistake book. Any word you forget, you can get back.", "Get it right twice in a row to beat it. The first fix earns gems."],
     "mood": ["bright", "low", "shaky", "soft", "bright"]
    },
-   "ob-5": {
+   "ob-5": {"bgm": {"0": "daily", "4": "hope"}, 
     "ch": "新手訓練",
     "title": "破案",
     "bg": "c1",
@@ -140,7 +140,7 @@
   "me": "h1",
   "potion": [3, 15],
   "scenes": {
-   "ob-1": {
+   "ob-1": {"bgm": "daily", 
     "ch": "新手訓練",
     "title": "門框先生，失禮了",
     "bg": "c1",
@@ -156,7 +156,7 @@
     "anon": "h1",
     "prop": "door0"
    },
-   "ob-2": {
+   "ob-2": {"bgm": "daily", 
     "ch": "新手訓練",
     "title": "怪物，請你離開",
     "bg": "c1",
@@ -171,7 +171,7 @@
     "mood": ["low", "fast", "bright", "soft", "low"],
     "prop": "slime"
    },
-   "ob-3": {
+   "ob-3": {"bgm": "daily", 
     "ch": "新手訓練",
     "title": "只有三瓶藥水",
     "bg": "c1",
@@ -186,7 +186,7 @@
     "mood": ["", "shaky", "soft", "soft", "bright"],
     "prop": "slime"
    },
-   "ob-4": {
+   "ob-4": {"bgm": "daily", 
     "ch": "新手訓練",
     "title": "老虎不太高興",
     "bg": "c1",
@@ -200,7 +200,7 @@
     "ja": ["これは覚えています。「こわい」。すてき、という意味です。", "訂正。おそろしいという意味です。すてきなのは「かわいい」。", "どうりで、あのトラをほめたとき、うれしそうじゃなかった……。", "まちがいノートに書いて。忘れた言葉は、取りもどせるから。", "二回続けて正解したら克服！最初の一回は、宝石つき！"],
     "mood": ["bright", "low", "soft", "soft", "bright"]
    },
-   "ob-5": {
+   "ob-5": {"bgm": {"0": "daily", "4": "hope"}, 
     "ch": "新手訓練",
     "title": "破案",
     "bg": "c1",
