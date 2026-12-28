@@ -911,7 +911,7 @@ let allC=null,allK=null;
 const all=()=>{const lv=(st.lvOv?JSON.stringify(st.lvOv):'')+(st.zhOv?JSON.stringify(st.zhOv):'')+(st.sugQ?st.sugQ.length:''),cu=st.custom||[];
   if(allC&&allK&&allK[0]===POOL&&allK[1]===POOL.length&&allK[2]===cu&&allK[3]===cu.length&&allK[4]===lv&&allK[5]===st)return allC.slice();
   const seen=new Map(),out=[],Z=st.zhOv||{},Lo=st.lvOv||{},SQ=new Set((st.sugQ||[]).map(x=>x.w));
-  for(const x0 of [...BASE,...POOL,...cu.map(c=>({w:c[0],pos:c[1],zh:c[2],lv:Number.isInteger(c[3])?c[3]:1,ex:c[4]||'',exz:c[5]||'',own:1}))]){const k=String(x0.w).toLowerCase();
+  for(const x0 of [...BASE,...NEWW.filter(x=>{const o=WOV&&WOV[x.w.toLowerCase()];return o&&Number.isInteger(o.lv)}),...POOL,...cu.map(c=>({w:c[0],pos:c[1],zh:c[2],lv:Number.isInteger(c[3])?c[3]:1,ex:c[4]||'',exz:c[5]||'',own:1}))]){const k=String(x0.w).toLowerCase();
     /* 同一個字出現第二次（作者的正式修改）：蓋過中文、難度，位置不變 */
     if(seen.has(k)){const i=seen.get(k),o=out[i];out[i]={...o,zh:x0.zh||o.zh,lv:x0.lv!=null?x0.lv:o.lv,pos:x0.pos||o.pos,ex:o.ex||x0.ex,exz:o.exz||x0.exz};continue}seen.set(k,out.length);out.push(x0)}
   for(let i=0;i<out.length;i++){const x=out[i],w=x.w;if(Z[w]!=null||Lo[w]!=null||SQ.has(w)){out[i]={...x,zh:Z[w]!=null?Z[w]:x.zh,lv:Lo[w]!=null?Lo[w]:x.lv,ed:SQ.has(w)?(Z[w]==null&&Lo[w]==null?2:1):0}}}
@@ -3440,7 +3440,7 @@ document.addEventListener('keydown',e=>{if(view!=='exam'&&view!=='mock'&&!(view=
   for(const [k,v] of Object.entries(s.avatars||{}))if(AVBUY[k]){if(v.name)AVBUY[k][0]=String(v.name);if(v.price!=null)AVBUY[k][1]=Math.max(0,Number(v.price)||0);if(v.desc!=null)AVBUY[k][2]=String(v.desc)}
   if(s.heroPrice!=null)VPRICE=Math.max(0,Number(s.heroPrice)||0)}catch(e){}})();
 /* ---------- v2.9 管理員掛接：白名單(admins)／公告／單字覆寫／回報表。全部靜默失敗，不影響單字與對戰 ---------- */
-let ANNS=[],WOV=null,annT=0;
+let ANNS=[],WOV=null,NEWW=[],annT=0;
 /* ---------- 🧪 獨立測試模式：網址 ?stage=1&hero=<id>，且登入者必須是 public.admins 管理員 ----------
    只載入 localStorage 的角色編輯器草稿（stage_only:true 或 ?hero= 指定的那隻）；不寫入正式排行榜／對戰紀錄，不進真人配對。 */
 function draftToHero(h){const t=(h&&h.theme)||{},hex=v=>/^#[0-9a-f]{6}$/i.test(String(v||''))?v:null,sx={};
@@ -3467,11 +3467,14 @@ function testFresh(){const k='hxTest-'+LSKEY;let on='';try{on=sessionStorage.get
     d.onclick=e=>{const t=e.target.dataset&&e.target.dataset.t;if(t==='new')location.href=TESTGO;else if(t==='out')location.href='./';else if(e.target===d||e.target.closest('.bxX'))d.remove()};document.body.appendChild(d)}}
 function adminCheck(uid){if(!cloudClient||!uid||adminCheck.on===uid)return;adminCheck.on=uid;
   cloudClient.from('admins').select('user_id').eq('user_id',uid).maybeSingle().then(({data,error})=>{const v=!error&&!!data;if(v!==isOwner){isOwner=v;header();if(view==='home')render()}if(v&&TESTQ){gcTestLoad();testEnable()}},(()=>{}))}
+/* data/words_new.json：作者在後台選好難度的新單字才會進遊戲；一個都沒通過就不下載 */
+async function newwLoad(){if(NEWW.length||!WOV)return;const B=new Set(BASE.map(x=>String(x.w).toLowerCase()));if(!Object.keys(WOV).some(k=>Number.isInteger(WOV[k].lv)&&!WOV[k].disabled&&!B.has(k)))return;
+  try{const r=await fetch(hxRel('data/words_new.json'));if(!r.ok)return;NEWW=((await r.json()).words||[]).filter(x=>x&&x.w&&!B.has(x.w.toLowerCase()));allC=null;if(view==='home')render()}catch(e){}}
 /* 資料庫一次最多回 1000 筆：分批讀完，不然後面的修改不會套用 */
 async function wovAll(){const out=[];for(let i=0;i<20000;i+=1000){const {data,error}=await cloudClient.from('word_overrides').select('*').order('w').range(i,i+999);if(error)return {error};out.push(...(data||[]));if(!data||data.length<1000)break}return {data:out}}
 async function socialLoad(){if(!cloudClient)return;
   try{const {data,error}=await cloudClient.from('announcements').select('id,title,body,created_at').eq('active',true).order('created_at',{ascending:false}).limit(5);if(!error&&Array.isArray(data)){ANNS=data;if(view==='home'||view==='today')render()}}catch(e){}
-  try{const {data,error}=await wovAll();if(!error&&Array.isArray(data)){const m={};for(const o of data)if(o&&o.w)m[String(o.w).toLowerCase()]=o;WOV=m;allC=null;render()}}catch(e){}}
+  try{const {data,error}=await wovAll();if(!error&&Array.isArray(data)){const m={};for(const o of data)if(o&&o.w)m[String(o.w).toLowerCase()]=o;WOV=m;allC=null;render();newwLoad()}}catch(e){}}
 /* 版本更新公告：每次 CHANGELOG 加新的一筆，玩家進主畫面會看到一次，按「知道了」收起（st.clSeen） */
 function clNewH(){const c=CHANGELOG[0];if(!c||st.clSeen===c.v||!st.xp/* 剛開始玩的人不用看更新紀錄 */)return '';return `<div class="annb" role="status"><b>🆕 ${esc(c.t)}</b><ul>${c.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><button type="button" class="pri" id="clOk">知道了</button></div>`}
 /* 作者從後台發的公告：看過按「知道了」收起，記在 st.annSeen（公告代號） */

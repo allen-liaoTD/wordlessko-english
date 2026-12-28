@@ -1,0 +1,5658 @@
+{
+ "v": 2,
+ "category": "words_new",
+ "_說明": "還沒進遊戲的新單字：作者在後台「🔥 地獄候選」選好難度（word_overrides.lv 有值）才會出現在遊戲裡。這裡故意不寫 lv。",
+ "count": 565,
+ "words": [
+  {
+   "w": "aberration",
+   "pos": "n.",
+   "zh": "異常；反常現象",
+   "ex": "The cold day in July was just an aberration.",
+   "exz": "七月那個寒冷的日子只是個異常現象。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "abomination",
+   "pos": "n.",
+   "zh": "令人憎惡的事物",
+   "ex": "She called the ugly statue an abomination.",
+   "exz": "她說那座醜陋的雕像令人憎惡。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "absenteeism",
+   "pos": "n.",
+   "zh": "曠職；曠課",
+   "ex": "The factory lost money because of high absenteeism.",
+   "exz": "那間工廠因為曠職率高而虧錢。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "absolution",
+   "pos": "n.",
+   "zh": "赦免；寬恕",
+   "ex": "He went to the priest to ask for absolution.",
+   "exz": "他去找神父請求赦免。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "abstinence",
+   "pos": "n.",
+   "zh": "節制；戒除",
+   "ex": "The doctor suggested complete abstinence from alcohol.",
+   "exz": "醫生建議他完全戒酒。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "accelerator",
+   "pos": "n.",
+   "zh": "油門；加速器",
+   "ex": "She pressed the accelerator and passed the truck.",
+   "exz": "她踩下油門，超過了那輛卡車。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "accentuate",
+   "pos": "v.",
+   "zh": "強調；使突出",
+   "ex": "The black dress accentuates her long neck.",
+   "exz": "那件黑色洋裝突顯了她修長的脖子。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "accessibility",
+   "pos": "n.",
+   "zh": "易達性；無障礙",
+   "ex": "The new ramp improves accessibility for wheelchair users.",
+   "exz": "新的坡道讓輪椅使用者更方便進出。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "accommodating",
+   "pos": "adj.",
+   "zh": "樂於助人的；隨和的",
+   "ex": "The hotel staff were very accommodating.",
+   "exz": "飯店員工非常樂意配合。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "accomplice",
+   "pos": "n.",
+   "zh": "共犯；幫兇",
+   "ex": "The thief had an accomplice waiting in the car.",
+   "exz": "那個小偷有個共犯在車上等。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "accountability",
+   "pos": "n.",
+   "zh": "問責；當責",
+   "ex": "Voters want more accountability from the government.",
+   "exz": "選民希望政府更能負起責任。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "accreditation",
+   "pos": "n.",
+   "zh": "認證；認可",
+   "ex": "The school lost its accreditation last year.",
+   "exz": "那所學校去年失去了認證資格。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "acquiescence",
+   "pos": "n.",
+   "zh": "默許；默認",
+   "ex": "Her silence was taken as acquiescence.",
+   "exz": "她的沉默被當成默許。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "acquisitive",
+   "pos": "adj.",
+   "zh": "貪求的；渴望獲得的",
+   "ex": "The acquisitive collector bought every rare coin he saw.",
+   "exz": "那位貪求的收藏家見到稀有硬幣就買。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "acrimonious",
+   "pos": "adj.",
+   "zh": "尖刻的；激烈爭吵的",
+   "ex": "Their divorce was long and acrimonious.",
+   "exz": "他們的離婚過程漫長又充滿爭吵。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "adjudicate",
+   "pos": "v.",
+   "zh": "裁決；評判",
+   "ex": "Three judges will adjudicate the dispute.",
+   "exz": "三位法官將裁決這場爭議。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "admonition",
+   "pos": "n.",
+   "zh": "告誡；警告",
+   "ex": "He ignored his mother's admonition to drive slowly.",
+   "exz": "他無視媽媽要他開慢點的告誡。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "adversarial",
+   "pos": "adj.",
+   "zh": "對立的；敵對的",
+   "ex": "The two parties have an adversarial relationship.",
+   "exz": "這兩個政黨處於對立關係。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "aerodynamic",
+   "pos": "adj.",
+   "zh": "空氣動力學的；流線型的",
+   "ex": "The car's aerodynamic shape saves fuel.",
+   "exz": "那輛車的流線造型能省油。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "aesthetics",
+   "pos": "n.",
+   "zh": "美學",
+   "ex": "The designer cares about both aesthetics and comfort.",
+   "exz": "那位設計師兼顧美學與舒適。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "affiliation",
+   "pos": "n.",
+   "zh": "隸屬；加入關係",
+   "ex": "The club has no political affiliation.",
+   "exz": "這個社團不隸屬任何政黨。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "affirmation",
+   "pos": "n.",
+   "zh": "肯定；確認",
+   "ex": "A smile can be a powerful affirmation.",
+   "exz": "一個微笑可以是有力的肯定。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "affordable",
+   "pos": "adj.",
+   "zh": "負擔得起的",
+   "ex": "Young couples need more affordable housing.",
+   "exz": "年輕夫妻需要更多負擔得起的住宅。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "aggravation",
+   "pos": "n.",
+   "zh": "惱怒；惡化",
+   "ex": "The broken elevator caused a lot of aggravation.",
+   "exz": "故障的電梯讓大家十分惱火。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "alienation",
+   "pos": "n.",
+   "zh": "疏離感",
+   "ex": "Moving to a new city gave him a sense of alienation.",
+   "exz": "搬到新城市讓他有種疏離感。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "allegation",
+   "pos": "n.",
+   "zh": "（未經證實的）指控",
+   "ex": "The mayor denied the allegation of corruption.",
+   "exz": "市長否認了貪污的指控。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "allegiance",
+   "pos": "n.",
+   "zh": "忠誠；效忠",
+   "ex": "The knights swore allegiance to the king.",
+   "exz": "騎士們宣誓效忠國王。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "alleviation",
+   "pos": "n.",
+   "zh": "減輕；緩和",
+   "ex": "The program focuses on the alleviation of poverty.",
+   "exz": "這項計畫著重於減輕貧窮。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "altercation",
+   "pos": "n.",
+   "zh": "爭吵；口角",
+   "ex": "The driver got into an altercation with a police officer.",
+   "exz": "那位駕駛和警察發生口角。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "amalgamate",
+   "pos": "v.",
+   "zh": "合併；混合",
+   "ex": "The two small banks decided to amalgamate.",
+   "exz": "那兩家小銀行決定合併。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "ambivalence",
+   "pos": "n.",
+   "zh": "矛盾心理",
+   "ex": "She felt ambivalence about leaving her hometown.",
+   "exz": "對於離開家鄉，她心情很矛盾。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "ambivalent",
+   "pos": "adj.",
+   "zh": "心情矛盾的；猶豫不決的",
+   "ex": "He is ambivalent about changing jobs.",
+   "exz": "他對換工作感到猶豫不決。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "amelioration",
+   "pos": "n.",
+   "zh": "改善；改良",
+   "ex": "The workers demanded an amelioration of their conditions.",
+   "exz": "工人們要求改善工作環境。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "amphibious",
+   "pos": "adj.",
+   "zh": "兩棲的",
+   "ex": "Frogs are amphibious animals.",
+   "exz": "青蛙是兩棲動物。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "anachronism",
+   "pos": "n.",
+   "zh": "不合時代的事物",
+   "ex": "The typewriter on his desk looks like an anachronism.",
+   "exz": "他桌上的打字機看起來像上個時代的東西。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "anesthesia",
+   "pos": "n.",
+   "zh": "麻醉",
+   "ex": "The patient was still sleepy from the anesthesia.",
+   "exz": "病人因為麻醉還昏昏欲睡。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "annihilate",
+   "pos": "v.",
+   "zh": "殲滅；徹底消滅",
+   "ex": "The storm could annihilate the whole village.",
+   "exz": "那場暴風雨可能徹底摧毀整座村莊。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "annihilation",
+   "pos": "n.",
+   "zh": "殲滅；毀滅",
+   "ex": "A nuclear war could lead to total annihilation.",
+   "exz": "核戰可能導致全面毀滅。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "antagonism",
+   "pos": "n.",
+   "zh": "對抗；敵對",
+   "ex": "The antagonism between the brothers lasted for years.",
+   "exz": "兄弟倆的對立持續了好幾年。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "antagonist",
+   "pos": "n.",
+   "zh": "反派；對手",
+   "ex": "The antagonist of the story is a clever wizard.",
+   "exz": "這個故事的反派是個聰明的巫師。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "antagonize",
+   "pos": "v.",
+   "zh": "使敵對；惹怒",
+   "ex": "Try not to antagonize your customers.",
+   "exz": "盡量不要惹怒你的客人。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "anthropologist",
+   "pos": "n.",
+   "zh": "人類學家",
+   "ex": "The anthropologist lived with the tribe for two years.",
+   "exz": "那位人類學家和部落一起生活了兩年。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "anthropology",
+   "pos": "n.",
+   "zh": "人類學",
+   "ex": "She studied anthropology in college.",
+   "exz": "她大學念的是人類學。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "antiseptic",
+   "pos": "n.",
+   "zh": "消毒劑；抗菌劑",
+   "ex": "Clean the cut with antiseptic first.",
+   "exz": "先用消毒劑清潔傷口。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "apologetic",
+   "pos": "adj.",
+   "zh": "感到抱歉的",
+   "ex": "The waiter was very apologetic about the mistake.",
+   "exz": "服務生對那個失誤感到非常抱歉。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "apprehension",
+   "pos": "n.",
+   "zh": "憂慮；恐懼",
+   "ex": "He waited for the test results with apprehension.",
+   "exz": "他憂心忡忡地等待檢查結果。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "apprehensive",
+   "pos": "adj.",
+   "zh": "憂慮的；不安的",
+   "ex": "She felt apprehensive about her first flight.",
+   "exz": "她對第一次搭飛機感到不安。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "apprenticeship",
+   "pos": "n.",
+   "zh": "學徒身分；學徒期",
+   "ex": "He finished his apprenticeship as a carpenter.",
+   "exz": "他完成了木匠學徒的訓練。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "appropriation",
+   "pos": "n.",
+   "zh": "撥款；挪用",
+   "ex": "Congress approved an appropriation for new schools.",
+   "exz": "國會通過了興建新學校的撥款。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "arbitration",
+   "pos": "n.",
+   "zh": "仲裁",
+   "ex": "The company and the union agreed to arbitration.",
+   "exz": "公司和工會同意接受仲裁。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "aristocracy",
+   "pos": "n.",
+   "zh": "貴族階級",
+   "ex": "The aristocracy lost its power after the revolution.",
+   "exz": "革命之後，貴族階級失去了權力。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "aristocrat",
+   "pos": "n.",
+   "zh": "貴族",
+   "ex": "The old castle belongs to an aristocrat.",
+   "exz": "那座古老的城堡屬於一位貴族。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "aristocratic",
+   "pos": "adj.",
+   "zh": "貴族的",
+   "ex": "She comes from an aristocratic family.",
+   "exz": "她出身貴族家庭。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "artificially",
+   "pos": "adv.",
+   "zh": "人工地；人為地",
+   "ex": "The candy is artificially colored.",
+   "exz": "那種糖果是人工染色的。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "asphyxiation",
+   "pos": "n.",
+   "zh": "窒息",
+   "ex": "The victims died of asphyxiation in the smoke.",
+   "exz": "受害者在濃煙中窒息而死。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "assertiveness",
+   "pos": "n.",
+   "zh": "自信果斷",
+   "ex": "The course teaches young workers assertiveness.",
+   "exz": "這門課教年輕員工自信地表達。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "assimilate",
+   "pos": "v.",
+   "zh": "同化；吸收",
+   "ex": "It takes time to assimilate into a new culture.",
+   "exz": "融入新的文化需要時間。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "assimilation",
+   "pos": "n.",
+   "zh": "同化；吸收",
+   "ex": "Language learning helps with cultural assimilation.",
+   "exz": "學語言有助於融入文化。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "astronomical",
+   "pos": "adj.",
+   "zh": "天文的；極龐大的",
+   "ex": "House prices in the city are astronomical.",
+   "exz": "這座城市的房價是天文數字。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "atmospheric",
+   "pos": "adj.",
+   "zh": "大氣的；有氣氛的",
+   "ex": "Scientists measured the atmospheric pressure.",
+   "exz": "科學家測量了大氣壓力。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "attentiveness",
+   "pos": "n.",
+   "zh": "專注；體貼",
+   "ex": "The nurse was praised for her attentiveness.",
+   "exz": "那位護理師因為細心體貼而受到稱讚。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "attribution",
+   "pos": "n.",
+   "zh": "歸因；歸屬",
+   "ex": "The attribution of the painting is still unclear.",
+   "exz": "那幅畫的作者歸屬仍不明確。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "auspicious",
+   "pos": "adj.",
+   "zh": "吉利的",
+   "ex": "They chose an auspicious day for the wedding.",
+   "exz": "他們選了個良辰吉日結婚。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "authentication",
+   "pos": "n.",
+   "zh": "驗證；認證",
+   "ex": "The app requires two-step authentication.",
+   "exz": "這個應用程式需要兩步驟驗證。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "authenticity",
+   "pos": "n.",
+   "zh": "真實性；可信度",
+   "ex": "Experts questioned the authenticity of the letter.",
+   "exz": "專家質疑那封信的真實性。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "authoritarian",
+   "pos": "adj.",
+   "zh": "獨裁的；專制的",
+   "ex": "He grew up under an authoritarian government.",
+   "exz": "他在專制政府的統治下長大。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "authoritative",
+   "pos": "adj.",
+   "zh": "權威的；可信的",
+   "ex": "This is the most authoritative book on the subject.",
+   "exz": "這是該主題最具權威的書。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "authorization",
+   "pos": "n.",
+   "zh": "授權；批准",
+   "ex": "You need written authorization to enter the lab.",
+   "exz": "你需要書面授權才能進入實驗室。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "autonomous",
+   "pos": "adj.",
+   "zh": "自主的；自治的",
+   "ex": "The company is testing autonomous cars.",
+   "exz": "那家公司正在測試自駕車。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "bankruptcy",
+   "pos": "n.",
+   "zh": "破產",
+   "ex": "The airline filed for bankruptcy last month.",
+   "exz": "那家航空公司上個月申請破產。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "belligerent",
+   "pos": "adj.",
+   "zh": "好戰的；挑釁的",
+   "ex": "The drunk man became loud and belligerent.",
+   "exz": "那個醉漢變得又吵又愛挑釁。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "benefactor",
+   "pos": "n.",
+   "zh": "贊助人；恩人",
+   "ex": "A secret benefactor paid for his education.",
+   "exz": "一位匿名恩人支付了他的學費。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "beneficiary",
+   "pos": "n.",
+   "zh": "受益人",
+   "ex": "She is the only beneficiary of the insurance.",
+   "exz": "她是這份保險唯一的受益人。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "benevolent",
+   "pos": "adj.",
+   "zh": "仁慈的；樂善好施的",
+   "ex": "The benevolent king gave food to the poor.",
+   "exz": "那位仁慈的國王把食物分給窮人。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "bewildering",
+   "pos": "adj.",
+   "zh": "令人困惑的",
+   "ex": "The menu offers a bewildering number of choices.",
+   "exz": "菜單上的選擇多到令人困惑。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "bewilderment",
+   "pos": "n.",
+   "zh": "困惑；迷惘",
+   "ex": "He stared at the map in bewilderment.",
+   "exz": "他困惑地盯著地圖。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "bibliography",
+   "pos": "n.",
+   "zh": "參考書目",
+   "ex": "Add a bibliography at the end of your report.",
+   "exz": "在報告最後附上參考書目。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "bilingualism",
+   "pos": "n.",
+   "zh": "雙語能力",
+   "ex": "Bilingualism is an advantage in the job market.",
+   "exz": "雙語能力在求職市場上是優勢。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "biodegradable",
+   "pos": "adj.",
+   "zh": "可生物分解的",
+   "ex": "These bags are made from biodegradable plastic.",
+   "exz": "這些袋子是用可分解的塑膠做的。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "biodiversity",
+   "pos": "n.",
+   "zh": "生物多樣性",
+   "ex": "The rainforest is famous for its biodiversity.",
+   "exz": "那片雨林以生物多樣性聞名。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "blasphemous",
+   "pos": "adj.",
+   "zh": "褻瀆神明的",
+   "ex": "The church called the film blasphemous.",
+   "exz": "教會說那部電影褻瀆神明。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "blockbuster",
+   "pos": "n.",
+   "zh": "賣座鉅片",
+   "ex": "The movie became a summer blockbuster.",
+   "exz": "那部電影成了夏季賣座鉅片。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "bombardment",
+   "pos": "n.",
+   "zh": "轟炸；砲擊",
+   "ex": "The city was destroyed by heavy bombardment.",
+   "exz": "那座城市在猛烈轟炸中被摧毀。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "boisterous",
+   "pos": "adj.",
+   "zh": "喧鬧的；活蹦亂跳的",
+   "ex": "The boisterous children ran around the restaurant.",
+   "exz": "那群喧鬧的孩子在餐廳裡跑來跑去。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "cantankerous",
+   "pos": "adj.",
+   "zh": "脾氣壞的；愛爭吵的",
+   "ex": "The cantankerous old man shouted at everyone.",
+   "exz": "那個壞脾氣的老人對每個人大吼。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "capitulate",
+   "pos": "v.",
+   "zh": "投降；屈服",
+   "ex": "The army refused to capitulate.",
+   "exz": "那支軍隊拒絕投降。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "carbohydrate",
+   "pos": "n.",
+   "zh": "碳水化合物",
+   "ex": "Rice is rich in carbohydrate.",
+   "exz": "米飯富含碳水化合物。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "cardiovascular",
+   "pos": "adj.",
+   "zh": "心血管的",
+   "ex": "Swimming is good for your cardiovascular health.",
+   "exz": "游泳對心血管健康有益。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "catastrophic",
+   "pos": "adj.",
+   "zh": "災難性的",
+   "ex": "The earthquake had catastrophic results.",
+   "exz": "那場地震造成災難性的後果。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "categorical",
+   "pos": "adj.",
+   "zh": "明確的；斷然的",
+   "ex": "He gave a categorical denial.",
+   "exz": "他斷然否認。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "categorize",
+   "pos": "v.",
+   "zh": "將…分類",
+   "ex": "We categorize the books by age group.",
+   "exz": "我們依年齡層將書分類。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "celebratory",
+   "pos": "adj.",
+   "zh": "慶祝的",
+   "ex": "They went out for a celebratory dinner.",
+   "exz": "他們出門吃慶祝大餐。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "centralize",
+   "pos": "v.",
+   "zh": "使集中管理",
+   "ex": "The company plans to centralize its services.",
+   "exz": "公司打算集中管理各項服務。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "charismatic",
+   "pos": "adj.",
+   "zh": "有魅力的",
+   "ex": "The charismatic leader attracted many followers.",
+   "exz": "那位充滿魅力的領袖吸引了許多追隨者。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "chronological",
+   "pos": "adj.",
+   "zh": "按時間順序的",
+   "ex": "List the events in chronological order.",
+   "exz": "請按時間順序列出這些事件。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "circuitous",
+   "pos": "adj.",
+   "zh": "迂迴的；繞遠路的",
+   "ex": "The taxi took a circuitous route to the airport.",
+   "exz": "計程車繞遠路去機場。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "circulatory",
+   "pos": "adj.",
+   "zh": "循環的；血液循環的",
+   "ex": "Smoking harms the circulatory system.",
+   "exz": "抽菸會傷害循環系統。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "circumference",
+   "pos": "n.",
+   "zh": "圓周；周長",
+   "ex": "Measure the circumference of the tree.",
+   "exz": "測量這棵樹的周長。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "circumscribe",
+   "pos": "v.",
+   "zh": "限制；劃定範圍",
+   "ex": "New laws circumscribe the power of the police.",
+   "exz": "新法律限制了警察的權力。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "circumspect",
+   "pos": "adj.",
+   "zh": "謹慎的；慎重的",
+   "ex": "Be circumspect when you talk to reporters.",
+   "exz": "和記者說話時要謹慎。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "circumstantial",
+   "pos": "adj.",
+   "zh": "間接的；依情況推測的",
+   "ex": "The evidence against him is only circumstantial.",
+   "exz": "對他不利的證據只是間接證據。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "circumvent",
+   "pos": "v.",
+   "zh": "規避；繞過",
+   "ex": "Some companies try to circumvent the tax rules.",
+   "exz": "有些公司想規避稅務規定。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "clairvoyant",
+   "pos": "adj.",
+   "zh": "有預知能力的",
+   "ex": "The woman claims to be clairvoyant.",
+   "exz": "那個女人自稱有預知能力。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "clandestine",
+   "pos": "adj.",
+   "zh": "祕密的；暗中的",
+   "ex": "The spies held a clandestine meeting.",
+   "exz": "那些間諜舉行了祕密會議。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "claustrophobia",
+   "pos": "n.",
+   "zh": "幽閉恐懼症",
+   "ex": "He avoids elevators because of his claustrophobia.",
+   "exz": "他因為幽閉恐懼症而不搭電梯。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "coagulation",
+   "pos": "n.",
+   "zh": "凝結；凝血",
+   "ex": "The drug slows down blood coagulation.",
+   "exz": "這種藥會減緩血液凝固。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "coexistence",
+   "pos": "n.",
+   "zh": "共存",
+   "ex": "The treaty made peaceful coexistence possible.",
+   "exz": "這項條約讓和平共存成為可能。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "collaborate",
+   "pos": "v.",
+   "zh": "合作；協作",
+   "ex": "Two artists will collaborate on the mural.",
+   "exz": "兩位藝術家將合作完成那幅壁畫。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "collaborator",
+   "pos": "n.",
+   "zh": "合作者",
+   "ex": "She thanked her collaborator in the speech.",
+   "exz": "她在演講中感謝合作夥伴。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "collateral",
+   "pos": "n.",
+   "zh": "擔保品；抵押品",
+   "ex": "He used his house as collateral for the loan.",
+   "exz": "他用房子當作貸款的抵押品。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "combustible",
+   "pos": "adj.",
+   "zh": "易燃的",
+   "ex": "Keep combustible materials away from the stove.",
+   "exz": "易燃物品要遠離爐子。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "combustion",
+   "pos": "n.",
+   "zh": "燃燒",
+   "ex": "The combustion of coal pollutes the air.",
+   "exz": "燃燒煤炭會污染空氣。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "commemorate",
+   "pos": "v.",
+   "zh": "紀念",
+   "ex": "The statue commemorates the victims of the war.",
+   "exz": "那座雕像紀念戰爭中的罹難者。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "commemorative",
+   "pos": "adj.",
+   "zh": "紀念性的",
+   "ex": "The post office sells commemorative stamps.",
+   "exz": "郵局有賣紀念郵票。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "commencement",
+   "pos": "n.",
+   "zh": "開始；畢業典禮",
+   "ex": "Her parents flew in for her commencement.",
+   "exz": "她父母專程飛來參加她的畢業典禮。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "commendable",
+   "pos": "adj.",
+   "zh": "值得讚揚的",
+   "ex": "The firefighters did a commendable job.",
+   "exz": "消防員的表現值得讚揚。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "commensurate",
+   "pos": "adj.",
+   "zh": "相稱的；相當的",
+   "ex": "The salary is commensurate with experience.",
+   "exz": "薪水與經驗相稱。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "commercialize",
+   "pos": "v.",
+   "zh": "使商業化",
+   "ex": "They plan to commercialize the invention next year.",
+   "exz": "他們打算明年把這項發明商業化。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "commiserate",
+   "pos": "v.",
+   "zh": "同情；表示慰問",
+   "ex": "Friends came to commiserate with him after the loss.",
+   "exz": "他輸了之後，朋友們來安慰他。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "compartment",
+   "pos": "n.",
+   "zh": "隔間；車廂隔間",
+   "ex": "Put your bag in the overhead compartment.",
+   "exz": "把包包放在上方置物櫃。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "compatibility",
+   "pos": "n.",
+   "zh": "相容性；合得來",
+   "ex": "Check the compatibility of the two devices.",
+   "exz": "確認這兩台裝置的相容性。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "complacency",
+   "pos": "n.",
+   "zh": "自滿",
+   "ex": "One easy win led the team to complacency.",
+   "exz": "一次輕鬆獲勝讓球隊變得自滿。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "complacent",
+   "pos": "adj.",
+   "zh": "自滿的",
+   "ex": "Do not become complacent after one success.",
+   "exz": "不要成功一次就自滿。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "complementary",
+   "pos": "adj.",
+   "zh": "互補的",
+   "ex": "The couple have complementary skills.",
+   "exz": "那對夫妻的專長互補。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "complimentary",
+   "pos": "adj.",
+   "zh": "免費贈送的；讚美的",
+   "ex": "Guests receive a complimentary breakfast.",
+   "exz": "住客可享免費早餐。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "comprehensible",
+   "pos": "adj.",
+   "zh": "可理解的",
+   "ex": "The guide is written in comprehensible language.",
+   "exz": "這份指南用的文字很好懂。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "compulsive",
+   "pos": "adj.",
+   "zh": "強迫性的；難以克制的",
+   "ex": "He is a compulsive shopper.",
+   "exz": "他是個無法克制的購物狂。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "concentric",
+   "pos": "adj.",
+   "zh": "同心的",
+   "ex": "The stone made concentric circles in the water.",
+   "exz": "石頭在水中激起一圈圈同心圓。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "conciliatory",
+   "pos": "adj.",
+   "zh": "安撫的；和解的",
+   "ex": "He spoke in a conciliatory tone.",
+   "exz": "他用和解的語氣說話。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "concurrent",
+   "pos": "adj.",
+   "zh": "同時發生的",
+   "ex": "The festival has three concurrent events.",
+   "exz": "這個節慶有三場活動同時進行。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "condescending",
+   "pos": "adj.",
+   "zh": "擺出高姿態的",
+   "ex": "I hate his condescending attitude.",
+   "exz": "我討厭他高高在上的態度。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "conditional",
+   "pos": "adj.",
+   "zh": "有條件的",
+   "ex": "The university gave her a conditional offer.",
+   "exz": "那所大學給了她有條件的錄取通知。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "condolence",
+   "pos": "n.",
+   "zh": "弔唁；慰問",
+   "ex": "We sent a card to express our condolence.",
+   "exz": "我們寄了卡片表達慰問。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "configuration",
+   "pos": "n.",
+   "zh": "配置；設定",
+   "ex": "The computer's configuration is out of date.",
+   "exz": "那台電腦的配置已經過時。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "confiscate",
+   "pos": "v.",
+   "zh": "沒收；充公",
+   "ex": "The teacher will confiscate any phone used in class.",
+   "exz": "老師會沒收上課使用的手機。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "conglomerate",
+   "pos": "n.",
+   "zh": "大型企業集團",
+   "ex": "The brand belongs to a Japanese conglomerate.",
+   "exz": "那個品牌屬於一家日本企業集團。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "congregate",
+   "pos": "v.",
+   "zh": "聚集；集合",
+   "ex": "Teenagers congregate at the mall on weekends.",
+   "exz": "青少年週末都聚集在購物中心。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "congregation",
+   "pos": "n.",
+   "zh": "（教堂的）會眾",
+   "ex": "The congregation stood up to sing.",
+   "exz": "會眾起立歌唱。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "conjecture",
+   "pos": "n.",
+   "zh": "推測；猜想",
+   "ex": "His theory is pure conjecture.",
+   "exz": "他的理論純屬猜測。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "connoisseur",
+   "pos": "n.",
+   "zh": "鑑賞家；行家",
+   "ex": "My uncle is a connoisseur of tea.",
+   "exz": "我舅舅是品茶行家。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "conservatory",
+   "pos": "n.",
+   "zh": "音樂學院；溫室",
+   "ex": "She studied piano at a famous conservatory.",
+   "exz": "她在一所知名音樂學院學鋼琴。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "consortium",
+   "pos": "n.",
+   "zh": "聯合企業；財團",
+   "ex": "A consortium of five companies built the bridge.",
+   "exz": "由五家公司組成的財團建造了那座橋。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "conspicuous",
+   "pos": "adj.",
+   "zh": "顯眼的；引人注目的",
+   "ex": "His red hat made him conspicuous in the crowd.",
+   "exz": "他的紅帽子讓他在人群中很顯眼。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "conspirator",
+   "pos": "n.",
+   "zh": "共謀者；陰謀者",
+   "ex": "Each conspirator was sent to prison.",
+   "exz": "每個共謀者都被送進監獄。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "constellation",
+   "pos": "n.",
+   "zh": "星座；星群",
+   "ex": "Can you see the constellation of Orion tonight?",
+   "exz": "你今晚看得到獵戶座嗎？",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "consternation",
+   "pos": "n.",
+   "zh": "驚愕；驚慌",
+   "ex": "The news caused consternation among the staff.",
+   "exz": "那則消息讓員工們十分驚愕。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "constipation",
+   "pos": "n.",
+   "zh": "便祕",
+   "ex": "Eating more fruit can prevent constipation.",
+   "exz": "多吃水果可以預防便祕。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "constituency",
+   "pos": "n.",
+   "zh": "選區；選民",
+   "ex": "The senator visited every town in her constituency.",
+   "exz": "那位參議員走訪了選區裡的每個城鎮。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "constituent",
+   "pos": "n.",
+   "zh": "成分；選民",
+   "ex": "Water is the main constituent of the human body.",
+   "exz": "水是人體的主要成分。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "constriction",
+   "pos": "n.",
+   "zh": "收縮；束緊",
+   "ex": "He felt a constriction in his chest.",
+   "exz": "他感覺胸口緊縮。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "consummate",
+   "pos": "adj.",
+   "zh": "技藝高超的；完美的",
+   "ex": "She is a consummate actress.",
+   "exz": "她是位技藝高超的女演員。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "contamination",
+   "pos": "n.",
+   "zh": "污染",
+   "ex": "The well was closed because of contamination.",
+   "exz": "那口井因為污染而關閉。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "contemptuous",
+   "pos": "adj.",
+   "zh": "輕蔑的",
+   "ex": "He gave me a contemptuous look.",
+   "exz": "他輕蔑地看了我一眼。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "contentious",
+   "pos": "adj.",
+   "zh": "有爭議的",
+   "ex": "Tax is always a contentious issue.",
+   "exz": "稅收一直是有爭議的議題。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "contiguous",
+   "pos": "adj.",
+   "zh": "相鄰的；連接的",
+   "ex": "The two parks are contiguous.",
+   "exz": "那兩座公園相鄰。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "contingency",
+   "pos": "n.",
+   "zh": "意外事件；應變",
+   "ex": "We need a contingency plan in case it rains.",
+   "exz": "我們需要雨天的應變計畫。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "contraband",
+   "pos": "n.",
+   "zh": "走私品；違禁品",
+   "ex": "Officers found contraband hidden in the truck.",
+   "exz": "警官發現藏在卡車裡的違禁品。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "contraception",
+   "pos": "n.",
+   "zh": "避孕",
+   "ex": "The clinic gives advice on contraception.",
+   "exz": "那間診所提供避孕諮詢。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "contraction",
+   "pos": "n.",
+   "zh": "收縮；縮寫",
+   "ex": "\"Don't\" is a contraction of \"do not\".",
+   "exz": "Don't 是 do not 的縮寫。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "contradictory",
+   "pos": "adj.",
+   "zh": "矛盾的",
+   "ex": "The two witnesses gave contradictory stories.",
+   "exz": "兩位證人的說法互相矛盾。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "contravene",
+   "pos": "v.",
+   "zh": "違反；牴觸",
+   "ex": "The product contravenes safety rules.",
+   "exz": "那項產品違反安全規定。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "convalescence",
+   "pos": "n.",
+   "zh": "康復期",
+   "ex": "He read many books during his convalescence.",
+   "exz": "他在康復期間讀了很多書。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "convergence",
+   "pos": "n.",
+   "zh": "匯合；趨同",
+   "ex": "The city lies at the convergence of two rivers.",
+   "exz": "那座城市位於兩條河的匯流處。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "conversant",
+   "pos": "adj.",
+   "zh": "熟悉的；精通的",
+   "ex": "The guide is conversant with local history.",
+   "exz": "那位導遊熟悉當地歷史。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "convoluted",
+   "pos": "adj.",
+   "zh": "複雜難懂的",
+   "ex": "The plot of the film is too convoluted.",
+   "exz": "那部電影的劇情太複雜難懂。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "convulsion",
+   "pos": "n.",
+   "zh": "抽搐；痙攣",
+   "ex": "The child had a convulsion because of the fever.",
+   "exz": "那個孩子因發燒而抽搐。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "corroborate",
+   "pos": "v.",
+   "zh": "證實；佐證",
+   "ex": "Two witnesses can corroborate his story.",
+   "exz": "兩位證人可以證實他的說法。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "corrugated",
+   "pos": "adj.",
+   "zh": "波浪狀的",
+   "ex": "The shed has a corrugated iron roof.",
+   "exz": "那間棚子有波浪狀的鐵皮屋頂。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "cosmopolitan",
+   "pos": "adj.",
+   "zh": "國際化的",
+   "ex": "Singapore is a cosmopolitan city.",
+   "exz": "新加坡是座國際化的城市。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "counteract",
+   "pos": "v.",
+   "zh": "抵銷；對抗",
+   "ex": "Drink water to counteract the effects of the heat.",
+   "exz": "多喝水來抵銷炎熱的影響。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "counterfeit",
+   "pos": "adj.",
+   "zh": "偽造的；仿冒的",
+   "ex": "The shop was caught selling counterfeit bags.",
+   "exz": "那家店被抓到販賣仿冒包。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "counterproductive",
+   "pos": "adj.",
+   "zh": "適得其反的",
+   "ex": "Yelling at children is often counterproductive.",
+   "exz": "對孩子大吼往往適得其反。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "craftsmanship",
+   "pos": "n.",
+   "zh": "精湛手藝",
+   "ex": "The wooden chair shows fine craftsmanship.",
+   "exz": "那張木椅展現了精湛的手藝。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "crystallize",
+   "pos": "v.",
+   "zh": "結晶；使明確",
+   "ex": "The sugar will crystallize as the syrup cools.",
+   "exz": "糖漿冷卻時，糖會結晶。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "debilitating",
+   "pos": "adj.",
+   "zh": "使人衰弱的",
+   "ex": "She suffers from debilitating headaches.",
+   "exz": "她飽受使人虛弱的頭痛之苦。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "decentralize",
+   "pos": "v.",
+   "zh": "分散權力；使去中心化",
+   "ex": "The government plans to decentralize power.",
+   "exz": "政府計畫把權力下放。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "decomposition",
+   "pos": "n.",
+   "zh": "分解；腐爛",
+   "ex": "Warm weather speeds up decomposition.",
+   "exz": "溫暖的天氣會加速腐爛。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "defamatory",
+   "pos": "adj.",
+   "zh": "誹謗的",
+   "ex": "The newspaper apologized for its defamatory article.",
+   "exz": "那家報社為誹謗文章道歉。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "deforestation",
+   "pos": "n.",
+   "zh": "森林砍伐",
+   "ex": "Deforestation destroys the homes of many animals.",
+   "exz": "砍伐森林摧毀了許多動物的家園。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "degradation",
+   "pos": "n.",
+   "zh": "惡化；貶低",
+   "ex": "The report warns of soil degradation.",
+   "exz": "這份報告對土壤劣化提出警告。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "dehydration",
+   "pos": "n.",
+   "zh": "脫水",
+   "ex": "The runner collapsed from dehydration.",
+   "exz": "那位跑者因脫水而倒下。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "deleterious",
+   "pos": "adj.",
+   "zh": "有害的",
+   "ex": "Smoking has a deleterious effect on your health.",
+   "exz": "抽菸對健康有害。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "delinquency",
+   "pos": "n.",
+   "zh": "（青少年）犯罪；失職",
+   "ex": "The center works to prevent juvenile delinquency.",
+   "exz": "那個中心致力於預防青少年犯罪。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "demographic",
+   "pos": "adj.",
+   "zh": "人口統計的",
+   "ex": "The country faces a major demographic change.",
+   "exz": "那個國家正面臨重大的人口結構變化。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "denomination",
+   "pos": "n.",
+   "zh": "面額；教派",
+   "ex": "The robber asked for bills of small denomination.",
+   "exz": "搶匪要求小面額的鈔票。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "denunciation",
+   "pos": "n.",
+   "zh": "公開譴責",
+   "ex": "The attack drew denunciation from world leaders.",
+   "exz": "那次攻擊遭到各國領袖公開譴責。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "dereliction",
+   "pos": "n.",
+   "zh": "失職；玩忽職守",
+   "ex": "The guard was fired for dereliction of duty.",
+   "exz": "那名警衛因怠忽職守被開除。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "derogatory",
+   "pos": "adj.",
+   "zh": "貶損的",
+   "ex": "He was punished for using derogatory language.",
+   "exz": "他因使用貶損的言詞受罰。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "desolation",
+   "pos": "n.",
+   "zh": "荒涼；淒涼",
+   "ex": "The war left the village in desolation.",
+   "exz": "戰爭讓那座村莊一片荒涼。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "despicable",
+   "pos": "adj.",
+   "zh": "卑鄙的",
+   "ex": "Stealing from the poor is despicable.",
+   "exz": "偷窮人的東西很卑鄙。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "despondent",
+   "pos": "adj.",
+   "zh": "沮喪的；灰心的",
+   "ex": "He grew despondent after losing his job.",
+   "exz": "失業後他變得十分沮喪。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "deteriorate",
+   "pos": "v.",
+   "zh": "惡化",
+   "ex": "Her eyesight began to deteriorate last year.",
+   "exz": "她的視力去年開始惡化。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "deterioration",
+   "pos": "n.",
+   "zh": "惡化；退化",
+   "ex": "The family noticed a deterioration in his memory.",
+   "exz": "家人注意到他的記憶力退化。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "detrimental",
+   "pos": "adj.",
+   "zh": "不利的；有害的",
+   "ex": "Lack of sleep is detrimental to learning.",
+   "exz": "睡眠不足對學習不利。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "devastation",
+   "pos": "n.",
+   "zh": "毀壞；浩劫",
+   "ex": "The flood caused widespread devastation.",
+   "exz": "那場洪水造成大範圍的破壞。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "dilapidated",
+   "pos": "adj.",
+   "zh": "破舊的；荒廢的",
+   "ex": "They bought a dilapidated house and repaired it.",
+   "exz": "他們買下一間破舊的房子來整修。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "diminutive",
+   "pos": "adj.",
+   "zh": "矮小的；微小的",
+   "ex": "The diminutive dancer amazed the crowd.",
+   "exz": "那位嬌小的舞者讓觀眾驚嘆。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disappearance",
+   "pos": "n.",
+   "zh": "消失；失蹤",
+   "ex": "Police are investigating her disappearance.",
+   "exz": "警方正在調查她的失蹤案。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disapproval",
+   "pos": "n.",
+   "zh": "不贊成",
+   "ex": "She shook her head in disapproval.",
+   "exz": "她搖搖頭表示不贊成。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "discernible",
+   "pos": "adj.",
+   "zh": "可辨別的",
+   "ex": "There is no discernible difference between the two.",
+   "exz": "兩者之間沒有可辨別的差異。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disconcerting",
+   "pos": "adj.",
+   "zh": "令人不安的",
+   "ex": "His long silence was disconcerting.",
+   "exz": "他長時間的沉默令人不安。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "discontent",
+   "pos": "n.",
+   "zh": "不滿",
+   "ex": "There is growing discontent among the workers.",
+   "exz": "工人之間的不滿日益增加。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "discontinue",
+   "pos": "v.",
+   "zh": "中止；停產",
+   "ex": "The company will discontinue this model.",
+   "exz": "公司將停產這款機型。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "discrepancy",
+   "pos": "n.",
+   "zh": "不一致；差異",
+   "ex": "There is a discrepancy between the two reports.",
+   "exz": "這兩份報告有不一致之處。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "discretionary",
+   "pos": "adj.",
+   "zh": "可自由決定的",
+   "ex": "Families cut their discretionary spending.",
+   "exz": "許多家庭減少了非必要支出。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disenchanted",
+   "pos": "adj.",
+   "zh": "幻滅的；不再抱幻想的",
+   "ex": "Fans became disenchanted with the band.",
+   "exz": "歌迷對那個樂團感到幻滅。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disgruntled",
+   "pos": "adj.",
+   "zh": "不滿的",
+   "ex": "A disgruntled customer wrote a bad review.",
+   "exz": "一位不滿的顧客寫了負評。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disillusion",
+   "pos": "v.",
+   "zh": "使幻滅",
+   "ex": "The truth may disillusion his young fans.",
+   "exz": "真相可能會讓他的年輕粉絲幻滅。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disinfectant",
+   "pos": "n.",
+   "zh": "消毒水",
+   "ex": "Wipe the table with disinfectant.",
+   "exz": "用消毒水擦桌子。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disintegrate",
+   "pos": "v.",
+   "zh": "瓦解；碎裂",
+   "ex": "The old paper may disintegrate if you touch it.",
+   "exz": "那張舊紙一碰可能就碎了。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disintegration",
+   "pos": "n.",
+   "zh": "瓦解；分裂",
+   "ex": "The war led to the disintegration of the empire.",
+   "exz": "那場戰爭導致帝國瓦解。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disparaging",
+   "pos": "adj.",
+   "zh": "貶低的；輕視的",
+   "ex": "He made disparaging remarks about her work.",
+   "exz": "他說了些貶低她作品的話。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disproportionate",
+   "pos": "adj.",
+   "zh": "不成比例的",
+   "ex": "The punishment was disproportionate to the crime.",
+   "exz": "那項懲罰與罪行不成比例。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disreputable",
+   "pos": "adj.",
+   "zh": "聲名狼藉的",
+   "ex": "Avoid disreputable car dealers.",
+   "exz": "避開名聲不好的車商。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "dissatisfaction",
+   "pos": "n.",
+   "zh": "不滿意",
+   "ex": "Customers expressed dissatisfaction with the service.",
+   "exz": "顧客對服務表示不滿。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "disseminate",
+   "pos": "v.",
+   "zh": "散播；傳播",
+   "ex": "The website helps disseminate health information.",
+   "exz": "那個網站協助傳播健康資訊。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "dissertation",
+   "pos": "n.",
+   "zh": "博士論文",
+   "ex": "She is writing a dissertation on ocean life.",
+   "exz": "她正在寫關於海洋生物的博士論文。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "dissolution",
+   "pos": "n.",
+   "zh": "解散；解除",
+   "ex": "The scandal led to the dissolution of parliament.",
+   "exz": "那件醜聞導致國會解散。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "distillation",
+   "pos": "n.",
+   "zh": "蒸餾",
+   "ex": "Pure water can be made by distillation.",
+   "exz": "純水可以用蒸餾製成。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "diversification",
+   "pos": "n.",
+   "zh": "多樣化；多角化",
+   "ex": "Diversification helped the company survive.",
+   "exz": "多角化經營幫助公司存活下來。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "domesticate",
+   "pos": "v.",
+   "zh": "馴養",
+   "ex": "Humans began to domesticate dogs long ago.",
+   "exz": "人類很久以前就開始馴養狗。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "downtrodden",
+   "pos": "adj.",
+   "zh": "受壓迫的",
+   "ex": "He spent his life helping the downtrodden workers.",
+   "exz": "他一生都在幫助受壓迫的工人。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "eavesdropping",
+   "pos": "n.",
+   "zh": "偷聽；竊聽",
+   "ex": "I caught my brother eavesdropping at the door.",
+   "exz": "我抓到弟弟在門口偷聽。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "ebullience",
+   "pos": "n.",
+   "zh": "熱情奔放",
+   "ex": "Her ebullience cheered up the whole office.",
+   "exz": "她的熱情感染了整間辦公室。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "eccentricity",
+   "pos": "n.",
+   "zh": "古怪；怪癖",
+   "ex": "Wearing two hats is his latest eccentricity.",
+   "exz": "戴兩頂帽子是他最新的怪癖。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "effectiveness",
+   "pos": "n.",
+   "zh": "效果；有效性",
+   "ex": "Doctors tested the effectiveness of the vaccine.",
+   "exz": "醫生測試了疫苗的效果。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "effervescent",
+   "pos": "adj.",
+   "zh": "冒泡的；活潑的",
+   "ex": "Drop the effervescent tablet into the water.",
+   "exz": "把發泡錠丟進水裡。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "egalitarian",
+   "pos": "adj.",
+   "zh": "平等主義的",
+   "ex": "They dream of an egalitarian society.",
+   "exz": "他們夢想一個人人平等的社會。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "elaboration",
+   "pos": "n.",
+   "zh": "詳細說明；闡述",
+   "ex": "The plan needs further elaboration.",
+   "exz": "這項計畫需要更詳細的說明。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "electrifying",
+   "pos": "adj.",
+   "zh": "令人激動的",
+   "ex": "The singer gave an electrifying performance.",
+   "exz": "那位歌手帶來令人激動的演出。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "elucidation",
+   "pos": "n.",
+   "zh": "闡明；解釋",
+   "ex": "The text needs some elucidation.",
+   "exz": "這段文字需要一些解釋。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "emancipation",
+   "pos": "n.",
+   "zh": "解放",
+   "ex": "The law led to the emancipation of the slaves.",
+   "exz": "那項法律促成了奴隸解放。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "embarkation",
+   "pos": "n.",
+   "zh": "登船；登機",
+   "ex": "Please show your ticket before embarkation.",
+   "exz": "登船前請出示船票。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "embellishment",
+   "pos": "n.",
+   "zh": "裝飾；添油加醋",
+   "ex": "Tell me the facts without embellishment.",
+   "exz": "告訴我事實，不要添油加醋。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "embezzlement",
+   "pos": "n.",
+   "zh": "盜用公款",
+   "ex": "The manager was arrested for embezzlement.",
+   "exz": "那位經理因盜用公款被捕。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "embodiment",
+   "pos": "n.",
+   "zh": "化身；體現",
+   "ex": "She is the embodiment of kindness.",
+   "exz": "她是善良的化身。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "encapsulate",
+   "pos": "v.",
+   "zh": "概括；封裝",
+   "ex": "The song seems to encapsulate his whole life.",
+   "exz": "那首歌似乎概括了他的一生。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "encroachment",
+   "pos": "n.",
+   "zh": "侵犯；侵占",
+   "ex": "Farmers fear the encroachment of the city.",
+   "exz": "農民擔心都市不斷侵占農地。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "endangered",
+   "pos": "adj.",
+   "zh": "瀕臨絕種的",
+   "ex": "The panda was once an endangered species.",
+   "exz": "貓熊曾經是瀕臨絕種的動物。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "endearment",
+   "pos": "n.",
+   "zh": "親暱的稱呼",
+   "ex": "\"Honey\" is a common term of endearment.",
+   "exz": "Honey 是常見的親暱稱呼。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "engrossing",
+   "pos": "adj.",
+   "zh": "引人入勝的",
+   "ex": "The novel is so engrossing that I forgot to eat.",
+   "exz": "那本小說太引人入勝，我連飯都忘了吃。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "entanglement",
+   "pos": "n.",
+   "zh": "糾葛；纏住",
+   "ex": "He wanted to avoid any legal entanglement.",
+   "exz": "他想避開任何法律糾紛。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "enthralling",
+   "pos": "adj.",
+   "zh": "迷人的；扣人心弦的",
+   "ex": "It was an enthralling game until the last second.",
+   "exz": "那場比賽直到最後一秒都扣人心弦。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "entitlement",
+   "pos": "n.",
+   "zh": "應得的權利",
+   "ex": "Workers have an entitlement to paid holidays.",
+   "exz": "員工有權享有帶薪假。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "environmentalist",
+   "pos": "n.",
+   "zh": "環保人士",
+   "ex": "The environmentalist gave a talk about plastic.",
+   "exz": "那位環保人士發表了關於塑膠的演講。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "equanimity",
+   "pos": "n.",
+   "zh": "鎮定；平靜",
+   "ex": "She accepted the bad news with equanimity.",
+   "exz": "她平靜地接受了壞消息。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "equestrian",
+   "pos": "adj.",
+   "zh": "馬術的",
+   "ex": "She won two equestrian events.",
+   "exz": "她贏得兩項馬術比賽。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "equilibrium",
+   "pos": "n.",
+   "zh": "平衡；均衡",
+   "ex": "The market returned to equilibrium.",
+   "exz": "市場恢復了平衡。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "eradication",
+   "pos": "n.",
+   "zh": "根除",
+   "ex": "The eradication of the disease took decades.",
+   "exz": "根除那種疾病花了數十年。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "erroneously",
+   "pos": "adv.",
+   "zh": "錯誤地",
+   "ex": "The letter was erroneously sent to my neighbor.",
+   "exz": "那封信誤寄給我的鄰居。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "escalation",
+   "pos": "n.",
+   "zh": "升級；擴大",
+   "ex": "Both sides want to avoid an escalation of the conflict.",
+   "exz": "雙方都想避免衝突升高。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "estrangement",
+   "pos": "n.",
+   "zh": "疏遠；失和",
+   "ex": "The estrangement between father and son lasted years.",
+   "exz": "那對父子的疏遠持續了好幾年。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "euphemistic",
+   "pos": "adj.",
+   "zh": "委婉的",
+   "ex": "\"Pass away\" is a euphemistic way to say \"die\".",
+   "exz": "Pass away 是 die 的委婉說法。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "evaporation",
+   "pos": "n.",
+   "zh": "蒸發",
+   "ex": "Cover the pot to slow down evaporation.",
+   "exz": "蓋上鍋蓋以減緩蒸發。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "exacerbate",
+   "pos": "v.",
+   "zh": "使惡化；加劇",
+   "ex": "Scratching will only exacerbate the itch.",
+   "exz": "抓只會讓搔癢更嚴重。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "exasperate",
+   "pos": "v.",
+   "zh": "激怒；使惱火",
+   "ex": "His endless questions exasperate the teacher.",
+   "exz": "他沒完沒了的問題讓老師很惱火。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "exasperation",
+   "pos": "n.",
+   "zh": "惱怒",
+   "ex": "She sighed in exasperation.",
+   "exz": "她惱怒地嘆了口氣。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "excruciating",
+   "pos": "adj.",
+   "zh": "劇痛的；難忍的",
+   "ex": "He felt an excruciating pain in his knee.",
+   "exz": "他的膝蓋感到一陣劇痛。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "exhilarating",
+   "pos": "adj.",
+   "zh": "令人振奮的",
+   "ex": "Riding the roller coaster was exhilarating.",
+   "exz": "搭雲霄飛車令人振奮刺激。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "exhilaration",
+   "pos": "n.",
+   "zh": "興奮；振奮",
+   "ex": "He felt the exhilaration of winning.",
+   "exz": "他感受到獲勝的興奮。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "exorbitant",
+   "pos": "adj.",
+   "zh": "（價格）過高的",
+   "ex": "The hotel charges exorbitant prices in summer.",
+   "exz": "那家飯店夏天收費高得離譜。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "expediency",
+   "pos": "n.",
+   "zh": "權宜之計",
+   "ex": "The decision was based on political expediency.",
+   "exz": "那個決定是出於政治上的權宜。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "expeditious",
+   "pos": "adj.",
+   "zh": "迅速有效率的",
+   "ex": "We thank you for your expeditious reply.",
+   "exz": "感謝您迅速的回覆。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "exploitation",
+   "pos": "n.",
+   "zh": "剝削；利用",
+   "ex": "The law protects children from exploitation.",
+   "exz": "這項法律保護兒童免受剝削。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "exponential",
+   "pos": "adj.",
+   "zh": "指數的；急遽增長的",
+   "ex": "The company saw exponential growth online.",
+   "exz": "那家公司的網路業務急遽成長。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "expropriate",
+   "pos": "v.",
+   "zh": "徵收；沒收",
+   "ex": "The state may expropriate the land for a railway.",
+   "exz": "國家可能會徵收那塊土地來蓋鐵路。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "extermination",
+   "pos": "n.",
+   "zh": "滅絕；撲滅",
+   "ex": "The hotel paid for the extermination of the rats.",
+   "exz": "那家飯店付錢撲滅老鼠。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "extinguish",
+   "pos": "v.",
+   "zh": "撲滅；熄滅",
+   "ex": "It took hours to extinguish the forest fire.",
+   "exz": "花了好幾個小時才撲滅森林大火。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "extradition",
+   "pos": "n.",
+   "zh": "引渡",
+   "ex": "The country refused the extradition of the suspect.",
+   "exz": "那個國家拒絕引渡嫌犯。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "extraneous",
+   "pos": "adj.",
+   "zh": "無關的；外來的",
+   "ex": "Remove any extraneous details from your essay.",
+   "exz": "刪掉文章裡無關的細節。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "extrapolate",
+   "pos": "v.",
+   "zh": "推斷；外推",
+   "ex": "You cannot extrapolate from only one case.",
+   "exz": "你不能只憑一個案例就推斷。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "extravagance",
+   "pos": "n.",
+   "zh": "奢侈；揮霍",
+   "ex": "A second car would be an extravagance for us.",
+   "exz": "再買一輛車對我們來說太奢侈了。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "extravagant",
+   "pos": "adj.",
+   "zh": "奢侈的；浪費的",
+   "ex": "He bought her an extravagant diamond ring.",
+   "exz": "他買了一只奢華的鑽戒給她。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "extroverted",
+   "pos": "adj.",
+   "zh": "外向的",
+   "ex": "My extroverted sister talks to everyone.",
+   "exz": "我外向的姊姊和誰都能聊。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "exuberance",
+   "pos": "n.",
+   "zh": "活力充沛",
+   "ex": "The puppy is full of exuberance.",
+   "exz": "那隻小狗活力充沛。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "fabrication",
+   "pos": "n.",
+   "zh": "捏造；製造",
+   "ex": "His story was a complete fabrication.",
+   "exz": "他的故事完全是捏造的。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "facilitator",
+   "pos": "n.",
+   "zh": "協助者；引導者",
+   "ex": "The facilitator kept the discussion on track.",
+   "exz": "引導員讓討論不離題。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "fastidious",
+   "pos": "adj.",
+   "zh": "挑剔的；極講究的",
+   "ex": "He is fastidious about keeping his desk clean.",
+   "exz": "他對保持書桌整潔極為講究。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "fertilization",
+   "pos": "n.",
+   "zh": "受精；施肥",
+   "ex": "Bees help with the fertilization of flowers.",
+   "exz": "蜜蜂幫助花朵受精。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "fictitious",
+   "pos": "adj.",
+   "zh": "虛構的",
+   "ex": "He used a fictitious name at the hotel.",
+   "exz": "他在飯店用了假名。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "flamboyant",
+   "pos": "adj.",
+   "zh": "華麗炫目的；張揚的",
+   "ex": "The singer is known for his flamboyant costumes.",
+   "exz": "那位歌手以華麗炫目的服裝聞名。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "flabbergasted",
+   "pos": "adj.",
+   "zh": "大吃一驚的",
+   "ex": "I was flabbergasted by the price.",
+   "exz": "那個價格讓我大吃一驚。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "fluctuation",
+   "pos": "n.",
+   "zh": "波動；變動",
+   "ex": "The fluctuation in temperature made him sick.",
+   "exz": "溫度的變化讓他生病了。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "foreseeable",
+   "pos": "adj.",
+   "zh": "可預見的",
+   "ex": "We have no plans to move in the foreseeable future.",
+   "exz": "在可預見的未來，我們沒有搬家的打算。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "foreshadow",
+   "pos": "v.",
+   "zh": "預示",
+   "ex": "The dark clouds foreshadow a coming storm.",
+   "exz": "烏雲預示著暴風雨將至。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "fortification",
+   "pos": "n.",
+   "zh": "防禦工事；強化",
+   "ex": "The old fortification still stands on the hill.",
+   "exz": "那座古老的防禦工事仍矗立在山上。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "fragmentation",
+   "pos": "n.",
+   "zh": "分裂；破碎化",
+   "ex": "New roads cause the fragmentation of forests.",
+   "exz": "新的道路使森林變得破碎。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "fraudulent",
+   "pos": "adj.",
+   "zh": "詐欺的",
+   "ex": "The bank stopped a fraudulent payment.",
+   "exz": "銀行攔下了一筆詐騙付款。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "gargantuan",
+   "pos": "adj.",
+   "zh": "龐大的",
+   "ex": "He ate a gargantuan bowl of noodles.",
+   "exz": "他吃了一碗超大碗的麵。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "generalization",
+   "pos": "n.",
+   "zh": "概括；以偏概全",
+   "ex": "\"All cats hate water\" is a generalization.",
+   "exz": "「貓都討厭水」是以偏概全的說法。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "gratification",
+   "pos": "n.",
+   "zh": "滿足；喜悅",
+   "ex": "Social media gives instant gratification.",
+   "exz": "社群媒體帶來即時的滿足感。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "gratuitous",
+   "pos": "adj.",
+   "zh": "無端的；不必要的",
+   "ex": "The movie has too much gratuitous violence.",
+   "exz": "那部電影有太多不必要的暴力。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "gregarious",
+   "pos": "adj.",
+   "zh": "愛交際的；群居的",
+   "ex": "My gregarious neighbor loves parties.",
+   "exz": "我那位愛交際的鄰居很喜歡派對。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "gubernatorial",
+   "pos": "adj.",
+   "zh": "州長的",
+   "ex": "She won the gubernatorial election.",
+   "exz": "她贏得了州長選舉。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "hallucination",
+   "pos": "n.",
+   "zh": "幻覺",
+   "ex": "The high fever caused a hallucination.",
+   "exz": "高燒引發了幻覺。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "harmonious",
+   "pos": "adj.",
+   "zh": "和諧的",
+   "ex": "The two families have a harmonious relationship.",
+   "exz": "那兩家人的關係很和諧。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "haphazardly",
+   "pos": "adv.",
+   "zh": "隨意地；雜亂地",
+   "ex": "Books were piled haphazardly on the floor.",
+   "exz": "書本雜亂地堆在地板上。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "heterogeneous",
+   "pos": "adj.",
+   "zh": "異質的；多樣化的",
+   "ex": "The class is a heterogeneous group of learners.",
+   "exz": "這個班級的學習者各式各樣。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "hibernation",
+   "pos": "n.",
+   "zh": "冬眠",
+   "ex": "Bears wake up from hibernation in spring.",
+   "exz": "熊在春天從冬眠中醒來。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "hierarchical",
+   "pos": "adj.",
+   "zh": "階層的；等級制的",
+   "ex": "The army has a hierarchical structure.",
+   "exz": "軍隊具有階級結構。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "homogeneous",
+   "pos": "adj.",
+   "zh": "同質的；同種類的",
+   "ex": "The village has a homogeneous population.",
+   "exz": "那個村莊的人口組成很單一。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "horrendous",
+   "pos": "adj.",
+   "zh": "可怕的；極糟的",
+   "ex": "The traffic was horrendous this morning.",
+   "exz": "今天早上的交通糟透了。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "humanitarian",
+   "pos": "adj.",
+   "zh": "人道主義的",
+   "ex": "The group sends humanitarian aid to war zones.",
+   "exz": "那個團體把人道援助送往戰區。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "humiliating",
+   "pos": "adj.",
+   "zh": "丟臉的；羞辱的",
+   "ex": "The team suffered a humiliating defeat.",
+   "exz": "那支球隊慘遭羞辱性的敗仗。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "hypersensitive",
+   "pos": "adj.",
+   "zh": "過敏的；過度敏感的",
+   "ex": "He is hypersensitive to criticism.",
+   "exz": "他對批評過度敏感。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "hypertension",
+   "pos": "n.",
+   "zh": "高血壓",
+   "ex": "Too much salt can lead to hypertension.",
+   "exz": "吃太多鹽可能導致高血壓。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "hypocritical",
+   "pos": "adj.",
+   "zh": "虛偽的；偽善的",
+   "ex": "It is hypocritical to lie and then demand honesty.",
+   "exz": "自己說謊卻要求別人誠實，很虛偽。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "hypothetical",
+   "pos": "adj.",
+   "zh": "假設的",
+   "ex": "Let me ask you a hypothetical question.",
+   "exz": "讓我問你一個假設性的問題。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "idiosyncrasy",
+   "pos": "n.",
+   "zh": "（個人的）癖性",
+   "ex": "Eating pizza with chopsticks is his idiosyncrasy.",
+   "exz": "用筷子吃披薩是他的怪癖。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "illegitimate",
+   "pos": "adj.",
+   "zh": "非法的；不正當的",
+   "ex": "The court ruled that the election was illegitimate.",
+   "exz": "法院裁定那場選舉不合法。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "illustrious",
+   "pos": "adj.",
+   "zh": "著名的；傑出的",
+   "ex": "She had a long and illustrious career.",
+   "exz": "她的職業生涯長久而輝煌。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "immaculate",
+   "pos": "adj.",
+   "zh": "潔淨無瑕的",
+   "ex": "Her kitchen is always immaculate.",
+   "exz": "她的廚房總是一塵不染。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "immeasurable",
+   "pos": "adj.",
+   "zh": "無法估量的",
+   "ex": "His help was of immeasurable value.",
+   "exz": "他的幫助價值無法估量。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "immunization",
+   "pos": "n.",
+   "zh": "免疫接種",
+   "ex": "Immunization protects children from disease.",
+   "exz": "預防接種保護兒童免於疾病。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "impartiality",
+   "pos": "n.",
+   "zh": "公正；不偏袒",
+   "ex": "A judge must show impartiality.",
+   "exz": "法官必須公正無私。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "impeccable",
+   "pos": "adj.",
+   "zh": "無可挑剔的",
+   "ex": "His table manners are impeccable.",
+   "exz": "他的餐桌禮儀無可挑剔。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "impediment",
+   "pos": "n.",
+   "zh": "阻礙；障礙",
+   "ex": "Poor internet is an impediment to online learning.",
+   "exz": "網路不佳是線上學習的阻礙。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "impenetrable",
+   "pos": "adj.",
+   "zh": "無法穿透的；費解的",
+   "ex": "The castle walls were impenetrable.",
+   "exz": "那座城堡的城牆堅不可摧。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "imperceptible",
+   "pos": "adj.",
+   "zh": "難以察覺的",
+   "ex": "The change in color was almost imperceptible.",
+   "exz": "顏色的變化幾乎難以察覺。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "impersonate",
+   "pos": "v.",
+   "zh": "冒充；模仿",
+   "ex": "It is a crime to impersonate a police officer.",
+   "exz": "冒充警察是犯罪行為。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "impervious",
+   "pos": "adj.",
+   "zh": "不能滲透的；不受影響的",
+   "ex": "He seems impervious to criticism.",
+   "exz": "他似乎不受批評影響。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "impoverished",
+   "pos": "adj.",
+   "zh": "貧困的",
+   "ex": "The charity helps impoverished families.",
+   "exz": "那個慈善機構幫助貧困家庭。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "impractical",
+   "pos": "adj.",
+   "zh": "不切實際的",
+   "ex": "High heels are impractical for hiking.",
+   "exz": "穿高跟鞋爬山很不實際。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "improvisation",
+   "pos": "n.",
+   "zh": "即興表演",
+   "ex": "Jazz is famous for improvisation.",
+   "exz": "爵士樂以即興演奏聞名。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inadvertently",
+   "pos": "adv.",
+   "zh": "無意間；不小心地",
+   "ex": "I inadvertently deleted the photos.",
+   "exz": "我不小心把照片刪掉了。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inaccessible",
+   "pos": "adj.",
+   "zh": "難以到達的",
+   "ex": "The village is inaccessible in winter.",
+   "exz": "那座村莊冬天時難以到達。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "incarcerate",
+   "pos": "v.",
+   "zh": "監禁",
+   "ex": "The state decided to incarcerate the gang leader.",
+   "exz": "州政府決定監禁那名幫派首領。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "incarnation",
+   "pos": "n.",
+   "zh": "化身",
+   "ex": "He was seen as the incarnation of evil.",
+   "exz": "他被視為邪惡的化身。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "incomprehensible",
+   "pos": "adj.",
+   "zh": "無法理解的",
+   "ex": "His handwriting is incomprehensible.",
+   "exz": "他的字跡讓人看不懂。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inconceivable",
+   "pos": "adj.",
+   "zh": "難以想像的",
+   "ex": "Life without phones is inconceivable to teenagers.",
+   "exz": "沒有手機的生活對青少年來說難以想像。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "incongruous",
+   "pos": "adj.",
+   "zh": "不協調的",
+   "ex": "The modern lamp looks incongruous in the old temple.",
+   "exz": "那盞現代燈具在古廟裡顯得很不協調。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inconsequential",
+   "pos": "adj.",
+   "zh": "無關緊要的",
+   "ex": "They argued over an inconsequential matter.",
+   "exz": "他們為了一件無關緊要的事爭吵。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inconspicuous",
+   "pos": "adj.",
+   "zh": "不起眼的",
+   "ex": "The shop has an inconspicuous entrance.",
+   "exz": "那家店的入口很不起眼。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "incorrigible",
+   "pos": "adj.",
+   "zh": "無可救藥的；屢教不改的",
+   "ex": "He is an incorrigible liar.",
+   "exz": "他是個無可救藥的騙子。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "incredulous",
+   "pos": "adj.",
+   "zh": "不敢置信的",
+   "ex": "She gave him an incredulous look.",
+   "exz": "她不敢置信地看著他。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "incriminate",
+   "pos": "v.",
+   "zh": "使受牽連；顯示有罪",
+   "ex": "The fingerprints may incriminate him.",
+   "exz": "那些指紋可能會證明他有罪。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "incubation",
+   "pos": "n.",
+   "zh": "孵化；潛伏期",
+   "ex": "The virus has an incubation period of five days.",
+   "exz": "那種病毒的潛伏期為五天。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "indefatigable",
+   "pos": "adj.",
+   "zh": "不屈不撓的；不知疲倦的",
+   "ex": "She is an indefatigable campaigner for animal rights.",
+   "exz": "她是不屈不撓的動物權倡議者。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "indescribable",
+   "pos": "adj.",
+   "zh": "難以形容的",
+   "ex": "The view from the top was indescribable.",
+   "exz": "山頂的景色美得難以形容。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "indestructible",
+   "pos": "adj.",
+   "zh": "無法摧毀的",
+   "ex": "This toy car is almost indestructible.",
+   "exz": "這台玩具車幾乎摔不壞。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "indeterminate",
+   "pos": "adj.",
+   "zh": "不確定的；模糊的",
+   "ex": "A woman of indeterminate age opened the door.",
+   "exz": "一位看不出年紀的女子開了門。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "indignation",
+   "pos": "n.",
+   "zh": "憤慨；義憤",
+   "ex": "The unfair decision filled him with indignation.",
+   "exz": "那個不公平的決定讓他滿腔憤慨。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "indiscriminate",
+   "pos": "adj.",
+   "zh": "不加區別的；任意的",
+   "ex": "The indiscriminate use of pesticides harms bees.",
+   "exz": "濫用農藥會傷害蜜蜂。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "indisputable",
+   "pos": "adj.",
+   "zh": "無可爭辯的",
+   "ex": "The photo is indisputable proof.",
+   "exz": "那張照片是無可爭辯的證據。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "individualism",
+   "pos": "n.",
+   "zh": "個人主義",
+   "ex": "American culture values individualism.",
+   "exz": "美國文化重視個人主義。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "indoctrinate",
+   "pos": "v.",
+   "zh": "灌輸思想；洗腦",
+   "ex": "The cult tried to indoctrinate its members.",
+   "exz": "那個邪教試圖對成員洗腦。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "industrious",
+   "pos": "adj.",
+   "zh": "勤勞的",
+   "ex": "The industrious ants stored food for winter.",
+   "exz": "勤勞的螞蟻為冬天儲存食物。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "ineffectual",
+   "pos": "adj.",
+   "zh": "無效的；無能的",
+   "ex": "The new policy proved ineffectual.",
+   "exz": "事實證明新政策毫無成效。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inexhaustible",
+   "pos": "adj.",
+   "zh": "用不完的",
+   "ex": "The kids have inexhaustible energy.",
+   "exz": "孩子們有用不完的精力。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inexplicable",
+   "pos": "adj.",
+   "zh": "無法解釋的",
+   "ex": "The lights went out for some inexplicable reason.",
+   "exz": "燈光莫名其妙地熄了。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "infatuation",
+   "pos": "n.",
+   "zh": "迷戀",
+   "ex": "His infatuation with the singer lasted a year.",
+   "exz": "他對那位歌手的迷戀持續了一年。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "infiltrate",
+   "pos": "v.",
+   "zh": "滲透；潛入",
+   "ex": "The agent managed to infiltrate the gang.",
+   "exz": "那名探員成功潛入幫派。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "infinitesimal",
+   "pos": "adj.",
+   "zh": "極微小的",
+   "ex": "The risk is infinitesimal.",
+   "exz": "風險微乎其微。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inflammable",
+   "pos": "adj.",
+   "zh": "易燃的",
+   "ex": "Gasoline is highly inflammable.",
+   "exz": "汽油非常易燃。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inflammation",
+   "pos": "n.",
+   "zh": "發炎",
+   "ex": "Ice can reduce the inflammation.",
+   "exz": "冰敷可以減輕發炎。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inflammatory",
+   "pos": "adj.",
+   "zh": "煽動性的；發炎的",
+   "ex": "The politician made an inflammatory speech.",
+   "exz": "那位政客發表了煽動性的演說。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "infraction",
+   "pos": "n.",
+   "zh": "違規；違法",
+   "ex": "Parking here is a minor infraction.",
+   "exz": "在這裡停車是輕微違規。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "infuriating",
+   "pos": "adj.",
+   "zh": "令人火大的",
+   "ex": "The slow website is infuriating.",
+   "exz": "那個很慢的網站令人火大。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "ingratiate",
+   "pos": "v.",
+   "zh": "討好；巴結",
+   "ex": "He tried to ingratiate himself with the boss.",
+   "exz": "他試圖巴結老闆。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inheritance",
+   "pos": "n.",
+   "zh": "遺產；繼承",
+   "ex": "She spent her inheritance on a small farm.",
+   "exz": "她用遺產買了一座小農場。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inhospitable",
+   "pos": "adj.",
+   "zh": "不適合居住的；不友善的",
+   "ex": "Antarctica is an inhospitable place.",
+   "exz": "南極是個不適合居住的地方。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "initiation",
+   "pos": "n.",
+   "zh": "入會儀式；開始",
+   "ex": "New members go through an initiation.",
+   "exz": "新成員要通過入會儀式。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inoculation",
+   "pos": "n.",
+   "zh": "預防接種",
+   "ex": "You need an inoculation before the trip.",
+   "exz": "你出國前需要打預防針。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inquisitive",
+   "pos": "adj.",
+   "zh": "好奇的；愛追問的",
+   "ex": "The inquisitive child kept asking why.",
+   "exz": "那個好奇的孩子一直問為什麼。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "insatiable",
+   "pos": "adj.",
+   "zh": "無法滿足的",
+   "ex": "He has an insatiable appetite for books.",
+   "exz": "他對書的渴求永無止境。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "inscription",
+   "pos": "n.",
+   "zh": "銘文；題詞",
+   "ex": "The inscription on the ring says \"forever\".",
+   "exz": "戒指上的刻字寫著「永遠」。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "insecticide",
+   "pos": "n.",
+   "zh": "殺蟲劑",
+   "ex": "The farmer sprayed insecticide on the crops.",
+   "exz": "農夫在作物上噴灑殺蟲劑。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "insensitive",
+   "pos": "adj.",
+   "zh": "不體貼的；遲鈍的",
+   "ex": "It was insensitive to joke about his illness.",
+   "exz": "拿他的病開玩笑很不體貼。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "insinuation",
+   "pos": "n.",
+   "zh": "影射；暗示",
+   "ex": "She was hurt by his insinuation that she cheated.",
+   "exz": "他影射她作弊，讓她很受傷。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "insolvency",
+   "pos": "n.",
+   "zh": "無力償債",
+   "ex": "The firm is close to insolvency.",
+   "exz": "那間公司快要無力償債了。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "instantaneous",
+   "pos": "adj.",
+   "zh": "瞬間的；即刻的",
+   "ex": "The effect of the medicine was instantaneous.",
+   "exz": "那種藥立刻見效。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "instigator",
+   "pos": "n.",
+   "zh": "煽動者；主謀",
+   "ex": "Police arrested the instigator of the riot.",
+   "exz": "警方逮捕了暴動的主謀。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "insubordinate",
+   "pos": "adj.",
+   "zh": "不服從的",
+   "ex": "The soldier was punished for being insubordinate.",
+   "exz": "那名士兵因不服從命令受罰。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "insufferable",
+   "pos": "adj.",
+   "zh": "令人難以忍受的",
+   "ex": "The heat in August is insufferable.",
+   "exz": "八月的酷熱讓人難以忍受。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "insurmountable",
+   "pos": "adj.",
+   "zh": "無法克服的",
+   "ex": "The problem is difficult but not insurmountable.",
+   "exz": "這個問題困難，但並非無法克服。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "insurrection",
+   "pos": "n.",
+   "zh": "叛亂；起義",
+   "ex": "The army quickly put down the insurrection.",
+   "exz": "軍隊迅速平定了叛亂。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "intangible",
+   "pos": "adj.",
+   "zh": "無形的",
+   "ex": "Trust is an intangible asset.",
+   "exz": "信任是無形的資產。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "interchangeable",
+   "pos": "adj.",
+   "zh": "可互換的",
+   "ex": "The two parts are interchangeable.",
+   "exz": "這兩個零件可以互換。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "intermediary",
+   "pos": "n.",
+   "zh": "中間人；調解人",
+   "ex": "A lawyer acted as an intermediary.",
+   "exz": "由一位律師擔任中間人。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "interminable",
+   "pos": "adj.",
+   "zh": "冗長的；沒完沒了的",
+   "ex": "We sat through an interminable meeting.",
+   "exz": "我們熬過了一場沒完沒了的會議。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "intermission",
+   "pos": "n.",
+   "zh": "中場休息",
+   "ex": "We bought drinks during the intermission.",
+   "exz": "我們在中場休息時買了飲料。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "intermittent",
+   "pos": "adj.",
+   "zh": "斷斷續續的",
+   "ex": "Expect intermittent rain this afternoon.",
+   "exz": "今天下午會有斷斷續續的雨。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "interrogate",
+   "pos": "v.",
+   "zh": "審問；盤問",
+   "ex": "Detectives will interrogate the suspect tonight.",
+   "exz": "警探今晚會審問嫌犯。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "interrogation",
+   "pos": "n.",
+   "zh": "審問",
+   "ex": "He confessed after a long interrogation.",
+   "exz": "經過長時間審問後，他招認了。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "intolerable",
+   "pos": "adj.",
+   "zh": "無法忍受的",
+   "ex": "The smell was intolerable.",
+   "exz": "那股臭味令人無法忍受。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "intoxicated",
+   "pos": "adj.",
+   "zh": "喝醉的",
+   "ex": "The driver was clearly intoxicated.",
+   "exz": "那名駕駛顯然喝醉了。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "intransigent",
+   "pos": "adj.",
+   "zh": "不妥協的；頑固的",
+   "ex": "The union remained intransigent about pay.",
+   "exz": "工會在薪資問題上毫不妥協。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "introspection",
+   "pos": "n.",
+   "zh": "內省；自我反省",
+   "ex": "Writing a diary encourages introspection.",
+   "exz": "寫日記有助於自我反省。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "introverted",
+   "pos": "adj.",
+   "zh": "內向的",
+   "ex": "The introverted boy prefers reading to parties.",
+   "exz": "那個內向的男孩喜歡看書勝過參加派對。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "invigorating",
+   "pos": "adj.",
+   "zh": "使人神清氣爽的",
+   "ex": "A cold shower can be invigorating.",
+   "exz": "洗冷水澡能讓人神清氣爽。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "invincible",
+   "pos": "adj.",
+   "zh": "無敵的",
+   "ex": "The young champion felt invincible.",
+   "exz": "那位年輕冠軍覺得自己所向無敵。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "irreconcilable",
+   "pos": "adj.",
+   "zh": "無法調和的",
+   "ex": "They divorced because of irreconcilable differences.",
+   "exz": "他們因無法調和的歧異而離婚。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "irreplaceable",
+   "pos": "adj.",
+   "zh": "無可取代的",
+   "ex": "These family photos are irreplaceable.",
+   "exz": "這些家庭照片無可取代。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "irresistible",
+   "pos": "adj.",
+   "zh": "難以抗拒的",
+   "ex": "The smell of fresh bread is irresistible.",
+   "exz": "剛出爐麵包的香味令人難以抗拒。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "irrevocable",
+   "pos": "adj.",
+   "zh": "不可撤回的",
+   "ex": "Once signed, the decision is irrevocable.",
+   "exz": "一旦簽署，這項決定就無法撤回。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "jeopardize",
+   "pos": "v.",
+   "zh": "危及",
+   "ex": "One mistake could jeopardize the whole project.",
+   "exz": "一個錯誤就可能危及整個計畫。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "jurisdiction",
+   "pos": "n.",
+   "zh": "管轄權",
+   "ex": "The case is outside the court's jurisdiction.",
+   "exz": "這個案件不在該法院的管轄範圍內。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "juxtaposition",
+   "pos": "n.",
+   "zh": "並列；並置",
+   "ex": "The photo is a juxtaposition of old and new.",
+   "exz": "這張照片把新與舊並列在一起。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "kaleidoscope",
+   "pos": "n.",
+   "zh": "萬花筒",
+   "ex": "The market is a kaleidoscope of colors.",
+   "exz": "那座市場像萬花筒般色彩繽紛。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "lackadaisical",
+   "pos": "adj.",
+   "zh": "懶散的；無精打采的",
+   "ex": "His lackadaisical attitude annoyed the coach.",
+   "exz": "他懶散的態度惹惱了教練。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "legitimacy",
+   "pos": "n.",
+   "zh": "合法性；正當性",
+   "ex": "Many people questioned the king's legitimacy.",
+   "exz": "許多人質疑國王的正統性。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "loquacious",
+   "pos": "adj.",
+   "zh": "話多的",
+   "ex": "The loquacious barber never stops talking.",
+   "exz": "那位話多的理髮師從不停嘴。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "magnanimous",
+   "pos": "adj.",
+   "zh": "寬宏大量的",
+   "ex": "She was magnanimous in victory.",
+   "exz": "她獲勝後展現寬宏大量。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "maladjusted",
+   "pos": "adj.",
+   "zh": "適應不良的",
+   "ex": "The school helps maladjusted teenagers.",
+   "exz": "那所學校幫助適應不良的青少年。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "malevolent",
+   "pos": "adj.",
+   "zh": "惡毒的；懷有惡意的",
+   "ex": "The witch gave a malevolent smile.",
+   "exz": "女巫露出惡毒的微笑。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "malfunction",
+   "pos": "n.",
+   "zh": "故障",
+   "ex": "A computer malfunction delayed the train.",
+   "exz": "電腦故障導致火車誤點。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "malnutrition",
+   "pos": "n.",
+   "zh": "營養不良",
+   "ex": "Many children in the camp suffer from malnutrition.",
+   "exz": "營區裡許多孩子營養不良。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "manifestation",
+   "pos": "n.",
+   "zh": "表現；顯現",
+   "ex": "Crying is a manifestation of grief.",
+   "exz": "哭泣是悲傷的表現。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "marginalize",
+   "pos": "v.",
+   "zh": "使邊緣化",
+   "ex": "The policy may marginalize poor students.",
+   "exz": "那項政策可能會讓貧困學生被邊緣化。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "materialistic",
+   "pos": "adj.",
+   "zh": "物質主義的；拜金的",
+   "ex": "He thinks society is too materialistic.",
+   "exz": "他認為社會太過拜金。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "mercantile",
+   "pos": "adj.",
+   "zh": "商業的；貿易的",
+   "ex": "Venice was once a great mercantile city.",
+   "exz": "威尼斯曾是偉大的商業城市。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "mesmerizing",
+   "pos": "adj.",
+   "zh": "令人著迷的",
+   "ex": "The dancer's movements were mesmerizing.",
+   "exz": "那位舞者的動作令人著迷。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "metabolism",
+   "pos": "n.",
+   "zh": "新陳代謝",
+   "ex": "Exercise speeds up your metabolism.",
+   "exz": "運動能加快新陳代謝。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "metamorphosis",
+   "pos": "n.",
+   "zh": "蛻變；變態（昆蟲）",
+   "ex": "A caterpillar goes through metamorphosis.",
+   "exz": "毛毛蟲會經歷蛻變。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "metaphorical",
+   "pos": "adj.",
+   "zh": "比喻的",
+   "ex": "The poem uses metaphorical language.",
+   "exz": "那首詩使用比喻的語言。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "meticulous",
+   "pos": "adj.",
+   "zh": "一絲不苟的",
+   "ex": "He keeps meticulous records of his spending.",
+   "exz": "他一絲不苟地記錄支出。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "microscopic",
+   "pos": "adj.",
+   "zh": "極微小的；顯微的",
+   "ex": "The water is full of microscopic creatures.",
+   "exz": "水中充滿極微小的生物。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "misanthrope",
+   "pos": "n.",
+   "zh": "厭世者；討厭人類的人",
+   "ex": "The old misanthrope lives alone on the hill.",
+   "exz": "那個討厭人群的老人獨自住在山丘上。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "misconception",
+   "pos": "n.",
+   "zh": "錯誤觀念",
+   "ex": "It is a misconception that bats are blind.",
+   "exz": "蝙蝠看不見是錯誤的觀念。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "misdemeanor",
+   "pos": "n.",
+   "zh": "輕罪",
+   "ex": "Stealing a snack is a misdemeanor.",
+   "exz": "偷零食屬於輕罪。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "misinterpret",
+   "pos": "v.",
+   "zh": "誤解",
+   "ex": "Please do not misinterpret my silence.",
+   "exz": "請不要誤解我的沉默。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "monopolize",
+   "pos": "v.",
+   "zh": "壟斷；獨占",
+   "ex": "He tends to monopolize the conversation.",
+   "exz": "他老是獨占話題。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "monotonous",
+   "pos": "adj.",
+   "zh": "單調乏味的",
+   "ex": "The work is easy but monotonous.",
+   "exz": "這份工作簡單但單調乏味。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "monumental",
+   "pos": "adj.",
+   "zh": "巨大的；不朽的",
+   "ex": "Building the dam was a monumental task.",
+   "exz": "興建那座水壩是項浩大的工程。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "multifaceted",
+   "pos": "adj.",
+   "zh": "多面向的",
+   "ex": "Climate change is a multifaceted problem.",
+   "exz": "氣候變遷是個多面向的問題。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "multilateral",
+   "pos": "adj.",
+   "zh": "多邊的；多國的",
+   "ex": "The nations signed a multilateral agreement.",
+   "exz": "那些國家簽署了多邊協議。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "multiplicity",
+   "pos": "n.",
+   "zh": "多樣性；眾多",
+   "ex": "The report lists a multiplicity of causes.",
+   "exz": "那份報告列出了眾多原因。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "naturalization",
+   "pos": "n.",
+   "zh": "歸化（入籍）",
+   "ex": "He applied for naturalization last year.",
+   "exz": "他去年申請歸化入籍。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "negligence",
+   "pos": "n.",
+   "zh": "疏忽；過失",
+   "ex": "The accident was caused by negligence.",
+   "exz": "那場意外是疏忽造成的。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "negligible",
+   "pos": "adj.",
+   "zh": "微不足道的",
+   "ex": "The difference in price is negligible.",
+   "exz": "價差微不足道。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "nonchalant",
+   "pos": "adj.",
+   "zh": "若無其事的；漠不關心的",
+   "ex": "He tried to look nonchalant after falling.",
+   "exz": "他跌倒後努力裝作若無其事。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "nonconformist",
+   "pos": "n.",
+   "zh": "不墨守成規的人",
+   "ex": "The artist was a lifelong nonconformist.",
+   "exz": "那位藝術家一生都不墨守成規。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "nondescript",
+   "pos": "adj.",
+   "zh": "平凡無奇的",
+   "ex": "They live in a nondescript gray building.",
+   "exz": "他們住在一棟毫無特色的灰色建築裡。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "obliterate",
+   "pos": "v.",
+   "zh": "徹底摧毀；抹去",
+   "ex": "The bomb could obliterate the entire town.",
+   "exz": "那顆炸彈可能徹底摧毀整座城鎮。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "obstruction",
+   "pos": "n.",
+   "zh": "阻礙；阻塞",
+   "ex": "A fallen tree caused an obstruction on the road.",
+   "exz": "倒下的樹木造成道路阻塞。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "omnipotent",
+   "pos": "adj.",
+   "zh": "全能的",
+   "ex": "The ancient people believed in omnipotent gods.",
+   "exz": "古人相信全能的神。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "omnipresent",
+   "pos": "adj.",
+   "zh": "無所不在的",
+   "ex": "Cameras are omnipresent in the city.",
+   "exz": "這座城市到處都是攝影機。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "opinionated",
+   "pos": "adj.",
+   "zh": "固執己見的",
+   "ex": "My opinionated uncle argues with everyone.",
+   "exz": "我那固執己見的叔叔跟誰都要爭辯。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "opportunistic",
+   "pos": "adj.",
+   "zh": "投機的",
+   "ex": "The opportunistic thief took the open bag.",
+   "exz": "那個見機行事的小偷拿走了打開的包包。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "optimization",
+   "pos": "n.",
+   "zh": "最佳化",
+   "ex": "The app needs optimization to run faster.",
+   "exz": "這個應用程式需要最佳化才能跑得更快。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "orchestrate",
+   "pos": "v.",
+   "zh": "精心策劃；編配管弦樂",
+   "ex": "He helped orchestrate the surprise party.",
+   "exz": "他幫忙精心策劃了驚喜派對。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "ostentatious",
+   "pos": "adj.",
+   "zh": "炫耀的；鋪張的",
+   "ex": "His ostentatious gold car draws attention.",
+   "exz": "他那輛炫富的金色車子很引人注目。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "overbearing",
+   "pos": "adj.",
+   "zh": "專橫的；盛氣凌人的",
+   "ex": "Her overbearing boss never listens.",
+   "exz": "她專橫的老闆從不聽別人說話。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "overshadow",
+   "pos": "v.",
+   "zh": "使黯然失色；蒙上陰影",
+   "ex": "Do not let one mistake overshadow your success.",
+   "exz": "別讓一個錯誤掩蓋了你的成功。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "overwhelming",
+   "pos": "adj.",
+   "zh": "壓倒性的；難以承受的",
+   "ex": "She won by an overwhelming majority.",
+   "exz": "她以壓倒性的多數獲勝。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "painstaking",
+   "pos": "adj.",
+   "zh": "煞費苦心的；費力的",
+   "ex": "Restoring the painting was painstaking work.",
+   "exz": "修復那幅畫是件費心費力的工作。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "paradoxical",
+   "pos": "adj.",
+   "zh": "自相矛盾的",
+   "ex": "It is paradoxical that saving money can cost more.",
+   "exz": "省錢反而花更多，真是矛盾。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "parsimonious",
+   "pos": "adj.",
+   "zh": "吝嗇的",
+   "ex": "The parsimonious man never leaves a tip.",
+   "exz": "那個吝嗇的男人從不給小費。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "patronizing",
+   "pos": "adj.",
+   "zh": "擺出高人一等態度的",
+   "ex": "I dislike his patronizing tone.",
+   "exz": "我不喜歡他那種高人一等的語氣。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "peculiarity",
+   "pos": "n.",
+   "zh": "特點；怪異之處",
+   "ex": "Every village has its own peculiarity.",
+   "exz": "每個村莊都有自己的特點。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "perfunctory",
+   "pos": "adj.",
+   "zh": "敷衍的",
+   "ex": "The guard gave my bag a perfunctory check.",
+   "exz": "警衛敷衍地檢查了我的包包。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "peripheral",
+   "pos": "adj.",
+   "zh": "周邊的；次要的",
+   "ex": "These are only peripheral issues.",
+   "exz": "這些只是次要的問題。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "perpetrator",
+   "pos": "n.",
+   "zh": "加害者；犯罪者",
+   "ex": "The perpetrator was caught on camera.",
+   "exz": "犯案者被攝影機拍到了。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "perpetuate",
+   "pos": "v.",
+   "zh": "使持續；使長存",
+   "ex": "Such jokes perpetuate old stereotypes.",
+   "exz": "這類笑話讓舊有的刻板印象持續下去。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "perplexing",
+   "pos": "adj.",
+   "zh": "令人費解的",
+   "ex": "The crime was a perplexing case.",
+   "exz": "那起犯罪是件令人費解的案子。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "perseverance",
+   "pos": "n.",
+   "zh": "毅力；堅持不懈",
+   "ex": "Learning a language takes perseverance.",
+   "exz": "學語言需要毅力。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "perspiration",
+   "pos": "n.",
+   "zh": "汗水；流汗",
+   "ex": "Perspiration ran down his face.",
+   "exz": "汗水從他臉上流下來。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "pharmaceutical",
+   "pos": "adj.",
+   "zh": "製藥的",
+   "ex": "She works for a pharmaceutical company.",
+   "exz": "她在一家製藥公司工作。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "phenomenal",
+   "pos": "adj.",
+   "zh": "非凡的；驚人的",
+   "ex": "The book was a phenomenal success.",
+   "exz": "那本書獲得了驚人的成功。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "philanthropist",
+   "pos": "n.",
+   "zh": "慈善家",
+   "ex": "The philanthropist gave millions to hospitals.",
+   "exz": "那位慈善家捐了數百萬給醫院。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "philanthropy",
+   "pos": "n.",
+   "zh": "慈善事業",
+   "ex": "He turned to philanthropy after he retired.",
+   "exz": "他退休後投入慈善事業。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "photosynthesis",
+   "pos": "n.",
+   "zh": "光合作用",
+   "ex": "Plants make food through photosynthesis.",
+   "exz": "植物透過光合作用製造養分。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "physiological",
+   "pos": "adj.",
+   "zh": "生理的",
+   "ex": "Hunger is a physiological need.",
+   "exz": "飢餓是一種生理需求。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "picturesque",
+   "pos": "adj.",
+   "zh": "風景如畫的",
+   "ex": "We stayed in a picturesque fishing village.",
+   "exz": "我們住在一座風景如畫的漁村。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "plagiarism",
+   "pos": "n.",
+   "zh": "抄襲；剽竊",
+   "ex": "The student failed because of plagiarism.",
+   "exz": "那個學生因抄襲而不及格。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "polarization",
+   "pos": "n.",
+   "zh": "兩極化",
+   "ex": "Social media increases political polarization.",
+   "exz": "社群媒體加劇了政治上的兩極化。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "posthumous",
+   "pos": "adj.",
+   "zh": "死後的；身後的",
+   "ex": "The soldier received a posthumous medal.",
+   "exz": "那名士兵獲追贈勳章。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "practicality",
+   "pos": "n.",
+   "zh": "實用性",
+   "ex": "I doubt the practicality of this plan.",
+   "exz": "我懷疑這個計畫的實用性。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "precarious",
+   "pos": "adj.",
+   "zh": "不穩的；危險的",
+   "ex": "The ladder was in a precarious position.",
+   "exz": "那把梯子放得搖搖欲墜。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "precipitate",
+   "pos": "v.",
+   "zh": "促成；使突然發生",
+   "ex": "The scandal may precipitate his resignation.",
+   "exz": "那件醜聞可能促使他辭職。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "precipitation",
+   "pos": "n.",
+   "zh": "降水量；降雨",
+   "ex": "The desert gets little precipitation.",
+   "exz": "沙漠的降雨量很少。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "precocious",
+   "pos": "adj.",
+   "zh": "早熟的；資優早慧的",
+   "ex": "The precocious girl could read at three.",
+   "exz": "那個早慧的女孩三歲就會閱讀。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "predicament",
+   "pos": "n.",
+   "zh": "困境",
+   "ex": "Losing his wallet put him in a predicament.",
+   "exz": "弄丟錢包讓他陷入困境。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "predisposition",
+   "pos": "n.",
+   "zh": "傾向；易患病的體質",
+   "ex": "She has a predisposition to allergies.",
+   "exz": "她是容易過敏的體質。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "predominant",
+   "pos": "adj.",
+   "zh": "主要的；占優勢的",
+   "ex": "Green is the predominant color in the painting.",
+   "exz": "綠色是那幅畫的主要顏色。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "premeditated",
+   "pos": "adj.",
+   "zh": "預謀的",
+   "ex": "The attack was premeditated.",
+   "exz": "那次攻擊是預謀的。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "preoccupied",
+   "pos": "adj.",
+   "zh": "心事重重的；全神貫注的",
+   "ex": "He seemed preoccupied during dinner.",
+   "exz": "他吃晚餐時似乎心事重重。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "preposterous",
+   "pos": "adj.",
+   "zh": "荒謬的",
+   "ex": "The idea that the moon is cheese is preposterous.",
+   "exz": "月亮是起司做的這種想法很荒謬。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "prerequisite",
+   "pos": "n.",
+   "zh": "先決條件；先修科目",
+   "ex": "English is a prerequisite for this job.",
+   "exz": "會英文是這份工作的先決條件。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "prestigious",
+   "pos": "adj.",
+   "zh": "有聲望的",
+   "ex": "She studies at a prestigious university.",
+   "exz": "她就讀一所有聲望的大學。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "presumptuous",
+   "pos": "adj.",
+   "zh": "自以為是的；冒昧的",
+   "ex": "It would be presumptuous to answer for her.",
+   "exz": "替她回答就太自以為是了。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "pretentious",
+   "pos": "adj.",
+   "zh": "做作的；自命不凡的",
+   "ex": "The café is expensive and pretentious.",
+   "exz": "那間咖啡廳又貴又做作。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "procrastinate",
+   "pos": "v.",
+   "zh": "拖延",
+   "ex": "Do not procrastinate until the last night.",
+   "exz": "不要拖延到最後一晚。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "procrastination",
+   "pos": "n.",
+   "zh": "拖延",
+   "ex": "Procrastination is my worst habit.",
+   "exz": "拖延是我最糟的習慣。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "prodigious",
+   "pos": "adj.",
+   "zh": "驚人的；巨大的",
+   "ex": "He has a prodigious memory.",
+   "exz": "他有驚人的記憶力。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "proliferation",
+   "pos": "n.",
+   "zh": "激增；擴散",
+   "ex": "The proliferation of scooters causes traffic problems.",
+   "exz": "機車激增造成交通問題。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "propensity",
+   "pos": "n.",
+   "zh": "傾向；癖好",
+   "ex": "He has a propensity to exaggerate.",
+   "exz": "他有愛誇大的傾向。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "proposition",
+   "pos": "n.",
+   "zh": "提議；主張",
+   "ex": "His business proposition sounds interesting.",
+   "exz": "他的商業提議聽起來很有意思。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "proprietor",
+   "pos": "n.",
+   "zh": "業主；老闆",
+   "ex": "The proprietor of the inn greeted us.",
+   "exz": "旅店老闆出來迎接我們。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "protagonist",
+   "pos": "n.",
+   "zh": "主角",
+   "ex": "The protagonist of the story is a young witch.",
+   "exz": "故事的主角是個年輕女巫。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "provocation",
+   "pos": "n.",
+   "zh": "挑釁；刺激",
+   "ex": "The dog attacked without provocation.",
+   "exz": "那隻狗在沒有挑釁的情況下攻擊人。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "provocative",
+   "pos": "adj.",
+   "zh": "挑釁的；引發討論的",
+   "ex": "The writer asked a provocative question.",
+   "exz": "那位作家提出了引人深思的問題。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "punctuality",
+   "pos": "n.",
+   "zh": "守時",
+   "ex": "Japanese trains are known for their punctuality.",
+   "exz": "日本的火車以準時聞名。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "punctuation",
+   "pos": "n.",
+   "zh": "標點符號",
+   "ex": "Check your punctuation before you hand it in.",
+   "exz": "交出去之前檢查一下標點符號。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "quarantine",
+   "pos": "n.",
+   "zh": "隔離檢疫",
+   "ex": "The dog spent two weeks in quarantine.",
+   "exz": "那隻狗隔離檢疫了兩週。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "ramification",
+   "pos": "n.",
+   "zh": "後果；影響",
+   "ex": "Think about every ramification of your choice.",
+   "exz": "想想你的選擇會帶來的每個後果。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "rationalize",
+   "pos": "v.",
+   "zh": "為…找藉口；使合理化",
+   "ex": "He tried to rationalize his bad behavior.",
+   "exz": "他試圖合理化自己的不良行為。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "rebellious",
+   "pos": "adj.",
+   "zh": "叛逆的",
+   "ex": "She was a rebellious teenager.",
+   "exz": "她曾是個叛逆的少女。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "reciprocal",
+   "pos": "adj.",
+   "zh": "互惠的；相互的",
+   "ex": "The two countries have a reciprocal agreement.",
+   "exz": "那兩國有互惠協議。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "reciprocate",
+   "pos": "v.",
+   "zh": "回報；報答",
+   "ex": "She helped me, and I want to reciprocate.",
+   "exz": "她幫了我，我想回報她。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "reconciliation",
+   "pos": "n.",
+   "zh": "和解；調解",
+   "ex": "The brothers hugged after their reconciliation.",
+   "exz": "兄弟倆和解後互相擁抱。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "reconnaissance",
+   "pos": "n.",
+   "zh": "偵察",
+   "ex": "The drone was sent on a reconnaissance mission.",
+   "exz": "那架無人機被派去執行偵察任務。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "rectangular",
+   "pos": "adj.",
+   "zh": "長方形的",
+   "ex": "They sat around a rectangular table.",
+   "exz": "他們圍坐在一張長方形桌子旁。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "recuperate",
+   "pos": "v.",
+   "zh": "康復；休養",
+   "ex": "He needs a week to recuperate from surgery.",
+   "exz": "他手術後需要一週休養。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "regurgitate",
+   "pos": "v.",
+   "zh": "反芻；照本宣科",
+   "ex": "Do not just regurgitate facts in your essay.",
+   "exz": "不要在文章裡只是照搬事實。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "reimbursement",
+   "pos": "n.",
+   "zh": "報帳；償還",
+   "ex": "Send in your receipts for reimbursement.",
+   "exz": "請交出收據以便報銷。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "reinforcement",
+   "pos": "n.",
+   "zh": "加強；增援",
+   "ex": "The old bridge needs reinforcement.",
+   "exz": "那座老橋需要補強。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "rejuvenate",
+   "pos": "v.",
+   "zh": "使恢復活力",
+   "ex": "A weekend in the mountains will rejuvenate you.",
+   "exz": "在山上度過週末會讓你恢復活力。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "remuneration",
+   "pos": "n.",
+   "zh": "報酬；酬勞",
+   "ex": "She received no remuneration for the work.",
+   "exz": "她做那份工作沒有得到任何報酬。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "repercussion",
+   "pos": "n.",
+   "zh": "（負面的）影響；後果",
+   "ex": "The strike had a serious repercussion on trade.",
+   "exz": "那場罷工對貿易造成嚴重影響。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "reprehensible",
+   "pos": "adj.",
+   "zh": "應受譴責的",
+   "ex": "Hurting animals is reprehensible.",
+   "exz": "傷害動物應受譴責。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "resilience",
+   "pos": "n.",
+   "zh": "韌性；復原力",
+   "ex": "The town showed great resilience after the quake.",
+   "exz": "那座城鎮在地震後展現強大的韌性。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "resourceful",
+   "pos": "adj.",
+   "zh": "足智多謀的",
+   "ex": "The resourceful girl made a tent out of old sheets.",
+   "exz": "那個機智的女孩用舊床單做了帳篷。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "resplendent",
+   "pos": "adj.",
+   "zh": "燦爛奪目的",
+   "ex": "The bride was resplendent in white.",
+   "exz": "新娘一身白紗，光彩照人。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "resuscitate",
+   "pos": "v.",
+   "zh": "使甦醒；復甦",
+   "ex": "Doctors tried to resuscitate the swimmer.",
+   "exz": "醫生試圖救醒那名泳客。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "retaliation",
+   "pos": "n.",
+   "zh": "報復",
+   "ex": "The attack was in retaliation for the bombing.",
+   "exz": "那次攻擊是對轟炸的報復。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "retribution",
+   "pos": "n.",
+   "zh": "懲罰；報應",
+   "ex": "The villagers feared divine retribution.",
+   "exz": "村民害怕天譴。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "retrospect",
+   "pos": "n.",
+   "zh": "回顧",
+   "ex": "In retrospect, I should have studied harder.",
+   "exz": "回想起來，我當初應該更用功。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "revitalize",
+   "pos": "v.",
+   "zh": "使復甦；使恢復生機",
+   "ex": "The new market will revitalize the old town.",
+   "exz": "新市場將使老城區恢復生機。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "rudimentary",
+   "pos": "adj.",
+   "zh": "基本的；粗淺的",
+   "ex": "I have only a rudimentary knowledge of French.",
+   "exz": "我對法文只有粗淺的認識。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "scandalous",
+   "pos": "adj.",
+   "zh": "可恥的；引起公憤的",
+   "ex": "It is scandalous to waste so much food.",
+   "exz": "浪費這麼多食物真是可恥。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "schizophrenia",
+   "pos": "n.",
+   "zh": "思覺失調症",
+   "ex": "Doctors can treat schizophrenia with medicine.",
+   "exz": "醫生可以用藥物治療思覺失調症。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "scrupulous",
+   "pos": "adj.",
+   "zh": "嚴謹的；正直的",
+   "ex": "He is scrupulous about paying his taxes.",
+   "exz": "他繳稅一絲不苟。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "sensational",
+   "pos": "adj.",
+   "zh": "轟動的；聳動的",
+   "ex": "The magazine prints sensational stories.",
+   "exz": "那本雜誌刊登聳動的故事。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "simultaneously",
+   "pos": "adv.",
+   "zh": "同時地",
+   "ex": "The two runners finished simultaneously.",
+   "exz": "兩位跑者同時抵達終點。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "socioeconomic",
+   "pos": "adj.",
+   "zh": "社會經濟的",
+   "ex": "Students come from different socioeconomic backgrounds.",
+   "exz": "學生來自不同的社會經濟背景。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "specification",
+   "pos": "n.",
+   "zh": "規格；詳細說明",
+   "ex": "The engine meets every specification.",
+   "exz": "那具引擎符合每項規格。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "speculation",
+   "pos": "n.",
+   "zh": "推測；投機",
+   "ex": "There is speculation that he will resign.",
+   "exz": "有人猜測他會辭職。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "stagnation",
+   "pos": "n.",
+   "zh": "停滯；蕭條",
+   "ex": "The country faced years of economic stagnation.",
+   "exz": "那個國家面臨多年的經濟停滯。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "standardize",
+   "pos": "v.",
+   "zh": "使標準化",
+   "ex": "The schools decided to standardize the tests.",
+   "exz": "各校決定統一考試標準。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "stipulation",
+   "pos": "n.",
+   "zh": "規定；約定條件",
+   "ex": "The contract has one important stipulation.",
+   "exz": "合約裡有一項重要的規定。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "subconscious",
+   "pos": "adj.",
+   "zh": "潛意識的",
+   "ex": "Biting his nails is a subconscious habit.",
+   "exz": "咬指甲是他潛意識的習慣。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "subservient",
+   "pos": "adj.",
+   "zh": "卑躬屈膝的；順從的",
+   "ex": "He refuses to be subservient to anyone.",
+   "exz": "他拒絕對任何人卑躬屈膝。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "substantiate",
+   "pos": "v.",
+   "zh": "證實",
+   "ex": "Can you substantiate your claim with evidence?",
+   "exz": "你能拿出證據證實你的說法嗎？",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "subterranean",
+   "pos": "adj.",
+   "zh": "地下的",
+   "ex": "The city has a subterranean river.",
+   "exz": "那座城市有一條地下河。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "supernatural",
+   "pos": "adj.",
+   "zh": "超自然的",
+   "ex": "My grandmother believes in supernatural powers.",
+   "exz": "我奶奶相信超自然力量。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "supplementary",
+   "pos": "adj.",
+   "zh": "補充的",
+   "ex": "The teacher gave us supplementary exercises.",
+   "exz": "老師給了我們補充練習。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "surreptitious",
+   "pos": "adj.",
+   "zh": "偷偷摸摸的",
+   "ex": "He took a surreptitious look at his phone.",
+   "exz": "他偷偷看了一眼手機。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "susceptible",
+   "pos": "adj.",
+   "zh": "易受影響的；易感染的",
+   "ex": "Babies are susceptible to colds.",
+   "exz": "嬰兒容易感冒。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "synchronize",
+   "pos": "v.",
+   "zh": "使同步",
+   "ex": "Let us synchronize our watches.",
+   "exz": "我們來對錶吧。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "temperamental",
+   "pos": "adj.",
+   "zh": "喜怒無常的",
+   "ex": "The old engine is temperamental.",
+   "exz": "那具老引擎時好時壞，很難捉摸。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "therapeutic",
+   "pos": "adj.",
+   "zh": "治療的；有療效的",
+   "ex": "Gardening can be therapeutic.",
+   "exz": "園藝活動有療癒效果。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "thoroughfare",
+   "pos": "n.",
+   "zh": "大道；主要街道",
+   "ex": "The shop is on a busy thoroughfare.",
+   "exz": "那家店位在繁忙的大街上。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "transcendent",
+   "pos": "adj.",
+   "zh": "卓越的；超凡的",
+   "ex": "The choir's singing was transcendent.",
+   "exz": "那個合唱團的歌聲超凡脫俗。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "translucent",
+   "pos": "adj.",
+   "zh": "半透明的",
+   "ex": "The jellyfish has a translucent body.",
+   "exz": "水母的身體是半透明的。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "treacherous",
+   "pos": "adj.",
+   "zh": "危險的；背叛的",
+   "ex": "The icy road was treacherous.",
+   "exz": "結冰的道路十分危險。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "trepidation",
+   "pos": "n.",
+   "zh": "恐懼；忐忑",
+   "ex": "He knocked on the door with trepidation.",
+   "exz": "他忐忑不安地敲門。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "tumultuous",
+   "pos": "adj.",
+   "zh": "騷動的；動盪的",
+   "ex": "The country went through a tumultuous decade.",
+   "exz": "那個國家經歷了動盪的十年。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "ubiquitous",
+   "pos": "adj.",
+   "zh": "無所不在的",
+   "ex": "Convenience stores are ubiquitous in Taiwan.",
+   "exz": "便利商店在台灣無所不在。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "unanimously",
+   "pos": "adv.",
+   "zh": "全體一致地",
+   "ex": "The plan was unanimously approved.",
+   "exz": "那項計畫獲得全體一致通過。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "unassuming",
+   "pos": "adj.",
+   "zh": "謙遜的；不張揚的",
+   "ex": "The famous scientist is quiet and unassuming.",
+   "exz": "那位知名科學家安靜又謙遜。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "uncompromising",
+   "pos": "adj.",
+   "zh": "不妥協的",
+   "ex": "She is an uncompromising defender of justice.",
+   "exz": "她是毫不妥協的正義捍衛者。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "unequivocal",
+   "pos": "adj.",
+   "zh": "明確的；毫不含糊的",
+   "ex": "His answer was an unequivocal no.",
+   "exz": "他的回答是明確的「不」。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "unfathomable",
+   "pos": "adj.",
+   "zh": "深不可測的；難以理解的",
+   "ex": "His reasons for leaving are unfathomable.",
+   "exz": "他離開的原因令人難以理解。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "unparalleled",
+   "pos": "adj.",
+   "zh": "無與倫比的",
+   "ex": "The island offers unparalleled views.",
+   "exz": "那座島擁有無與倫比的景色。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "unpretentious",
+   "pos": "adj.",
+   "zh": "樸實無華的",
+   "ex": "We ate at a small, unpretentious restaurant.",
+   "exz": "我們在一間樸實的小餐館用餐。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "unscrupulous",
+   "pos": "adj.",
+   "zh": "不擇手段的；無恥的",
+   "ex": "Unscrupulous sellers cheat old people.",
+   "exz": "無良賣家詐騙老人。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "unwarranted",
+   "pos": "adj.",
+   "zh": "沒有根據的；不必要的",
+   "ex": "Her fears turned out to be unwarranted.",
+   "exz": "結果她的擔心是多餘的。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "utilitarian",
+   "pos": "adj.",
+   "zh": "實用的；功利主義的",
+   "ex": "The office furniture is plain and utilitarian.",
+   "exz": "辦公室的家具樸素而實用。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "vaccination",
+   "pos": "n.",
+   "zh": "接種疫苗",
+   "ex": "Vaccination is free for children.",
+   "exz": "兒童可免費接種疫苗。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "ventilation",
+   "pos": "n.",
+   "zh": "通風",
+   "ex": "The kitchen has poor ventilation.",
+   "exz": "那間廚房通風不良。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "versatility",
+   "pos": "n.",
+   "zh": "多才多藝；多用途",
+   "ex": "The actor is praised for his versatility.",
+   "exz": "那位演員因戲路多變而受稱讚。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "vindictive",
+   "pos": "adj.",
+   "zh": "報復心重的",
+   "ex": "He became vindictive after the breakup.",
+   "exz": "分手後他變得報復心很重。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "voluminous",
+   "pos": "adj.",
+   "zh": "大量的；寬大的",
+   "ex": "She wore a voluminous skirt.",
+   "exz": "她穿了一條寬大的裙子。",
+   "tags": [
+    "進階補充"
+   ]
+  },
+  {
+   "w": "vulnerability",
+   "pos": "n.",
+   "zh": "脆弱性；弱點",
+   "ex": "Hackers found a vulnerability in the system.",
+   "exz": "駭客在系統裡找到一個漏洞。",
+   "tags": [
+    "進階補充"
+   ]
+  }
+ ]
+}
