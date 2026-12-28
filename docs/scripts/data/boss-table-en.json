@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "note": "英文版每 5 關的固定 Boss。who＝角色代號（n 開頭見 data/vn-scenes-en-*.json 的 cast），type＝dark 黑化、shadow 霧影、spar 切磋、foe 新魔王、friend 不打不相識；art＝先借用的怪物圖。名牌裡的 {HERO} 要換成玩家名字。",
+ "zones": {
+  "c1": {
+   "5": {"who": "h1", "type": "dark", "name": "墮落・亞瑟", "en": "Fallen Arthur"},
+   "10": {"who": "h2", "type": "dark", "name": "墮落・安娜", "en": "Fallen Anna"},
+   "15": {"who": "h1", "type": "shadow", "name": "霧影・亞瑟", "en": "Shadow of Arthur"},
+   "20": {"who": "h2", "type": "spar", "name": "切磋・安娜", "en": "Sparring: Anna"},
+   "25": {"who": "n5", "type": "friend", "name": "路牌石巨人", "en": "Signpost Giant", "art": "golem"},
+   "30": {"who": "h11", "type": "spar", "name": "切磋・福德", "en": "Sparring: Ford"},
+   "35": {"who": "h1", "type": "spar", "name": "切磋・亞瑟", "en": "Sparring: Arthur"},
+   "40": {"who": "n3", "type": "foe", "name": "算了大王", "en": "King Never Mind"},
+   "45": {"who": "h12", "type": "spar", "name": "切磋・洛倫", "en": "Sparring: Loren"},
+   "50": {"who": "n3", "type": "foe", "name": "算了大王", "en": "King Never Mind"}
+  },
+  "c2": {
+   "5": {"who": "h6", "type": "shadow", "name": "霧影・芙蕾", "en": "Shadow of Freya"},
+   "10": {"who": "h9", "type": "shadow", "name": "霧影・瑪莉亞", "en": "Shadow of Maria"},
+   "15": {"who": "n7", "type": "friend", "name": "鐵螯蟹媽媽", "en": "Mama Crab", "art": "crab"},
+   "20": {"who": "h6", "type": "dark", "name": "墮落・芙蕾", "en": "Fallen Freya"},
+   "25": {"who": "h8", "type": "shadow", "name": "霧影・亞歷山大", "en": "Shadow of Alexander"},
+   "30": {"who": "h9", "type": "dark", "name": "墮落・瑪莉亞", "en": "Fallen Maria"},
+   "35": {"who": "h6", "type": "spar", "name": "切磋・芙蕾", "en": "Sparring: Freya"},
+   "40": {"who": "n8", "type": "foe", "name": "隨便大王", "en": "King Whatever", "art": "slime"},
+   "45": {"who": "h9", "type": "shadow", "name": "霧影・瑪莉亞", "en": "Shadow of Maria"},
+   "50": {"who": "h9", "type": "dark", "name": "墮落・瑪莉亞", "en": "Fallen Maria"}
+  },
+  "c3": {
+   "5": {"who": "h4", "type": "shadow", "name": "霧影・喵丸", "en": "Shadow of Nekomaru"},
+   "10": {"who": "h4", "type": "dark", "name": "墮落・喵丸", "en": "Fallen Nekomaru"},
+   "15": {"who": "n6", "type": "friend", "name": "不倒翁", "en": "Daruma", "art": "daruma"},
+   "20": {"who": "h4", "type": "spar", "name": "切磋・喵丸", "en": "Sparring: Nekomaru"},
+   "25": {"who": "h6", "type": "spar", "name": "切磋・芙蕾", "en": "Sparring: Freya"},
+   "30": {"who": "h5", "type": "dark", "name": "墮落・愛子", "en": "Fallen Aiko"},
+   "35": {"who": "h5", "type": "shadow", "name": "霧影・愛子", "en": "Shadow of Aiko"},
+   "40": {"who": "n9", "type": "foe", "name": "明天再說大王", "en": "King Tomorrow", "art": "fog"},
+   "45": {"who": "h9", "type": "spar", "name": "切磋・瑪莉亞", "en": "Sparring: Maria"},
+   "50": {"who": "n9", "type": "foe", "name": "明天再說大王", "en": "King Tomorrow", "art": "fog"}
+  },
+  "c4": {
+   "5": {"who": "n10", "type": "friend", "name": "前六號波波", "en": "The First Six", "art": "golem"},
+   "10": {"who": "h7", "type": "dark", "name": "墮落・波波", "en": "Fallen B-07"},
+   "15": {"who": "h10", "type": "shadow", "name": "霧影・克洛", "en": "Shadow of Chronos"},
+   "20": {"who": "h3", "type": "shadow", "name": "霧影・依娜", "en": "Shadow of Ena"},
+   "25": {"who": "h4", "type": "spar", "name": "切磋・喵丸", "en": "Sparring: Nekomaru"},
+   "30": {"who": "h3", "type": "dark", "name": "墮落・依娜", "en": "Fallen Ena"},
+   "35": {"who": "h7", "type": "spar", "name": "切磋・波波", "en": "Sparring: B-07"},
+   "40": {"who": "n11", "type": "foe", "name": "我不行大王", "en": "King I Can't", "art": "ghost"},
+   "45": {"who": "h3", "type": "spar", "name": "切磋・依娜", "en": "Sparring: Ena"},
+   "50": {"who": "h10", "type": "spar", "name": "切磋・克洛", "en": "Sparring: Chronos"}
+  },
+  "c5": {
+   "5": {"who": "h8", "type": "shadow", "name": "霧影・亞歷山大", "en": "Shadow of Alexander"},
+   "10": {"who": "h8", "type": "dark", "name": "墮落・亞歷山大", "en": "Fallen Alexander"},
+   "15": {"who": "n12", "type": "friend", "name": "咬人書館長", "en": "Head Librarian", "art": "book"},
+   "20": {"who": "h12", "type": "dark", "name": "墮落・洛倫", "en": "Fallen Loren"},
+   "25": {"who": "h8", "type": "spar", "name": "切磋・亞歷山大", "en": "Sparring: Alexander"},
+   "30": {"who": "h11", "type": "dark", "name": "墮落・福德", "en": "Fallen Ford"},
+   "35": {"who": "h12", "type": "spar", "name": "切磋・洛倫", "en": "Sparring: Loren"},
+   "40": {"who": "h0", "type": "dark", "name": "墮落・{HERO}", "en": "Fallen {HERO}"},
+   "45": {"who": "n13", "type": "foe", "name": "魔王大集合", "en": "The Quitter Kings", "art": "fog"},
+   "50": {"who": "fog", "type": "foe", "name": "詞窮之霧", "en": "The Wordless Fog"}
+  }
+ }
+}

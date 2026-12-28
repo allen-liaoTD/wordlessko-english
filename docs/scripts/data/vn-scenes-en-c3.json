@@ -1,0 +1,848 @@
+{
+ "v": 1,
+ "note": "英文版第三章櫻花山第 1～50 關。格式同 data/vn-scenes.json，可直接併進 scenes。cast＝遊戲裡還沒有的角色：名牌（中、英）和暫代用的怪物圖 art。",
+ "cast": {"n1": {"zh": "小灰", "en": "Ash"}, "n6": {"zh": "不倒翁", "en": "Daruma", "art": "daruma"}, "n9": {"zh": "明天再說大王", "en": "King Tomorrow", "art": "fog"}},
+ "scenes": {
+  "c3-1a": {"bgm": "daily", "zone": "c3", "n": 1, "when": "開場", "bg": "c3", "title": "一級一級的石階", "lines": [
+    ["h0", "花瓣停在空中耶。……哎喲，撞到鼻子！", "idle/confused", "l"],
+    ["h6", "空氣是甜的。點心鋪一定在上面。", "idle/normal", "r"],
+    ["h2", "喵丸說忘了為什麼守門。但是一步都沒退。", "idle/serious", "l"],
+    ["", "藍色的殼蝸牛滑下石階，每一級都要停下來休息。", "shake"],
+    ["h0", "你也太會休息了吧！讓我們過！", "idle/tired", "r"]
+   ], "en": [
+    "The petals are stuck in midair. ...Ow, my nose!",
+    "The air is sweet. The sweet shop must be up there.",
+    "Nekomaru has forgotten why, but won't take one step back from that gate.",
+    "A blue snail slid down the steps, resting on every single one.",
+    "You sure love your breaks! Let us through!"
+   ], "mood": ["soft", "soft", "low", "", "low"]},
+  "c3-2a": {"bgm": "daily", "zone": "c3", "n": 2, "when": "開場", "bg": "c3", "title": "愛子的課本", "lines": [
+    ["h9", "樹下有一本課本。是愛子的。", "idle/normal", "r"],
+    ["h0", "Dessert 畫布丁。Desert 畫空盤子！", "win/happy", "l"],
+    ["h2", "……這個記法，居然很清楚。", "idle/surprised", "r"],
+    ["", "藍色的書怪也想看，把課本咬走了。", "shake"],
+    ["h0", "還來！我還沒背完點心那一頁！", "attack/angry", "l"]
+   ], "en": [
+    "There's a textbook under the tree. It's Aiko's.",
+    "\"Dessert,\" with a pudding. \"Desert,\" with an empty plate!",
+    "...That's actually a pretty clear way to remember it.",
+    "A blue book monster wanted to read it, too, and ran off with it.",
+    "Give it back! I'm not done with the snack page!"
+   ], "mood": ["soft", "bright", "fast", "", "fast"]},
+  "c3-3a": {"bgm": "daily", "zone": "c3", "n": 3, "when": "開場", "bg": "c3", "title": "灰色的守夜人", "lines": [
+    ["n1", "{HERO}！再一次見！", "win/happy", "r"],
+    ["h0", "是你！你怎麼在這裡？你會說話了！", "idle/surprised", "l"],
+    ["n1", "我，有名字了。愛子取的。小灰！", "idle/smug", "r"],
+    ["h0", "小灰！好好聽！", "win/happy", "l"],
+    ["n1", "愛子和喵丸，忘記了。我替他們，記得。", "idle/sad", "r"],
+    ["", "藍色的破傘落下來，想把小灰蓋住帶走。", "shake"]
+   ], "en": [
+    "{HERO}! See you, again!",
+    "It's you! What are you doing here? You can talk now!",
+    "I have a name now. Aiko gave it to me. Ash!",
+    "Ash! I love it!",
+    "Aiko and Nekomaru forgot. I'm remembering for them.",
+    "A blue umbrella dropped down and tried to scoop Ash up."
+   ], "mood": ["bright", "fast", "bright", "bright", "soft", ""]},
+  "c3-4a": {"bgm": "daily", "zone": "c3", "n": 4, "when": "開場", "bg": "c3", "title": "種子不發芽", "lines": [
+    ["n1", "這裡，種著春天的種子。我們一起找的。", "idle/normal", "r"],
+    ["h1", "「我們」？為什麼，我覺得這裡很熟？", "idle/confused", "l"],
+    ["n1", "亞瑟，忘記了？……沒關係。", "idle/confused", "r"],
+    ["h9", "種子還活著。只是，一直沒有發芽。", "idle/sad", "l"],
+    ["", "藍色的燈籠怪亮了起來。門口，有鈴鐺聲。", "shake"]
+   ], "en": [
+    "The seed of spring is planted here. We found it together.",
+    "\"We\"? Why does this place feel so familiar?",
+    "Arthur forgot, too? ...That's okay.",
+    "The seed is alive. It just won't sprout.",
+    "A blue lantern lit up. A bell rang at the gate."
+   ], "mood": ["soft", "soft", "soft", "soft", ""]},
+  "c3-5a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c3", "n": 5, "when": "開場", "bg": "c3", "title": "捨不得戴的鈴鐺", "tone": "night", "lines": [
+    ["h4!", "別看。……這個，不是給你們看的。", "idle/hollow", "r", "fog"],
+    ["h0", "你手上藏著什麼？紅紅的？", "idle/confused", "l"],
+    ["h4!", "忍者，不需要會響的東西，喵！", "attack/angry", "r"],
+    ["h2", "那為什麼，抱得那麼緊？", "idle/smug", "l"],
+    ["h4!", "看到祕密的人……都要留下！", "idle/corrupted", "r", "red"],
+    ["h0", "我看到了！而且我覺得很可愛！", "attack/brave", "l"]
+   ], "en": [
+    "Don't look. ...This isn't for you to see.",
+    "What are you hiding? Something red?",
+    "A ninja doesn't need things that jingle, meow!",
+    "Then why are you hugging it so tight?",
+    "Whoever sees my secret... stays here!",
+    "I saw it! And I think it's adorable!"
+   ], "mood": ["low", "soft", "fast", "bright", "low", "fast"]},
+  "c3-5b": {"bgm": "warm", "zone": "c3", "n": 5, "when": "戰後", "bg": "c3", "title": "塞了棉花", "lines": [
+    ["h4", "那天，是第一次有人送我東西，喵。", "idle/shy", "r", "clear"],
+    ["h0", "是愛子送的？", "idle/surprised", "l"],
+    ["h4", "戴了會響。不戴，她會難過。想了一整晚。", "idle/sad", "r"],
+    ["h0", "所以才塞了棉花！", "win/happy", "l"],
+    ["h4", "……我只是剛好有棉花，喵。", "idle/shy", "r"],
+    ["", "影子跳回門口，縮進喵丸腳下。喵丸的耳朵動了一下。", "", "", "white"]
+   ], "en": [
+    "That was the first time anyone gave me something, meow.",
+    "From Aiko?",
+    "If I wear it, it jingles. If I don't, she'll be sad. I thought about it all night.",
+    "So that's why it's stuffed with cotton!",
+    "...I just happened to have some cotton, meow.",
+    "The shadow leapt back to the gate and into Nekomaru's feet. One ear twitched."
+   ], "mood": ["soft", "fast", "soft", "bright", "soft", ""]},
+  "c3-6a": {"bgm": "ominous", "zone": "c3", "n": 6, "when": "開場", "bg": "c3", "title": "七次倒，八次起", "lines": [
+    ["h0", "不倒翁！七次倒，八次起！對吧？", "win/happy", "l"],
+    ["", "藍色的不倒翁說：「那是我表哥。我明天再起。」", "", "", "fog"],
+    ["h2", "明天再起？……這座山，怪怪的。", "idle/serious", "r"],
+    ["h0", "不行！今天就起來！我扶你！", "attack/brave", "l"]
+   ], "en": [
+    "A daruma! Fall seven times, get up eight! Right?",
+    "The blue daruma said, \"That's my cousin. I'll get up tomorrow.\"",
+    "Tomorrow? ...Something's off about this mountain.",
+    "Nope! You're getting up today! I'll help!"
+   ], "mood": ["bright", "", "low", "fast"]},
+  "c3-7a": {"bgm": "daily", "zone": "c3", "n": 7, "when": "開場", "bg": "c3", "title": "飯糰的香味", "lines": [
+    ["h0", "計畫一：小魚乾！喵丸最老實了！", "win/happy", "l"],
+    ["h4!", "不吃。……守完，再吃。", "idle/hollow", "r"],
+    ["h6", "居然拒絕點心。病得很重。", "idle/surprised", "l"],
+    ["", "山風吹起藍色的狐火，把小魚乾烤焦了。", "shake"],
+    ["h0", "我的午餐！", "lose/cry", "r"]
+   ], "en": [
+    "Plan A: dried fish! Nekomaru always talks for fish!",
+    "No thanks. ...I'll eat after my shift.",
+    "Nekomaru turned down a snack? This is serious.",
+    "The mountain wind stirred up blue foxfire and burned the fish.",
+    "My lunch!"
+   ], "mood": ["bright", "low", "fast", "", "shaky"]},
+  "c3-8a": {"bgm": "daily", "zone": "c3", "n": 8, "when": "開場", "bg": "c3", "title": "空的飯碗", "lines": [
+    ["h1", "門後面有一個碗。洗得很乾淨。", "idle/confused", "r"],
+    ["n1", "愛子忘記了。可是，每天都洗。", "win/happy", "l"],
+    ["h9", "不記得是誰的碗，手卻還記得要洗。", "idle/sad", "r"],
+    ["", "藍色的長蛇盤在碗旁邊，以為那是自己的床。", "shake"],
+    ["h0", "那是喵丸的！不准睡！", "attack/brave", "l"]
+   ], "en": [
+    "There's a bowl behind the gate. It's spotless.",
+    "Aiko forgot. But she washes it every day.",
+    "She doesn't remember whose it is, but her hands do.",
+    "A long blue snake curled up by the bowl. It thought it was a bed.",
+    "That's Nekomaru's! No sleeping in it!"
+   ], "mood": ["soft", "bright", "soft", "", "fast"]},
+  "c3-9a": {"bgm": "daily", "zone": "c3", "n": 9, "when": "開場", "bg": "c3", "title": "一箱小魚乾", "lines": [
+    ["h2", "這箱小魚乾，一條都沒有動過。", "idle/surprised", "r"],
+    ["h0", "貪吃的喵丸，沒有偷吃？", "idle/confused", "l"],
+    ["n1", "是要換布丁的。給愛子，生日。", "idle/normal", "r"],
+    ["", "藍色的寶箱闔上蓋子，誰都不准碰。", "shake"],
+    ["h0", "幫他守好！我們先去叫醒喵丸！", "attack/brave", "l"]
+   ], "en": [
+    "This box of dried fish hasn't been touched.",
+    "Nekomaru didn't sneak even one?",
+    "It's to trade for pudding. For Aiko's birthday.",
+    "The blue chest slammed shut. Nobody was allowed to touch it.",
+    "Good job guarding it! We'll go wake Nekomaru up!"
+   ], "mood": ["fast", "soft", "soft", "", "fast"]},
+  "c3-10a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c3", "n": 10, "when": "開場", "bg": "c3", "title": "我的碗呢", "tone": "night", "lines": [
+    ["h4!", "站住。這裡……不准過。", "idle/hollow", "r", "fog"],
+    ["h0", "喵丸！你在守愛子！想起來了嗎？", "attack/brave", "l"],
+    ["h4!", "愛子……是誰？我的……碗呢？", "idle/corrupted", "r", "red"],
+    ["h1", "連最重要的名字，都被拿走了。", "idle/sad", "l"],
+    ["h2", "但是腳沒有動過。三十天，一步都沒有。", "idle/serious", "r"],
+    ["h0", "碗在這裡！洗得超乾淨的！", "attack/brave", "l"]
+   ], "en": [
+    "Halt. No one... gets past.",
+    "Nekomaru! You're guarding Aiko! Remember?",
+    "Who's... Aiko? Where's... my bowl?",
+    "The fog took even the most important name of all.",
+    "But those feet haven't moved. Not one step, for thirty days.",
+    "Your bowl's right here! It's super clean!"
+   ], "mood": ["low", "fast", "low", "soft", "low", "fast"]},
+  "c3-10b": {"bgm": "warm", "zone": "c3", "n": 10, "when": "戰後", "bg": "c3", "title": "忠誠", "lines": [
+    ["h0", "Loyalty！忠誠！你一步都沒退過！", "attack/brave", "l", "white"],
+    ["h4", "……碗。有肥皂的味道，喵。", "idle/surprised", "r", "clear"],
+    ["h0", "愛子每天都在洗喔！", "win/happy", "l"],
+    ["h4", "風裡有洋蔥，喵。", "lose/cry", "r"],
+    ["h2", "這附近，沒有人種洋蔥。", "idle/smug", "l"],
+    ["h4", "愛子在山頂。她說要等花開，就再也沒有動了。", "idle/serious", "r"]
+   ], "en": [
+    "Loyalty! You never took one step back!",
+    "...My bowl. It smells like soap, meow.",
+    "Aiko washes it every day!",
+    "There's onion in the wind, meow.",
+    "Nobody grows onions around here.",
+    "Aiko's at the top. She said she'd wait for the flowers, and never moved again."
+   ], "mood": ["fast", "fast", "bright", "shaky", "bright", "low"]},
+  "c3-11a": {"bgm": "daily", "zone": "c3", "n": 11, "when": "開場", "bg": "c3", "title": "會黏住的春天", "lines": [
+    ["h4", "帶路可以。一條路，一條小魚乾，喵。", "idle/smug", "r"],
+    ["h0", "成交！", "win/happy", "l"],
+    ["h4", "左邊有陷阱。右邊有更多陷阱。都是我挖的。", "idle/normal", "r"],
+    ["", "一腳踩下去，紫色的史萊姆從洞裡彈了出來。", "shake"],
+    ["h0", "你怎麼連這種的都養！", "idle/surprised", "l"]
+   ], "en": [
+    "I'll guide you. One path, one dried fish, meow.",
+    "Deal!",
+    "Traps on the left. More traps on the right. I dug them all.",
+    "One step, and purple slime sprang out of the hole.",
+    "You keep pets in there, too?!"
+   ], "mood": ["bright", "bright", "soft", "", "fast"]},
+  "c3-12a": {"bgm": "daily", "zone": "c3", "n": 12, "when": "開場", "bg": "c3", "title": "點心鋪的窗戶", "lines": [
+    ["h6", "到了。點心鋪。", "idle/serious", "r"],
+    ["h1", "門上寫著：「明天開。」", "idle/confused", "l"],
+    ["h2", "紙都黃了。這個「明天」，貼了三十天。", "idle/serious", "r"],
+    ["", "屋簷下的紫色蝙蝠，叼走了菜單。", "shake"],
+    ["h6", "菜單留下。其他的，隨便你們。", "attack/angry", "l"]
+   ], "en": [
+    "Here it is. The sweet shop.",
+    "The sign says, \"Open tomorrow.\"",
+    "The paper has turned yellow. It's said \"tomorrow\" for thirty days.",
+    "Purple bats under the roof flew off with the menu.",
+    "Leave the menu. I don't care about the rest."
+   ], "mood": ["low", "soft", "low", "", "fast"]},
+  "c3-13a": {"bgm": "daily", "zone": "c3", "n": 13, "when": "開場", "bg": "c3", "title": "想吃的理由", "lines": [
+    ["h4", "用點心記住的字，愛子一個都沒忘過，喵。", "idle/normal", "r"],
+    ["h0", "那就把點心全部找齊！一個都不能少！", "win/happy", "l"],
+    ["h6", "這是我這輩子，聽過最好的作戰。", "attack/brave", "r"],
+    ["", "紫色的小幽靈飄過來。它們也想吃。", "shake"],
+    ["h0", "……吃完會付錢嗎？", "idle/shy", "l"]
+   ], "en": [
+    "Words she learned with sweets, Aiko never forgets, meow.",
+    "Then let's gather every sweet! Every single one!",
+    "That is the finest strategy I have ever heard.",
+    "Purple ghosts floated over. They wanted some, too.",
+    "...Will you pay after you eat?"
+   ], "mood": ["soft", "bright", "fast", "", "soft"]},
+  "c3-14a": {"bgm": "daily", "zone": "c3", "n": 14, "when": "開場", "bg": "c3", "title": "蘑菇口味", "lines": [
+    ["h6", "草莓大福，合格。抹茶丸子，合格。", "idle/smug", "r"],
+    ["h2", "這是找線索，不是試吃大會。", "idle/tired", "l"],
+    ["h6", "線索，也要用舌頭找。", "idle/serious", "r"],
+    ["", "最後一顆丸子長出腳，原來是紫色的毒菇。", "shake"],
+    ["h0", "不要吃那顆！", "hurt/scared", "l"]
+   ], "en": [
+    "Strawberry mochi, pass. Matcha dango, pass.",
+    "We're looking for clues. This isn't a tasting party.",
+    "Clues must be found with the tongue, too.",
+    "The last dango grew legs. It was a purple mushroom.",
+    "Don't eat that one!"
+   ], "mood": ["bright", "low", "low", "", "shaky"]},
+  "c3-15a": {"bgm": "tension", "zone": "c3", "n": 15, "when": "開場", "bg": "c3", "title": "沒開門就不准買", "lines": [
+    ["n6", "本店沒有開門。沒開門，就不准買。", "idle/serious", "r"],
+    ["h0", "那什麼時候開？", "idle/confused", "l"],
+    ["n6", "明天。", "idle/normal", "r"],
+    ["h2", "昨天也是這樣說的吧。", "idle/tired", "l"],
+    ["n6", "老闆叫我等明天。我等了三十個明天了。", "idle/sad", "r"],
+    ["h6", "讓開。今天，就是明天。", "attack/brave", "l"]
+   ], "en": [
+    "This shop isn't open. No open, no buy.",
+    "Then when does it open?",
+    "Tomorrow.",
+    "You said that yesterday, didn't you?",
+    "The owner told me to wait for tomorrow. I've waited thirty tomorrows.",
+    "Step aside. Today is that tomorrow."
+   ], "mood": ["low", "soft", "soft", "low", "soft", "fast"]},
+  "c3-15b": {"bgm": "warm", "zone": "c3", "n": 15, "when": "戰後", "bg": "c3", "title": "今天開店", "lines": [
+    ["n6", "今天……就是明天？", "idle/surprised", "r", "clear"],
+    ["h0", "對啊！昨天的明天，就是今天！", "win/happy", "l"],
+    ["", "不倒翁想了很久，把門簾翻了過來：「營業中」。", "", "", "white"],
+    ["n6", "歡迎光臨。一人，限買三個。", "win/happy", "r"],
+    ["h6", "……我們有六個人。所以是十八個。", "idle/shy", "l"],
+    ["h2", "數學倒是很好。", "idle/tired", "r"]
+   ], "en": [
+    "Today... is tomorrow?",
+    "Yeah! Yesterday's tomorrow is today!",
+    "The daruma thought for a long time. Then it flipped the sign. \"OPEN.\"",
+    "Welcome. Limit three per person.",
+    "...There are six of us. So that's eighteen.",
+    "Her math is excellent, at least."
+   ], "mood": ["fast", "bright", "", "bright", "soft", "low"]},
+  "c3-16a": {"bgm": "daily", "zone": "c3", "n": 16, "when": "開場", "bg": "c3", "title": "看不見的視線", "lines": [
+    ["h2", "上面，三隻。", "idle/smug", "r"],
+    ["h4", "四隻。有一隻在睡覺，喵。", "idle/smug", "l"],
+    ["h2", "睡著的不算。", "attack/angry", "r"],
+    ["h0", "你們在比什麼啊？", "idle/confused", "l"],
+    ["", "紫色的獨眼怪全都睜開了，連睡著的那隻也是。", "shake"]
+   ], "en": [
+    "Three above us.",
+    "Four. One's asleep, meow.",
+    "Sleeping ones don't count.",
+    "What are you two competing about?",
+    "All the purple eyes opened. Even the sleeping one."
+   ], "mood": ["bright", "bright", "fast", "soft", ""]},
+  "c3-17a": {"bgm": "ominous", "zone": "c3", "n": 17, "when": "開場", "bg": "c3", "title": "明天再收的骨頭", "lines": [
+    ["", "紫色的骷髏兵散在地上：「明天再組回去……」", "", "", "fog"],
+    ["h1", "又是「明天」。整座山的人都這樣說。", "idle/serious", "r"],
+    ["h9", "霧，就是從這句話來的吧。", "idle/sad", "l"],
+    ["h0", "那就今天組！我來幫忙！這是手？腳？", "attack/brave", "r"]
+   ], "en": [
+    "Purple bones lay scattered. \"We'll put ourselves together tomorrow...\"",
+    "\"Tomorrow\" again. The whole mountain keeps saying it.",
+    "That must be where the fog comes from.",
+    "Then let's do it today! I'll help! Is this an arm? A leg?"
+   ], "mood": ["", "low", "soft", "fast"]},
+  "c3-18a": {"bgm": "ominous", "zone": "c3", "n": 18, "when": "開場", "bg": "c3", "title": "石頭也會累", "lines": [
+    ["h1", "路被落石蓋住了。要搬很久。", "idle/tired", "r"],
+    ["h4", "明天再搬吧，喵……", "idle/tired", "l"],
+    ["", "話一說完，石頭上冒出霧，變成紫色的石巨人。", "shake", "", "fog"],
+    ["h4", "我收回！我今天搬，喵！", "hurt/scared", "l"]
+   ], "en": [
+    "Rocks are blocking the path. This will take a while.",
+    "Let's do it tomorrow, meow...",
+    "At those words, fog rose from the rocks and formed a purple giant.",
+    "I take it back! I'll move them today, meow!"
+   ], "mood": ["low", "low", "", "shaky"]},
+  "c3-19a": {"bgm": "ominous", "zone": "c3", "n": 19, "when": "開場", "bg": "c3", "title": "捨不得睡", "tone": "night", "lines": [
+    ["h4", "愛子小時候，把 spring 念成彈簧。", "idle/normal", "r"],
+    ["h0", "本來就也是彈簧啊！", "idle/surprised", "l"],
+    ["h4", "所以她說，春天會彈回來，喵。", "idle/shy", "r"],
+    ["", "紫色的食人花聞到營火的香味，伸長了脖子。", "shake"]
+   ], "en": [
+    "When Aiko was little, she thought \"spring\" meant a metal coil.",
+    "But it does mean that, too!",
+    "So she said spring always bounces back, meow.",
+    "A purple flower smelled the campfire and stretched its neck."
+   ], "mood": ["soft", "fast", "soft", ""]},
+  "c3-20a": {"bgm": "tension", "zone": "c3", "n": 20, "when": "開場", "bg": "c3", "title": "誰的腳步比較輕", "lines": [
+    ["h4", "山頂的風很利。想上去，先抓到我，喵。", "idle/smug", "r"],
+    ["h2", "正好。我們的比賽，還沒有分出勝負。", "attack/brave", "l"],
+    ["h0", "我也要！我的腳步也很輕！", "win/happy", "r"],
+    ["", "{HERO}踩斷了一根樹枝。又一根。"],
+    ["h4", "……你是我聽過，最吵的潛行，喵。", "idle/tired", "l"],
+    ["h0", "那就不躲了！正面抓！", "attack/brave", "r"]
+   ], "en": [
+    "The wind up there is sharp. Catch me first, meow.",
+    "Perfect. We never did settle our match.",
+    "Me, too! I've got light feet!",
+    "{HERO} stepped on a twig. And another one.",
+    "...That's the loudest sneaking I've ever heard, meow.",
+    "Then no more sneaking! I'll catch you head-on!"
+   ], "mood": ["bright", "fast", "bright", "", "low", "fast"]},
+  "c3-20b": {"bgm": "warm", "zone": "c3", "n": 20, "when": "戰後", "bg": "c3", "title": "正式平手", "lines": [
+    ["h4", "被抓到了……居然，是摔倒壓到的，喵。", "idle/surprised", "r"],
+    ["h2", "我也被壓到了。", "idle/tired", "l"],
+    ["h0", "所以是我贏？", "idle/shy", "r"],
+    ["h4", "聽好。山頂的愛子，可能不認得我。", "idle/serious", "l"],
+    ["h4", "到時候，我可能會下不了手，喵。", "idle/sad", "l"],
+    ["h0", "那就換我站前面。你負責喊她！", "attack/brave", "r"]
+   ], "en": [
+    "Caught... Because you tripped and fell on me, meow.",
+    "You fell on me, too.",
+    "So... I win?",
+    "Listen. Up there, Aiko may not know me.",
+    "When that happens, I might not be able to fight, meow.",
+    "Then I'll stand in front. You just call her name!"
+   ], "mood": ["fast", "low", "soft", "low", "soft", "fast"]},
+  "c3-21a": {"bgm": "daily", "zone": "c3", "n": 21, "when": "開場", "bg": "c3", "title": "風不動的地方", "lines": [
+    ["h9", "連風都停了。唱出去的歌，飄不遠。", "idle/confused", "r"],
+    ["h1", "蜘蛛網也只織了一半。", "idle/surprised", "l"],
+    ["h2", "跟某人的圍巾一樣。", "idle/smug", "r"],
+    ["h1", "咳、咳咳！", "hurt/scared", "l"],
+    ["", "紫色的蜘蛛覺得被笑，把線全部射了過來。", "shake"]
+   ], "en": [
+    "Even the wind has stopped. My song won't travel.",
+    "Even that web is only half done.",
+    "Just like somebody's scarf.",
+    "Cough, cough!",
+    "The purple spider felt mocked and shot all its thread at them."
+   ], "mood": ["soft", "fast", "bright", "shaky", ""]},
+  "c3-22a": {"bgm": "daily", "zone": "c3", "n": 22, "when": "開場", "bg": "c3", "title": "織了一半的圍巾", "lines": [
+    ["h4", "我看到了。綠色的。快一年了，喵。", "idle/smug", "r"],
+    ["h1", "拜託，不要跟安娜說。", "idle/shy", "l"],
+    ["h4", "三條小魚乾。", "idle/normal", "r"],
+    ["h1", "……等織得更漂亮一點，再送。明天，或後天。", "idle/sad", "l", "fog"],
+    ["", "紫色的鐵螯蟹從霧裡爬出來，剪刀對準毛線。", "shake"]
+   ], "en": [
+    "I saw it. The green one. Almost a year now, meow.",
+    "Please, don't tell Anna.",
+    "Three dried fish.",
+    "...I'll give it to her when it's prettier. Tomorrow. Or the day after.",
+    "A purple crab crawled out of the fog, claws aimed at the yarn."
+   ], "mood": ["bright", "soft", "soft", "soft", ""]},
+  "c3-23a": {"bgm": "daily", "zone": "c3", "n": 23, "when": "開場", "bg": "c3", "title": "慢慢走的郵差", "lines": [
+    ["", "紫色的殼蝸牛背著郵包，信上積了灰塵。"],
+    ["h9", "是雷雲塔寄來的。依娜寫給愛子的信。", "idle/normal", "r"],
+    ["h2", "「飯糰吃完了。再五分鐘就好。」很久以前寫的。", "idle/serious", "l"],
+    ["h0", "再五分鐘？那現在呢？", "idle/confused", "r"],
+    ["", "蝸牛說下班了，縮進殼裡擋在路中間。", "shake"]
+   ], "en": [
+    "A purple snail carried a mailbag. The letter was covered in dust.",
+    "It's from Thunder Tower. From Ena, to Aiko.",
+    "\"Out of rice balls. Just five more minutes.\" It was written ages ago.",
+    "Five more minutes? Then how about now?",
+    "The snail said its shift was over and hid in its shell, right in the way."
+   ], "mood": ["", "soft", "low", "soft", ""]},
+  "c3-24a": {"bgm": "ominous", "zone": "c3", "n": 24, "when": "開場", "bg": "c3", "title": "點心字典", "tone": "night", "lines": [
+    ["h0", "點心字典，完成！每個點心配一個字！", "win/happy", "l"],
+    ["h6", "布丁頁，我多抄了三次。沒有別的意思。", "idle/serious", "r"],
+    ["n1", "愛子，會想起來。我，知道。", "win/happy", "l"],
+    ["", "紫色的咬人書聞到新書的味道，流著口水衝來。", "shake"],
+    ["h0", "這本是要給愛子的！一頁都不行！", "attack/angry", "r"]
+   ], "en": [
+    "The Snack Dictionary is done! One word for every sweet!",
+    "I copied the pudding page three extra times. No reason.",
+    "Aiko will remember. I know it.",
+    "A purple book smelled fresh pages and charged in, drooling.",
+    "This one's for Aiko! Not one page!"
+   ], "mood": ["bright", "low", "bright", "", "fast"]},
+  "c3-25a": {"bgm": "tension", "zone": "c3", "n": 25, "when": "開場", "bg": "c3", "title": "大胃王比賽", "lines": [
+    ["n6", "第一屆點心大胃王。參賽者，請上前。", "win/happy", "r"],
+    ["h6", "我沒有報名。是名字自己寫上去的。", "idle/shy", "l"],
+    ["h0", "贏的人，可以得到限量布丁！", "win/happy", "r"],
+    ["h6", "……很遺憾，我不能輸給你。", "idle/serious", "l"],
+    ["h2", "剛剛是誰說沒有報名的？", "idle/tired", "r"],
+    ["h6", "開動！", "attack/brave", "l"]
+   ], "en": [
+    "The First Sweets-Eating Contest. Contestants, step forward.",
+    "I didn't sign up. My name wrote itself.",
+    "The winner gets the limited-edition pudding!",
+    "...I'm sorry to say, I cannot lose to you.",
+    "Who just said she didn't sign up?",
+    "Let's eat!"
+   ], "mood": ["bright", "soft", "bright", "low", "low", "fast"]},
+  "c3-25b": {"bgm": "warm", "zone": "c3", "n": 25, "when": "戰後", "bg": "c3", "title": "分一半", "lines": [
+    ["h6", "我贏了。優雅地。", "idle/smug", "r"],
+    ["h0", "吃不下了……你的胃，也是冰做的嗎……", "idle/tired", "l"],
+    ["", "芙蕾看著布丁很久，把它切成了好幾份。"],
+    ["h0", "要分我們？", "idle/surprised", "l"],
+    ["h6", "最大的那塊，留給愛子。她是會長。", "idle/shy", "r"],
+    ["h4", "會員承認入會了，喵。", "win/happy", "l"]
+   ], "en": [
+    "I won. Gracefully.",
+    "I'm so full... Is your stomach made of ice, too...?",
+    "Freya stared at the pudding for a long time. Then she cut it into pieces.",
+    "You're sharing?",
+    "The biggest piece is for Aiko. She's the club president.",
+    "The member finally admits she joined, meow."
+   ], "mood": ["bright", "low", "", "fast", "soft", "bright"]},
+  "c3-26a": {"bgm": "daily", "zone": "c3", "n": 26, "when": "開場", "bg": "c3", "title": "山頂的雨聲", "lines": [
+    ["h0", "雨也停在半空！好像玻璃珠！", "idle/surprised", "l"],
+    ["h4", "快到了。愛子就在前面，喵。", "idle/serious", "r"],
+    ["h9", "你在發抖。", "idle/normal", "l"],
+    ["h4", "貓怕水，喵。只是這樣。", "idle/shy", "r"],
+    ["", "紫色的破傘跳出來，把雨珠全部甩向大家。", "shake"]
+   ], "en": [
+    "Even the rain is frozen in the air! Like glass beads!",
+    "Almost there. Aiko is just ahead, meow.",
+    "You're shaking.",
+    "Cats hate water, meow. That's all.",
+    "A purple umbrella jumped out and flung all the raindrops at them."
+   ], "mood": ["fast", "low", "soft", "soft", ""]},
+  "c3-27a": {"bgm": "daily", "zone": "c3", "n": 27, "when": "開場", "bg": "c3", "title": "點不亮的祭典", "lines": [
+    ["h1", "是祭典的攤子。只搭了一半。", "idle/sad", "r"],
+    ["n1", "愛子說，花開了，就辦祭典。", "idle/sad", "l"],
+    ["h0", "那就先把燈點起來！花看到就會開了！", "attack/brave", "r"],
+    ["", "紫色的燈籠怪混在裡面，張嘴咬住了火柴。", "shake"]
+   ], "en": [
+    "Festival stalls. Only half built.",
+    "Aiko said, when the flowers bloom, we'll have a festival.",
+    "Then let's light the lanterns first! The flowers will see and bloom!",
+    "A purple lantern hiding among them bit the match."
+   ], "mood": ["soft", "soft", "fast", ""]},
+  "c3-28a": {"bgm": "ominous", "zone": "c3", "n": 28, "when": "開場", "bg": "c3", "title": "第一次護衛失敗", "tone": "night", "lines": [
+    ["h4", "愛子問我，要不要一起回家。", "idle/sad", "r"],
+    ["h4", "我說，再等一天。明天再說，喵。", "idle/sad", "r"],
+    ["h0", "所以你一直站在門口……", "idle/surprised", "l"],
+    ["h4", "明天，她就忘記我了。", "lose/cry", "r"],
+    ["", "紫色的不倒翁滾過來，把大家的影子都撞散了。", "shake"]
+   ], "en": [
+    "Aiko asked me if we should go home.",
+    "I said, let's wait one more day. Tomorrow, meow.",
+    "So that's why you kept standing at the gate...",
+    "And tomorrow, she'd forgotten me.",
+    "A purple daruma rolled in and scattered everyone's shadows."
+   ], "mood": ["soft", "soft", "fast", "shaky", ""]},
+  "c3-29a": {"bgm": "daily", "zone": "c3", "n": 29, "when": "開場", "bg": "c3", "title": "最後一階", "lines": [
+    ["", "最後一階。大櫻花樹下，坐著一個小小的背影。"],
+    ["h4", "……愛子。", "hurt/scared", "r"],
+    ["", "沒有回頭。"],
+    ["h9", "樹的四周都是紫色狐火。先過去再說。", "idle/serious", "l"],
+    ["h0", "喵丸，抬頭挺胸！我們去接她回家！", "attack/brave", "r"]
+   ], "en": [
+    "The last step. A small figure sat under the great cherry tree.",
+    "...Aiko.",
+    "She didn't turn around.",
+    "There's purple foxfire all around the tree. We have to get through it first.",
+    "Chin up, Nekomaru! We're taking her home!"
+   ], "mood": ["", "shaky", "", "low", "fast"]},
+  "c3-30a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c3", "n": 30, "when": "開場", "bg": "c3", "title": "春天怎麼念", "lines": [
+    ["h5!", "花還沒開。……你們，明天再來。", "idle/hollow", "r", "fog"],
+    ["h4", "愛子，回家了，喵。", "attack/brave", "l"],
+    ["h5!", "貓？……誰家的貓？", "idle/hollow", "r"],
+    ["h4", "…………", "idle/sad", "l"],
+    ["h0", "是你家的！全世界最貪吃的那隻！", "attack/brave", "r"],
+    ["h5!", "春天……怎麼念來著？……算了，不用念了。", "idle/corrupted", "l", "red"]
+   ], "en": [
+    "The flowers aren't open yet. ...Come back tomorrow.",
+    "Aiko, let's go home, meow.",
+    "A cat? ...Whose cat is that?",
+    "......",
+    "Yours! The hungriest cat in the whole world!",
+    "How do you say... spring? ...Never mind. It doesn't matter."
+   ], "mood": ["low", "fast", "low", "mute", "fast", "low"]},
+  "c3-30b": {"bgm": "warm", "zone": "c3", "n": 30, "when": "戰後", "bg": "c3", "title": "綻放", "lines": [
+    ["h0", "愛子！這是什麼？圓圓的，會抖的！", "attack/brave", "l", "white"],
+    ["h5!", "……布……丁。", "idle/confused", "r"],
+    ["h6", "這個呢？", "attack/brave", "l"],
+    ["h5", "大福、丸子、春捲……Spring！春天！", "idle/surprised", "r", "clear"],
+    ["h0", "Bloom！綻放！你想起來了！", "win/happy", "l", "petal"],
+    ["h5", "喵丸！碗我有洗喔！每天都有洗！", "win/happy", "r"],
+    ["h4", "……洋蔥好多，喵。", "lose/cry", "l"]
+   ], "en": [
+    "Aiko! What's this? Round and wobbly!",
+    "...Pud...ding.",
+    "And this?",
+    "Mochi, dango, spring rolls... Spring! It's spring!",
+    "Bloom! You remember!",
+    "Nekomaru! I washed your bowl! Every day!",
+    "...So many onions, meow."
+   ], "mood": ["fast", "soft", "fast", "fast", "bright", "bright", "shaky"]},
+  "c3-31a": {"bgm": "daily", "zone": "c3", "n": 31, "when": "開場", "bg": "c3", "title": "還是沒有動", "lines": [
+    ["h5", "咦？我醒了，花怎麼還沒有開？", "idle/confused", "r"],
+    ["h2", "不是你讓春天停下來的。", "idle/serious", "l"],
+    ["h9", "那是誰？", "idle/confused", "r"],
+    ["", "山裡傳來好大的呵欠：「明天……再開……」", "", "", "fog"],
+    ["", "紫色的長蛇，跟著打了一個一樣長的呵欠。", "shake"]
+   ], "en": [
+    "Huh? I'm awake, but the flowers still won't open.",
+    "So it wasn't you who stopped spring.",
+    "Then who was it?",
+    "A huge yawn rolled through the mountain. \"We'll bloom... tomorrow...\"",
+    "A purple snake gave a yawn just as long."
+   ], "mood": ["soft", "low", "soft", "", ""]},
+  "c3-32a": {"bgm": "daily", "zone": "c3", "n": 32, "when": "開場", "bg": "c3", "title": "拖很久的清單", "lines": [
+    ["h5", "我們來寫，自己拖了最久的一件事！", "win/happy", "r"],
+    ["h2", "亞瑟，你寫了什麼？為什麼遮起來？", "idle/normal", "l"],
+    ["h1", "沒、沒什麼！家事！", "hurt/scared", "r"],
+    ["h0", "我寫不完耶。有三張紙。", "idle/confused", "l"],
+    ["", "紫色的寶箱一口吃掉清單，打算明天再消化。", "shake"]
+   ], "en": [
+    "Let's each write down the one thing we've put off the longest!",
+    "Arthur, what did you write? Why are you hiding it?",
+    "N-nothing! Chores!",
+    "I can't finish mine. I'm on page three.",
+    "A purple chest ate the lists, planning to digest them tomorrow."
+   ], "mood": ["bright", "soft", "shaky", "soft", ""]},
+  "c3-33a": {"bgm": "daily", "zone": "c3", "n": 33, "when": "開場", "bg": "c3", "title": "今天的一小步", "lines": [
+    ["", "不倒翁今天掃了地。骷髏兵今天把自己組好了。"],
+    ["n1", "花瓣，動了！一點點！", "idle/surprised", "r"],
+    ["h5", "真的！往下掉了，一粒米那麼多！", "win/happy", "l"],
+    ["", "金色的史萊姆從樹上滴下來，把花瓣又黏住了。", "shake"],
+    ["h0", "好不容易動了！快擦掉！", "attack/angry", "r"]
+   ], "en": [
+    "The daruma swept the floor today. The skeletons put themselves together today.",
+    "The petals moved! A little!",
+    "They did! They fell by one grain of rice!",
+    "Golden slime dripped from the tree and stuck the petals in place again.",
+    "They finally moved! Wipe it off!"
+   ], "mood": ["", "fast", "bright", "", "fast"]},
+  "c3-34a": {"bgm": "ominous", "zone": "c3", "n": 34, "when": "開場", "bg": "c3", "title": "晚安之前", "tone": "night", "lines": [
+    ["h2", "樹上有劍痕。是洛倫，從這裡經過。", "idle/surprised", "r"],
+    ["h1", "留了字。「雷雲塔的燈，不太對勁。」", "idle/normal", "l"],
+    ["h5", "是依娜的塔！燈一直亮著……", "hurt/scared", "r"],
+    ["h0", "春天叫醒了，馬上就去！", "attack/brave", "l"],
+    ["", "金色的蝙蝠飛過，翅膀的聲音像在笑。", "shake"]
+   ], "en": [
+    "There are sword marks on the tree. Loren came through here.",
+    "There's a note. \"Something's wrong with the light in Thunder Tower.\"",
+    "That's Ena's tower! Her light's been on this whole time...",
+    "As soon as we wake up spring, we're going!",
+    "Golden bats flew past. Their wings sounded like laughter."
+   ], "mood": ["fast", "soft", "shaky", "fast", ""]},
+  "c3-35a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c3", "n": 35, "when": "開場", "bg": "c3", "title": "借出去的三秒", "lines": [
+    ["h5!", "只要三秒。……整座山的春天，都給你。", "idle/hollow", "r", "fog petal"],
+    ["h2", "三秒。……是那時候的花瓣。", "idle/surprised", "l"],
+    ["h0", "救了安娜的三秒，是你給的？", "idle/surprised", "r"],
+    ["h5!", "給了，春天就會不見。我知道的。", "idle/sad", "l"],
+    ["h5!", "可是……有人在哭……", "idle/corrupted", "l", "red"],
+    ["h0", "謝謝你！我們是來還你的！", "attack/brave", "r"]
+   ], "en": [
+    "Just three seconds. ...Take the whole mountain's spring.",
+    "Three seconds. ...Those were the petals from that day.",
+    "You gave us the three seconds that saved Anna?",
+    "I knew spring would disappear if I did.",
+    "But... someone was crying...",
+    "Thank you! We came to give it back!"
+   ], "mood": ["low", "fast", "fast", "soft", "low", "fast"]},
+  "c3-35b": {"bgm": "warm", "zone": "c3", "n": 35, "when": "戰後", "bg": "c3", "title": "還你一個春天", "lines": [
+    ["h2", "愛子。……謝謝。那三秒，我收到了。", "idle/serious", "r", "clear"],
+    ["h5", "咦？我以為，沒有人會知道……", "idle/shy", "l"],
+    ["h2", "欠你的春天，我會還。今天就還。", "idle/shy", "r"],
+    ["h0", "安娜說謝謝了！大家快記下來！", "idle/surprised", "l"],
+    ["h2", "你，閉嘴。", "attack/angry", "r"],
+    ["", "愛子的影子笑了，變成一片花瓣，落在種子上。", "", "", "white petal"]
+   ], "en": [
+    "Aiko. ...Thank you. I got those three seconds.",
+    "Huh? I thought nobody would ever know...",
+    "I owe you a spring. I'll pay it back. Today.",
+    "Anna said thank you! Somebody write it down!",
+    "You. Zip it.",
+    "Aiko's shadow smiled, turned into a petal, and landed on the seed."
+   ], "mood": ["low", "soft", "soft", "fast", "fast", ""]},
+  "c3-36a": {"bgm": "daily", "zone": "c3", "n": 36, "when": "開場", "bg": "c3", "title": "發芽", "lines": [
+    ["n1", "發芽了！種子，發芽了！", "win/happy", "r"],
+    ["h5", "小灰，你每天都坐在這裡陪它呢。", "win/happy", "l"],
+    ["h1", "不知道為什麼，我有點想哭。", "idle/shy", "r"],
+    ["", "金色的小幽靈飄過來：「芽好小，明天再長吧。」", "shake"],
+    ["h0", "它今天就要長！不要吵它！", "attack/angry", "l"]
+   ], "en": [
+    "It sprouted! The seed sprouted!",
+    "Ash, you've sat here with it every day.",
+    "I don't know why, but I feel like crying.",
+    "Golden ghosts floated over. \"It's so small. It can grow tomorrow.\"",
+    "It's growing today! Leave it alone!"
+   ], "mood": ["bright", "bright", "soft", "", "fast"]},
+  "c3-37a": {"bgm": "daily", "zone": "c3", "n": 37, "when": "開場", "bg": "c3", "title": "大呵欠", "lines": [
+    ["h2", "呵欠的聲音，是從山頂的雲裡來的。", "idle/serious", "r"],
+    ["h0", "雲上面有一張床！", "idle/surprised", "l"],
+    ["h4", "我偵察過了。睡得很熟，還有五個鬧鐘，喵。", "idle/normal", "r"],
+    ["", "金色的毒菇噴出瞌睡粉，大家的眼皮變重了。", "shake"],
+    ["h0", "不可以……睡……今天的事……今天……", "idle/tired", "l"]
+   ], "en": [
+    "The yawning is coming from the cloud on the peak.",
+    "There's a bed on top of that cloud!",
+    "I scouted it. Fast asleep. Five alarm clocks, meow.",
+    "Golden mushrooms puffed out sleeping powder. Everyone's eyes grew heavy.",
+    "Can't... sleep... Today's work... today..."
+   ], "mood": ["low", "fast", "soft", "", "low"]},
+  "c3-38a": {"bgm": "daily", "zone": "c3", "n": 38, "when": "開場", "bg": "c3", "title": "五個鬧鐘", "lines": [
+    ["h2", "五個鬧鐘，全部設定在明天。", "idle/tired", "r"],
+    ["h0", "改成現在！", "attack/brave", "l"],
+    ["h9", "{HERO}，等一下，五個一起響會——", "hurt/scared", "r"],
+    ["", "鈴——！金色的獨眼怪全都被吵醒，氣得發紅。", "shake"],
+    ["h0", "……對不起！", "idle/shy", "l"]
+   ], "en": [
+    "Five alarm clocks. All set for tomorrow.",
+    "Set them to now!",
+    "{HERO}, wait, if all five go off at once--",
+    "RIIING! The golden eyes all woke up, red with rage.",
+    "...Sorry!"
+   ], "mood": ["low", "fast", "shaky", "", "soft"]},
+  "c3-39a": {"bgm": "ominous", "zone": "c3", "n": 39, "when": "開場", "bg": "c3", "title": "床邊的衛兵", "tone": "night", "lines": [
+    ["h1", "衛兵站著睡著了。", "idle/confused", "r"],
+    ["h4", "從旁邊過去。跟著我的腳印，喵。", "idle/smug", "l"],
+    ["", "{HERO}打了一個好大的噴嚏。", "shake"],
+    ["h2", "我就知道。", "idle/tired", "r"],
+    ["", "金色的骷髏兵同時張開眼睛。"]
+   ], "en": [
+    "The guards are asleep on their feet.",
+    "We'll go around. Follow my footprints, meow.",
+    "{HERO} let out a gigantic sneeze.",
+    "I knew it.",
+    "The golden skeletons all opened their eyes at once."
+   ], "mood": ["soft", "bright", "", "low", ""]},
+  "c3-40a": {"bgm": "tension", "zone": "c3", "n": 40, "when": "開場", "bg": "c3", "title": "明天再說大王", "lines": [
+    ["n9", "呼啊……誰啊……明天再來打，好不好？", "idle/tired", "r", "fog"],
+    ["h0", "不好！把春天還來！", "attack/angry", "l"],
+    ["n9", "春天？明天會開的。明天，一定。", "win/happy", "r"],
+    ["h2", "你三十九天前，也是這樣說的。", "idle/serious", "l"],
+    ["n9", "對啊。所以「明天」永遠都在，多好。", "idle/smug", "r"],
+    ["h5", "不好！我的布丁，賞味期限是今天！", "attack/brave", "l"]
+   ], "en": [
+    "Yaaawn... Who is it...? Can we fight tomorrow?",
+    "No! Give back spring!",
+    "Spring? It'll bloom tomorrow. Tomorrow, for sure.",
+    "You said that thirty-nine days ago, too.",
+    "Exactly. So there's always a tomorrow. Isn't it nice?",
+    "It's not nice! My pudding expires today!"
+   ], "mood": ["low", "fast", "bright", "low", "bright", "fast"]},
+  "c3-40b": {"bgm": "ominous", "zone": "c3", "n": 40, "when": "戰後", "bg": "c3", "title": "明天再認輸", "lines": [
+    ["n9", "啊，輸了。……那，明天再認輸。", "idle/tired", "r"],
+    ["h0", "咦？可以這樣嗎？", "idle/surprised", "l"],
+    ["n9", "晚安。", "win/happy", "r", "fog"],
+    ["", "大王拉上棉被。床，又飄高了一層樓。"],
+    ["h6", "根本沒有用。打贏了也一樣。", "attack/angry", "l"],
+    ["h5", "……因為我們，也都還有拖著沒做的事。", "idle/sad", "r"],
+    ["", "大家都低下頭，看著自己的清單。", "", "", "dim"]
+   ], "en": [
+    "Ah, I lost. ...Then I'll admit it tomorrow.",
+    "Huh? Is that allowed?",
+    "Good night.",
+    "The King pulled up his blanket. The bed floated one floor higher.",
+    "That did nothing. Even though we won.",
+    "...Because we all still have things we've been putting off.",
+    "Everyone looked down at their own lists."
+   ], "mood": ["low", "fast", "bright", "", "fast", "soft", ""]},
+  "c3-41a": {"bgm": "daily", "zone": "c3", "n": 41, "when": "開場", "bg": "c3", "title": "搬走今天的石頭", "lines": [
+    ["h5", "從今天開始！一個人，做一件！", "attack/brave", "r"],
+    ["h0", "我先！我要整理背包……咦，這是什麼？", "idle/shy", "l"],
+    ["h2", "不要動。那是三個月前的飯糰。", "hurt/scared", "r"],
+    ["", "飯糰滾下山，撞醒了金色的石巨人。", "shake"],
+    ["h0", "對不起！我今天就丟！", "hurt/scared", "l"]
+   ], "en": [
+    "Starting today! One thing each!",
+    "Me first! I'll clean out my bag... Huh, what's this?",
+    "Don't move. That rice ball is three months old.",
+    "The rice ball rolled downhill and woke a golden stone giant.",
+    "Sorry! I'll throw it out today!"
+   ], "mood": ["fast", "soft", "shaky", "", "shaky"]},
+  "c3-42a": {"bgm": "daily", "zone": "c3", "n": 42, "when": "開場", "bg": "c3", "title": "欠了一年的信", "lines": [
+    ["h6", "我拖著的事……是一封邀請函。", "idle/shy", "r"],
+    ["h9", "「我的城堡很大。歡迎來玩。」", "win/happy", "l"],
+    ["h6", "不要念出來！", "idle/shy", "r"],
+    ["h0", "我要去！我現在就報名！", "win/happy", "l"],
+    ["", "金色的食人花伸長脖子，想把邀請函也吃掉。", "shake"]
+   ], "en": [
+    "What I've been putting off... is an invitation.",
+    "\"My castle is big. Please come and visit.\"",
+    "Don't read it out loud!",
+    "I'm going! Sign me up right now!",
+    "A golden flower stretched its neck to eat the invitation."
+   ], "mood": ["soft", "bright", "soft", "bright", ""]},
+  "c3-43a": {"bgm": "daily", "zone": "c3", "n": 43, "when": "開場", "bg": "c3", "title": "不響的鈴鐺", "lines": [
+    ["h4", "愛子。鈴鐺……其實塞了棉花，喵。", "idle/shy", "r"],
+    ["h5", "我知道喔。", "win/happy", "l"],
+    ["h4", "你知道？", "idle/surprised", "r"],
+    ["h5", "因為你每次來，我都聽不見。可是都有找到你！", "win/happy", "l"],
+    ["", "喵丸拿出棉花。叮鈴。金色的蜘蛛被鈴聲引了過來。", "shake"]
+   ], "en": [
+    "Aiko. The bell... I stuffed it with cotton, meow.",
+    "I know.",
+    "You knew?",
+    "I can never hear you coming. But I always find you anyway!",
+    "Nekomaru pulled out the cotton. Jingle. The sound drew a golden spider."
+   ], "mood": ["soft", "bright", "fast", "bright", ""]},
+  "c3-44a": {"bgm": "daily", "zone": "c3", "n": 44, "when": "開場", "bg": "c3", "title": "唱給山聽", "lines": [
+    ["n1", "花瓣，掉到這麼低了！", "win/happy", "r"],
+    ["h9", "今天來辦賞花歌唱大賽吧。不改期。", "win/happy", "l"],
+    ["h6", "今天？我還沒有練習……", "idle/surprised", "r"],
+    ["h9", "所以才要今天。", "idle/smug", "l"],
+    ["", "金色的鐵螯蟹也來報名，用剪刀打拍子。", "shake"]
+   ], "en": [
+    "The petals are this low now!",
+    "Let's hold a flower-viewing song contest today. No rain checks.",
+    "Today? I haven't practiced...",
+    "That's exactly why it's today.",
+    "A golden crab came to sign up, too, clicking the beat with its claws."
+   ], "mood": ["bright", "bright", "fast", "bright", ""]},
+  "c3-45a": {"bgm": "tension", "zone": "c3", "n": 45, "when": "開場", "bg": "c3", "title": "花見歌唱大賽", "lines": [
+    ["h9", "第一位上台的人，請跟我對唱。", "win/happy", "r"],
+    ["h0", "我來！先說好，很難聽！", "attack/brave", "l"],
+    ["h2", "大家，耳塞。", "hurt/scared", "r"],
+    ["h9", "我可不會手下留情喔。", "idle/smug", "l"],
+    ["h0", "啦——————！", "win/happy", "r"]
+   ], "en": [
+    "First singer on stage, please sing with me.",
+    "I'll do it! Fair warning, it's terrible!",
+    "Everybody, earplugs.",
+    "I won't go easy on you.",
+    "Laaaaaaaa!"
+   ], "mood": ["bright", "fast", "shaky", "bright", "bright"]},
+  "c3-45b": {"bgm": "warm", "zone": "c3", "n": 45, "when": "戰後", "bg": "c3", "title": "唱給亞瑟聽的歌", "lines": [
+    ["h9", "你贏了。山，都被你唱醒了。", "win/happy", "r"],
+    ["h9", "下一位……亞瑟。你有話想說，對吧？", "idle/normal", "r"],
+    ["h1", "我？我、我還沒織……不是，還沒準備好！", "hurt/scared", "l"],
+    ["h9", "好適合寫成歌的表情。", "win/happy", "r"],
+    ["h2", "……唱歌就唱歌。看我做什麼。", "idle/shy", "l"],
+    ["", "亞瑟握緊背包。裡面，還差最後十針。"]
+   ], "en": [
+    "You win. You sang the mountain awake.",
+    "Next up... Arthur. You have something to say, don't you?",
+    "Me? I, I haven't finished knit-- I mean, I'm not ready!",
+    "That face deserves its own song.",
+    "...Just sing. Why are you looking at me?",
+    "Arthur gripped his bag. Inside, only ten stitches were left."
+   ], "mood": ["bright", "soft", "shaky", "bright", "soft", ""]},
+  "c3-46a": {"bgm": "daily", "zone": "c3", "n": 46, "when": "開場", "bg": "c3", "title": "最後十針", "lines": [
+    ["", "亞瑟躲在樹後面，飛快地織著。"],
+    ["h0", "亞瑟在做——", "idle/confused", "l"],
+    ["h4", "沒看到，喵。", "idle/serious", "r"],
+    ["h6", "我也沒看到。綠色的，很好看。", "idle/serious", "l"],
+    ["", "金色的殼蝸牛咬住了毛線的另一頭。", "shake"]
+   ], "en": [
+    "Behind a tree, Arthur was knitting as fast as possible.",
+    "What's Arthur--",
+    "We saw nothing, meow.",
+    "Neither did I. It's green, and very nice.",
+    "A golden snail bit the other end of the yarn."
+   ], "mood": ["", "soft", "low", "low", ""]},
+  "c3-47a": {"bgm": "ominous", "zone": "c3", "n": 47, "when": "開場", "bg": "c3", "title": "畫完最後一頁", "tone": "night", "lines": [
+    ["h5", "寫完了！去年的暑假作業！", "win/happy", "r"],
+    ["h0", "去年的？", "idle/surprised", "l"],
+    ["h5", "最後一頁是「我的朋友」。大家都有喔！", "win/happy", "r"],
+    ["n1", "這個灰灰的……是我？", "idle/surprised", "l"],
+    ["", "金色的咬人書聞到剛寫完的作業，撲了過來。", "shake"],
+    ["h0", "寫了一年的！不准吃！", "attack/angry", "r"]
+   ], "en": [
+    "Done! My summer homework from last year!",
+    "From last year?",
+    "The last page is \"My Friends.\" Everyone's in it!",
+    "This gray one... is me?",
+    "A golden book smelled fresh homework and pounced.",
+    "That took a year! Don't you dare!"
+   ], "mood": ["bright", "fast", "bright", "fast", "", "fast"]},
+  "c3-48a": {"bgm": "daily", "zone": "c3", "n": 48, "when": "開場", "bg": "c3", "title": "還沒說出口的話", "lines": [
+    ["h2", "亞瑟。你是不是有東西，要給我？", "idle/normal", "r"],
+    ["h1", "還、還沒有！還有三針！", "hurt/scared", "l"],
+    ["h2", "針？", "idle/smug", "r"],
+    ["", "金色的破傘剛好打開，擋在兩個人中間。", "shake"],
+    ["h0", "傘啊！看一下氣氛好不好！", "attack/angry", "l"]
+   ], "en": [
+    "Arthur. Do you have something for me?",
+    "N-not yet! Three more stitches!",
+    "Stitches?",
+    "A golden umbrella popped open right between them.",
+    "Hey, umbrella! Read the room!"
+   ], "mood": ["soft", "shaky", "bright", "", "fast"]},
+  "c3-49a": {"bgm": "daily", "zone": "c3", "n": 49, "when": "開場", "bg": "c3", "title": "祭典前夕", "lines": [
+    ["h5", "攤子搭好了！燈籠也掛好了！", "win/happy", "r"],
+    ["h0", "清單全部做完……等等，還有誰？", "win/happy", "l"],
+    ["", "大家一起看著亞瑟。"],
+    ["h1", "……一針。今天，一定織完。", "attack/brave", "r"],
+    ["", "金色的燈籠怪跳了出來。它明天才想上班。", "shake"]
+   ], "en": [
+    "The stalls are up! The lanterns, too!",
+    "The list is all done... Wait, who's left?",
+    "Everyone looked at Arthur.",
+    "...One stitch. I'll finish it today. I promise.",
+    "A golden lantern jumped out. It didn't want to work until tomorrow."
+   ], "mood": ["bright", "bright", "", "fast", ""]},
+  "c3-50a": {"bgm": "tension", "zone": "c3", "n": 50, "when": "開場", "bg": "c3", "title": "今天就織完", "tone": "night", "lines": [
+    ["n9", "呼啊……怎麼，又是今天啊……", "idle/tired", "r", "fog"],
+    ["h5", "我今天寫完作業了！", "attack/brave", "l"],
+    ["h4", "我今天，讓鈴鐺響了，喵！", "attack/brave", "r"],
+    ["h6", "我今天，把邀請函寄出去了！", "attack/brave", "l"],
+    ["n9", "不要一直說今天！我會睡不著的！", "hurt/scared", "r"],
+    ["h1", "最後一針。圍巾，今天就織完！", "attack/brave", "l", "white"],
+    ["h0", "明天的事，明天再說！今天的，今天做！", "win/happy", "r"]
+   ], "en": [
+    "Yaaawn... What, it's today again...?",
+    "I finished my homework today!",
+    "I let my bell ring today, meow!",
+    "I mailed my invitation today!",
+    "Stop saying \"today\"! I won't be able to sleep!",
+    "The last stitch. I'm finishing this scarf today!",
+    "Leave tomorrow for tomorrow! Today is for today!"
+   ], "mood": ["low", "fast", "fast", "fast", "shaky", "fast", "bright"]},
+  "c3-50b": {"bgm": "warm", "zone": "c3", "n": 50, "when": "戰後", "bg": "c3", "title": "歪的", "lines": [
+    ["n9", "其實……我不是愛睡。是怕做不好。", "idle/sad", "r"],
+    ["h5", "做不好也沒關係喔。我的作業，錯了一半！", "win/happy", "l"],
+    ["n9", "……那，我今天，可以起床嗎？", "idle/surprised", "r", "clear"],
+    ["", "大王下了床。滿山的花瓣，一起落了下來。", "", "", "petal"],
+    ["h1", "安娜。這個……送你。織歪了，對不起。", "idle/shy", "l"],
+    ["h2", "……真的是歪的。", "idle/shy", "r"],
+    ["h2", "我喜歡歪的東西。", "win/happy", "r", "petal"]
+   ], "en": [
+    "The truth is... I'm not lazy. I'm scared I'll do it wrong.",
+    "It's okay to get it wrong. Half my homework was wrong!",
+    "...Then can I get up today?",
+    "The King got out of bed. All over the mountain, the petals came down.",
+    "Anna. This... is for you. It came out crooked. Sorry.",
+    "...It really is crooked.",
+    "I like crooked things."
+   ], "mood": ["soft", "bright", "fast", "", "soft", "soft", "bright"]},
+  "c3-50c": {"bgm": "hope", "zone": "c3", "n": 50, "when": "章末動畫", "bg": "c3", "title": "第三章完結", "lines": [
+    ["", "點心鋪多了一位新店員。睡帽換成了頭巾。"],
+    ["n9", "歡迎光臨。今天，也有開喔。", "win/happy", "r"],
+    ["n1", "我留下。看著樹。它今天，也長高了。", "win/happy", "l"],
+    ["h0", "約好了，再一次見！", "win/happy", "r"],
+    ["h1", "小灰，我們以前……是不是一起走過很遠的路？", "idle/confused", "l"],
+    ["n1", "嗯。你忘記了，也沒關係。我記得。", "win/happy", "r"],
+    ["", "遠方，雷雲塔的閃電劈了下來。鐘聲，敲了十三下。", "", "", "dim"],
+    ["h5", "依娜還沒有睡。我們去送飯糰吧。", "idle/serious", "l"],
+    ["", "第三章　完"]
+   ], "en": [
+    "The sweet shop had a new clerk. He'd traded his nightcap for a headscarf.",
+    "Welcome. We're open today, too.",
+    "I'm staying to watch the tree. It got taller today, too.",
+    "It's a promise. See you, again!",
+    "Ash, did we once... walk a very long way together?",
+    "Mm. It's okay if you forgot. I remember.",
+    "Far away, lightning struck Thunder Tower. The clock rang thirteen times.",
+    "Ena still isn't sleeping. Let's bring her some rice balls.",
+    "End of Chapter Three."
+   ], "mood": ["", "bright", "bright", "bright", "soft", "bright", "", "low", ""]}
+ }
+}

@@ -1,0 +1,950 @@
+{
+ "v": 1,
+ "note": "英文版第一章新手村第 16～50 關（第 1～15 關已在遊戲裡）。格式同 data/vn-scenes.json，可直接併進 scenes。cast＝遊戲裡還沒有的角色：名牌（中、英）和暫代用的怪物圖 art。",
+ "cast": {"n1": {"zh": "小灰", "en": "Ash"}, "n2": {"zh": "守燈人", "en": "Lamplighter"}, "n3": {"zh": "算了大王", "en": "King Never Mind"}, "n5": {"zh": "路牌石巨人", "en": "Signpost Giant", "art": "golem"}, "n6": {"zh": "不倒翁", "en": "Daruma", "art": "daruma"}},
+ "scenes": {
+  "c1-16a": {"bgm": "ominous", "zone": "c1", "n": 16, "when": "開場", "bg": "c1", "title": "又是這棵樹", "tone": "night", "lines": [
+    ["h0", "港灣城就在前面！我聞到海了！", "win/happy", "l"],
+    ["h2", "這棵樹，我們看到第三次了。", "idle/tired", "r"],
+    ["h0", "說不定……是三棵雙胞胎？", "idle/confused", "l"],
+    ["", "路邊的破傘，忽然自己打開了。", "shake"],
+    ["h0", "連傘都來擋路！讓開！", "attack/angry", "l"]
+   ], "en": [
+    "Harbor City is right ahead! I can smell the sea!",
+    "This is the third time we've seen this tree.",
+    "Maybe... they're twins? Three of them?",
+    "A broken umbrella by the road suddenly opened by itself.",
+    "Even umbrellas are in our way! Move!"
+   ], "mood": ["bright", "low", "soft", "", "fast"]},
+  "c1-16b": {"bgm": "ominous", "zone": "c1", "n": 16, "when": "戰後", "bg": "c1", "title": "影子的回憶", "tone": "night", "lines": [
+    ["h1", "影子回來以後，我想起來了。", "idle/surprised", "r"],
+    ["h1", "昨天有一整天，我在海邊。", "idle/sad", "r"],
+    ["h0", "什麼？你怎麼去的？", "idle/surprised", "l"],
+    ["h1", "穿過霧。代價是忘記那一天。", "idle/normal", "r"],
+    ["h1", "唱第十個字的人，叫瑪莉亞。", "idle/normal", "r"],
+    ["", "亞瑟的影子站了起來，向海邊敬了個禮。", "", "", "white"],
+    ["h1", "它想先去幫忙。我讓它去了。", "idle/happy", "r"],
+    ["h2", "所以你現在……沒有影子？", "idle/confused", "l"]
+   ], "en": [
+    "Now that my shadow is back, I remember.",
+    "Yesterday, I spent a whole day by the sea.",
+    "What? How did you get there?",
+    "Through the fog. The price was forgetting that day.",
+    "The one who sang the tenth word is called Maria.",
+    "Arthur's shadow stood up and saluted toward the sea.",
+    "It wants to go ahead and help. I let it go.",
+    "So now you... don't have a shadow?"
+   ], "mood": ["soft", "low", "fast", "soft", "low", "", "soft", "soft"]},
+  "c1-17a": {"bgm": "ominous", "zone": "c1", "n": 17, "when": "開場", "bg": "c1", "title": "藍色的燈", "tone": "night", "lines": [
+    ["", "路牌上一個字都沒有。每條路，看起來都一樣。", "", "", "dim"],
+    ["n2?", "晚安。這麼晚了，還在趕路？", "idle/normal", "r"],
+    ["h0", "鬼、鬼、鬼——！", "hurt/scared", "l"],
+    ["n2", "我只是來點燈的。", "idle/tired", "r"],
+    ["", "她身後的燈籠，張開了一張大嘴。", "shake"],
+    ["n2", "啊。這一盞，不是我的。", "idle/normal", "r"]
+   ], "en": [
+    "Every sign was blank. Every road looked the same.",
+    "Good evening. Still on the road, so late?",
+    "G-g-g-ghost!",
+    "I'm only here to light the lamps.",
+    "Behind her, a lantern opened its huge mouth.",
+    "Ah. That one isn't mine."
+   ], "mood": ["", "low", "shaky", "soft", "", "soft"]},
+  "c1-17b": {"bgm": "ominous", "zone": "c1", "n": 17, "when": "戰後", "bg": "c1", "title": "只剩一半的字", "tone": "night", "lines": [
+    ["", "藍色的光照上路牌，浮出半個字。"],
+    ["h0", "「海」！往這邊！你好厲害！", "win/happy", "l"],
+    ["n2", "……很久沒有人這樣說了。", "idle/shy", "r"],
+    ["h1", "請問，您的名字是？", "idle/confused", "l"],
+    ["n2", "守燈的人，不需要名字。晚安。", "idle/sad", "r"],
+    ["", "她走遠後，那半個字，又熄掉了。", "", "", "outr"]
+   ], "en": [
+    "The blue light touched the sign. Half a word appeared.",
+    "\"Sea\"! This way! You're amazing!",
+    "...No one has said that in a long time.",
+    "May I ask your name?",
+    "A lampkeeper doesn't need a name. Good night.",
+    "When she was gone, the half word faded away again."
+   ], "mood": ["", "bright", "soft", "soft", "low", ""]},
+  "c1-18a": {"bgm": "daily", "zone": "c1", "n": 18, "when": "開場", "bg": "c1", "title": "第一聲「算了」", "lines": [
+    ["", "老闆把招牌拆下來：「算了，反正會再不見。」"],
+    ["h0", "不行啦！十個麵包還沒賣完！", "hurt/surprised", "l"],
+    ["", "角落裡，有個小小的聲音跟著說：「算了。」"],
+    ["h2", "剛剛，是誰在學他說話？", "idle/confused", "r"],
+    ["", "一個紅通通的不倒翁，氣呼呼地滾了出來。", "shake"],
+    ["h0", "你也想買麵包嗎！", "attack/confused", "l"]
+   ], "en": [
+    "The baker took down his sign. \"Never mind. It'll vanish again.\"",
+    "No way! You still have ten buns to sell!",
+    "From the corner, a tiny voice repeated, \"Never mind.\"",
+    "Who was that, copying him just now?",
+    "An angry red daruma doll came rolling out.",
+    "Do you want some bread, too?"
+   ], "mood": ["", "fast", "", "low", "", "fast"]},
+  "c1-18b": {"bgm": "daily", "zone": "c1", "n": 18, "when": "戰後", "bg": "c1", "title": "越長越高的霧", "lines": [
+    ["h1", "村裡還有很多招牌沒有亮。", "idle/normal", "r"],
+    ["h2", "窗外的霧，好像比早上高了。", "idle/confused", "l"],
+    ["h0", "高也沒關係，我跳得更高！", "win/happy", "l"]
+   ], "en": [
+    "There are still so many dark signs in the village.",
+    "The fog outside looks taller than this morning.",
+    "Let it! I can jump even higher!"
+   ], "mood": ["soft", "low", "bright"]},
+  "c1-19a": {"bgm": "daily", "zone": "c1", "n": 19, "when": "開場", "bg": "c1", "title": "灰色的小東西", "lines": [
+    ["h0", "我的麵包呢？少了三個！", "hurt/surprised", "l"],
+    ["n1?", "……少了三個。", "idle/scared", "r"],
+    ["h0", "誰？誰在學我說話？", "idle/normal", "l"],
+    ["n1", "誰？誰在學我說話？", "idle/confused", "r"],
+    ["", "草叢燒起一團狐火。灰色的小東西，嚇得抱住{HERO}的腳。", "shake"],
+    ["h0", "不准欺負小隻的！", "attack/angry", "l"]
+   ], "en": [
+    "Where's my bread? Three buns are missing!",
+    "...Three buns are missing.",
+    "Who? Who's copying me?",
+    "Who? Who's copying me?",
+    "A fox fire burst from the grass. The little gray thing hugged {HERO}'s leg.",
+    "Don't you pick on the little guy!"
+   ], "mood": ["fast", "shaky", "fast", "bright", "", "fast"]},
+  "c1-19b": {"bgm": "daily", "zone": "c1", "n": 19, "when": "戰後", "bg": "c1", "title": "跟屁蟲", "lines": [
+    ["n1", "不准欺負小隻的！", "win/happy", "r"],
+    ["h0", "你好可愛！你叫什麼名字？", "idle/happy", "l"],
+    ["n1", "……叫什麼名字？", "idle/sad", "r"],
+    ["h2", "他沒有自己的話，只會學別人的。", "idle/tired", "l"],
+    ["h0", "那就跟我們走！我話很多！", "win/happy", "l"]
+   ], "en": [
+    "Don't you pick on the little guy!",
+    "You're so cute! What's your name?",
+    "...What's your name?",
+    "He has no words of his own. He only copies others.",
+    "Then come with us! I talk a lot!"
+   ], "mood": ["bright", "bright", "soft", "low", "bright"]},
+  "c1-20a": {"bgm": "tension", "zone": "c1", "n": 20, "when": "開場", "bg": "c1", "title": "第五次回到村口", "tone": "dusk", "lines": [
+    ["", "太陽下山時，大家又回到了村口。"],
+    ["h0", "這次……風景不太一樣吧？", "win/shy", "l"],
+    ["h2", "第五次。連雞都跟我們打招呼了。", "idle/tired", "r"],
+    ["h2", "弓拿出來。不對，你的劍。我重新教你。", "idle/normal", "r"],
+    ["h0", "教什麼？", "idle/confused", "l"],
+    ["h2", "怎麼找到我。打贏了，晚餐我請。", "idle/smug", "r"],
+    ["h0", "三碗飯！不准反悔！", "attack/happy", "l"]
+   ], "en": [
+    "By sunset, they were back at the village gate again.",
+    "The view is... a little different this time?",
+    "Fifth time. Even the chickens say hello now.",
+    "Draw your bow. No, your sword. I'll teach you again.",
+    "Teach me what?",
+    "How to find me. Win, and dinner's on me.",
+    "Three bowls of rice! No taking it back!"
+   ], "mood": ["", "soft", "low", "soft", "soft", "bright", "fast"]},
+  "c1-20b": {"bgm": "warm", "zone": "c1", "n": 20, "when": "戰後", "bg": "c1", "title": "找路的方法", "tone": "dusk", "lines": [
+    ["h2", "……進步了。一點點。", "lose/surprised", "r"],
+    ["h0", "你剛剛是不是在稱讚我？", "win/smug", "l"],
+    ["h2", "沒有。聽好，迷路時不要一直往前。", "idle/shy", "r"],
+    ["h2", "停下來，說出你要去的地方。", "idle/normal", "r"],
+    ["h2", "路牌會消失。說出口的，不會。", "idle/normal", "r"],
+    ["n1", "說出口的……不會？", "idle/confused", "r"]
+   ], "en": [
+    "...You've improved. A little.",
+    "Did you just praise me?",
+    "No. Listen. When you're lost, don't just keep running.",
+    "Stop. Say out loud where you want to go.",
+    "Signs can disappear. Words you've said won't.",
+    "Words you've said... won't?"
+   ], "mood": ["soft", "bright", "soft", "soft", "low", "soft"]},
+  "c1-21a": {"bgm": "daily", "zone": "c1", "n": 21, "when": "開場", "bg": "c1", "title": "會動的路", "lines": [
+    ["h0", "這條路是新的！昨天沒走過！", "win/happy", "l"],
+    ["h1", "{HERO}，這條路……有鱗片。", "idle/confused", "r"],
+    ["h0", "喔，防滑的吧？好貼心！", "idle/normal", "l"],
+    ["", "整條路抬起頭，吐出了舌頭。", "shake"],
+    ["h1", "不是貼心！快站到我後面！", "hurt/scared", "r"]
+   ], "en": [
+    "This road is new! We didn't take it yesterday!",
+    "{HERO}... this road has scales.",
+    "Oh, so we don't slip? How thoughtful!",
+    "The whole road raised its head and stuck out its tongue.",
+    "It's not thoughtful! Get behind me!"
+   ], "mood": ["bright", "soft", "soft", "", "fast"]},
+  "c1-21b": {"bgm": "daily", "zone": "c1", "n": 21, "when": "戰後", "bg": "c1", "title": "沒有腳印的路", "lines": [
+    ["h2", "亞瑟，陽光這麼大，你還是沒有影子。", "idle/confused", "l"],
+    ["h1", "它在港口值班。很認真的那種。", "idle/smug", "r"],
+    ["h2", "你的影子，比你會照顧人。", "idle/happy", "l"],
+    ["h1", "……我會轉告它的。", "idle/shy", "r"]
+   ], "en": [
+    "Arthur, the sun's so bright, but you still have no shadow.",
+    "It's on duty at the harbor. It's very hardworking.",
+    "Your shadow takes better care of people than you do.",
+    "...I'll let it know."
+   ], "mood": ["low", "soft", "bright", "soft"]},
+  "c1-22a": {"bgm": "daily", "zone": "c1", "n": 22, "when": "開場", "bg": "c1", "title": "吃字的寶箱", "lines": [
+    ["h0", "寶箱！一定有很多錢！", "win/happy", "l"],
+    ["h2", "等等，它剛剛打了一個嗝。", "idle/tired", "r"],
+    ["n1", "嗝。", "idle/surprised", "r"],
+    ["", "寶箱張開嘴，滿口都是木屑。", "shake"],
+    ["h0", "它吃的是路牌！", "attack/surprised", "l"]
+   ], "en": [
+    "A treasure chest! It must be full of money!",
+    "Wait. It just burped.",
+    "Burp.",
+    "The chest opened its mouth. It was full of wood chips.",
+    "It's been eating the road signs!"
+   ], "mood": ["bright", "low", "bright", "", "fast"]},
+  "c1-22b": {"bgm": "daily", "zone": "c1", "n": 22, "when": "戰後", "bg": "c1", "title": "牙印不一樣", "lines": [
+    ["", "寶箱吐出一堆路牌，全都是空白的。"],
+    ["h2", "它只吃木頭。字，是被別人先吃掉的。", "idle/normal", "r"],
+    ["h1", "好大的咬痕……邊邊還軟軟的。", "idle/confused", "l"],
+    ["h0", "像是，用枕頭咬的？", "idle/confused", "l"]
+   ], "en": [
+    "The chest spat out a pile of signs. All of them were blank.",
+    "It only eats wood. Something else ate the words first.",
+    "What a huge bite mark... and the edges are all soft.",
+    "Like it was bitten by... a pillow?"
+   ], "mood": ["", "low", "soft", "soft"]},
+  "c1-23a": {"bgm": "daily", "zone": "c1", "n": 23, "when": "開場", "bg": "c1", "title": "空著的教室", "lines": [
+    ["", "教室裡的孩子說：「算了，背了也會忘。」"],
+    ["h0", "我也會忘啊。我超會忘的。", "hurt/sad", "l"],
+    ["", "孩子問：「那你為什麼還要背？」"],
+    ["h0", "……咦？對喔，為什麼呢？", "idle/confused", "l"],
+    ["", "紅色的史萊姆，從粉筆盒裡擠了出來。", "shake"],
+    ["h0", "我等一下再想！先打再說！", "attack/angry", "l"]
+   ], "en": [
+    "A child in class said, \"Never mind. I'll forget it anyway.\"",
+    "I forget, too. I'm really good at forgetting.",
+    "The child asked, \"Then why do you keep trying?\"",
+    "...Huh? Good question. Why do I?",
+    "A red slime squeezed out of the chalk box.",
+    "I'll think about it later! Fight first!"
+   ], "mood": ["", "soft", "", "soft", "", "fast"]},
+  "c1-23b": {"bgm": "daily", "zone": "c1", "n": 23, "when": "戰後", "bg": "c1", "title": "還沒有答案", "lines": [
+    ["n1", "為什麼……還要背？", "idle/confused", "r"],
+    ["h0", "這個問題，比怪物還難。", "idle/tired", "l"],
+    ["h1", "不急。你一直是邊跑邊想的人。", "idle/normal", "r"]
+   ], "en": [
+    "Why... keep trying?",
+    "That question is harder than any monster.",
+    "No rush. You've always done your thinking on the run."
+   ], "mood": ["soft", "low", "soft"]},
+  "c1-24a": {"bgm": "daily", "zone": "c1", "n": 24, "when": "開場", "bg": "c1", "title": "往北飛的嘆氣", "lines": [
+    ["h2", "看上面。蝙蝠嘴裡叼著東西。", "idle/normal", "r"],
+    ["", "那是一顆顆灰色的泡泡，裡面全是「算了」。"],
+    ["h0", "有誰在收集「算了」？", "idle/surprised", "l"],
+    ["n1", "算了……算了……算了……", "idle/scared", "r"],
+    ["h0", "不要學那句！那句不好！", "attack/angry", "l"]
+   ], "en": [
+    "Look up. The bats are carrying something.",
+    "Little gray bubbles. Inside every one was a \"never mind.\"",
+    "Someone's collecting never-minds?",
+    "Never mind... never mind... never mind...",
+    "Don't copy that one! That one's no good!"
+   ], "mood": ["low", "", "fast", "shaky", "fast"]},
+  "c1-24b": {"bgm": "daily", "zone": "c1", "n": 24, "when": "戰後", "bg": "c1", "title": "森林裡的枕頭山", "lines": [
+    ["h2", "北邊那座山，以前有嗎？", "idle/confused", "r"],
+    ["h1", "沒有。而且，它在呼吸。", "idle/scared", "l"],
+    ["h0", "太好了！終於有不會動的目標！", "idle/smug", "l"],
+    ["h2", "亞瑟說了，它在呼吸。", "idle/tired", "r"]
+   ], "en": [
+    "That hill in the north... was it always there?",
+    "No. And it's breathing.",
+    "Great! Finally, a target that doesn't move!",
+    "Arthur said it's breathing."
+   ], "mood": ["low", "shaky", "bright", "low"]},
+  "c1-25a": {"bgm": "tension", "zone": "c1", "n": 25, "when": "開場", "bg": "c1", "title": "迷路的路牌巨人", "lines": [
+    ["", "石巨人身上插滿路牌，在路口不停轉圈。"],
+    ["n5", "左……右……家……在哪裡……", "idle/sad", "r"],
+    ["h0", "它不是在擋路。它迷路了！", "idle/surprised", "l"],
+    ["n5", "路牌……全部……給我！", "attack/angry", "r"],
+    ["h0", "好，先讓你冷靜，再帶你回家！", "attack/normal", "l"]
+   ], "en": [
+    "A stone giant covered in signs was spinning at the crossroads.",
+    "Left... right... Where... is home...",
+    "It's not blocking the way. It's lost!",
+    "Signs... all... mine!",
+    "Okay! First you calm down, then we'll take you home!"
+   ], "mood": ["", "low", "soft", "fast", "fast"]},
+  "c1-25b": {"bgm": "warm", "zone": "c1", "n": 25, "when": "戰後", "bg": "c1", "title": "停下來，說出來", "lines": [
+    ["h0", "停下來，說出你要去的地方。", "idle/happy", "l"],
+    ["n5", "……橋。我是，回家橋的，弟弟。", "idle/confused", "r"],
+    ["h1", "難怪。上次那座橋也站起來了。", "idle/surprised", "l"],
+    ["n5", "橋！哥哥！我知道路了！", "win/happy", "r", "white"],
+    ["h2", "你教得不錯嘛。跟誰學的？", "idle/smug", "l"]
+   ], "en": [
+    "Stop. Say out loud where you want to go.",
+    "...Bridge. I am... Homeward Bridge's... little brother.",
+    "That explains it. That bridge stood up, too.",
+    "Bridge! Big brother! I know the way!",
+    "You taught that well. Who did you learn it from?"
+   ], "mood": ["soft", "low", "soft", "bright", "soft"]},
+  "c1-26a": {"bgm": "ominous", "zone": "c1", "n": 26, "when": "開場", "bg": "c1", "title": "補燈的人", "tone": "night", "lines": [
+    ["n2", "晚安。你們又繞回來了。", "idle/normal", "r"],
+    ["h0", "守燈姊姊！你的燈破了？", "win/happy", "l"],
+    ["n2", "燈會破，字會忘。都是一樣的。", "idle/tired", "r"],
+    ["", "小幽靈圍了過來，想把那盞燈吹熄。", "shake"],
+    ["h0", "喂！那是別人很重要的東西！", "attack/angry", "l"]
+   ], "en": [
+    "Good evening. You've come around again.",
+    "Lamp lady! Is your lamp broken?",
+    "Lamps break. Words are forgotten. It's all the same.",
+    "Little ghosts gathered around, trying to blow out the lamp.",
+    "Hey! That's important to her!"
+   ], "mood": ["low", "bright", "low", "", "fast"]},
+  "c1-26b": {"bgm": "ominous", "zone": "c1", "n": 26, "when": "戰後", "bg": "c1", "title": "一千年的燈", "tone": "night", "lines": [
+    ["h0", "你點燈，點了多久啦？", "idle/confused", "l"],
+    ["n2", "從有第一個字的那天開始。", "idle/normal", "r"],
+    ["h0", "哇！那大家一定很謝謝你！", "win/surprised", "l"],
+    ["n2", "……", "idle/sad", "r"],
+    ["n2", "早點睡吧。晚安。", "idle/normal", "r"]
+   ], "en": [
+    "How long have you been lighting lamps?",
+    "Since the day of the very first word.",
+    "Wow! Everyone must be so thankful to you!",
+    "...",
+    "Get some sleep. Good night."
+   ], "mood": ["soft", "low", "bright", "mute", "low"]},
+  "c1-27a": {"bgm": "ominous", "zone": "c1", "n": 27, "when": "開場", "bg": "c1", "title": "差點說出口", "lines": [
+    ["h1", "又織錯了。……算了。", "idle/tired", "r"],
+    ["", "亞瑟的嘴邊，冒出一小團灰色的霧。", "shake", "", "fog"],
+    ["h2", "亞瑟！你剛剛說了什麼？", "idle/surprised", "l"],
+    ["h1", "我說……？霧，是從我嘴裡出來的？", "hurt/scared", "r"],
+    ["h0", "先把這些蘑菇趕走！大家憋氣！", "attack/scared", "l"]
+   ], "en": [
+    "I messed up again. ...Never mind.",
+    "A small puff of gray fog rose from Arthur's lips.",
+    "Arthur! What did you just say?",
+    "I said...? The fog came out of my mouth?",
+    "Get rid of these mushrooms first! Hold your breath!"
+   ], "mood": ["low", "", "fast", "shaky", "fast"]},
+  "c1-27b": {"bgm": "daily", "zone": "c1", "n": 27, "when": "戰後", "bg": "c1", "title": "霧是怎麼來的", "lines": [
+    ["h1", "每說一次「算了」，就多一點霧。", "idle/sad", "r"],
+    ["h0", "那座會呼吸的山，是大家說出來的？", "idle/surprised", "l"],
+    ["h2", "圍巾，不准算了。", "idle/normal", "l"],
+    ["h1", "你、你怎麼知道我在織什麼？", "idle/shy", "r"],
+    ["h2", "……猜的。", "idle/shy", "l"]
+   ], "en": [
+    "Every \"never mind\" makes a little more fog.",
+    "So we all made that breathing hill? With our words?",
+    "Don't you dare never-mind that scarf.",
+    "H-how do you know what I'm knitting?",
+    "...Lucky guess."
+   ], "mood": ["low", "soft", "low", "shaky", "soft"]},
+  "c1-28a": {"bgm": "daily", "zone": "c1", "n": 28, "when": "開場", "bg": "c1", "title": "會看的不只一隻", "lines": [
+    ["", "霧裡睜開好多隻紅眼睛，全都半閉著。", "shake"],
+    ["h0", "牠們看起來……好想睡。", "idle/confused", "l"],
+    ["n1", "好想睡……", "idle/tired", "r"],
+    ["h2", "別看牠們！我的箭也變重了！", "idle/scared", "r"],
+    ["h0", "起床！現在是白天！", "attack/angry", "l"]
+   ], "en": [
+    "Red eyes opened in the fog, all of them half asleep.",
+    "They look... really sleepy.",
+    "Really sleepy...",
+    "Don't look! Even my arrows feel heavy!",
+    "Wake up! It's daytime!"
+   ], "mood": ["", "soft", "soft", "fast", "fast"]},
+  "c1-28b": {"bgm": "daily", "zone": "c1", "n": 28, "when": "戰後", "bg": "c1", "title": "誰在唱搖籃曲", "lines": [
+    ["", "山的方向，傳來一首軟綿綿的搖籃曲。"],
+    ["h1", "好溫柔的聲音。反而可怕。", "idle/tired", "r"],
+    ["h0", "沒在怕！我睡覺會踢人！", "win/smug", "l"]
+   ], "en": [
+    "From the hill came a soft, fluffy lullaby.",
+    "Such a gentle voice. That makes it scarier.",
+    "I'm not scared! I kick in my sleep!"
+   ], "mood": ["", "low", "bright"]},
+  "c1-29a": {"bgm": "daily", "zone": "c1", "n": 29, "when": "開場", "bg": "c1", "title": "師父的木棍", "tone": "dusk", "lines": [
+    ["h11", "想當年啊……喂，你們好慢！", "win/happy", "r"],
+    ["h0", "師父！你怎麼比我們還快？", "win/surprised", "l"],
+    ["h11", "老夫沒有迷路，只是坐著等你們繞。", "idle/smug", "r"],
+    ["", "地上的紅骷髏兵，又喀啦喀啦站了起來。", "shake"],
+    ["h11", "你看，連骨頭都比你有毅力。", "idle/tired", "r"],
+    ["h0", "我也有！我超有！", "attack/angry", "l"]
+   ], "en": [
+    "Back in my day... Hey, you're slow!",
+    "Master! How did you get here before us?",
+    "I didn't get lost. I just sat here while you ran in circles.",
+    "The red skeletons on the ground rattled back to their feet.",
+    "See? Even bones have more grit than you.",
+    "I have grit, too! Tons of it!"
+   ], "mood": ["bright", "bright", "low", "", "low", "fast"]},
+  "c1-29b": {"bgm": "daily", "zone": "c1", "n": 29, "when": "戰後", "bg": "c1", "title": "明天考試", "tone": "dusk", "lines": [
+    ["h11", "那座山，叫「算了大王」。", "idle/normal", "r"],
+    ["h11", "老夫年輕時，也被它睡過三年。", "idle/normal", "r"],
+    ["h0", "師父也說過「算了」？", "idle/surprised", "l"],
+    ["h11", "明天清晨，突擊測驗。輸了洗杯子！", "idle/smug", "r"]
+   ], "en": [
+    "That hill has a name. The Never Mind King.",
+    "It put me to sleep for three years, back in my youth.",
+    "You said \"never mind,\" too, Master?",
+    "Surprise test at dawn. The loser washes the cups!"
+   ], "mood": ["low", "low", "soft", "bright"]},
+  "c1-30a": {"bgm": "tension", "zone": "c1", "n": 30, "when": "開場", "bg": "c1", "title": "師父的突擊測驗", "lines": [
+    ["h11", "{HERO}，「放棄」的相反是什麼？", "idle/normal", "r"],
+    ["h0", "呃……一次就學會？", "idle/confused", "l"],
+    ["h11", "錯！吃老夫一記火球！", "attack/angry", "r"],
+    ["h0", "哇！考試怎麼會噴火啦！", "hurt/scared", "l"],
+    ["h11", "題目老夫會問三次。來！", "win/smug", "r"]
+   ], "en": [
+    "{HERO}, what is the opposite of giving up?",
+    "Um... getting it right the first time?",
+    "Wrong! Have a fireball!",
+    "Whoa! Since when do tests shoot fire?",
+    "I'll ask you three times. Come on!"
+   ], "mood": ["low", "soft", "fast", "fast", "bright"]},
+  "c1-30b": {"bgm": "warm", "zone": "c1", "n": 30, "when": "戰後", "bg": "c1", "title": "忘了十次", "lines": [
+    ["h11", "痛快！杯子……老夫自己洗。", "lose/happy", "r"],
+    ["h11", "再問一次。放棄的相反，是什麼？", "idle/normal", "r"],
+    ["h0", "我不知道。我一個字都忘過十次。", "idle/sad", "l"],
+    ["h11", "忘了十次？那你背了幾次？", "idle/happy", "r"],
+    ["h0", "十次……不對，十一次？", "idle/confused", "l"],
+    ["h11", "答案你已經說了。回去慢慢想！", "idle/smug", "r"]
+   ], "en": [
+    "What a fight! Fine, I'll wash the cups myself.",
+    "Once more. What's the opposite of giving up?",
+    "I don't know. I've forgotten a single word ten times.",
+    "Forgot it ten times? Then how many times did you learn it?",
+    "Ten... no, eleven?",
+    "You just said the answer. Go home and think about it!"
+   ], "mood": ["bright", "low", "soft", "low", "soft", "bright"]},
+  "c1-31a": {"bgm": "daily", "zone": "c1", "n": 31, "when": "開場", "bg": "c1", "title": "一夜之間", "lines": [
+    ["", "早上醒來，剛修好的路牌全熄了。"],
+    ["h1", "七天的努力，一個晚上就沒了。", "idle/sad", "r"],
+    ["h0", "沒關係！我們再——", "win/happy", "l"],
+    ["", "話還沒說完，路口的紅色石巨人就倒了下來。", "shake"],
+    ["h0", "等一下！讓我把話說完！", "attack/angry", "l"]
+   ], "en": [
+    "By morning, every sign they had fixed was dark again.",
+    "Seven days of work, gone in one night.",
+    "It's okay! Let's just--",
+    "Before the words were out, a red stone giant fell across the road.",
+    "Wait! Let me finish my sentence!"
+   ], "mood": ["", "low", "bright", "", "fast"]},
+  "c1-31b": {"bgm": "daily", "zone": "c1", "n": 31, "when": "戰後", "bg": "c1", "title": "沒說完的那句話", "lines": [
+    ["h2", "你剛剛要說什麼？再什麼？", "idle/normal", "r"],
+    ["h0", "……忘了。突然想不起來。", "idle/confused", "l"],
+    ["h2", "……", "idle/scared", "r"]
+   ], "en": [
+    "What were you going to say? \"Let's just\" what?",
+    "...I forgot. It just slipped away.",
+    "..."
+   ], "mood": ["soft", "soft", "shaky"]},
+  "c1-32a": {"bgm": "daily", "zone": "c1", "n": 32, "when": "開場", "bg": "c1", "title": "麵包店關門了", "lines": [
+    ["", "麵包店門口貼著紙條：「算了，今天不開。」"],
+    ["h0", "那個圓圓的……我要去哪裡買？", "hurt/sad", "l"],
+    ["n1", "那個圓圓的……", "idle/sad", "r"],
+    ["", "花盆裡的紅色大花，把鐵門咬了一個洞。", "shake"],
+    ["h0", "不准咬！明天還要開門的！", "attack/angry", "l"]
+   ], "en": [
+    "A note on the bakery door: \"Never mind. Closed today.\"",
+    "The round things... Where will I buy them now?",
+    "The round things...",
+    "A giant red flower in a pot bit a hole in the door.",
+    "No biting! They're opening tomorrow!"
+   ], "mood": ["", "soft", "soft", "", "fast"]},
+  "c1-32b": {"bgm": "daily", "zone": "c1", "n": 32, "when": "戰後", "bg": "c1", "title": "最後一個麵包", "lines": [
+    ["h0", "來，大的這半給你。", "idle/happy", "l"],
+    ["n1", "……給你？", "idle/surprised", "r"],
+    ["h0", "給你啦！你還在長高！", "win/happy", "l"],
+    ["", "灰色的小東西把麵包藏進毛裡，捨不得吃。"]
+   ], "en": [
+    "Here. You take the bigger half.",
+    "...You take it?",
+    "It's yours! You're still growing!",
+    "He tucked the bread into his fur, too precious to eat."
+   ], "mood": ["soft", "soft", "bright", ""]},
+  "c1-33a": {"bgm": "daily", "zone": "c1", "n": 33, "when": "開場", "bg": "c1", "title": "綠色的蜘蛛網", "lines": [
+    ["h1", "我的毛線！牠織得比我好！", "hurt/surprised", "r"],
+    ["h2", "要不要請牠教你？", "idle/smug", "l"],
+    ["h1", "……牠收學費嗎？", "idle/shy", "r"],
+    ["", "紅蜘蛛伸出八隻腳，每隻都拿著毛線針。", "shake"],
+    ["h1", "得罪了，老師！", "attack/normal", "r"]
+   ], "en": [
+    "My yarn! It knits better than I do!",
+    "Want me to ask it for lessons?",
+    "...Does it charge?",
+    "The red spider raised eight legs. Each one held a needle.",
+    "Forgive me, teacher!"
+   ], "mood": ["fast", "soft", "soft", "", "fast"]},
+  "c1-33b": {"bgm": "daily", "zone": "c1", "n": 33, "when": "戰後", "bg": "c1", "title": "沒有說算了", "lines": [
+    ["h1", "整條都散了。要從第一針重來。", "idle/tired", "r"],
+    ["h2", "你要說那句話嗎？", "idle/normal", "l"],
+    ["h1", "不。我要說「第一針」。", "idle/happy", "r"],
+    ["h2", "……很好。", "idle/shy", "l"]
+   ], "en": [
+    "It's all come apart. I have to start from the first stitch.",
+    "Are you going to say it?",
+    "No. I'm going to say, \"Stitch one.\"",
+    "...Good."
+   ], "mood": ["low", "soft", "soft", "soft"]},
+  "c1-34a": {"bgm": "daily", "zone": "c1", "n": 34, "when": "開場", "bg": "c1", "title": "小螃蟹又來了", "lines": [
+    ["", "拿梳子的小螃蟹又來了，這次舉著一塊冰。"],
+    ["h1", "燈塔的冰。港口那邊撐不久了。", "idle/surprised", "r"],
+    ["h0", "可是我們連村子都走不出去！", "idle/scared", "l"],
+    ["", "紅色的鐵螯蟹，從後面追了上來。", "shake"],
+    ["h0", "小的快躲好！又是我來！", "attack/angry", "l"]
+   ], "en": [
+    "The little crab with the comb was back, now holding a piece of ice.",
+    "Ice from the lighthouse. The harbor can't hold much longer.",
+    "But we can't even get out of the village!",
+    "A red iron-clawed crab came charging after it.",
+    "Hide, little one! My turn again!"
+   ], "mood": ["", "low", "fast", "", "fast"]},
+  "c1-34b": {"bgm": "daily", "zone": "c1", "n": 34, "when": "戰後", "bg": "c1", "title": "來不及", "lines": [
+    ["h0", "大家都在等我們。我卻只會繞圈。", "idle/sad", "l"],
+    ["h2", "你沒有繞圈。是路不見了。", "idle/normal", "r"],
+    ["h0", "……嗯。", "idle/tired", "l"]
+   ], "en": [
+    "Everyone's waiting for us, and all I do is run in circles.",
+    "You're not running in circles. The roads are gone.",
+    "...Yeah."
+   ], "mood": ["low", "soft", "low"]},
+  "c1-35a": {"bgm": "tension", "zone": "c1", "n": 35, "when": "開場", "bg": "c1", "title": "換你站前面", "tone": "dusk", "lines": [
+    ["h1", "{HERO}，跟我打一場。", "idle/normal", "r"],
+    ["h0", "現在？可是你沒有影子，會很虛耶。", "idle/surprised", "l"],
+    ["h1", "所以，今天換你保護我。", "idle/smug", "r"],
+    ["h1", "我很好奇，你前面的風景長怎樣。", "idle/normal", "r"],
+    ["h0", "很漂亮喔！就是蟲有點多！", "attack/happy", "l"]
+   ], "en": [
+    "{HERO}, spar with me.",
+    "Now? But you've got no shadow. You'll be weak.",
+    "Exactly. So today, you protect me.",
+    "I've always wondered what the view looks like up front.",
+    "It's beautiful! There are just a lot of bugs!"
+   ], "mood": ["soft", "soft", "bright", "soft", "fast"]},
+  "c1-35b": {"bgm": "warm", "zone": "c1", "n": 35, "when": "戰後", "bg": "c1", "title": "後面的風景", "tone": "dusk", "lines": [
+    ["h1", "原來被保護，是這種感覺。", "lose/happy", "r"],
+    ["h0", "我回頭的時候，你都在。所以才敢衝。", "idle/shy", "l"],
+    ["h1", "……", "idle/surprised", "r"],
+    ["h1", "那就約好了。你回頭，我一定在。", "idle/normal", "r"],
+    ["h0", "打勾勾！", "win/happy", "l"]
+   ], "en": [
+    "So this is how it feels to be protected.",
+    "You're always there when I look back. That's why I can charge.",
+    "...",
+    "Then it's a promise. Look back, and I'll be there.",
+    "Pinky promise!"
+   ], "mood": ["soft", "soft", "mute", "soft", "bright"]},
+  "c1-36a": {"bgm": "daily", "zone": "c1", "n": 36, "when": "開場", "bg": "c1", "title": "慢下來的村子", "lines": [
+    ["", "村裡沒有人站著。大家說：「算了，坐著就好。」"],
+    ["h2", "我的腿，也不太想動了。", "idle/tired", "r"],
+    ["h0", "不可以坐！坐下去就輸了！", "win/scared", "l"],
+    ["", "一隻紅色的殼蝸牛，從屋頂上慢慢滑下來。", "shake"],
+    ["h0", "你也太慢了！認真一點！", "attack/angry", "l"]
+   ], "en": [
+    "No one in the village was standing. \"Never mind. We'll just sit.\"",
+    "My legs don't feel like moving, either.",
+    "Don't sit! If we sit, we lose!",
+    "A red shell snail slowly slid down from the roof.",
+    "You're too slow! Put some effort in!"
+   ], "mood": ["", "low", "shaky", "", "fast"]},
+  "c1-36b": {"bgm": "daily", "zone": "c1", "n": 36, "when": "戰後", "bg": "c1", "title": "只剩下我們", "lines": [
+    ["h1", "醒著的，只剩我們了。", "idle/sad", "r"],
+    ["n1", "只剩我們……", "idle/scared", "r"],
+    ["h0", "沒事，我們還有很多人！一、二、三……", "idle/sad", "l"],
+    ["h0", "……三後面，是什麼？", "idle/confused", "l"]
+   ], "en": [
+    "We're the only ones still awake.",
+    "The only ones...",
+    "It's fine! There's still plenty of us! One, two, three...",
+    "...What comes after three?"
+   ], "mood": ["low", "shaky", "soft", "low"]},
+  "c1-37a": {"bgm": "daily", "zone": "c1", "n": 37, "when": "開場", "bg": "c1", "title": "床底下的單字簿", "lines": [
+    ["h0", "還有這本。我的字，都在裡面。", "idle/normal", "l"],
+    ["h2", "封面都沒了……你翻了幾次？", "idle/surprised", "r"],
+    ["h0", "不知道。反正我每天都忘嘛。", "idle/shy", "l"],
+    ["", "紅色的書怪跳出來，一口咬住單字簿。", "shake"],
+    ["h0", "放開！那本不行！只有那本不行！", "attack/scared", "l"]
+   ], "en": [
+    "I still have this. All my words are in here.",
+    "The cover's gone... How many times have you read it?",
+    "No idea. I forget everything each day, after all.",
+    "A red book monster leaped out and bit the notebook.",
+    "Let go! Not that one! Anything but that one!"
+   ], "mood": ["soft", "soft", "soft", "", "fast"]},
+  "c1-37b": {"bgm": "daily", "zone": "c1", "n": 37, "when": "戰後", "bg": "c1", "title": "碎掉的字", "lines": [
+    ["", "單字簿被撕成碎片，散了一地。"],
+    ["h0", "……", "lose/sad", "l"],
+    ["h2", "{HERO}？你說句話啊。", "idle/scared", "r"],
+    ["h0", "我去外面走一走。", "idle/tired", "l"],
+    ["", "灰色的小東西，悄悄撿起一張碎片。"]
+   ], "en": [
+    "The notebook was in pieces, scattered across the floor.",
+    "...",
+    "{HERO}? Say something.",
+    "I'm going out for a walk.",
+    "The little gray one quietly picked up a scrap."
+   ], "mood": ["", "mute", "shaky", "low", ""]},
+  "c1-38a": {"bgm": "ominous", "zone": "c1", "n": 38, "when": "開場", "bg": "c1", "title": "下雨的橋", "tone": "night", "lines": [
+    ["", "雨一直下。{HERO}一個人走在路上。"],
+    ["h0", "第十次、第十一次……背那麼多次做什麼。", "idle/sad", "l"],
+    ["", "一把紅傘，擋在路中間。", "shake"],
+    ["h0", "……走開。我今天，不想說話。", "attack/tired", "l"]
+   ], "en": [
+    "The rain kept falling. {HERO} walked alone.",
+    "Ten times, eleven times... What was it all for?",
+    "A red umbrella stood in the middle of the road.",
+    "...Go away. I don't feel like talking today."
+   ], "mood": ["", "low", "", "low"]},
+  "c1-38b": {"bgm": "ominous", "zone": "c1", "n": 38, "when": "戰後", "bg": "c1", "title": "跟在後面的腳步", "tone": "night", "lines": [
+    ["n1", "……我話很多。", "idle/sad", "r"],
+    ["h0", "那是我說過的話……你還記得？", "idle/surprised", "l"],
+    ["n1", "跟我們走。", "idle/shy", "r"],
+    ["h0", "……謝謝。可是，我好累喔。", "idle/sad", "l"]
+   ], "en": [
+    "...I talk a lot.",
+    "That's what I said... You remembered?",
+    "Come with us.",
+    "...Thanks. But I'm so tired."
+   ], "mood": ["soft", "soft", "soft", "shaky"]},
+  "c1-39a": {"bgm": "ominous", "zone": "c1", "n": 39, "when": "開場", "bg": "c1", "title": "吹熄燈的人", "tone": "night", "lines": [
+    ["", "路的盡頭，藍色的燈一盞一盞熄了。", "", "", "dim"],
+    ["h0", "守燈姊姊？燈，怎麼都熄了？", "idle/confused", "l"],
+    ["n2", "已經關燈了。", "idle/sad", "r"],
+    ["h0", "……是你吹熄的？", "hurt/surprised", "l"],
+    ["n2", "看不見，就不會難過了。晚安。", "idle/normal", "r"],
+    ["", "黑暗裡，紅色的燈籠怪睜開了眼睛。", "shake", "", "outr"]
+   ], "en": [
+    "At the end of the road, the blue lamps went out, one by one.",
+    "Lamp lady? Why are the lamps all out?",
+    "Lights out.",
+    "...You blew them out?",
+    "If you can't see, you can't be sad. Good night.",
+    "In the dark, a red lantern monster opened its eyes."
+   ], "mood": ["", "soft", "low", "shaky", "low", ""]},
+  "c1-39b": {"bgm": "ominous", "zone": "c1", "n": 39, "when": "戰後", "bg": "c1", "title": "最後一盞", "tone": "night", "lines": [
+    ["", "守燈人走了。地上，留著一盞沒有吹熄的燈。"],
+    ["h0", "明明說要關燈，為什麼留一盞？", "idle/confused", "l"],
+    ["n1", "留一盞。", "idle/normal", "r"],
+    ["", "北邊的山，坐了起來。", "shake"]
+   ], "en": [
+    "The lampkeeper was gone. One lamp was still burning on the ground.",
+    "She said lights out. So why leave one?",
+    "Leave one.",
+    "In the north, the hill sat up."
+   ], "mood": ["", "soft", "soft", ""]},
+  "c1-40a": {"bgm": "tension", "zone": "c1", "n": 40, "when": "開場", "bg": "c1", "title": "算了大王", "lines": [
+    ["n3", "辛苦了。你一定很累吧？", "idle/happy", "r"],
+    ["h0", "……有一點。", "idle/tired", "l"],
+    ["n3", "那就算了嘛。躺下來，很軟喔。", "idle/normal", "r"],
+    ["h1", "{HERO}！別聽它的！", "hurt/scared", "l"],
+    ["h2", "把村子的字吐出來！", "attack/angry", "l"],
+    ["n3", "好麻煩喔……不過，陪你們玩一下吧。", "idle/tired", "r"]
+   ], "en": [
+    "You've worked so hard. You must be tired.",
+    "...A little.",
+    "Then never mind it all. Lie down. It's so soft here.",
+    "{HERO}! Don't listen to it!",
+    "Give back the village's words!",
+    "What a bother... but I'll play with you for a bit."
+   ], "mood": ["low", "soft", "low", "fast", "fast", "low"]},
+  "c1-40b": {"bgm": "ominous", "zone": "c1", "n": 40, "when": "戰後", "bg": "c1", "title": "說出口了", "lines": [
+    ["n3", "哎呀，輸了。那，再問你一次就好。", "lose/surprised", "r"],
+    ["n3", "你背的字，留下來幾個？", "idle/happy", "r"],
+    ["h0", "……", "idle/sad", "l"],
+    ["h0", "……算了。", "lose/sad", "l"],
+    ["", "全村的「算了」一起湧來，大王長到了雲上面。", "shake", "", "fog dim"],
+    ["h1", "快退！安娜，拉住{HERO}！", "hurt/scared", "l"],
+    ["h2", "……手，放開了。", "hurt/sad", "l"]
+   ], "en": [
+    "Oh dear, I lost. Then just one more question.",
+    "How many of your words actually stayed?",
+    "...",
+    "...Never mind.",
+    "Every never-mind in the village rushed in. The King grew above the clouds.",
+    "Fall back! Anna, grab {HERO}!",
+    "...I lost my grip."
+   ], "mood": ["low", "low", "shaky", "mute", "", "fast", "shaky"]},
+  "c1-41a": {"bgm": "daily", "zone": "c1", "n": 41, "when": "開場", "bg": "c1", "title": "倒了七次的不倒翁", "lines": [
+    ["", "{HERO}醒來，旁邊有一個被踩扁的不倒翁。"],
+    ["", "它倒了，站起來。又倒了，又站起來。"],
+    ["h0", "你不累嗎？", "idle/confused", "l"],
+    ["n6", "累啊。", "idle/angry", "r"],
+    ["h0", "那為什麼還要站起來？", "idle/surprised", "l"],
+    ["n6", "站起來，再說！", "attack/angry", "r"]
+   ], "en": [
+    "{HERO} woke up beside a flattened daruma doll.",
+    "It fell. It got up. It fell again. It got up again.",
+    "Don't you get tired?",
+    "Of course I do.",
+    "Then why do you keep getting up?",
+    "Get up first. Then we'll talk!"
+   ], "mood": ["", "", "soft", "low", "soft", "fast"]},
+  "c1-41b": {"bgm": "daily", "zone": "c1", "n": 41, "when": "戰後", "bg": "c1", "title": "第八次", "lines": [
+    ["n6", "七次倒，八次起。我只會這招。", "win/happy", "r"],
+    ["h0", "……多的那一次，是什麼？", "idle/normal", "l"],
+    ["n6", "你不是，早就在做了嗎？", "idle/smug", "r"]
+   ], "en": [
+    "Fall seven times, stand up eight. It's my only move.",
+    "...What's that one extra time?",
+    "Haven't you been doing it all along?"
+   ], "mood": ["bright", "soft", "low"]},
+  "c1-42a": {"bgm": "daily", "zone": "c1", "n": 42, "when": "開場", "bg": "c1", "title": "回家橋", "lines": [
+    ["", "{HERO}坐在回家橋上，腳邊都是紅色的狐火。"],
+    ["h0", "「{HERO}在這裡等」……我又走丟了。", "idle/sad", "l"],
+    ["h2", "笨蛋。找到了。", "idle/tired", "r"],
+    ["h0", "安娜……你怎麼知道我在這？", "lose/surprised", "l"],
+    ["h2", "你每次都在這裡。十二年了。", "idle/smug", "r"],
+    ["", "狐火忽然燒旺，不想讓人離開。", "shake"],
+    ["h2", "抱歉，這隻我要帶回家。", "attack/normal", "r"]
+   ], "en": [
+    "{HERO} sat on Homeward Bridge, red fox fires all around.",
+    "\"{HERO} is waiting here.\" ...I'm lost again.",
+    "Found you, dummy.",
+    "Anna... How did you know I'd be here?",
+    "You're always here. It's been twelve years.",
+    "The fox fires flared up. They didn't want anyone to leave.",
+    "Sorry. This one's coming home with me."
+   ], "mood": ["", "low", "soft", "shaky", "soft", "", "fast"]},
+  "c1-42b": {"bgm": "daily", "zone": "c1", "n": 42, "when": "戰後", "bg": "c1", "title": "找了幾次", "lines": [
+    ["h0", "你找我找了那麼多次，不煩嗎？", "idle/sad", "l"],
+    ["h2", "煩。", "idle/normal", "r"],
+    ["h2", "但是每次找到，都很高興。", "idle/shy", "r"],
+    ["h0", "……嗚。", "lose/sad", "l"],
+    ["h2", "哭小聲一點。箭會嚇到。", "idle/happy", "r"]
+   ], "en": [
+    "You've had to find me so many times. Aren't you sick of it?",
+    "Yes.",
+    "But I'm happy every time I do.",
+    "...Sniff.",
+    "Cry quietly. You'll scare my arrows."
+   ], "mood": ["soft", "soft", "soft", "shaky", "bright"]},
+  "c1-43a": {"bgm": "daily", "zone": "c1", "n": 43, "when": "開場", "bg": "c1", "title": "最舊的粉筆字", "tone": "dusk", "lines": [
+    ["h1", "{HERO}，看看盾牌上的第十個字。", "idle/normal", "r"],
+    ["h1", "這個字，你忘了十次，補寫了十一次。", "idle/normal", "r"],
+    ["h0", "粉筆……疊得好厚。", "idle/surprised", "l"],
+    ["", "紅色的長蛇纏上盾牌，想把那個字擦掉。", "shake"],
+    ["h0", "不准擦！那個字是我的！", "attack/angry", "l"]
+   ], "en": [
+    "{HERO}, look at the tenth word on my shield.",
+    "You forgot this one ten times. You wrote it back eleven times.",
+    "The chalk... it's so thick.",
+    "A red snake coiled around the shield, trying to wipe the word away.",
+    "Don't you dare! That word is mine!"
+   ], "mood": ["soft", "soft", "soft", "", "fast"]},
+  "c1-43b": {"bgm": "daily", "zone": "c1", "n": 43, "when": "戰後", "bg": "c1", "title": "再一次", "tone": "dusk", "lines": [
+    ["h1", "你念念看，是什麼字？", "idle/happy", "r"],
+    ["h0", "A……gain。", "idle/normal", "l"],
+    ["h0", "「Again」。再一次！", "win/surprised", "l", "white"],
+    ["h0", "師父！放棄的相反，是「再一次」！", "idle/happy", "l"],
+    ["h2", "想那麼久。真像你。", "idle/happy", "r"]
+   ], "en": [
+    "Try reading it. What does it say?",
+    "A... gain.",
+    "\"Again.\" One more time!",
+    "Master! The opposite of giving up is \"again\"!",
+    "It took you long enough. That's so you."
+   ], "mood": ["soft", "soft", "bright", "bright", "soft"]},
+  "c1-44a": {"bgm": "ominous", "zone": "c1", "n": 44, "when": "開場", "bg": "c1", "title": "不咬人的寶箱", "tone": "night", "lines": [
+    ["", "灰色的小東西，張開雙手擋在寶箱前面。"],
+    ["n1", "不准咬！明天還要開門的！", "idle/scared", "r"],
+    ["h0", "那是我說過的……裡面有什麼？", "idle/confused", "l"],
+    ["", "寶箱的肚子裡，傳出翻書的聲音。", "shake"],
+    ["h0", "抱歉，借我看一下你的肚子！", "attack/normal", "l"]
+   ], "en": [
+    "The little gray one stood in front of a chest, arms spread wide.",
+    "No biting! They're opening tomorrow!",
+    "I said that... What's inside?",
+    "From the chest's belly came the sound of turning pages.",
+    "Sorry, I need a look at your belly!"
+   ], "mood": ["", "shaky", "soft", "", "fast"]},
+  "c1-44b": {"bgm": "ominous", "zone": "c1", "n": 44, "when": "戰後", "bg": "c1", "title": "歪歪的封面", "tone": "night", "lines": [
+    ["", "裡面是單字簿。一張一張，全都黏回來了。"],
+    ["h0", "是你……是大家一起黏的？", "lose/surprised", "l"],
+    ["n1", "給你啦。你還在長高。", "win/shy", "r"],
+    ["h0", "嗚哇啊啊啊！你這個跟屁蟲！", "win/sad", "l"],
+    ["h2", "教室的孩子也醒了。黏到剛剛。", "idle/happy", "l"]
+   ], "en": [
+    "Inside was the notebook, every page glued back together.",
+    "You did this... You all did this together?",
+    "It's yours. You're still growing.",
+    "Waaaah! You little copycat!",
+    "The kids from class woke up, too. They only just finished."
+   ], "mood": ["", "shaky", "soft", "shaky", "soft"]},
+  "c1-45a": {"bgm": "tension", "zone": "c1", "n": 45, "when": "開場", "bg": "c1", "title": "孤狼的試探", "lines": [
+    ["h12", "站住。這種程度，走不到海邊。", "idle/normal", "r"],
+    ["h0", "洛倫！師父說你這是「快來」的意思！", "win/happy", "l"],
+    ["h12", "……師父，話太多了。", "idle/shy", "r"],
+    ["h12", "那座山，三年前我也沒有砍倒。", "idle/normal", "r"],
+    ["h0", "你試了幾次？", "idle/confused", "l"],
+    ["h12", "一次。", "idle/normal", "r"],
+    ["h0", "那就再一次啊！", "attack/happy", "l"]
+   ], "en": [
+    "Stop. At this level, you'll never reach the sea.",
+    "Loren! Master says that means \"hurry up\"!",
+    "...Master talks too much.",
+    "I couldn't cut that hill down, either. Three years ago.",
+    "How many times did you try?",
+    "Once.",
+    "Then try again!"
+   ], "mood": ["low", "bright", "soft", "low", "soft", "low", "fast"]},
+  "c1-45b": {"bgm": "warm", "zone": "c1", "n": 45, "when": "戰後", "bg": "c1", "title": "留下的地圖", "lines": [
+    ["h12", "……你的劍，變重了。", "lose/surprised", "r"],
+    ["h0", "你剛剛，嘴角有笑對不對？", "win/smug", "l"],
+    ["h12", "風太大。這個，拿去。", "idle/tired", "r"],
+    ["", "那是一張地圖。去海邊的路，描了很多很多次。"],
+    ["h12", "我先走。……下次，走慢一點等你。", "idle/normal", "r", "outr"]
+   ], "en": [
+    "...Your sword has gotten heavier.",
+    "You just smiled a little, didn't you?",
+    "It was the wind. Here. Take this.",
+    "It was a map. The road to the sea had been traced again and again.",
+    "I'm going ahead. ...Next time, I'll walk slower."
+   ], "mood": ["soft", "bright", "low", "", "low"]},
+  "c1-46a": {"bgm": "daily", "zone": "c1", "n": 46, "when": "開場", "bg": "c1", "title": "第一隻怪物", "lines": [
+    ["", "麵包店門口，史萊姆又在舔招牌。這次是藍色的。"],
+    ["h2", "好眼熟的畫面。", "idle/smug", "r"],
+    ["h0", "這次我知道那個圓圓的叫什麼！", "win/smug", "l"],
+    ["h0", "Bread！", "attack/happy", "l"]
+   ], "en": [
+    "At the bakery, a slime was licking the sign again. A blue one.",
+    "This looks familiar.",
+    "And this time, I know what the round thing is called!",
+    "Bread!"
+   ], "mood": ["", "soft", "bright", "fast"]},
+  "c1-46b": {"bgm": "daily", "zone": "c1", "n": 46, "when": "戰後", "bg": "c1", "title": "老闆的第一個字", "lines": [
+    ["", "老闆睜開一隻眼睛：「那個……圓圓的……」"],
+    ["h0", "沒關係，忘了就再一次。", "idle/happy", "l"],
+    ["", "「……麵包。」鐵門拉起來了。"],
+    ["n1", "再一次！", "win/happy", "r"],
+    ["h2", "等等。他剛剛，選了那句來學。", "idle/surprised", "r"]
+   ], "en": [
+    "The baker opened one eye. \"That... round thing...\"",
+    "It's okay. If you forget, just try again.",
+    "\"...Bread.\" The shutter rolled up.",
+    "Again!",
+    "Wait. He just chose which word to copy."
+   ], "mood": ["", "soft", "", "bright", "soft"]},
+  "c1-47a": {"bgm": "daily", "zone": "c1", "n": 47, "when": "開場", "bg": "c1", "title": "傳下去", "lines": [
+    ["", "一個人叫醒一個人，再叫醒下一個人。"],
+    ["h1", "我去東邊。安娜，西邊拜託你。", "idle/happy", "r"],
+    ["h2", "早就叫完了。", "idle/smug", "l"],
+    ["", "藍色的蝙蝠飛下來，想把聲音叼走。", "shake"],
+    ["h0", "這句不給你們！這句要留著！", "attack/angry", "l"]
+   ], "en": [
+    "One person woke another, who woke another.",
+    "I'll take the east side. Anna, can you take the west?",
+    "Already done.",
+    "Blue bats swooped down to steal the voices.",
+    "You can't have this one! We're keeping it!"
+   ], "mood": ["", "soft", "bright", "", "fast"]},
+  "c1-47b": {"bgm": "daily", "zone": "c1", "n": 47, "when": "戰後", "bg": "c1", "title": "路牌亮了", "lines": [
+    ["h1", "路牌亮了！一直亮到森林裡！", "win/happy", "r"],
+    ["h2", "只剩最後一段。剛好被那座山壓住。", "idle/normal", "l"],
+    ["h0", "那我們就去，請它起床。", "idle/normal", "l"]
+   ], "en": [
+    "The signs are lit! All the way into the forest!",
+    "There's one stretch left. That hill is sitting right on it.",
+    "Then let's go ask it to wake up."
+   ], "mood": ["bright", "low", "soft"]},
+  "c1-48a": {"bgm": "daily", "zone": "c1", "n": 48, "when": "開場", "bg": "c1", "title": "燈油", "tone": "dusk", "lines": [
+    ["n2", "……你們，又站起來了？", "idle/surprised", "r"],
+    ["h0", "第八次！我找你找好久！", "win/happy", "l"],
+    ["n2", "我沒有燈油了。點不亮的。", "idle/tired", "r"],
+    ["", "小幽靈們哭了起來，把最後的火星也弄濕了。", "shake"],
+    ["h0", "不哭不哭！我來想辦法！", "attack/normal", "l"]
+   ], "en": [
+    "...You got back up?",
+    "Eighth time! I've been looking for you!",
+    "I'm out of oil. I can't light anything.",
+    "The little ghosts began to cry, soaking the last sparks.",
+    "Don't cry! I'll think of something!"
+   ], "mood": ["soft", "bright", "low", "", "fast"]},
+  "c1-48b": {"bgm": "daily", "zone": "c1", "n": 48, "when": "戰後", "bg": "c1", "title": "謝謝你", "tone": "dusk", "lines": [
+    ["", "{HERO}把那盞沒被吹熄的燈，還給了她。"],
+    ["h0", "謝謝你，留了一盞給我。", "idle/happy", "l"],
+    ["n2", "……", "idle/surprised", "r"],
+    ["n2", "這句話……我等了好久。", "idle/shy", "r"],
+    ["", "沒有燈油的燈，自己亮了起來。", "", "", "white"],
+    ["n2", "明天，我替你照著路。晚安。", "idle/normal", "r"]
+   ], "en": [
+    "{HERO} gave back the one lamp she hadn't blown out.",
+    "Thank you for leaving one for me.",
+    "...",
+    "I've waited so long... to hear that.",
+    "With no oil at all, the lamp lit itself.",
+    "Tomorrow, I'll light your way. Good night."
+   ], "mood": ["", "soft", "mute", "shaky", "", "soft"]},
+  "c1-49a": {"bgm": "daily", "zone": "c1", "n": 49, "when": "開場", "bg": "c1", "title": "我也是", "lines": [
+    ["h0", "你怎麼了？不想去嗎？", "idle/confused", "l"],
+    ["n1", "算了……變的……我也是。", "idle/sad", "r"],
+    ["h2", "他是霧做的。跟大王一樣。", "idle/surprised", "l"],
+    ["n1", "打倒大王……我，不見？", "lose/scared", "r"],
+    ["", "藍蘑菇噴出霧，想把小東西拉回去。", "shake"],
+    ["h0", "不准！他是我們這邊的！", "attack/angry", "l"]
+   ], "en": [
+    "What's wrong? Don't you want to come?",
+    "Never mind... made of... me, too.",
+    "He's made of fog. Just like the King.",
+    "Beat the King... I... disappear?",
+    "Blue mushrooms puffed out fog, trying to pull him back.",
+    "No way! He's with us!"
+   ], "mood": ["soft", "shaky", "soft", "shaky", "", "fast"]},
+  "c1-49b": {"bgm": "daily", "zone": "c1", "n": 49, "when": "戰後", "bg": "c1", "title": "不是打倒，是叫醒", "lines": [
+    ["h0", "聽好，我們不是要讓誰不見。", "idle/happy", "l"],
+    ["h0", "是要讓大家，都再一次。", "idle/normal", "l"],
+    ["n1", "我……也可以，再一次？", "idle/confused", "r"],
+    ["h1", "那句話，沒有人教過他。", "idle/surprised", "r"],
+    ["h0", "當然可以！你說得超好！", "win/happy", "l"]
+   ], "en": [
+    "Listen. We're not going to make anyone disappear.",
+    "We're going to give everyone another try.",
+    "Can I... try again, too?",
+    "Nobody taught him that sentence.",
+    "Of course you can! That was perfect!"
+   ], "mood": ["soft", "soft", "soft", "soft", "bright"]},
+  "c1-50a": {"bgm": "tension", "zone": "c1", "n": 50, "when": "開場", "bg": "c1", "title": "算了大王・完結", "lines": [
+    ["n3", "你又來啦。不累嗎？", "idle/happy", "r"],
+    ["h0", "累啊。", "idle/normal", "l"],
+    ["n3", "背了又忘，忘了又背。好可憐喔。", "idle/confused", "r"],
+    ["h0", "我一個字，忘過十次。", "idle/smug", "l"],
+    ["h0", "所以，我也背了十一次！", "attack/angry", "l", "hit"],
+    ["n3", "十一……次？為什麼，比十次多？", "attack/surprised", "r"],
+    ["h0", "因為我最會的，就是再一次！", "attack/happy", "l"]
+   ], "en": [
+    "You came back. Aren't you tired?",
+    "Of course I am.",
+    "You learn, you forget. You forget, you learn. Poor thing.",
+    "I've forgotten a single word ten times.",
+    "So I've learned it eleven times!",
+    "Eleven...? Why is that more than ten?",
+    "Because \"again\" is what I do best!"
+   ], "mood": ["low", "soft", "low", "bright", "fast", "shaky", "fast"]},
+  "c1-50b": {"bgm": "warm", "zone": "c1", "n": 50, "when": "戰後", "bg": "c1", "title": "再一次", "lines": [
+    ["n3", "算了、算了……我只會，說這句……", "lose/scared", "r"],
+    ["n1", "再——一次！", "attack/angry", "l"],
+    ["", "整座森林把這句話傳回來。再一次，再一次，再一次。", "", "", "white clear"],
+    ["", "村民全站了起來。大王越縮越小，變成一顆枕頭。"],
+    ["n3", "我也……可以嗎？再一次？", "idle/sad", "r"],
+    ["h0", "可以啊！先從早安開始！", "win/happy", "l"],
+    ["n3", "……早、早安。", "idle/shy", "r"]
+   ], "en": [
+    "Never mind, never mind... It's all I know how to say...",
+    "A--gain!",
+    "The whole forest echoed it back. Again. Again. Again.",
+    "Everyone in the village stood up. The King shrank down to a pillow.",
+    "Me, too...? Can I try again?",
+    "Sure! Start with \"good morning\"!",
+    "...G-good morning."
+   ], "mood": ["shaky", "fast", "", "", "soft", "bright", "soft"]},
+  "c1-50c": {"bgm": "hope", "zone": "c1", "n": 50, "when": "章末動畫", "bg": "c1", "title": "第一章完結", "lines": [
+    ["", "麵包店開門了。店門口，多了一顆會說早安的枕頭。"],
+    ["", "老闆分它一塊麵包。招牌上的字，亮得好漂亮。"],
+    ["n1", "{HERO}。我，聞到花的味道。", "idle/confused", "r"],
+    ["h0", "你要自己去找？……好。約好再見喔。", "idle/sad", "l"],
+    ["n1", "再見！再一次見！", "win/happy", "r", "outr"],
+    ["n2", "路亮了，往海邊。……早安。", "idle/happy", "r"],
+    ["h1", "守燈的人，第一次沒有說晚安。", "idle/surprised", "r"],
+    ["h2", "走吧。這次，跟著路牌走。", "idle/smug", "r"],
+    ["h0", "港灣城，等我們！先衝再說！", "attack/happy", "l"],
+    ["h2", "……那是廁所的路牌。", "idle/tired", "r"],
+    ["", "同一刻，港口。藍色的影子舉起盾，回過了頭。", "", "", "dim"],
+    ["", "第一章　完"]
+   ], "en": [
+    "The bakery opened. By the door sat a pillow that says good morning.",
+    "The baker gave it some bread. The sign was shining beautifully.",
+    "{HERO}. I smell... flowers.",
+    "You want to go find them yourself? ...Okay. Promise we'll meet again.",
+    "See you again! See you, again!",
+    "The road is lit, all the way to the sea. ...Good morning.",
+    "That's the first time she didn't say good night.",
+    "Let's go. And this time, follow the signs.",
+    "Harbor City, here we come! Charge first, talk later!",
+    "...That sign says \"Toilet.\"",
+    "At that same moment, at the harbor, a blue shadow raised its shield and looked back.",
+    "End of Chapter One."
+   ], "mood": ["", "", "soft", "soft", "bright", "soft", "soft", "soft", "fast", "low", "", ""]}
+ }
+}

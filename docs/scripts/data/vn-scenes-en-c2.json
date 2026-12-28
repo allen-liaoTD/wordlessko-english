@@ -1,8 +1,9 @@
 {
  "v": 1,
- "note": "英文版港灣城第 1～5 關。格式同 data/vn-scenes.json。",
+ "note": "英文版第二章港灣城第 1～50 關。格式同 data/vn-scenes.json，可直接併進 scenes。cast＝遊戲裡還沒有的角色：名牌（中、英）和暫代用的怪物圖 art。",
+ "cast": {"n7": {"zh": "鐵螯蟹媽媽", "en": "Mama Crab", "art": "crab"}, "n8": {"zh": "隨便大王", "en": "King Whatever", "art": "slime"}},
  "scenes": {
-  "c2-1a": {"zone": "c2", "n": 1, "when": "開場", "bg": "c2", "title": "不會閃的燈塔", "lines": [
+  "c2-1a": {"bgm": "daily", "zone": "c2", "n": 1, "when": "開場", "bg": "c2", "title": "不會閃的燈塔", "lines": [
     ["", "港口到了。燈塔亮著，一秒都沒有閃。"],
     ["h9?", "♪忘記也沒關係……忘記也沒關係……", "idle/sad", "l"],
     ["h0", "有人在唱歌！……咦，怎麼一直重來？", "win/happy", "r"],
@@ -19,7 +20,7 @@
     "Red skeleton sailors climbed onto the dock and opened their empty mouths.",
     "If you can't sing, move! We're looking for the singer!"
    ], "mood": ["", "soft", "bright", "low", "low", "", "fast"]},
-  "c2-1b": {"zone": "c2", "n": 1, "when": "戰後", "bg": "c2", "title": "影子下班了", "lines": [
+  "c2-1b": {"bgm": "warm", "zone": "c2", "n": 1, "when": "戰後", "bg": "c2", "title": "影子下班了", "lines": [
     ["", "碼頭盡頭，藍色的影子舉著盾，站得筆直。"],
     ["h1", "辛苦了。換我來站吧。", "idle/happy", "r"],
     ["", "影子敬了個禮，走回亞瑟腳下，留下一張紙條。", "", "", "white"],
@@ -36,7 +37,7 @@
     "But I was asleep all night.",
     "There's more. \"Don't eat the pudding.\" ...Too late."
    ], "mood": ["", "soft", "", "soft", "low", "soft", "soft"]},
-  "c2-2a": {"zone": "c2", "n": 2, "when": "開場", "bg": "c2", "title": "只剩一句話的人", "lines": [
+  "c2-2a": {"bgm": "daily", "zone": "c2", "n": 2, "when": "開場", "bg": "c2", "title": "只剩一句話的人", "lines": [
     ["", "市場裡擠滿了人。每個人，都哼著同一句。"],
     ["h0", "不好意思，請問燈塔怎麼走？", "idle/happy", "l"],
     ["", "魚販張開嘴：「忘記也沒關係……」就停住了。"],
@@ -53,7 +54,7 @@
     "The red stones of the breakwater stood up and blocked the way.",
     "Then here's my next line: excuse me!"
    ], "mood": ["", "bright", "", "low", "low", "", "fast"]},
-  "c2-2b": {"zone": "c2", "n": 2, "when": "戰後", "bg": "c2", "title": "接錯的下一句", "lines": [
+  "c2-2b": {"bgm": "daily", "zone": "c2", "n": 2, "when": "戰後", "bg": "c2", "title": "接錯的下一句", "lines": [
     ["h0", "我來接！忘記也沒關係，反正我也忘了！", "win/smug", "l"],
     ["", "歌聲停了一拍。霧，湧得更高了。", "shake", "", "fog"],
     ["h2", "停！接錯，霧就會變多！", "hurt/surprised", "r"],
@@ -68,7 +69,7 @@
     "Wrong again. Stop reading me the menu.",
     "Only the singer can finish it. Let's go to the lighthouse."
    ], "mood": ["bright", "", "fast", "soft", "low", "soft"]},
-  "c2-3a": {"zone": "c2", "n": 3, "when": "開場", "bg": "c2", "title": "冰做的門", "lines": [
+  "c2-3a": {"bgm": "daily", "zone": "c2", "n": 3, "when": "開場", "bg": "c2", "title": "冰做的門", "lines": [
     ["", "燈塔的門，結了一層厚厚的冰。"],
     ["h0", "我來推！……哇，好冰！手黏住了！", "attack/happy", "l"],
     ["h2", "門上寫著「Pull」。", "idle/tired", "r"],
@@ -83,7 +84,7 @@
     "A giant red flower squeezed out of the door and bit off the word \"Pull.\"",
     "I worked hard to learn that word! Give it back!"
    ], "mood": ["", "fast", "low", "soft", "", "fast"]},
-  "c2-3b": {"zone": "c2", "n": 3, "when": "戰後", "bg": "c2", "title": "抱住光的人", "lines": [
+  "c2-3b": {"bgm": "daily", "zone": "c2", "n": 3, "when": "戰後", "bg": "c2", "title": "抱住光的人", "lines": [
     ["h2", "奇怪。冰，是從裡面往外長的。", "idle/confused", "r"],
     ["h1", "不是要困住燈。是有人……在抱住它。", "idle/surprised", "l"],
     ["h2", "燈一閃，就有一秒是黑的。霧在等那一秒。", "idle/normal", "r"],
@@ -98,7 +99,7 @@
     "Deep in the ice, three tiny candies were frozen.",
     "Anyone who loves candy can't be bad!"
    ], "mood": ["low", "soft", "low", "low", "", "bright"]},
-  "c2-4a": {"zone": "c2", "n": 4, "when": "開場", "bg": "c2", "title": "頭盔上的花瓣", "lines": [
+  "c2-4a": {"bgm": "ominous", "zone": "c2", "n": 4, "when": "開場", "bg": "c2", "title": "頭盔上的花瓣", "lines": [
     ["", "天快黑了。紅蜘蛛用網子，把小船全綁在碼頭。"],
     ["h1", "哈啊……抱歉。昨晚，好像沒有睡好。", "idle/tired", "r"],
     ["h2", "亞瑟，你的頭盔上有花瓣。", "idle/surprised", "l"],
@@ -113,7 +114,7 @@
     "A red spider threw its web and wrapped {HERO} up like a package.",
     "I'm not a boat! Let me down!"
    ], "mood": ["", "low", "soft", "soft", "", "shaky"]},
-  "c2-4b": {"zone": "c2", "n": 4, "when": "戰後", "bg": "c2", "title": "還差一艘", "lines": [
+  "c2-4b": {"bgm": "ominous", "zone": "c2", "n": 4, "when": "戰後", "bg": "c2", "title": "還差一艘", "lines": [
     ["h0", "網子剪斷了！船船們，自由啦！", "win/happy", "l"],
     ["", "沒有一艘船離開。船頭，全都朝著燈塔。"],
     ["h1", "船也在等。有人還沒回來。", "idle/sad", "r"],
@@ -128,7 +129,7 @@
     "She talked! That wasn't the song!",
     "She's waiting for the last boat. That's why she won't rest."
    ], "mood": ["bright", "", "low", "shaky", "fast", "soft"]},
-  "c2-5a": {"zone": "c2", "n": 5, "when": "開場", "bg": "c2", "title": "第三層的布丁", "tone": "night", "lines": [
+  "c2-5a": {"bgm": {"0": "daily", "2": "tension"}, "zone": "c2", "n": 5, "when": "開場", "bg": "c2", "title": "第三層的布丁", "tone": "night", "lines": [
     ["", "半夜。燈塔的廚房，傳出湯匙的聲音。"],
     ["h0", "有小偷！……在吃布丁？", "idle/confused", "l"],
     ["h6!", "別過來。這是……研究用的。", "idle/corrupted", "r"],
@@ -143,7 +144,7 @@
     "You can't go upstairs. The light... must not go out.",
     "We're not here to turn it off! We're here to give you a break!"
    ], "mood": ["", "soft", "mute", "low", "low", "fast"]},
-  "c2-5b": {"zone": "c2", "n": 5, "when": "戰後", "bg": "c2", "title": "給她留的那一口", "tone": "night", "lines": [
+  "c2-5b": {"bgm": "warm", "zone": "c2", "n": 5, "when": "戰後", "bg": "c2", "title": "給她留的那一口", "tone": "night", "lines": [
     ["h6", "……這個布丁，是留給瑪莉亞的。", "lose/surprised", "r", "clear"],
     ["h0", "那你自己呢？", "idle/sad", "l"],
     ["h6", "我只吃一口。她唱完歌，會肚子餓。", "idle/shy", "r"],
@@ -161,6 +162,779 @@
     "Whoever sings harmony must know the next line. Let's thaw her out first.",
     "Okay! First we thaw her out, then we take the singer home!",
     "The song drifted down from the tower. This time, it was crying."
-   ], "mood": ["soft", "soft", "soft", "", "low", "soft", "bright", ""]}
+   ], "mood": ["soft", "soft", "soft", "", "low", "soft", "bright", ""]},
+  "c2-6a": {"bgm": "daily", "zone": "c2", "n": 6, "when": "開場", "bg": "c2", "title": "冰裡的公主", "lines": [
+    ["", "塔頂的冰裡，芙蕾閉著眼睛，雙手抱著燈。"],
+    ["h0", "芙蕾！聽得到嗎？這裡有三種口味的糖喔！", "idle/sad", "l"],
+    ["h2", "敲不破。只能用熱的，慢慢融化。", "idle/serious", "r"],
+    ["", "紅色的鐵螯蟹堵住樓梯，舉起了大剪刀。", "shake"],
+    ["h0", "借過！我們要去找很熱很熱的東西！", "attack/brave", "l"]
+   ], "en": [
+    "Inside the ice at the top, Freya had her eyes closed and her arms around the lamp.",
+    "Freya! Can you hear me? We've got candy! Three flavors!",
+    "We can't break it. We have to melt it, slowly.",
+    "A red crab blocked the stairs and raised its giant claws.",
+    "Coming through! We need something really, really hot!"
+   ], "mood": ["", "soft", "low", "", "fast"]},
+  "c2-7a": {"bgm": "daily", "zone": "c2", "n": 7, "when": "開場", "bg": "c2", "title": "蝸牛郵差", "lines": [
+    ["h1", "最熱的火，就是師父的爐子。寫信給福德吧。", "idle/normal", "r"],
+    ["h0", "寄信！那個背著郵包的，是郵差嗎？", "win/happy", "l"],
+    ["h2", "是蝸牛。所以才叫「snail mail」。", "idle/tired", "r"],
+    ["", "紅色的殼蝸牛聞到信紙的味道，一口就想吃掉。", "shake"],
+    ["h0", "那是信！不是點心！", "attack/angry", "l"]
+   ], "en": [
+    "The hottest fire is your master's furnace. Let's write to Ford.",
+    "A letter! Is that the mailman, with the bag?",
+    "It's a snail. That's why they call it \"snail mail.\"",
+    "The red snail sniffed the letter and tried to eat it in one bite.",
+    "That's a letter, not a snack!"
+   ], "mood": ["soft", "bright", "low", "", "fast"]},
+  "c2-8a": {"bgm": "daily", "zone": "c2", "n": 8, "when": "開場", "bg": "c2", "title": "還沒回家的船", "lines": [
+    ["h2", "燈塔的日誌。每艘船回來，都會打一個勾。", "idle/normal", "r"],
+    ["h0", "只有一艘沒有打勾。「小貝殼號」？", "idle/confused", "l"],
+    ["h1", "瑪莉亞說的「還差一艘」，就是它。", "idle/sad", "r"],
+    ["", "紅色的書怪從日誌裡鑽出來，不讓人翻到下一頁。", "shake"],
+    ["h0", "借看一下！我會還的！大概！", "attack/brave", "l"]
+   ], "en": [
+    "The lighthouse log. Every ship that comes home gets a check mark.",
+    "Only one has no check mark. The \"Little Shell\"?",
+    "That's the \"one more boat\" Maria was talking about.",
+    "A red book monster crawled out of the log and wouldn't let them turn the page.",
+    "Just let me look! I'll give it back! Probably!"
+   ], "mood": ["soft", "soft", "soft", "", "fast"]},
+  "c2-9a": {"bgm": "daily", "zone": "c2", "n": 9, "when": "開場", "bg": "c2", "title": "只有一位觀眾", "lines": [
+    ["h0", "牆上有舊海報！「瑪莉亞，第一次演唱會」！", "idle/surprised", "l"],
+    ["h2", "角落寫著：觀眾，一位。", "idle/confused", "r"],
+    ["h1", "只有一個人來聽？", "idle/surprised", "l"],
+    ["", "紅色的破傘飛過來，想把海報捲走。", "shake"],
+    ["h0", "不准拿！那一個人很重要的！", "attack/angry", "r"]
+   ], "en": [
+    "An old poster! \"Maria's First Concert\"!",
+    "In the corner it says: audience, one.",
+    "Only one person came?",
+    "A red umbrella flew in and tried to roll the poster away.",
+    "Hands off! That one person matters!"
+   ], "mood": ["fast", "soft", "fast", "", "fast"]},
+  "c2-10a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c2", "n": 10, "when": "開場", "bg": "c2", "title": "躲在後台的歌姬", "tone": "night", "lines": [
+    ["", "舊舞台的布幕後面，有人蹲著發抖。"],
+    ["h9!", "怎麼辦……外面，好多人……", "idle/hollow", "r"],
+    ["h0", "外面？外面只有我們三個啊。", "idle/confused", "l"],
+    ["h2", "是霧影。是她第一次上台前的記憶。", "idle/serious", "r"],
+    ["h9!", "我會忘詞的。不要……拉開布幕！", "idle/corrupted", "l", "red"],
+    ["h0", "忘詞有什麼好怕的！我每天都在忘！", "attack/brave", "r"]
+   ], "en": [
+    "Behind the curtain of the old stage, someone was crouching and shaking.",
+    "What do I do...? There are so many people out there...",
+    "Out there? It's just the three of us.",
+    "It's a fog shadow. Her memory from just before her first show.",
+    "I'll forget the words. Don't... open the curtain!",
+    "Forgetting isn't scary! I do it every day!"
+   ], "mood": ["", "low", "soft", "low", "low", "fast"]},
+  "c2-10b": {"bgm": "warm", "zone": "c2", "n": 10, "when": "戰後", "bg": "c2", "title": "那位觀眾說的話", "lines": [
+    ["h9", "那天，我真的忘詞了。唱到一半，全忘了。", "idle/sad", "r", "clear"],
+    ["h0", "然後呢？", "idle/surprised", "l"],
+    ["h9", "唯一的觀眾，是個老漁夫。他跟我說了一句話。", "win/happy", "r"],
+    ["", "影子的嘴巴動了動。那句話，沒有聲音。", "", "", "dim"],
+    ["h9", "後來，我把那句話，唱成了歌。", "idle/shy", "r"],
+    ["h2", "老漁夫的船叫什麼名字？", "idle/surprised", "l"],
+    ["h9", "……小貝殼號。", "idle/sad", "r", "white"],
+    ["", "影子走回海邊。遠方的歌聲，停在同一句。"]
+   ], "en": [
+    "That day, I really did forget. Halfway through, it was all gone.",
+    "And then?",
+    "My only listener was an old fisherman. He said something to me.",
+    "The shadow's lips moved. But the words made no sound.",
+    "Later, I turned his words into a song.",
+    "What was the name of his boat?",
+    "...The Little Shell.",
+    "The shadow walked back to the sea. Far away, the song stopped at the same line."
+   ], "mood": ["soft", "fast", "bright", "", "soft", "fast", "soft", ""]},
+  "c2-11a": {"bgm": "daily", "zone": "c2", "n": 11, "when": "開場", "bg": "c2", "title": "騙人的燈", "lines": [
+    ["h1", "海上有燈。……不對，那邊是礁石。", "idle/serious", "r"],
+    ["h2", "有東西在騙船。跟著它走，就會撞上去。", "idle/serious", "l"],
+    ["", "紅色的燈籠怪排成一排，假裝是港口。", "shake"],
+    ["h0", "騙迷路的人最過分了！我可是專家！", "attack/angry", "r"]
+   ], "en": [
+    "Lights on the water. ...No, those are rocks over there.",
+    "Something is tricking the ships. Follow it and you'll crash.",
+    "Red lantern monsters lined up, pretending to be a harbor.",
+    "Tricking lost people is the worst! And I'm an expert at being lost!"
+   ], "mood": ["low", "low", "", "fast"]},
+  "c2-12a": {"bgm": "daily", "zone": "c2", "n": 12, "when": "開場", "bg": "c2", "title": "第一個「你好」", "lines": [
+    ["h0", "老闆，跟我念。Hello！", "win/happy", "l"],
+    ["", "魚販滿臉通紅：「忘記也沒……He……Hello！」", "", "", "white"],
+    ["h1", "他說出來了！歌詞以外的第一個字！", "win/happy", "r"],
+    ["", "整條街都在練習，吵醒了紅色的不倒翁。", "shake"],
+    ["h0", "你也要學嗎？排隊喔！", "win/happy", "l"]
+   ], "en": [
+    "Mister, repeat after me. Hello!",
+    "The fishmonger turned red. \"It's okay to... He... Hello!\"",
+    "He said it! His first word outside the song!",
+    "The whole street started practicing and woke up a red daruma.",
+    "Want to learn, too? Get in line!"
+   ], "mood": ["bright", "", "bright", "", "bright"]},
+  "c2-13a": {"bgm": "daily", "zone": "c2", "n": 13, "when": "開場", "bg": "c2", "title": "不會熱的火", "lines": [
+    ["h0", "狐火！也是火！抓一團去融冰！", "win/happy", "l"],
+    ["h2", "狐火是冷的。你有沒有在聽？", "idle/tired", "r"],
+    ["", "冰沒有融化，還多結了一層。"],
+    ["h0", "……福德師父，拜託快一點。", "idle/shy", "l"],
+    ["", "紅色的狐火覺得被嫌棄，生氣了。", "shake"]
+   ], "en": [
+    "Foxfire! It's fire, too! Let's grab one and melt the ice!",
+    "Foxfire is cold. Are you even listening?",
+    "The ice didn't melt. It got one layer thicker.",
+    "...Master Ford, please hurry.",
+    "The red foxfire felt insulted and got angry."
+   ], "mood": ["bright", "low", "", "soft", ""]},
+  "c2-14a": {"bgm": "daily", "zone": "c2", "n": 14, "when": "開場", "bg": "c2", "title": "拿梳子的小螃蟹", "lines": [
+    ["h0", "小螃蟹！你手上拿的，是梳子？", "idle/surprised", "l"],
+    ["h1", "瑪莉亞的梳子。每次都是牠搬走的。", "idle/normal", "r"],
+    ["h2", "奇怪，牠一直往海的方向跑。像在叫誰來追。", "idle/confused", "l"],
+    ["", "紅色的長蛇擋在中間，把小螃蟹圍住了。", "shake"],
+    ["h0", "小的快跑！大的我來！", "attack/brave", "r"]
+   ], "en": [
+    "Little crab! Is that a comb?",
+    "Maria's comb. That crab is always taking it.",
+    "Strange. It keeps running to the sea, as if it wants someone to chase it.",
+    "A long red snake cut in and circled the little crab.",
+    "Run, little one! I'll take the big one!"
+   ], "mood": ["fast", "soft", "soft", "", "fast"]},
+  "c2-15a": {"bgm": "tension", "zone": "c2", "n": 15, "when": "開場", "bg": "c2", "title": "鐵螯蟹媽媽", "tone": "night", "lines": [
+    ["", "海浪分開，一隻比船還大的螃蟹走上岸。", "shake"],
+    ["n7", "是誰，追我家小孩！", "attack/angry", "r"],
+    ["h0", "不是我！我是在保護牠！", "hurt/scared", "l"],
+    ["n7", "每個大人都這樣說！", "idle/serious", "r"],
+    ["h1", "{HERO}，先擋下來，再好好解釋！", "attack/brave", "l"]
+   ], "en": [
+    "The waves split, and a crab bigger than a ship walked ashore.",
+    "Who's been chasing my child?!",
+    "Not me! I was protecting your kid!",
+    "That's what every grown-up says!",
+    "{HERO}, let's hold her off first and explain later!"
+   ], "mood": ["", "fast", "shaky", "low", "fast"]},
+  "c2-15b": {"bgm": "warm", "zone": "c2", "n": 15, "when": "戰後", "bg": "c2", "title": "來追我啊", "lines": [
+    ["n7", "梳子？你又去搬瑪莉亞的東西？", "idle/surprised", "r", "clear"],
+    ["", "小螃蟹舉高梳子，指著燈塔，又指著自己。"],
+    ["n7", "牠說，瑪莉亞只有來追牠的時候，才會休息。", "idle/sad", "r"],
+    ["h2", "所以是故意偷的。想讓她離開舞台。", "idle/surprised", "l"],
+    ["h0", "你怎麼這麼好！", "lose/cry", "r"],
+    ["n7", "……要過海的時候，喊我一聲。", "idle/shy", "l"]
+   ], "en": [
+    "A comb? Were you taking Maria's things again?",
+    "The little crab held up the comb. It pointed at the lighthouse, then at itself.",
+    "It says Maria only rests when she comes to chase it.",
+    "So it stole the comb on purpose. To get her off the stage.",
+    "You're such a good crab!",
+    "...If you need to cross the sea, just call me."
+   ], "mood": ["fast", "", "soft", "fast", "shaky", "soft"]},
+  "c2-16a": {"bgm": "daily", "zone": "c2", "n": 16, "when": "開場", "bg": "c2", "title": "三種口味", "lines": [
+    ["h0", "燈塔地下室有寶箱！寫著「研究用」！", "win/happy", "l"],
+    ["h2", "草莓、牛奶、薄荷。整箱都是糖。", "idle/tired", "r"],
+    ["h1", "芙蕾的寶物。融化她的時候，會用到。", "win/happy", "l"],
+    ["", "紅色的寶箱站起來，抱著糖果就跑。", "shake"],
+    ["h0", "站住！那是公主的研究！", "attack/angry", "r"]
+   ], "en": [
+    "There's a chest in the lighthouse basement! It says \"For Research\"!",
+    "Strawberry, milk, mint. It's all candy.",
+    "Freya's treasure. It'll help when we thaw her out.",
+    "The red chest stood up, hugged the candy and ran.",
+    "Stop! That's the princess's research!"
+   ], "mood": ["bright", "low", "bright", "", "fast"]},
+  "c2-17a": {"bgm": "daily", "zone": "c2", "n": 17, "when": "開場", "bg": "c2", "title": "消失的布丁", "lines": [
+    ["h0", "廚房的布丁不見了！第三層空的！", "idle/surprised", "l"],
+    ["h2", "某人前天說過「來不及了」。", "idle/smug", "r"],
+    ["h0", "我只吃了一個！剩下的真的不是我！", "idle/shy", "l"],
+    ["", "藍色的史萊姆打了個嗝，是焦糖的味道。", "shake"],
+    ["h0", "聞到了！兇手就是你！", "attack/angry", "l"]
+   ], "en": [
+    "The pudding is gone! The third shelf is empty!",
+    "Someone said \"too late\" the other day.",
+    "I only ate one! The rest really wasn't me!",
+    "A blue slime burped. It smelled like caramel.",
+    "I smell it! You're the culprit!"
+   ], "mood": ["fast", "bright", "soft", "", "fast"]},
+  "c2-18a": {"bgm": "daily", "zone": "c2", "n": 18, "when": "開場", "bg": "c2", "title": "福德的回信", "lines": [
+    ["h1", "回信到了。紙的邊邊，有點燒焦。", "win/happy", "r"],
+    ["h0", "「出發了。把棉花糖準備好。」就這樣？", "idle/confused", "l"],
+    ["h2", "背面還有。「膝蓋很痛，會晚一點。」", "idle/normal", "r"],
+    ["", "藍色的蝙蝠飛下來，叼走了信。", "shake"],
+    ["h0", "還來！那是師父第一次寫信給我！", "attack/brave", "l"]
+   ], "en": [
+    "A reply came. The edges are a little burnt.",
+    "\"On my way. Get the marshmallows ready.\" That's all?",
+    "There's more on the back. \"My knees hurt. I'll be late.\"",
+    "A blue bat swooped down and snatched the letter.",
+    "Give it back! That's the first letter Master ever wrote me!"
+   ], "mood": ["bright", "soft", "soft", "", "fast"]},
+  "c2-19a": {"bgm": "daily", "zone": "c2", "n": 19, "when": "開場", "bg": "c2", "title": "帶著爐子來的人", "lines": [
+    ["h11", "想當年啊，老夫背著爐子，能跑著上山！", "win/happy", "r"],
+    ["h0", "師父！你把整個爐子都搬來了？", "win/happy", "l"],
+    ["h11", "哼。老友的朋友被凍住，當然要用好火。", "idle/smug", "r"],
+    ["", "藍色的小幽靈圍過來，想把爐火吹熄。", "shake"],
+    ["h11", "誰敢吹老夫的火！徒弟，上！", "attack/angry", "r"]
+   ], "en": [
+    "Back in my day, I could run up a hill with this furnace!",
+    "Master! You brought the whole furnace?",
+    "Hmph. A friend of a friend is frozen. She deserves good fire.",
+    "Blue ghosts gathered around and tried to blow out the fire.",
+    "Who dares blow on my fire? Apprentice, go!"
+   ], "mood": ["bright", "bright", "bright", "", "fast"]},
+  "c2-20a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c2", "n": 20, "when": "開場", "bg": "c2", "title": "不准融化我", "tone": "night", "lines": [
+    ["", "爐火照著塔頂。冰裂開了，紅色的眼睛張開。", "shake"],
+    ["h6!", "是誰……把火帶進來的。", "idle/corrupted", "r", "red"],
+    ["h0", "芙蕾！你可以放手了！", "attack/brave", "l"],
+    ["h6!", "放手，燈就會熄。船就會迷路。", "idle/corrupted", "r"],
+    ["h11", "小姑娘，火不會跑掉。老夫替你顧著。", "idle/serious", "l"],
+    ["h6!", "我不需要……溫暖。", "idle/corrupted", "r", "fog"],
+    ["h0", "騙人！你口袋裡有三種口味的糖！", "attack/brave", "l"]
+   ], "en": [
+    "The furnace lit up the tower. The ice cracked, and red eyes opened.",
+    "Who... brought fire in here?",
+    "Freya! You can let go now!",
+    "If I let go, the light goes out. The ships will be lost.",
+    "Young lady, the fire isn't going anywhere. I'll watch it for you.",
+    "I don't need... warmth.",
+    "Liar! You've got three flavors of candy in your pocket!"
+   ], "mood": ["", "low", "fast", "low", "low", "low", "fast"]},
+  "c2-20b": {"bgm": "warm", "zone": "c2", "n": 20, "when": "戰後", "bg": "c2", "title": "溫暖", "lines": [
+    ["h0", "Warmth！溫暖！你明明最喜歡了！", "attack/brave", "l", "white"],
+    ["h6", "……好吵。冰都被你吵融了。", "idle/surprised", "r", "clear"],
+    ["h11", "來，棉花糖。烤兩串的。", "win/happy", "l"],
+    ["h6", "才不是因為好吃。是、是手太冷了。", "idle/shy", "r"],
+    ["h1", "芙蕾，瑪莉亞唱的那首歌，下一句是什麼？", "idle/normal", "l"],
+    ["h6", "……我只負責和聲。那一句，她從來不讓我唱。", "idle/sad", "r"],
+    ["", "燈塔的光慢慢轉了起來。歌聲，還是停在那裡。"]
+   ], "en": [
+    "Warmth! You know you love it!",
+    "...So loud. You melted the ice with your voice.",
+    "Here. Marshmallows. Two sticks.",
+    "It's not because it's good. My hands are just cold.",
+    "Freya, what's the next line of Maria's song?",
+    "...I only sing harmony. She never let me sing that line.",
+    "The light began to turn. But the song still stopped at the same place."
+   ], "mood": ["fast", "fast", "bright", "soft", "soft", "soft", ""]},
+  "c2-21a": {"bgm": "daily", "zone": "c2", "n": 21, "when": "開場", "bg": "c2", "title": "站了幾天的人", "lines": [
+    ["h6", "她在海中央的舞台，已經唱了十八天。", "idle/serious", "r"],
+    ["h0", "十八天！中間沒有睡覺？", "idle/surprised", "l"],
+    ["h6", "歌一停，霧就會上岸。所以她不敢停。", "idle/sad", "r"],
+    ["", "碼頭冒出藍色的毒菇，把霧越吐越濃。", "shake"],
+    ["h0", "那我們快點！去叫她下班！", "attack/brave", "l"]
+   ], "en": [
+    "She's been singing on the stage at sea for eighteen days.",
+    "Eighteen days! Without any sleep?",
+    "If the song stops, the fog comes ashore. So she can't stop.",
+    "Blue mushrooms popped up on the dock, breathing out thick fog.",
+    "Then let's hurry and tell her she can go home!"
+   ], "mood": ["low", "fast", "soft", "", "fast"]},
+  "c2-22a": {"bgm": "daily", "zone": "c2", "n": 22, "when": "開場", "bg": "c2", "title": "挑雞蛋的影子", "lines": [
+    ["h2", "魚販說，每天早上都有人來挑雞蛋。", "idle/confused", "r"],
+    ["h0", "很正常啊？", "idle/confused", "l"],
+    ["h2", "戴著王冠。挑完又放回去，挑了十天。", "idle/serious", "r"],
+    ["h1", "王冠……不會吧？", "idle/surprised", "l"],
+    ["", "藍色的獨眼怪從蛋籃裡瞪了出來。", "shake"]
+   ], "en": [
+    "The fishmonger says someone comes every morning to choose eggs.",
+    "Sounds normal to me?",
+    "Wearing a crown. Picks them up, puts them back. For ten days.",
+    "A crown...? It can't be.",
+    "A blue eye glared out from the egg basket."
+   ], "mood": ["soft", "soft", "low", "fast", ""]},
+  "c2-23a": {"bgm": "daily", "zone": "c2", "n": 23, "when": "開場", "bg": "c2", "title": "水手們的口令", "lines": [
+    ["", "水手們想起來了：「一、二，用力拉！」", "", "", "white"],
+    ["h6", "吵死了。……不過，有精神就好。", "idle/smug", "r"],
+    ["h0", "芙蕾，你剛剛是不是笑了？", "win/happy", "l"],
+    ["h6", "才沒有。是海風，把臉吹歪了。", "idle/shy", "r"],
+    ["", "藍色的骷髏水手也想划船，拿起了槳。", "shake"]
+   ], "en": [
+    "The sailors remembered. \"One, two, heave!\"",
+    "So noisy. ...But I'm glad they have energy.",
+    "Freya, did you just smile?",
+    "I did not. The sea wind bent my face.",
+    "Blue skeleton sailors wanted to row, too, and grabbed the oars."
+   ], "mood": ["", "bright", "bright", "soft", ""]},
+  "c2-24a": {"bgm": "daily", "zone": "c2", "n": 24, "when": "開場", "bg": "c2", "title": "往舞台的路", "lines": [
+    ["h1", "看到了。海中央，有一座小舞台。", "idle/normal", "r"],
+    ["h0", "瑪莉亞！我們來了！聽得到嗎！", "attack/brave", "l"],
+    ["h2", "隔著一片海。再大聲也沒用。", "idle/tired", "r"],
+    ["", "藍色的石巨人從海裡站起來，擋住了去路。", "shake"],
+    ["h0", "誰說沒用的！至少叫醒了一個！", "attack/angry", "l"]
+   ], "en": [
+    "There it is. A small stage in the middle of the sea.",
+    "Maria! We're here! Can you hear us?",
+    "There's a whole sea in between. Yelling won't help.",
+    "A blue stone giant rose from the sea and blocked the way.",
+    "Who says it won't help? I woke somebody up!"
+   ], "mood": ["soft", "fast", "low", "", "fast"]},
+  "c2-25a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c2", "n": 25, "when": "開場", "bg": "c2", "title": "國王的購物清單", "lines": [
+    ["h8!", "這顆……太小。這顆……有裂縫。", "idle/hollow", "r", "fog"],
+    ["h0", "國王陛下？你在買菜？", "idle/surprised", "l"],
+    ["h1", "是影子。陛下的本人，應該在別的地方。", "idle/serious", "r"],
+    ["h8!", "朕的雞蛋……誰都不准碰！", "idle/corrupted", "l", "red"],
+    ["h2", "好嚴肅的表情。好不嚴肅的台詞。", "idle/tired", "r"],
+    ["h0", "陛下，對不起！雞蛋先借放旁邊！", "attack/brave", "l"]
+   ], "en": [
+    "This one... too small. This one... cracked.",
+    "Your Majesty? Are you grocery shopping?",
+    "It's a shadow. The real king must be somewhere else.",
+    "My eggs... Nobody touches them!",
+    "Such a serious face. Such an unserious line.",
+    "Sorry, Your Majesty! Let's put the eggs down first!"
+   ], "mood": ["low", "fast", "low", "low", "low", "fast"]},
+  "c2-25b": {"bgm": "warm", "zone": "c2", "n": 25, "when": "戰後", "bg": "c2", "title": "十二顆，不要破", "lines": [
+    ["h8", "……朕，剛剛在做什麼？", "idle/surprised", "r", "clear"],
+    ["h2", "挑雞蛋。挑了十天。", "idle/normal", "l"],
+    ["h8", "咳。王后交代，要十二顆，一顆都不能破。", "idle/shy", "r"],
+    ["h1", "陛下，您的本人在哪裡？", "idle/confused", "l"],
+    ["h8", "往下走了。王國的字掉在下面，朕得撿回來。", "idle/serious", "r"],
+    ["h8", "走之前，本來想先把雞蛋買好的。", "idle/sad", "r"],
+    ["", "影子把清單折好，向著地底的方向走遠了。", "", "", "white"]
+   ], "en": [
+    "...What was I just doing?",
+    "Choosing eggs. For ten days.",
+    "Ahem. The queen asked for twelve. Not one may be broken.",
+    "Your Majesty, where is the real you?",
+    "Going down. My kingdom's words fell below. I must pick them up.",
+    "I just wanted to buy the eggs before I left.",
+    "The shadow folded the list and walked away, toward the deep."
+   ], "mood": ["fast", "soft", "soft", "soft", "low", "soft", ""]},
+  "c2-26a": {"bgm": "daily", "zone": "c2", "n": 26, "when": "開場", "bg": "c2", "title": "過海的約定", "lines": [
+    ["h0", "螃蟹媽媽！我們要過海！", "attack/brave", "l"],
+    ["n7", "坐穩了。不准在我背上吃東西。", "win/happy", "r"],
+    ["h6", "……糖果也不行？", "idle/shy", "l"],
+    ["n7", "糖果可以。", "idle/tired", "r"],
+    ["", "藍色的海花張開大嘴，從浪裡跳了出來。", "shake"]
+   ], "en": [
+    "Mama Crab! We need to cross the sea!",
+    "Hold tight. No eating on my back.",
+    "...Not even candy?",
+    "Candy is fine.",
+    "Blue sea flowers opened their mouths and leapt from the waves."
+   ], "mood": ["fast", "bright", "soft", "low", ""]},
+  "c2-27a": {"bgm": "daily", "zone": "c2", "n": 27, "when": "開場", "bg": "c2", "title": "破掉的樂譜", "lines": [
+    ["h2", "前面有蜘蛛網。五條線……是樂譜？", "idle/surprised", "r"],
+    ["h6", "是她寫的歌。只有最後一行，是空白的。", "idle/serious", "l"],
+    ["h0", "被霧吃掉了？", "idle/confused", "r"],
+    ["h6", "不。是從一開始，就沒有寫上去。", "idle/confused", "l"],
+    ["", "藍色的蜘蛛撥動琴弦，把音符全彈向大家。", "shake"]
+   ], "en": [
+    "There's a web ahead. Five lines... Is that sheet music?",
+    "It's her song. Only the last line is blank.",
+    "Did the fog eat it?",
+    "No. It was never written down in the first place.",
+    "The blue spider plucked its strings and shot the notes at everyone."
+   ], "mood": ["fast", "low", "soft", "soft", ""]},
+  "c2-28a": {"bgm": "daily", "zone": "c2", "n": 28, "when": "開場", "bg": "c2", "title": "螃蟹的家族會議", "lines": [
+    ["n7", "前面那群，是我先生那邊的親戚。", "idle/shy", "r"],
+    ["h0", "那太好了！請他們讓路？", "win/happy", "l"],
+    ["n7", "三年沒說話了。你們自己打吧。", "idle/tired", "r"],
+    ["", "藍色的鐵螯蟹一起舉手，沒有一隻肯讓路。", "shake"],
+    ["h1", "過年，一定很辛苦吧……", "idle/confused", "l"]
+   ], "en": [
+    "Those ones up ahead are from my husband's side.",
+    "Great! Can you ask them to move?",
+    "We haven't spoken in three years. You'd better fight them.",
+    "The blue crabs all raised their claws. Not one would move.",
+    "New Year must be hard for you..."
+   ], "mood": ["soft", "bright", "low", "", "soft"]},
+  "c2-29a": {"bgm": "ominous", "zone": "c2", "n": 29, "when": "開場", "bg": "c2", "title": "不敢去見她", "tone": "night", "lines": [
+    ["h6", "我昨天練了和聲。一百次。", "idle/sad", "r"],
+    ["h2", "你在怕什麼？", "idle/confused", "l"],
+    ["h6", "怕她看著我，問：「你是誰？」", "idle/shy", "r"],
+    ["h0", "那就再介紹一次！我每天都在自我介紹！", "win/happy", "l"],
+    ["", "藍色的殼蝸牛慢慢爬上舞台，想搶先占位子。", "shake"]
+   ], "en": [
+    "I practiced the harmony yesterday. A hundred times.",
+    "What are you afraid of?",
+    "That she'll look at me and ask, \"Who are you?\"",
+    "Then introduce yourself again! I do it every day!",
+    "A blue snail crept onto the stage to grab the best spot."
+   ], "mood": ["soft", "soft", "soft", "bright", ""]},
+  "c2-30a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c2", "n": 30, "when": "開場", "bg": "c2", "title": "沒有觀眾的舞台", "tone": "night", "lines": [
+    ["h9!", "♪忘記也沒關係……忘記也沒關係……", "idle/hollow", "r", "fog"],
+    ["h6", "瑪莉亞！我來唱和聲了！", "attack/brave", "l"],
+    ["h9!", "你是……誰？", "idle/hollow", "r"],
+    ["h6", "…………", "idle/sad", "l"],
+    ["h0", "芙蕾，再介紹一次！", "attack/brave", "r"],
+    ["h6", "我是芙蕾！每年過年，都被你抓去唱歌的芙蕾！", "attack/brave", "l"],
+    ["h9!", "不要停下來……不能停下來！", "idle/corrupted", "r", "red"]
+   ], "en": [
+    "It's okay to forget... It's okay to forget...",
+    "Maria! I'm here to sing harmony!",
+    "Who... are you?",
+    "......",
+    "Freya, tell her again!",
+    "I'm Freya! The one you drag into singing every New Year!",
+    "Don't stop... I can't stop!"
+   ], "mood": ["low", "fast", "low", "mute", "fast", "fast", "low"]},
+  "c2-30b": {"bgm": "warm", "zone": "c2", "n": 30, "when": "戰後", "bg": "c2", "title": "只醒一個晚上", "lines": [
+    ["h0", "Melody！旋律！你的歌，大家都還記得！", "attack/brave", "l", "white"],
+    ["h9", "……芙蕾？你怎麼哭了？", "idle/surprised", "r", "clear"],
+    ["h6", "我才沒有哭。是海水。", "lose/cry", "l"],
+    ["h9", "對不起。我一睡著，就會再忘記。", "idle/sad", "r"],
+    ["h0", "睡吧！我們明天再叫醒你一次！", "attack/brave", "l"],
+    ["", "那天晚上，歌聲第一次停了。大家都睡得很好。", "", "", "dim"],
+    ["", "早上，瑪莉亞張開眼睛。"],
+    ["h9", "請問……你們是誰？", "idle/confused", "r"]
+   ], "en": [
+    "Melody! Everyone still remembers your song!",
+    "...Freya? Why are you crying?",
+    "I'm not crying. It's seawater.",
+    "I'm sorry. Once I fall asleep, I'll forget again.",
+    "Go to sleep! We'll wake you up again tomorrow!",
+    "That night, the song stopped for the first time. Everyone slept well.",
+    "In the morning, Maria opened her eyes.",
+    "Excuse me... Who are you?"
+   ], "mood": ["fast", "fast", "shaky", "soft", "fast", "", "", "soft"]},
+  "c2-31a": {"bgm": "daily", "zone": "c2", "n": 31, "when": "開場", "bg": "c2", "title": "一百種下一句", "lines": [
+    ["h2", "歌沒有唱完，她就醒不久。把下一句找出來。", "idle/serious", "r"],
+    ["h0", "第一種！「忘記也沒關係，冰箱有布丁」！", "win/happy", "l"],
+    ["h6", "已經沒有了。你吃的。", "idle/tired", "r"],
+    ["", "藍色的書怪聽到有人寫字，搶著要吃。", "shake"],
+    ["h0", "先寫九十九句給你選！不要搶！", "attack/brave", "l"]
+   ], "en": [
+    "She won't stay awake until the song is finished. We need the next line.",
+    "Number one! \"It's okay to forget, there's pudding in the fridge\"!",
+    "There isn't any. You ate it.",
+    "A blue book heard writing and rushed over to eat it.",
+    "We'll write ninety-nine more! Don't grab!"
+   ], "mood": ["low", "bright", "low", "", "fast"]},
+  "c2-32a": {"bgm": "daily", "zone": "c2", "n": 32, "when": "開場", "bg": "c2", "title": "第二十三種", "lines": [
+    ["h1", "忘記也沒關係，我會幫你記住。", "idle/shy", "r"],
+    ["h2", "……這句，不錯。你在對誰說？", "idle/surprised", "l"],
+    ["h1", "歌、歌詞！是歌詞！", "hurt/scared", "r"],
+    ["", "瑪莉亞搖搖頭。還差一點點，不是這句。"],
+    ["", "藍色的破傘開開關關，像是在笑他們。", "shake"]
+   ], "en": [
+    "It's okay to forget, I'll remember for you.",
+    "...Not bad. Who are you saying that to?",
+    "L-lyrics! They're just lyrics!",
+    "Maria shook her head. So close, but not that one.",
+    "A blue umbrella opened and closed, as if it were laughing at them."
+   ], "mood": ["soft", "fast", "shaky", "", ""]},
+  "c2-33a": {"bgm": "ominous", "zone": "c2", "n": 33, "when": "開場", "bg": "c2", "title": "寫給明天的自己", "tone": "night", "lines": [
+    ["h9", "我睡前，把今天的事寫在手上了。", "idle/normal", "r"],
+    ["h0", "「大聲的那個人，是朋友。」是在說我！", "idle/surprised", "l"],
+    ["h9", "「冷冷的那個人，是家人。」", "win/happy", "r"],
+    ["h6", "……誰准你寫的。字還那麼醜。", "idle/shy", "l"],
+    ["", "藍色的燈籠飄過來，想把手上的字照到褪色。", "shake"]
+   ], "en": [
+    "I wrote down today on my hand before bed.",
+    "\"The loud one is a friend.\" That's me!",
+    "\"The cold one is family.\"",
+    "...Who said you could write that? In such messy handwriting.",
+    "A blue lantern floated over, trying to fade the words on her hand."
+   ], "mood": ["soft", "fast", "bright", "soft", ""]},
+  "c2-34a": {"bgm": "daily", "zone": "c2", "n": 34, "when": "開場", "bg": "c2", "title": "唱和聲的訣竅", "lines": [
+    ["h6", "和聲，不是比誰大聲。是讓對方不孤單。", "idle/serious", "r"],
+    ["h0", "懂了！啊——————！", "win/happy", "l"],
+    ["h6", "你沒有懂。", "idle/tired", "r"],
+    ["", "藍色的不倒翁被震倒，又氣呼呼地站起來。", "shake"],
+    ["h0", "它有站起來耶。所以算是好聽吧？", "idle/shy", "l"]
+   ], "en": [
+    "Harmony isn't about being loud. It's about not leaving her alone.",
+    "Got it! Aaaaaaaah!",
+    "You did not get it.",
+    "The sound knocked over a blue daruma. It stood back up, furious.",
+    "It stood back up. So that means I'm good, right?"
+   ], "mood": ["low", "bright", "low", "", "soft"]},
+  "c2-35a": {"bgm": "tension", "zone": "c2", "n": 35, "when": "開場", "bg": "c2", "title": "和聲特訓", "lines": [
+    ["h6", "拿起劍。唱錯一個音，我就凍一根頭髮。", "idle/smug", "r"],
+    ["h0", "那我會禿頭的！", "hurt/scared", "l"],
+    ["h6", "她明天又會忘記我。我得唱得更好才行。", "idle/serious", "r"],
+    ["h0", "好！那我陪你練到最後一根！", "attack/brave", "l"]
+   ], "en": [
+    "Take your sword. For every wrong note, I freeze one hair.",
+    "I'll go bald!",
+    "She'll forget me again tomorrow. I have to sing better.",
+    "Okay! Then I'll practice with you down to my last hair!"
+   ], "mood": ["bright", "shaky", "low", "fast"]},
+  "c2-35b": {"bgm": "warm", "zone": "c2", "n": 35, "when": "戰後", "bg": "c2", "title": "走音也沒關係", "lines": [
+    ["h0", "啦～啦～啦——咳！", "win/happy", "l"],
+    ["h6", "噗……哈哈哈！哪有人和聲會咳嗽！", "win/happy", "r"],
+    ["h0", "你笑了！這次不是海風！", "idle/surprised", "l"],
+    ["h6", "……走音也沒關係。你在旁邊，就很吵。", "idle/shy", "r"],
+    ["h0", "這是稱讚嗎？", "idle/confused", "l"],
+    ["h6", "自己想。", "idle/smug", "r"]
+   ], "en": [
+    "La~ la~ laaa--ack!",
+    "Pfft... Ahaha! Who coughs in the middle of harmony?",
+    "You laughed! That wasn't the wind this time!",
+    "...It's fine if you're off-key. At least it's never quiet with you around.",
+    "Is that a compliment?",
+    "Figure it out yourself."
+   ], "mood": ["bright", "bright", "fast", "soft", "soft", "bright"]},
+  "c2-36a": {"bgm": "daily", "zone": "c2", "n": 36, "when": "開場", "bg": "c2", "title": "第五十七種", "lines": [
+    ["h2", "第五十七種。「忘記也沒關係，隨便」。不對。", "idle/tired", "r"],
+    ["h1", "瑪莉亞今天，又忘了三次。", "idle/tired", "l"],
+    ["h0", "她每次問「你是誰」，我都有點想哭。", "idle/sad", "r"],
+    ["", "藍色的狐火圍過來，把寫好的紙燒掉一半。", "shake"]
+   ], "en": [
+    "Number fifty-seven. \"It's okay to forget, whatever.\" No.",
+    "Maria forgot us three more times today.",
+    "Every time she asks \"Who are you?\" I kind of want to cry.",
+    "Blue foxfire closed in and burned half of their papers."
+   ], "mood": ["low", "low", "soft", ""]},
+  "c2-37a": {"bgm": "daily", "zone": "c2", "n": 37, "when": "開場", "bg": "c2", "title": "排隊的人", "lines": [
+    ["h1", "鎮上的人都來了。每個人都寫了一句。", "win/happy", "r"],
+    ["h0", "隊伍好長！最後面那個……身體也好長！", "idle/surprised", "l"],
+    ["h2", "那是蛇。", "idle/tired", "r"],
+    ["", "藍色的長蛇吐出舌頭。它也想插隊。", "shake"]
+   ], "en": [
+    "The whole town came. Everyone wrote a line.",
+    "The line is so long! And the last one... is so long, too!",
+    "That's a snake.",
+    "The blue snake stuck out its tongue. It wanted to cut in line."
+   ], "mood": ["bright", "fast", "low", ""]},
+  "c2-38a": {"bgm": "ominous", "zone": "c2", "n": 38, "when": "開場", "bg": "c2", "title": "第九十九種", "lines": [
+    ["h0", "第九十九種……寶箱裡，會不會有答案？", "idle/tired", "l"],
+    ["", "裡面只有一張紙：「隨便寫就好啦。」", "", "", "fog"],
+    ["h6", "這不是我們寫的。是誰放的？", "idle/serious", "r"],
+    ["", "藍色的寶箱張開嘴，發出懶洋洋的笑聲。", "shake"]
+   ], "en": [
+    "Number ninety-nine... Maybe the answer's in this chest?",
+    "Inside was one note. \"Just write whatever.\"",
+    "None of us wrote that. Who put it there?",
+    "The blue chest opened its mouth and gave a lazy laugh."
+   ], "mood": ["low", "", "low", ""]},
+  "c2-39a": {"bgm": "ominous", "zone": "c2", "n": 39, "when": "開場", "bg": "c2", "title": "第一百種", "tone": "night", "lines": [
+    ["h2", "第一百種，也不對。", "idle/tired", "r"],
+    ["h6", "晚餐要吃什麼？", "idle/tired", "l"],
+    ["h1", "都可以。", "idle/tired", "r"],
+    ["h0", "隨便……", "idle/tired", "l", "fog"],
+    ["", "霧從每個人的嘴邊冒出來，變成紫色的史萊姆。", "shake"],
+    ["h0", "糟糕！我們剛剛，說了什麼？", "hurt/scared", "l"]
+   ], "en": [
+    "Number one hundred. Wrong, too.",
+    "What do you want for dinner?",
+    "Anything.",
+    "Whatever...",
+    "Fog slipped from everyone's lips and turned into purple slime.",
+    "Oh no! What did we just say?"
+   ], "mood": ["low", "low", "low", "low", "", "shaky"]},
+  "c2-40a": {"bgm": "tension", "zone": "c2", "n": 40, "when": "開場", "bg": "c2", "title": "隨便大王", "tone": "night", "lines": [
+    ["n8", "吃什麼？隨便。唱什麼？隨便。", "idle/smug", "r", "fog"],
+    ["h0", "你就是在寶箱裡塞紙條的人！", "attack/angry", "l"],
+    ["n8", "下一句是什麼，根本沒差嘛。", "win/happy", "r"],
+    ["h6", "有差！那是她最重要的一句話！", "attack/angry", "l"],
+    ["n8", "那是哪一句？你也不知道嘛。隨便啦。", "idle/smug", "r"],
+    ["h0", "不隨便！我們一定會找到「那一句」！", "attack/brave", "l"]
+   ], "en": [
+    "What to eat? Whatever. What to sing? Whatever.",
+    "You're the one who put that note in the chest!",
+    "What's the difference what the next line is?",
+    "There is a difference! It's the most important line she has!",
+    "So which line is it? You don't know either. Whatever.",
+    "Not whatever! We're going to find *that* one!"
+   ], "mood": ["bright", "fast", "bright", "fast", "bright", "fast"]},
+  "c2-40b": {"bgm": "ominous", "zone": "c2", "n": 40, "when": "戰後", "bg": "c2", "title": "歌停了", "lines": [
+    ["n8", "輸了啊……隨便。反正，她也累了。", "idle/tired", "r"],
+    ["h9!", "忘記……也沒……", "idle/hollow", "l"],
+    ["", "歌聲停了。這一次，連那一句也沒有了。", "", "", "fog"],
+    ["h6", "瑪莉亞！不要睡！看著我！", "hurt/scared", "r"],
+    ["", "燈塔的光，熄了。", "", "", "lights"],
+    ["h1", "霧要上岸了。快把大家帶到高處！", "idle/serious", "l"]
+   ], "en": [
+    "I lost... Whatever. She's tired, too, anyway.",
+    "It's okay... to...",
+    "The song stopped. This time, even that one line was gone.",
+    "Maria! Don't sleep! Look at me!",
+    "The lighthouse went dark.",
+    "The fog is coming ashore. Get everyone to high ground!"
+   ], "mood": ["low", "low", "", "shaky", "", "low"]},
+  "c2-41a": {"bgm": "ominous", "zone": "c2", "n": 41, "when": "開場", "bg": "c2", "title": "熄掉的燈塔", "tone": "night", "lines": [
+    ["h0", "什麼都看不見……我連手在哪都不知道。", "idle/sad", "l"],
+    ["", "一個窗戶亮了。然後是第二個，第三個。", "", "", "white"],
+    ["h1", "是鎮上的人。他們把家裡的燈都拿出來了。", "idle/surprised", "r"],
+    ["", "紫色的蝙蝠撲向燈火，想把它們一盞盞吹熄。", "shake"],
+    ["h0", "大家替她唱！換我們當燈塔！", "attack/brave", "l"]
+   ], "en": [
+    "I can't see a thing... I don't even know where my hands are.",
+    "One window lit up. Then a second. Then a third.",
+    "It's the townspeople. They've brought out every lamp they have.",
+    "Purple bats dove at the lights to blow them out one by one.",
+    "Let's sing for her! It's our turn to be the lighthouse!"
+   ], "mood": ["soft", "", "fast", "", "fast"]},
+  "c2-42a": {"bgm": "daily", "zone": "c2", "n": 42, "when": "開場", "bg": "c2", "title": "海上的回答", "lines": [
+    ["", "岸上的人一起唱：「忘記也沒關係——」"],
+    ["", "海上，有個很老的聲音，輕輕跟著哼。"],
+    ["h2", "有人在回應！霧裡面有船！", "idle/surprised", "r"],
+    ["h0", "是小貝殼號！", "win/happy", "l"],
+    ["", "紫色的小幽靈飄過來，用哭聲蓋過了歌聲。", "shake"]
+   ], "en": [
+    "The whole shore sang together. \"It's okay to forget...\"",
+    "Out at sea, a very old voice hummed along.",
+    "Someone's answering! There's a boat in the fog!",
+    "It's the Little Shell!",
+    "Purple ghosts drifted in and covered the song with their crying."
+   ], "mood": ["", "", "fast", "bright", ""]},
+  "c2-43a": {"bgm": "daily", "zone": "c2", "n": 43, "when": "開場", "bg": "c2", "title": "往海裡走的人", "lines": [
+    ["h6", "瑪莉亞不見了！床是空的！", "hurt/scared", "r"],
+    ["h2", "腳印往海邊去了。她在找那艘船。", "idle/serious", "l"],
+    ["h1", "什麼都忘了，還是記得要找它？", "idle/surprised", "r"],
+    ["", "沙灘上長滿紫色的毒菇，把腳印蓋住了。", "shake"],
+    ["h0", "讓開！那是她回家的路！", "attack/brave", "l"]
+   ], "en": [
+    "Maria's gone! Her bed is empty!",
+    "Her footprints lead to the sea. She's looking for that boat.",
+    "She's forgotten everything, but she still remembers to look for it?",
+    "Purple mushrooms sprouted all over the beach and covered the footprints.",
+    "Out of the way! Those are her way home!"
+   ], "mood": ["shaky", "low", "fast", "", "fast"]},
+  "c2-44a": {"bgm": "daily", "zone": "c2", "n": 44, "when": "開場", "bg": "c2", "title": "看著你的眼睛", "lines": [
+    ["h0", "這隻獨眼怪，一直盯著舞台。", "idle/confused", "l"],
+    ["h6", "牠每天都來。從第一天，就坐在那裡。", "idle/normal", "r"],
+    ["h0", "是歌迷！", "idle/surprised", "l"],
+    ["", "紫色的獨眼怪流下眼淚，不准任何人上台。", "shake"],
+    ["h0", "我們不是要搶！是要讓她再唱一次！", "attack/brave", "l"]
+   ], "en": [
+    "This eye keeps staring at the stage.",
+    "It comes every day. It's been sitting there since day one.",
+    "It's a fan!",
+    "The purple eye shed a tear and wouldn't let anyone on stage.",
+    "We're not taking her away! We want her to sing again!"
+   ], "mood": ["soft", "soft", "fast", "", "fast"]},
+  "c2-45a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c2", "n": 45, "when": "開場", "bg": "c2", "title": "守夜的人", "tone": "night", "lines": [
+    ["h9!", "第一天，忘了歌名。第二天，忘了朋友。", "idle/hollow", "r", "fog"],
+    ["h0", "你……一直都知道自己會忘記？", "idle/sad", "l"],
+    ["h9!", "知道。但是船還沒有全部回來。", "idle/hollow", "r"],
+    ["h6", "為什麼不叫我們！", "lose/cry", "l"],
+    ["h9!", "我一個人……就好。", "idle/corrupted", "r", "red"],
+    ["h0", "大家都愛講這句！我聽膩了！", "attack/brave", "l"]
+   ], "en": [
+    "The first day, I forgot the title. The second day, my friends.",
+    "You knew... all along that you'd forget?",
+    "I knew. But the boats weren't all home yet.",
+    "Why didn't you call us?!",
+    "I can do it... alone.",
+    "Everybody loves that line! I'm sick of it!"
+   ], "mood": ["low", "soft", "low", "shaky", "low", "fast"]},
+  "c2-45b": {"bgm": "warm", "zone": "c2", "n": 45, "when": "戰後", "bg": "c2", "title": "沒有寫下來的那一句", "lines": [
+    ["h9", "最後一句，我故意沒有寫下來。", "idle/sad", "r", "clear"],
+    ["h6", "為什麼？", "idle/surprised", "l"],
+    ["h9", "那是老漁夫說的話。不是我的。", "idle/shy", "r"],
+    ["h9", "我想等他回來，再問他一次，能不能唱。", "idle/sad", "r"],
+    ["h0", "所以你在等的，不只是船。", "idle/surprised", "l"],
+    ["", "影子把貝殼放在{HERO}手上，走向海中央。", "", "", "white"]
+   ], "en": [
+    "I left the last line blank on purpose.",
+    "Why?",
+    "Those are the old fisherman's words. They're not mine.",
+    "I wanted to wait for him and ask him if I could sing them.",
+    "So you weren't only waiting for the boat.",
+    "The shadow placed a shell in {HERO}'s hand and walked out to sea."
+   ], "mood": ["soft", "fast", "soft", "soft", "fast", ""]},
+  "c2-46a": {"bgm": "daily", "zone": "c2", "n": 46, "when": "開場", "bg": "c2", "title": "骷髏水手歸隊", "lines": [
+    ["h2", "骷髏水手的帽子上，寫著「小貝殼號」！", "idle/surprised", "r"],
+    ["h0", "該不會……老漁夫已經……", "hurt/scared", "l"],
+    ["", "骷髏搖搖頭，拿出名片：「打工的。」"],
+    ["h0", "嚇死我了！", "attack/angry", "l"],
+    ["", "紫色的骷髏兵聳聳肩。上班時間，還是要打一場。", "shake"]
+   ], "en": [
+    "The hat on that skeleton sailor says \"Little Shell\"!",
+    "Don't tell me... the old fisherman is...",
+    "The skeleton shook its head and held out a card. \"Part-timer.\"",
+    "You scared me to death!",
+    "The purple skeleton shrugged. It was still on the clock, so they had to fight."
+   ], "mood": ["fast", "shaky", "", "fast", ""]},
+  "c2-47a": {"bgm": "daily", "zone": "c2", "n": 47, "when": "開場", "bg": "c2", "title": "沉在海底的錨", "lines": [
+    ["h1", "找到原因了。船的錨，被石巨人壓著。", "idle/serious", "r"],
+    ["h2", "所以十幾天來，它只能停在霧裡。", "idle/normal", "l"],
+    ["h0", "他一直聽得到歌。只是回不來。", "idle/sad", "r"],
+    ["", "紫色的石巨人打了個呵欠，不想起來。", "shake"],
+    ["h0", "起床！有人在等你屁股下面的東西！", "attack/brave", "r"]
+   ], "en": [
+    "Found the reason. A stone giant is sitting on the anchor.",
+    "So it's been stuck in the fog all this time.",
+    "He could hear the song all along. He just couldn't get back.",
+    "The purple stone giant yawned. It didn't want to get up.",
+    "Get up! Somebody's waiting for what's under your butt!"
+   ], "mood": ["low", "soft", "soft", "", "fast"]},
+  "c2-48a": {"bgm": "daily", "zone": "c2", "n": 48, "when": "開場", "bg": "c2", "title": "獻給歌姬的花", "lines": [
+    ["h1", "鎮上的人送了花籃，祝演出成功。", "win/happy", "r"],
+    ["h0", "好香！這朵還會動耶！", "win/happy", "l"],
+    ["h2", "退後。那朵在流口水。", "idle/tired", "r"],
+    ["", "紫色的食人花張開嘴，把整個花籃吃掉了。", "shake"],
+    ["h0", "花吃花！", "idle/surprised", "l"]
+   ], "en": [
+    "The townspeople sent flowers for the show.",
+    "They smell great! And this one's moving!",
+    "Step back. That one's drooling.",
+    "The purple flower opened its mouth and swallowed the whole basket.",
+    "A flower-eating flower!"
+   ], "mood": ["bright", "bright", "low", "", "fast"]},
+  "c2-49a": {"bgm": "ominous", "zone": "c2", "n": 49, "when": "開場", "bg": "c2", "title": "開演前一晚", "tone": "night", "lines": [
+    ["h2", "明天，全鎮一起唱。下一句呢？", "idle/normal", "r"],
+    ["h0", "還沒想到。", "idle/shy", "l"],
+    ["h6", "什麼？", "idle/tired", "r"],
+    ["h0", "可是我想通了！不用我想，問她就好！", "win/happy", "l"],
+    ["", "紫色的蜘蛛爬過樂譜。最後一行，還是空的。", "shake"]
+   ], "en": [
+    "Tomorrow, the whole town sings. What about the next line?",
+    "Haven't got one.",
+    "What?",
+    "But I figured it out! I don't have to think of it. We just ask her!",
+    "A purple spider crawled over the score. The last line was still blank."
+   ], "mood": ["soft", "soft", "low", "bright", ""]},
+  "c2-50a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c2", "n": 50, "when": "開場", "bg": "c2", "title": "合唱決戰", "tone": "dusk", "lines": [
+    ["", "海中央的舞台。岸上，全鎮的燈都亮著。"],
+    ["h9!", "好安靜。……為什麼，我站在這裡？", "idle/hollow", "r"],
+    ["h6", "因為你在等人！我是芙蕾，你的家人！", "attack/brave", "l"],
+    ["h1", "我是亞瑟！我的影子，聽你唱了十幾天！", "attack/brave", "r"],
+    ["h9!", "不要過來……我會忘記你們的！", "idle/corrupted", "l", "red"],
+    ["h0", "那就忘啊！我們會一直自我介紹！", "attack/brave", "r"],
+    ["h0", "大家，一起唱！預備——！", "attack/brave", "r", "petal"]
+   ], "en": [
+    "The stage at sea. On the shore, every lamp in town was lit.",
+    "So quiet. ...Why am I standing here?",
+    "Because you're waiting for someone! I'm Freya. Your family!",
+    "I'm Arthur! My shadow listened to you for days and days!",
+    "Stay back... I'll forget you all!",
+    "Then forget! We'll just keep introducing ourselves!",
+    "Everybody, sing! Ready--!"
+   ], "mood": ["", "low", "fast", "fast", "low", "fast", "fast"]},
+  "c2-50b": {"bgm": "warm", "zone": "c2", "n": 50, "when": "戰後", "bg": "c2", "title": "下一句", "tone": "dusk", "lines": [
+    ["h9!", "♪忘記也沒關係……忘記也……", "idle/hollow", "r", "fog"],
+    ["h9", "……對不起。我還是，想不起來。", "lose/cry", "r", "clear"],
+    ["h0", "忘記也沒關係啊。再記一次就好了！", "win/happy", "l"],
+    ["", "海浪停了。所有人都轉過頭來。", "", "", "white"],
+    ["h0", "咦？我說錯什麼了嗎？", "idle/confused", "l"],
+    ["h9", "……就是這一句。", "idle/surprised", "r"],
+    ["", "海上，很老的聲音笑了：「丫頭，終於想起來啦。」"],
+    ["h9", "♪忘記也沒關係，再記一次就好——", "win/happy", "r", "petal"],
+    ["", "全鎮一起唱。燈塔閃了一下。又閃了一下。", "", "", "lights"]
+   ], "en": [
+    "It's okay to forget... It's okay...",
+    "...I'm sorry. I still can't remember.",
+    "It's okay to forget. Just learn it one more time!",
+    "The waves stopped. Everyone turned around.",
+    "Huh? Did I say something wrong?",
+    "...That's it. That's the line.",
+    "From the sea came an old man's laugh. \"There you go, lass. You remembered.\"",
+    "It's okay to forget, just learn it one more time--",
+    "The whole town sang. The lighthouse blinked. Then it blinked again."
+   ], "mood": ["low", "shaky", "bright", "", "soft", "fast", "", "bright", ""]},
+  "c2-50c": {"bgm": "hope", "zone": "c2", "n": 50, "when": "章末動畫", "bg": "c2", "title": "第二章完結", "lines": [
+    ["", "小貝殼號靠岸了。日誌上，打了最後一個勾。"],
+    ["h9", "爺爺，這一句，可以讓我唱嗎？", "idle/shy", "r"],
+    ["", "老漁夫說：「早就是你的了。我第一次就聽哭啦。」"],
+    ["h9", "這句話，好適合寫成歌。", "win/happy", "r"],
+    ["h6", "……這次的和聲，我要唱大聲一點。", "idle/shy", "l"],
+    ["h1", "風裡有花瓣。可是，停在半空不動了。", "idle/surprised", "r"],
+    ["h9", "是櫻花山。愛子和喵丸，很久沒有消息了。", "idle/serious", "l"],
+    ["h6", "山上的點心鋪也沒消息。立刻出發。", "idle/serious", "r"],
+    ["h0", "先衝再說！……啊，螃蟹借我騎一下！", "win/happy", "l"],
+    ["", "第二章　完", "", "", "dim"]
+   ], "en": [
+    "The Little Shell came home. The log got its last check mark.",
+    "Grandpa, may I sing your line?",
+    "The old fisherman said, \"It's been yours all along. I cried the first time.\"",
+    "That would make a lovely song.",
+    "...This time, I'm singing my harmony louder.",
+    "There are petals in the wind. But they've stopped in midair.",
+    "From Mt. Sakura. We haven't heard from Aiko and Nekomaru in ages.",
+    "Nor from the sweet shop up there. We leave at once.",
+    "Charge first, talk later! ...Oh, Mama Crab, can we get a ride?",
+    "End of Chapter Two."
+   ], "mood": ["", "soft", "", "bright", "soft", "fast", "low", "low", "bright", ""]}
  }
 }

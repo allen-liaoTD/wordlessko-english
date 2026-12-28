@@ -1,0 +1,826 @@
+{
+ "v": 1,
+ "note": "英文版第四章雷雲塔第 1～50 關。格式同 data/vn-scenes.json，可直接併進 scenes。cast＝遊戲裡還沒有的角色：名牌（中、英）和暫代用的怪物圖 art。",
+ "cast": {"n10": {"zh": "前六號波波", "en": "The First Six", "art": "golem"}, "n11": {"zh": "我不行大王", "en": "King I Can't", "art": "ghost"}},
+ "scenes": {
+  "c4-1a": {"bgm": "daily", "zone": "c4", "n": 1, "when": "開場", "bg": "c4", "title": "很久以前的燈", "lines": [
+    ["h5", "芙蕾和瑪莉亞留在山上，幫忙顧點心鋪。", "idle/normal", "r"],
+    ["h4", "是芙蕾自己說要留的，喵。", "idle/smug", "l"],
+    ["h10", "早安。塔頂在上面，樓梯在左邊，陷阱在右邊。", "idle/tired", "r"],
+    ["h0", "你怎麼知道我要問什麼？", "idle/surprised", "l"],
+    ["h10", "你每次都問。……右邊，紫色狐火要來了。", "idle/normal", "r"]
+   ], "en": [
+    "Freya and Maria stayed on the mountain to mind the sweet shop.",
+    "Freya insisted on staying, meow.",
+    "Good morning. The top is up, the stairs are left, the traps are right.",
+    "How did you know what I'd ask?",
+    "You ask every time. ...On your right. Purple foxfire, now."
+   ], "mood": ["soft", "bright", "low", "fast", "soft"]},
+  "c4-2a": {"bgm": "daily", "zone": "c4", "n": 2, "when": "開場", "bg": "c4", "title": "自己寫的字", "lines": [
+    ["h0", "咦？我的錯題本，多了好幾頁。", "idle/confused", "l"],
+    ["h2", "「二樓有蛇，先左腳。」是你的字。", "idle/surprised", "r"],
+    ["h0", "可是，我沒有寫過啊！", "hurt/scared", "l"],
+    ["", "話才說完，紫色的長蛇從右腳邊竄了出來。", "shake"],
+    ["h0", "先左腳！真的耶！", "idle/surprised", "l"]
+   ], "en": [
+    "Huh? There are extra pages in my notebook.",
+    "\"Snake on the second floor. Left foot first.\" That's your handwriting.",
+    "But I never wrote that!",
+    "Right then, a purple snake shot out by {HERO}'s right foot.",
+    "Left foot first! It's true!"
+   ], "mood": ["soft", "fast", "shaky", "", "fast"]},
+  "c4-3a": {"bgm": "daily", "zone": "c4", "n": 3, "when": "開場", "bg": "c4", "title": "貼滿便條的牆", "lines": [
+    ["h5", "牆上全是依娜的便條。「再五分鐘就好。」", "idle/sad", "r"],
+    ["h1", "有一百多張。", "idle/surprised", "l"],
+    ["h5", "飯糰的盤子，也堆了好高……", "hurt/scared", "r"],
+    ["", "紫色的寶箱怪從盤子堆裡鑽出來，嘴邊有飯粒。", "shake"],
+    ["h0", "你吃的那顆，是人家的宵夜！", "attack/angry", "l"]
+   ], "en": [
+    "The wall is covered in Ena's notes. \"Just five more minutes.\"",
+    "There are over a hundred.",
+    "And the rice ball plates are piled so high...",
+    "A purple chest crawled out of the plates with rice on its lips.",
+    "That was somebody's midnight snack!"
+   ], "mood": ["soft", "fast", "shaky", "", "fast"]},
+  "c4-4a": {"bgm": "daily", "zone": "c4", "n": 4, "when": "開場", "bg": "c4", "title": "湯裡的星塵", "lines": [
+    ["h0", "走廊上有一鍋湯！還是熱的！", "win/happy", "l"],
+    ["h2", "不要喝。她常把鹽巴當成星塵。", "idle/serious", "r"],
+    ["h0", "好鹹——！", "lose/cry", "l"],
+    ["h1", "每次都來不及阻止。", "idle/tired", "r"],
+    ["", "鍋子裡，喝太多湯的史萊姆，變成了金色。", "shake"]
+   ], "en": [
+    "There's a pot of soup in the hall! It's still hot!",
+    "Don't. She mixes up salt and stardust.",
+    "So saltyyyy!",
+    "I'm never fast enough.",
+    "Inside the pot, a slime had drunk so much it turned gold."
+   ], "mood": ["bright", "low", "shaky", "low", ""]},
+  "c4-5a": {"bgm": "tension", "zone": "c4", "n": 5, "when": "開場", "bg": "c4", "title": "前面的六個", "lines": [
+    ["", "舊零件堆動了起來。六個小機器人，拼成一個。", "shake"],
+    ["n10", "未完成。未完成。……我們，未完成。", "idle/hollow", "r"],
+    ["h0", "胸口有貼紙！「小一」「小二」……有名字！", "idle/surprised", "l"],
+    ["h4", "是波波的哥哥姊姊。爆炸過的那六個，喵。", "idle/normal", "r"],
+    ["n10", "第七號，在上面。……不准，傷害七號！", "attack/angry", "l"],
+    ["h0", "不會的！我們是波波的朋友！", "attack/brave", "r"]
+   ], "en": [
+    "A pile of old parts began to move. Six little robots became one.",
+    "Incomplete. Incomplete. ...We are incomplete.",
+    "They have stickers! \"Uno,\" \"Dos\"... They've got names!",
+    "B-07's big brothers and sisters. The six that exploded, meow.",
+    "Number Seven is upstairs. ...Do not hurt Seven!",
+    "We won't! We're friends!"
+   ], "mood": ["", "low", "fast", "soft", "fast", "fast"]},
+  "c4-5b": {"bgm": "warm", "zone": "c4", "n": 5, "when": "戰後", "bg": "c4", "title": "第七個", "lines": [
+    ["n10", "朋友……資料裡，沒有這個字。", "idle/surprised", "r", "clear"],
+    ["h5", "就是會一起吃飯糰的人喔。", "win/happy", "l"],
+    ["n10", "七號忘了。請你們，教七號。", "idle/sad", "r"],
+    ["", "最小的一個，拿出舊電池，放進{HERO}手裡。", "", "", "white"],
+    ["h0", "包在我身上！", "attack/brave", "l"]
+   ], "en": [
+    "Friends... That word is not in our data.",
+    "It means someone you share rice balls with.",
+    "Seven forgot. Please teach him.",
+    "The smallest one took out an old battery and placed it in {HERO}'s hand.",
+    "You can count on me!"
+   ], "mood": ["fast", "bright", "soft", "", "fast"]},
+  "c4-6a": {"bgm": "daily", "zone": "c4", "n": 6, "when": "開場", "bg": "c4", "title": "電費帳單", "lines": [
+    ["h2", "這是電費帳單。燈，亮了七天七夜。", "idle/surprised", "r"],
+    ["h1", "那她也七天沒有睡了。", "idle/sad", "l"],
+    ["h0", "不對。時鐘說，今天是第一百次……", "hurt/scared", "r"],
+    ["", "金色的蝙蝠掛滿電線，翅膀劈啪放電。", "shake"],
+    ["h0", "先不要算！算了頭會痛！", "attack/brave", "r"]
+   ], "en": [
+    "An electric bill. The light's been on for seven days and nights.",
+    "Then she hasn't slept for seven days.",
+    "Wait. The clock says today is the hundredth time...",
+    "Golden bats hung all over the wires, wings crackling.",
+    "Don't do the math! It makes my head hurt!"
+   ], "mood": ["fast", "soft", "shaky", "", "fast"]},
+  "c4-7a": {"bgm": "daily", "zone": "c4", "n": 7, "when": "開場", "bg": "c4", "title": "第三十七次的提醒", "lines": [
+    ["h2", "「第三十七次。紅色按鈕，不要按。」", "idle/normal", "r"],
+    ["h0", "第三十七次？什麼的第三十七次？", "idle/confused", "l"],
+    ["h4", "紅色按鈕，是這個嗎，喵？", "idle/confused", "r"],
+    ["h2", "不要碰！", "hurt/scared", "l"],
+    ["", "喀。金色的小幽靈，從牆壁裡全跑了出來。", "shake"]
+   ], "en": [
+    "\"Thirty-seventh time. Do not press the red button.\"",
+    "Thirty-seventh time of what?",
+    "This red button, meow?",
+    "Don't touch it!",
+    "Click. Golden ghosts poured out of the walls."
+   ], "mood": ["soft", "soft", "soft", "shaky", ""]},
+  "c4-8a": {"bgm": "daily", "zone": "c4", "n": 8, "when": "開場", "bg": "c4", "title": "三十八次都按了", "lines": [
+    ["h0", "下一頁寫，「第三十八次，還是按了。」", "idle/shy", "l"],
+    ["h2", "果然是你的筆記本。", "idle/tired", "r"],
+    ["h1", "所以我們……真的來過這裡很多次？", "idle/serious", "l"],
+    ["", "金色的毒菇在樓梯上長成一排，像在排隊歡迎。", "shake"],
+    ["h0", "那這次一定更厲害！因為有寫筆記！", "attack/brave", "r"]
+   ], "en": [
+    "The next page says, \"Thirty-eighth time. Pressed it anyway.\"",
+    "It's definitely your notebook.",
+    "So we really have been here... many times?",
+    "Golden mushrooms lined the stairs like a welcome party.",
+    "Then we'll do even better this time! We've got notes!"
+   ], "mood": ["soft", "low", "low", "", "fast"]},
+  "c4-9a": {"bgm": "daily", "zone": "c4", "n": 9, "when": "開場", "bg": "c4", "title": "監視器的另一邊", "lines": [
+    ["", "整面牆的螢幕，畫面上全是{HERO}。"],
+    ["h0", "為什麼都在拍我！", "idle/surprised", "l"],
+    ["h4", "有一個檔案鎖住了。檔名「無用雜訊」，喵。", "idle/smug", "r"],
+    ["h7!", "警告。禁止開啟。禁止。絕對禁止。", "attack/angry", "l", "red"],
+    ["", "金色的獨眼怪轉過來，擋在螢幕前面。", "shake"]
+   ], "en": [
+    "A whole wall of screens, and every one showed {HERO}.",
+    "Why are they all filming me?!",
+    "There's one locked file. It's called \"Useless Noise,\" meow.",
+    "Warning. Do not open. Do not. Absolutely do not.",
+    "A golden eye turned around and blocked the screens."
+   ], "mood": ["", "fast", "bright", "fast", ""]},
+  "c4-10a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c4", "n": 10, "when": "開場", "bg": "c4", "title": "查無此人", "lines": [
+    ["h7!", "入侵者五名。分類：雜訊。處理：刪除。", "idle/hollow", "r", "red"],
+    ["h0", "波波！是我！{HERO}！", "attack/brave", "l"],
+    ["h7!", "查詢中……查詢中……查詢中……", "idle/hollow", "r"],
+    ["h2", "查好久。", "idle/smug", "l"],
+    ["h7!", "結果：查無此人。胸口……過熱。原因不明。", "idle/corrupted", "r"],
+    ["h0", "那不是故障！那是你認識我！", "attack/brave", "l"]
+   ], "en": [
+    "Five intruders. Class: noise. Action: delete.",
+    "B-07! It's me! {HERO}!",
+    "Searching... searching... searching...",
+    "That's a long search.",
+    "Result: no such person. Chest... overheating. Cause unknown.",
+    "That's not a malfunction! That's you knowing me!"
+   ], "mood": ["low", "fast", "low", "bright", "low", "fast"]},
+  "c4-10b": {"bgm": "warm", "zone": "c4", "n": 10, "when": "戰後", "bg": "c4", "title": "朋友", "lines": [
+    ["h0", "Friend！朋友！你的哥哥姊姊教我說的！", "attack/brave", "l", "white"],
+    ["h7", "……更正。查有此人。危險度：很吵。", "idle/surprised", "r", "clear"],
+    ["h0", "波波——！", "win/happy", "l"],
+    ["h4", "這個「無用雜訊」，我點開囉，喵？", "idle/smug", "r"],
+    ["h7", "不准！那是、那是測試用的噪音！", "hurt/scared", "l"],
+    ["h7", "製造者在樓上。本機……叫不醒她。", "idle/sad", "l"]
+   ], "en": [
+    "Friend! Your brothers and sisters told me to say it!",
+    "...Correction. Person found. Threat level: very loud.",
+    "B-07!",
+    "I'm opening \"Useless Noise,\" okay, meow?",
+    "Do not! That is, that is test noise!",
+    "My maker is upstairs. I... could not wake her."
+   ], "mood": ["fast", "fast", "bright", "bright", "shaky", "soft"]},
+  "c4-11a": {"bgm": "daily", "zone": "c4", "n": 11, "when": "開場", "bg": "c4", "title": "七十二小時的紀錄", "lines": [
+    ["h7", "製造者紀錄。睡眠：零。襪子：不同雙。", "idle/serious", "r"],
+    ["h5", "飯糰呢？", "idle/sad", "l"],
+    ["h7", "第三天起，沒有再打開過。", "idle/sad", "r"],
+    ["", "金色的骷髏兵走過來，手上抱著一疊考卷。", "shake"],
+    ["h0", "是考試！這個比怪物可怕！", "hurt/scared", "l"]
+   ], "en": [
+    "Maker's log. Sleep: zero. Socks: mismatched.",
+    "And rice balls?",
+    "Unopened since day three.",
+    "A golden skeleton walked up carrying a stack of tests.",
+    "It's a test! That's scarier than monsters!"
+   ], "mood": ["low", "soft", "soft", "", "shaky"]},
+  "c4-12a": {"bgm": "daily", "zone": "c4", "n": 12, "when": "開場", "bg": "c4", "title": "會走路的門", "lines": [
+    ["h7", "門的密碼，是製造者的生日。強度：極低。", "idle/smug", "r"],
+    ["h0", "太好了，那就輸入！", "win/happy", "l"],
+    ["h7", "問題。製造者忘了自己的生日，改過密碼。", "idle/normal", "r"],
+    ["", "門嘆了一口氣，站起來，變成金色的石巨人。", "shake"],
+    ["h1", "那就只好敲門了！", "attack/brave", "l"]
+   ], "en": [
+    "The door's password is my maker's birthday. Strength: very low.",
+    "Great, then type it in!",
+    "Problem. She forgot her own birthday and changed it.",
+    "The door sighed, stood up and became a golden stone giant.",
+    "Then we'll have to knock!"
+   ], "mood": ["bright", "bright", "soft", "", "fast"]},
+  "c4-13a": {"bgm": "daily", "zone": "c4", "n": 13, "when": "開場", "bg": "c4", "title": "溫室裡的午餐", "lines": [
+    ["h5", "這裡的花，一直開，一直謝，又一直開。", "idle/surprised", "r"],
+    ["h7", "分析：時間不穩定。來源：塔頂。", "idle/normal", "l"],
+    ["h0", "塔頂不是克洛嗎？早上才跟我們說早安。", "idle/confused", "r"],
+    ["", "金色的食人花開了又謝，每開一次就更餓。", "shake"]
+   ], "en": [
+    "These flowers bloom, fade, and bloom again. Over and over.",
+    "Analysis: time is unstable. Source: top of the tower.",
+    "Isn't Chronos up there? We just said good morning.",
+    "A golden flower bloomed and faded, hungrier each time."
+   ], "mood": ["fast", "soft", "soft", ""]},
+  "c4-14a": {"bgm": "daily", "zone": "c4", "n": 14, "when": "開場", "bg": "c4", "title": "時鐘裡的蜘蛛", "lines": [
+    ["h2", "時鐘的指針，被人用線綁住了。", "idle/serious", "r"],
+    ["h1", "不想讓時間往前走？", "idle/confused", "l"],
+    ["h0", "是誰會做這種事？", "idle/surprised", "r"],
+    ["h4", "結打得很漂亮。是個很會等的人，喵。", "idle/serious", "l"],
+    ["", "金色的蜘蛛守在齒輪上。它是被拜託來看守的。", "shake"]
+   ], "en": [
+    "Someone tied down the hands of the clock.",
+    "They don't want time to move forward?",
+    "Who would do that?",
+    "Neat knots. Someone very good at waiting, meow.",
+    "A golden spider guarded the gears. Someone had asked it to."
+   ], "mood": ["low", "soft", "fast", "low", ""]},
+  "c4-15a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c4", "n": 15, "when": "開場", "bg": "c4", "title": "第一個朋友", "lines": [
+    ["h10!", "不要走。再一分鐘。……再一分鐘就好。", "idle/hollow", "r", "fog"],
+    ["h5", "一直抱著懷錶，是在等誰？", "idle/sad", "l"],
+    ["h2", "是記憶。懷錶停住的那一天。", "idle/serious", "r"],
+    ["h10!", "只要倒回去……就不用說再見！", "idle/corrupted", "l", "red"],
+    ["h0", "可是，不說再見，就不能說「明天見」啊！", "attack/brave", "r"]
+   ], "en": [
+    "Don't go. One more minute. ...Just one more minute.",
+    "Chronos is hugging that watch. Waiting for whom?",
+    "It's a memory. The day the watch stopped.",
+    "If I turn it back... I never have to say goodbye!",
+    "But if you never say goodbye, you can't say \"see you tomorrow\"!"
+   ], "mood": ["low", "soft", "low", "low", "fast"]},
+  "c4-15b": {"bgm": "warm", "zone": "c4", "n": 15, "when": "戰後", "bg": "c4", "title": "懷錶裡的照片", "lines": [
+    ["h10", "……明天見？", "idle/surprised", "r", "clear"],
+    ["", "懷錶打開了。裡面，是一張畫得很醜的合照。", "", "", "white"],
+    ["h0", "是我畫的！我認得這個鼻子！", "win/happy", "l"],
+    ["h10", "那是我第一次，有朋友。", "idle/sad", "r"],
+    ["h2", "克洛。你到底，倒回去了幾次？", "idle/serious", "l"],
+    ["", "影子沒有回答，走上了塔頂。"]
+   ], "en": [
+    "...See you tomorrow?",
+    "The watch opened. Inside was a badly drawn group picture.",
+    "I drew that! I'd know that nose anywhere!",
+    "That was the first time I had friends.",
+    "Chronos. How many times have you gone back?",
+    "The shadow didn't answer. It walked up to the top of the tower."
+   ], "mood": ["fast", "", "bright", "soft", "low", ""]},
+  "c4-16a": {"bgm": "daily", "zone": "c4", "n": 16, "when": "開場", "bg": "c4", "title": "實驗室的門牌", "lines": [
+    ["h0", "到了！依娜的實驗室！", "win/happy", "l"],
+    ["h1", "門牌寫著，「天才工作中，請勿餵食」。", "idle/confused", "r"],
+    ["h5", "我要餵。", "attack/brave", "l"],
+    ["", "金色的鐵螯蟹夾著考卷跑出來。每張都是一百分。", "shake"]
+   ], "en": [
+    "We made it! Ena's lab!",
+    "The sign says, \"Genius at work. Do not feed.\"",
+    "I'm going to feed her.",
+    "A golden crab ran out holding tests. Every one was a perfect score."
+   ], "mood": ["bright", "soft", "fast", ""]},
+  "c4-17a": {"bgm": "daily", "zone": "c4", "n": 17, "when": "開場", "bg": "c4", "title": "寄不出去的信", "lines": [
+    ["h2", "桌上有很多信，都沒有寄出去。", "idle/normal", "r"],
+    ["h5", "「愛子，我快要算出來了。等我。」", "idle/sad", "l"],
+    ["h0", "每一封，都寫「快要算出來了」。", "idle/sad", "r"],
+    ["", "金色的蝸牛郵差等了七天，等到在信箱裡睡著。", "shake"]
+   ], "en": [
+    "There are lots of letters on the desk. None were sent.",
+    "\"Aiko, I've almost solved it. Wait for me.\"",
+    "Every single one says \"I've almost solved it.\"",
+    "A golden mail snail had waited seven days and fallen asleep in the mailbox."
+   ], "mood": ["soft", "soft", "soft", ""]},
+  "c4-18a": {"bgm": "daily", "zone": "c4", "n": 18, "when": "開場", "bg": "c4", "title": "寫滿的黑板", "lines": [
+    ["h7", "這是霧的解藥算式。計算時間：七天。", "idle/serious", "r"],
+    ["h0", "好長！最後的答案呢？", "idle/surprised", "l"],
+    ["h2", "被擦掉了。擦得很用力。", "idle/serious", "r"],
+    ["", "金色的咬人書吃了太多算式，吐出一串數字。", "shake"],
+    ["h0", "是數學！快躲開！", "hurt/scared", "l"]
+   ], "en": [
+    "This is the formula for a cure for the fog. Work time: seven days.",
+    "It's so long! What's the answer?",
+    "Erased. She rubbed hard.",
+    "A golden book had eaten too many formulas and spat out numbers.",
+    "It's math! Take cover!"
+   ], "mood": ["low", "fast", "low", "", "shaky"]},
+  "c4-19a": {"bgm": "daily", "zone": "c4", "n": 19, "when": "開場", "bg": "c4", "title": "屋頂的雨", "lines": [
+    ["", "窗外打雷。走廊上，有人慢慢走過去。"],
+    ["h5", "依娜？襪子，只穿了一隻！", "idle/surprised", "r"],
+    ["h7", "更正：那不是製造者。沒有體溫。", "idle/normal", "l"],
+    ["", "金色的破傘擋住視線。人影，走進了廚房。", "shake"]
+   ], "en": [
+    "Thunder rolled. Someone walked slowly down the hall.",
+    "Ena? She's only wearing one sock!",
+    "Correction: that is not my maker. No body heat.",
+    "A golden umbrella blocked the view. The figure went into the kitchen."
+   ], "mood": ["", "fast", "soft", ""]},
+  "c4-20a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c4", "n": 20, "when": "開場", "bg": "c4", "title": "夢遊的廚師", "lines": [
+    ["h3!", "加一點星塵……再加一點星塵……", "idle/hollow", "r", "fog"],
+    ["h0", "那是鹽巴！我早上喝過！", "hurt/scared", "l"],
+    ["h7", "鈉含量：足夠醃製一頭大象。", "idle/serious", "r"],
+    ["h3!", "喝了……就不會想睡……大家都不用睡……", "idle/hollow", "l"],
+    ["h5", "不行！要睡覺！睡覺才會長高！", "attack/brave", "r"],
+    ["h3!", "不能睡……還沒有，算出來！", "idle/corrupted", "l", "red"]
+   ], "en": [
+    "A pinch of stardust... another pinch of stardust...",
+    "That's salt! I drank it this morning!",
+    "Sodium level: enough to pickle an elephant.",
+    "Drink it... and you won't be sleepy... Nobody has to sleep...",
+    "No! You have to sleep! That's how you grow!",
+    "Can't sleep... Haven't solved it... yet!"
+   ], "mood": ["low", "shaky", "low", "low", "fast", "low"]},
+  "c4-20b": {"bgm": "warm", "zone": "c4", "n": 20, "when": "戰後", "bg": "c4", "title": "藏在帽子裡的糖", "lines": [
+    ["h3", "啊……鍋子好重。我可以，放下來嗎？", "idle/tired", "r", "clear"],
+    ["h5", "可以喔。我幫你拿。", "win/happy", "l"],
+    ["", "尖帽子掉下來。裡面有螺絲、彈簧，還有一顆糖。"],
+    ["h3", "這是要給波波的。生日禮物。", "idle/shy", "r"],
+    ["h7", "本機……不能吃糖。", "idle/surprised", "l"],
+    ["h3", "我知道。可是，看起來很開心吧？", "win/happy", "r"],
+    ["h7", "……已存檔。", "idle/shy", "l", "white"]
+   ], "en": [
+    "Ah... This pot's so heavy. Can I put it down?",
+    "You can. I'll hold it for you.",
+    "The pointed hat fell off. Inside were screws, springs, and a piece of candy.",
+    "That's for B-07. A birthday present.",
+    "I... cannot eat candy.",
+    "I know. But it looks happy, doesn't it?",
+    "...Saved."
+   ], "mood": ["low", "bright", "", "soft", "fast", "bright", "soft"]},
+  "c4-21a": {"bgm": "daily", "zone": "c4", "n": 21, "when": "開場", "bg": "c4", "title": "分頭去找", "lines": [
+    ["h1", "影子回去了。本人，應該就在上面。", "idle/serious", "r"],
+    ["h7", "本機有製造者的定位。她裝在襪子裡。", "idle/smug", "l"],
+    ["h2", "她只穿了一隻。", "idle/tired", "r"],
+    ["h7", "……更正：定位，在洗衣籃裡。", "idle/surprised", "l"],
+    ["", "金色的燈籠怪照亮洗衣間，不准人翻襪子。", "shake"]
+   ], "en": [
+    "The shadow went back. The real Ena should be just above.",
+    "I have a tracker on her. It's in her sock.",
+    "She's only wearing one.",
+    "...Correction: the tracker is in the laundry basket.",
+    "A golden lantern lit the laundry room and guarded the socks."
+   ], "mood": ["low", "bright", "low", "fast", ""]},
+  "c4-22a": {"bgm": "daily", "zone": "c4", "n": 22, "when": "開場", "bg": "c4", "title": "洗衣籃大冒險", "lines": [
+    ["h0", "全部的襪子，都找不到另一隻！", "idle/surprised", "l"],
+    ["h5", "那就讓它們，跟新朋友一雙！", "win/happy", "r"],
+    ["h4", "這個洗衣籃，大小剛好，喵。", "win/happy", "l"],
+    ["", "金色的不倒翁從襪子堆裡彈出來，頭上套著一隻。", "shake"]
+   ], "en": [
+    "Not one of these socks has a match!",
+    "Then let's pair them with new friends!",
+    "This basket is the perfect size, meow.",
+    "A golden daruma popped out of the socks with one on its head."
+   ], "mood": ["fast", "bright", "bright", ""]},
+  "c4-23a": {"bgm": "daily", "zone": "c4", "n": 23, "when": "開場", "bg": "c4", "title": "紙箱的主人", "lines": [
+    ["h7", "那個紙箱，是本機的包裝。請歸還。", "attack/angry", "r"],
+    ["h4", "貓坐過的紙箱，就是貓的，喵。", "idle/smug", "l"],
+    ["h7", "紀錄：零勝，四十六敗。", "idle/serious", "r"],
+    ["h0", "你們打過四十六次？", "idle/surprised", "l"],
+    ["", "金色的狐火飄過來，差點把紙箱燒掉。", "shake"],
+    ["h4", "停戰！先救紙箱，喵！", "hurt/scared", "r"]
+   ], "en": [
+    "That box is my packaging. Please return it.",
+    "A box a cat has sat in belongs to the cat, meow.",
+    "Record: zero wins, forty-six losses.",
+    "You've fought forty-six times?",
+    "Golden foxfire drifted by and almost burned the box.",
+    "Truce! Save the box first, meow!"
+   ], "mood": ["fast", "bright", "low", "fast", "", "shaky"]},
+  "c4-24a": {"bgm": "daily", "zone": "c4", "n": 24, "when": "開場", "bg": "c4", "title": "很長的走廊", "lines": [
+    ["h0", "這條走廊，走不完耶。", "idle/confused", "l"],
+    ["h2", "筆記說：「第六十四次。倒著走。」", "idle/normal", "r"],
+    ["h0", "原來我這麼聰明！", "win/happy", "l"],
+    ["h2", "前面六十三次呢？", "idle/smug", "r"],
+    ["", "倒著走，一屁股坐在金色長蛇的身上。", "shake"]
+   ], "en": [
+    "This hallway never ends.",
+    "The notes say, \"Sixty-fourth time. Walk backwards.\"",
+    "I'm so smart!",
+    "What about the other sixty-three times?",
+    "Walking backwards, {HERO} sat right down on a golden snake."
+   ], "mood": ["soft", "soft", "bright", "bright", ""]},
+  "c4-25a": {"bgm": "tension", "zone": "c4", "n": 25, "when": "開場", "bg": "c4", "title": "紙箱戰爭", "lines": [
+    ["h7", "第四十七次決戰。本機指定代打。", "idle/serious", "r"],
+    ["h0", "我嗎？", "idle/surprised", "l"],
+    ["h7", "理由：你的勝率……統計上，令人期待。", "idle/shy", "r"],
+    ["h4", "誰來都一樣，喵。紙箱是我的城堡。", "idle/smug", "l"],
+    ["h5", "兩邊都加油！輸的人，有布丁！", "win/happy", "r"],
+    ["h4", "……輸的人有布丁？", "idle/confused", "l"]
+   ], "en": [
+    "Battle forty-seven. I am naming a substitute.",
+    "Me?",
+    "Reason: your win rate is... statistically promising.",
+    "It doesn't matter who comes, meow. This box is my castle.",
+    "Go, both of you! The loser gets pudding!",
+    "...The loser gets pudding?"
+   ], "mood": ["low", "fast", "soft", "bright", "bright", "soft"]},
+  "c4-25b": {"bgm": "warm", "zone": "c4", "n": 25, "when": "戰後", "bg": "c4", "title": "第一勝", "lines": [
+    ["h7", "勝利。一勝，四十六敗。……計算正確嗎？", "idle/surprised", "r"],
+    ["h0", "正確！波波贏了！", "win/happy", "l"],
+    ["h4", "我只是剛好想吃布丁，喵。", "idle/smug", "r"],
+    ["h7", "提案。紙箱，一人一半。", "idle/shy", "l"],
+    ["h4", "……冬天的時候，可以擠一擠，喵。", "idle/shy", "r"],
+    ["", "樓上，傳來東西倒下的聲音。", "shake", "", "dim"]
+   ], "en": [
+    "Victory. One win, forty-six losses. ...Is that correct?",
+    "Correct! B-07 wins!",
+    "I just happened to want pudding, meow.",
+    "Proposal. We each get half the box.",
+    "...We can squeeze in together in winter, meow.",
+    "Upstairs, something fell with a crash."
+   ], "mood": ["fast", "bright", "bright", "soft", "soft", ""]},
+  "c4-26a": {"bgm": "daily", "zone": "c4", "n": 26, "when": "開場", "bg": "c4", "title": "最後的五分鐘", "lines": [
+    ["", "錄音機裡，是依娜的聲音：「再五分鐘就好。」"],
+    ["h7", "本機錄的。一共錄了一百零八次。", "idle/sad", "r"],
+    ["h5", "你每一次，都在旁邊陪她。", "lose/cry", "l"],
+    ["h7", "陪伴，沒有治療效果。數據顯示。", "idle/sad", "r"],
+    ["h0", "數據錯了！", "attack/brave", "l"],
+    ["", "金色的寶箱怪咬住錄音機，不肯還。", "shake"]
+   ], "en": [
+    "It was a recording of Ena's voice. \"Just five more minutes.\"",
+    "I recorded it. One hundred and eight times.",
+    "You were by her side every single time.",
+    "Company has no healing effect. The data says so.",
+    "The data's wrong!",
+    "A golden chest bit the recorder and wouldn't give it back."
+   ], "mood": ["", "soft", "shaky", "soft", "fast", ""]},
+  "c4-27a": {"bgm": "daily", "zone": "c4", "n": 27, "when": "開場", "bg": "c4", "title": "黑色的墨水", "lines": [
+    ["h2", "樓上滴下來的……是墨水。黑色的。", "idle/serious", "r"],
+    ["h1", "牆壁上寫滿了「錯」。", "hurt/scared", "l"],
+    ["h0", "全部，都是她自己批改的？", "idle/sad", "r"],
+    ["", "墨水聚在一起，變成黑色的史萊姆。", "shake", "", "fog"]
+   ], "en": [
+    "What's dripping from upstairs... is ink. Black ink.",
+    "The walls are covered in the word \"wrong.\"",
+    "Did she mark all of it herself?",
+    "The ink gathered together and became black slime."
+   ], "mood": ["low", "shaky", "soft", ""]},
+  "c4-28a": {"bgm": "daily", "zone": "c4", "n": 28, "when": "開場", "bg": "c4", "title": "雷聲裡的名字", "lines": [
+    ["h5", "依娜！我帶飯糰來了！", "attack/brave", "r"],
+    ["", "門裡面說：「不要進來。我還沒有算出來。」"],
+    ["h5", "沒有算出來，也可以吃飯啊。", "idle/sad", "r"],
+    ["", "黑色的蝙蝠從門縫湧出，像撕碎的考卷。", "shake"]
+   ], "en": [
+    "Ena! I brought rice balls!",
+    "From behind the door came a voice. \"Don't come in. I haven't solved it yet.\"",
+    "You can still eat, even if you haven't solved it.",
+    "Black bats burst from under the door like torn-up tests."
+   ], "mood": ["fast", "", "soft", ""]},
+  "c4-29a": {"bgm": "daily", "zone": "c4", "n": 29, "when": "開場", "bg": "c4", "title": "波波的請求", "lines": [
+    ["h7", "請求。喚醒製造者時，由本機說話。", "idle/serious", "r"],
+    ["h0", "你要說什麼？", "idle/surprised", "l"],
+    ["h7", "不合邏輯的話。", "idle/shy", "r"],
+    ["h4", "難得，喵。", "idle/normal", "l"],
+    ["", "黑色的小幽靈繞著門飄，一直重複：「不夠好。」", "shake"],
+    ["h7", "……拜託你們了。", "attack/brave", "r"]
+   ], "en": [
+    "Request. When we wake my maker, let me do the talking.",
+    "What will you say?",
+    "Something illogical.",
+    "That's rare, meow.",
+    "Black ghosts circled the door, repeating, \"Not good enough.\"",
+    "...I'm counting on you."
+   ], "mood": ["low", "fast", "soft", "soft", "", "fast"]},
+  "c4-30a": {"bgm": {"0": "ominous", "3": "tension"}, "zone": "c4", "n": 30, "when": "開場", "bg": "c4", "title": "第七號失敗品", "lines": [
+    ["h3!", "吵死了。……死線，要到了。", "idle/hollow", "r", "fog"],
+    ["h7", "製造者。已經七天了。請睡覺。", "idle/sad", "l"],
+    ["h3!", "你只是第七號……失敗品！", "idle/corrupted", "r", "red"],
+    ["h7", "…………", "idle/hollow", "l"],
+    ["h0", "依娜！那句話，你自己不會信的！", "attack/angry", "r"],
+    ["h3!", "答案……就差一點！誰都不准吵我！", "idle/corrupted", "l"]
+   ], "en": [
+    "Too loud. ...The deadline is almost here.",
+    "Maker. It has been seven days. Please sleep.",
+    "You're just number seven... another failure!",
+    "......",
+    "Ena! You don't even believe that yourself!",
+    "The answer... I'm so close! Nobody bother me!"
+   ], "mood": ["low", "soft", "low", "mute", "fast", "low"]},
+  "c4-30b": {"bgm": "warm", "zone": "c4", "n": 30, "when": "戰後", "bg": "c4", "title": "再五分鐘", "lines": [
+    ["h7", "更正。我不是失敗品。你為我熬了七晚。", "idle/serious", "r"],
+    ["", "波波按下播放：「再五分鐘就好。」「再五分鐘……」"],
+    ["h7", "第一百零九段是我錄的。「這次，再陪你五分鐘。」", "attack/brave", "r"],
+    ["h0", "Curiosity！好奇心！你不是為了考試才算的！", "attack/brave", "l", "white"],
+    ["h3", "……波波。你的 7，刻歪了，對不起。", "lose/cry", "r", "clear"],
+    ["h7", "拒絕更換。", "idle/shy", "l"],
+    ["h5", "先吃飯糰。然後，睡覺！", "win/happy", "r"]
+   ], "en": [
+    "Correction. I am not a failure. You stayed up seven nights for me.",
+    "B-07 pressed play. \"Just five more minutes.\" \"Five more minutes...\"",
+    "Number one hundred nine is mine. \"This time, I will stay five more minutes with you.\"",
+    "Curiosity! You never did this for a grade!",
+    "...B-07. I carved your 7 crooked. I'm sorry.",
+    "Replacement refused.",
+    "Rice balls first. Then sleep!"
+   ], "mood": ["low", "", "fast", "fast", "shaky", "soft", "bright"]},
+  "c4-31a": {"bgm": "daily", "zone": "c4", "n": 31, "when": "開場", "bg": "c4", "title": "答案是無解", "lines": [
+    ["h3", "其實三天前，我就算出來了。", "idle/sad", "r"],
+    ["h0", "真的？答案是什麼？", "win/happy", "l"],
+    ["h3", "無解。霧，沒有辦法消滅。", "idle/hollow", "r"],
+    ["", "房間安靜下來。只有黑色的毒菇，噗噗地冒出來。", "shake"]
+   ], "en": [
+    "The truth is, I solved it three days ago.",
+    "Really? What's the answer?",
+    "No solution. The fog can't be destroyed.",
+    "The room went silent. Only the black mushrooms kept popping up."
+   ], "mood": ["soft", "bright", "low", ""]},
+  "c4-32a": {"bgm": "daily", "zone": "c4", "n": 32, "when": "開場", "bg": "c4", "title": "考第一名的人", "lines": [
+    ["h3", "大家都在等我。我是第一名，不能說不會。", "idle/sad", "r"],
+    ["h0", "可以啊！我每天都在說！", "idle/surprised", "l"],
+    ["h3", "……不會丟臉嗎？", "idle/surprised", "r"],
+    ["h2", "這個人，臉皮特別厚。", "idle/smug", "l"],
+    ["", "黑色的獨眼怪盯著依娜，像在打分數。", "shake"]
+   ], "en": [
+    "Everyone was waiting for me. I'm the top student. I can't say I don't know.",
+    "Sure you can! I say it every day!",
+    "...Isn't it embarrassing?",
+    "This one has very thick skin.",
+    "A black eye stared at Ena as if it were grading her."
+   ], "mood": ["soft", "fast", "fast", "bright", ""]},
+  "c4-33a": {"bgm": "daily", "zone": "c4", "n": 33, "when": "開場", "bg": "c4", "title": "換一個問題", "lines": [
+    ["h0", "霧不能消滅，那可以做別的嗎？", "idle/confused", "l"],
+    ["h3", "……別的？", "idle/surprised", "r"],
+    ["h0", "像是，跟它講話？", "win/happy", "l"],
+    ["h3", "這種問題，考試從來沒有考過……", "idle/confused", "r"],
+    ["", "黑色的骷髏兵敲敲黑板，要大家回座位坐好。", "shake"]
+   ], "en": [
+    "If we can't destroy the fog, can we do something else with it?",
+    "...Something else?",
+    "Like talk to it?",
+    "That's never been on any test...",
+    "A black skeleton tapped the board and told everyone to sit down."
+   ], "mood": ["soft", "fast", "bright", "soft", ""]},
+  "c4-34a": {"bgm": "daily", "zone": "c4", "n": 34, "when": "開場", "bg": "c4", "title": "無用雜訊", "lines": [
+    ["h7", "本機有一份數據。名稱：無用雜訊。", "idle/serious", "r"],
+    ["h7", "內容：{HERO}說過的，每一句話。", "idle/shy", "r"],
+    ["", "「先衝再說！」聲音一響，窗邊的霧就變薄了。", "", "", "white"],
+    ["h3", "霧……怕說出口的話？不，它是在聽！", "idle/surprised", "l"],
+    ["", "黑色的石巨人撞破牆壁，想搶走那個檔案。", "shake"]
+   ], "en": [
+    "I have some data. File name: Useless Noise.",
+    "Contents: every word {HERO} has ever said.",
+    "\"Charge first, talk later!\" At the sound, the fog by the window thinned.",
+    "The fog... fears spoken words? No. It's listening!",
+    "A black stone giant smashed the wall to steal the file."
+   ], "mood": ["low", "soft", "", "fast", ""]},
+  "c4-35a": {"bgm": "tension", "zone": "c4", "n": 35, "when": "開場", "bg": "c4", "title": "二十三項失誤", "lines": [
+    ["h7", "前往塔頂之前，進行失誤總複習。共二十三項。", "idle/smug", "r"],
+    ["h0", "現在？時間快到了耶！", "idle/tired", "l"],
+    ["h7", "第一項：鞋帶。第二項：鞋帶。", "idle/normal", "r"],
+    ["h1", "我可以幫忙出題。", "win/happy", "l"],
+    ["h0", "你們什麼時候變成同一國的！", "attack/angry", "r"],
+    ["h7", "開始計時。請全力攻擊。", "attack/brave", "l"]
+   ], "en": [
+    "Before we go up, a full review of your mistakes. Twenty-three items.",
+    "Now? We're almost out of time!",
+    "Item one: shoelaces. Item two: shoelaces.",
+    "I'd be glad to help with the questions.",
+    "Since when are you two on the same side?!",
+    "Starting the timer. Please attack at full power."
+   ], "mood": ["bright", "low", "soft", "bright", "fast", "fast"]},
+  "c4-35b": {"bgm": "warm", "zone": "c4", "n": 35, "when": "戰後", "bg": "c4", "title": "只剩三項", "lines": [
+    ["h7", "結果：剩餘失誤，三項。", "idle/surprised", "r"],
+    ["h0", "少了二十個！", "win/happy", "l"],
+    ["h7", "剩下的是，鞋帶、迷路、太大聲。", "idle/normal", "r"],
+    ["h2", "那三個治不好的。", "idle/smug", "l"],
+    ["h7", "建議：不必修正。", "idle/shy", "r"],
+    ["h0", "波波，你剛剛說什麼？", "idle/surprised", "l"],
+    ["h7", "雜訊。", "idle/shy", "r"]
+   ], "en": [
+    "Result: three mistakes remaining.",
+    "Twenty fewer!",
+    "Remaining: shoelaces, getting lost, being too loud.",
+    "Those three are incurable.",
+    "Recommendation: leave them as they are.",
+    "B-07, what did you just say?",
+    "Noise."
+   ], "mood": ["fast", "bright", "soft", "bright", "soft", "fast", "soft"]},
+  "c4-36a": {"bgm": "daily", "zone": "c4", "n": 36, "when": "開場", "bg": "c4", "title": "倒著長的花", "lines": [
+    ["h3", "時間正在倒流。花從大花，變回種子了。", "idle/serious", "r"],
+    ["h1", "克洛又要，倒回今天早上？", "idle/surprised", "l"],
+    ["h0", "那剛剛的事，大家都會忘記？", "hurt/scared", "r"],
+    ["", "黑色的食人花越變越小，卻越咬越兇。", "shake"]
+   ], "en": [
+    "Time is running backwards. The flowers are turning back into seeds.",
+    "Is Chronos taking us back to this morning again?",
+    "Then everyone will forget all this?",
+    "The black flower kept shrinking but bit harder and harder."
+   ], "mood": ["low", "fast", "shaky", ""]},
+  "c4-37a": {"bgm": "daily", "zone": "c4", "n": 37, "when": "開場", "bg": "c4", "title": "綁住時間的線", "lines": [
+    ["h3", "教授每次都多給我五分鐘。我以為是疼我。", "idle/sad", "r"],
+    ["h3", "不是。是不想讓十二點到。", "idle/serious", "r"],
+    ["h4", "剪斷線，明天就會來，喵。", "idle/serious", "l"],
+    ["", "黑色的蜘蛛爬滿鐘面，把線越拉越緊。", "shake"]
+   ], "en": [
+    "The professor always gave me five more minutes. I thought it was kindness.",
+    "It wasn't. Chronos doesn't want midnight to come.",
+    "Cut the threads and tomorrow will come, meow.",
+    "Black spiders swarmed the clock and pulled the threads tight."
+   ], "mood": ["soft", "low", "low", ""]},
+  "c4-38a": {"bgm": "daily", "zone": "c4", "n": 38, "when": "開場", "bg": "c4", "title": "最後一頁", "lines": [
+    ["h0", "最後一頁，不是我的字。", "idle/confused", "l"],
+    ["h1", "……是我的。「第九十九次。{HERO}沒有回來。」", "idle/surprised", "r", "dim"],
+    ["h2", "沒有回來，是什麼意思？", "hurt/scared", "l"],
+    ["h0", "…………", "hurt/scared", "r"],
+    ["", "黑色的鐵螯蟹夾住那一頁，想把它撕掉。", "shake"]
+   ], "en": [
+    "The last page isn't my handwriting.",
+    "...It's mine. \"Ninety-ninth time. {HERO} didn't come back.\"",
+    "What do you mean, didn't come back?",
+    "......",
+    "A black crab grabbed the page to tear it out."
+   ], "mood": ["soft", "fast", "shaky", "mute", ""]},
+  "c4-39a": {"bgm": "ominous", "zone": "c4", "n": 39, "when": "開場", "bg": "c4", "title": "我不行", "lines": [
+    ["h1", "如果往前走，會失去{HERO}……", "idle/sad", "r"],
+    ["h3", "我算不出來……怎麼救……我不行……", "hurt/scared", "l", "fog"],
+    ["", "黑色的霧從依娜的影子裡，慢慢站了起來。", "shake"],
+    ["h7", "製造者，退後！", "attack/brave", "r"],
+    ["", "黑色的殼蝸牛縮成一團，擋住了退路。"]
+   ], "en": [
+    "If going forward means losing {HERO}...",
+    "I can't work out... how to save... I can't...",
+    "Black fog slowly rose out of Ena's shadow.",
+    "Maker, get back!",
+    "A black snail curled into a ball and blocked the way back."
+   ], "mood": ["soft", "shaky", "", "fast", ""]},
+  "c4-40a": {"bgm": "tension", "zone": "c4", "n": 40, "when": "開場", "bg": "c4", "title": "專挑第一名的怪物", "lines": [
+    ["n11", "你不行的。你自己也知道吧？", "idle/smug", "r", "fog"],
+    ["h3", "……嗯。", "idle/hollow", "l"],
+    ["n11", "第一名最好吃了。最怕輸，所以最早放棄。", "win/happy", "r"],
+    ["h0", "那你咬我啊！我每次都最後一名！", "attack/brave", "l"],
+    ["n11", "……你，沒有「怕輸」可以吃？", "idle/confused", "r"],
+    ["h0", "輸過太多次，吃完了！", "idle/smug", "l"]
+   ], "en": [
+    "You can't do it. You know that, don't you?",
+    "...Yeah.",
+    "Top students taste the best. They fear losing the most, so they quit the fastest.",
+    "Then bite me! I always come in last!",
+    "...You don't have any \"fear of losing\" for me to eat?",
+    "I've lost so often, I used it all up!"
+   ], "mood": ["bright", "low", "bright", "fast", "soft", "bright"]},
+  "c4-40b": {"bgm": "ominous", "zone": "c4", "n": 40, "when": "戰後", "bg": "c4", "title": "還不行", "lines": [
+    ["n11", "就算贏我，十二點一到，還是會失去那個人。", "idle/smug", "r"],
+    ["h3", "…………", "lose/cry", "l"],
+    ["h3", "……我不行。", "idle/serious", "l"],
+    ["n11", "對嘛。", "win/happy", "r"],
+    ["h3", "我「還」不行！", "attack/brave", "l", "white"],
+    ["", "魔王愣住，縮成一張小小的考卷。背面，是空白的。", "", "", "clear"],
+    ["h3", "背面，可以重寫。", "win/happy", "l"]
+   ], "en": [
+    "Even if you beat me, when midnight comes, you'll still lose that one.",
+    "......",
+    "...I can't do it.",
+    "There you go.",
+    "I can't do it *yet*!",
+    "The King froze, then shrank to a little test paper. The back was blank.",
+    "We can use the back to try again."
+   ], "mood": ["bright", "mute", "low", "bright", "fast", "", "bright"]},
+  "c4-41a": {"bgm": "daily", "zone": "c4", "n": 41, "when": "開場", "bg": "c4", "title": "還沒寫的一頁", "lines": [
+    ["h0", "錯題本還有一頁！第一百頁，是空的！", "idle/surprised", "l"],
+    ["h5", "空的，就是還沒有發生！", "win/happy", "r"],
+    ["h1", "那這一頁，我們一起寫。", "attack/brave", "l"],
+    ["", "黑色的咬人書撲過來。它最愛吃空白頁。", "shake"]
+   ], "en": [
+    "There's one more page! Page one hundred is blank!",
+    "Blank means it hasn't happened yet!",
+    "Then let's write this page together.",
+    "A black book lunged. Blank pages were its favorite."
+   ], "mood": ["fast", "bright", "fast", ""]},
+  "c4-42a": {"bgm": "daily", "zone": "c4", "n": 42, "when": "開場", "bg": "c4", "title": "一人說一句", "lines": [
+    ["h2", "第一條。不准一個人走。", "idle/serious", "r"],
+    ["h1", "第二條。回頭的時候，一定有人在。", "idle/serious", "l"],
+    ["h4", "第三條。要準時吃飯，喵。", "idle/normal", "r"],
+    ["h0", "這本變成大家的了！", "win/happy", "l"],
+    ["", "黑色的破傘擋在樓梯口，把字淋得濕濕的。", "shake"]
+   ], "en": [
+    "Rule one. Nobody goes alone.",
+    "Rule two. When you look back, someone will be there.",
+    "Rule three. Eat on time, meow.",
+    "It's everybody's notebook now!",
+    "A black umbrella blocked the stairs and dripped all over the words."
+   ], "mood": ["low", "low", "soft", "bright", ""]},
+  "c4-43a": {"bgm": "daily", "zone": "c4", "n": 43, "when": "開場", "bg": "c4", "title": "熄燈時間", "lines": [
+    ["h3", "這盞燈，亮了七天。我想把它關掉。", "idle/normal", "r"],
+    ["h5", "可以嗎？", "idle/surprised", "l"],
+    ["h3", "嗯。明天，再打開就好。", "win/happy", "r"],
+    ["", "燈熄了。黑色的燈籠怪，在黑暗裡睜開眼睛。", "shake", "", "dim"]
+   ], "en": [
+    "This lamp's been on for seven days. I want to turn it off.",
+    "Are you sure?",
+    "Yeah. I can turn it back on tomorrow.",
+    "The lamp went out. In the dark, a black lantern opened its eyes."
+   ], "mood": ["soft", "fast", "bright", ""]},
+  "c4-44a": {"bgm": "daily", "zone": "c4", "n": 44, "when": "開場", "bg": "c4", "title": "第一百次站起來", "lines": [
+    ["", "黑色的不倒翁擋在門口：「九十九次倒，幾次起？」"],
+    ["h0", "一百次！", "attack/brave", "l"],
+    ["", "不倒翁點點頭。但是，它還是想打一場。", "shake"],
+    ["h0", "我就知道你會這樣說！", "win/happy", "l"]
+   ], "en": [
+    "A black daruma blocked the door. \"Fall ninety-nine times, get up...?\"",
+    "One hundred!",
+    "The daruma nodded. But it still wanted a fight.",
+    "I knew you'd say that!"
+   ], "mood": ["", "fast", "", "bright"]},
+  "c4-45a": {"bgm": "tension", "zone": "c4", "n": 45, "when": "開場", "bg": "c4", "title": "我出題，你答", "lines": [
+    ["h3", "塔頂之前，最後一次考試。我出題，你答。", "idle/smug", "r"],
+    ["h0", "答錯會怎樣？", "hurt/scared", "l"],
+    ["h3", "答錯，換我教你。再答一次。", "win/happy", "r"],
+    ["h0", "這種考試，我喜歡！", "win/happy", "l"],
+    ["h7", "提醒：製造者的頭髮，還黏著飯粒。", "idle/normal", "r"],
+    ["h3", "開、開始！", "idle/shy", "l"]
+   ], "en": [
+    "One last test before the top. I ask, you answer.",
+    "What if I get it wrong?",
+    "Then I'll teach you, and you try again.",
+    "I like this kind of test!",
+    "Reminder: my maker has rice in her hair.",
+    "S-start!"
+   ], "mood": ["bright", "shaky", "bright", "bright", "soft", "soft"]},
+  "c4-45b": {"bgm": "warm", "zone": "c4", "n": 45, "when": "戰後", "bg": "c4", "title": "一百分", "lines": [
+    ["h0", "我錯了好幾題……", "idle/shy", "l"],
+    ["h3", "錯的，你都再答了一次。所以……一百分。", "win/happy", "r", "white"],
+    ["h0", "我人生第一個一百分！", "idle/surprised", "l"],
+    ["h3", "{HERO}，教授很怕。請你，好好跟教授說。", "idle/serious", "r"],
+    ["h0", "嗯！", "attack/brave", "l"]
+   ], "en": [
+    "I missed a bunch...",
+    "You tried every one of them again. So... perfect score.",
+    "My first perfect score ever!",
+    "{HERO}, the professor is scared. Please be gentle.",
+    "I will!"
+   ], "mood": ["soft", "bright", "fast", "low", "fast"]},
+  "c4-46a": {"bgm": "daily", "zone": "c4", "n": 46, "when": "開場", "bg": "c4", "title": "往上的階梯", "lines": [
+    ["h2", "每一階都刻著日期。全是今天。", "idle/surprised", "r"],
+    ["h1", "九十九階。……克洛一個人，走了九十九次。", "idle/sad", "l"],
+    ["", "黑色的狐火照著階梯，一階一階往後退。", "shake"]
+   ], "en": [
+    "There's a date on every step. They're all today.",
+    "Ninety-nine steps. ...Chronos climbed them alone, ninety-nine times.",
+    "Black foxfire lit the stairs as it backed away, step by step."
+   ], "mood": ["fast", "soft", ""]},
+  "c4-47a": {"bgm": "daily", "zone": "c4", "n": 47, "when": "開場", "bg": "c4", "title": "時間的尾巴", "lines": [
+    ["h3", "黑色的蛇，咬住自己的尾巴。這就是迴圈。", "idle/serious", "r"],
+    ["h0", "它不餓嗎？", "idle/confused", "l"],
+    ["h7", "它已經吃了九十九次自己。", "idle/normal", "r"],
+    ["h0", "好可憐！快幫它鬆口！", "attack/brave", "l"]
+   ], "en": [
+    "A black snake biting its own tail. That's the loop.",
+    "Isn't it hungry?",
+    "It has eaten itself ninety-nine times.",
+    "Poor thing! Let's make it let go!"
+   ], "mood": ["low", "soft", "soft", "fast"]},
+  "c4-48a": {"bgm": "daily", "zone": "c4", "n": 48, "when": "開場", "bg": "c4", "title": "沒有送出去的禮物", "lines": [
+    ["h5", "寶箱裡有野餐墊。還有好多張「明天的約定」。", "idle/surprised", "r"],
+    ["h5", "「明天，跟大家吃早餐。」", "idle/sad", "r"],
+    ["h4", "想要明天的，就是綁住明天的人，喵。", "idle/sad", "l"],
+    ["", "黑色的寶箱闔上蓋子，不好意思讓人看到。", "shake"]
+   ], "en": [
+    "There's a picnic blanket in here. And lots of \"plans for tomorrow.\"",
+    "\"Tomorrow, have breakfast with everyone.\"",
+    "The one who wants tomorrow most is the one tying it down, meow.",
+    "The black chest snapped shut, too embarrassed to be seen."
+   ], "mood": ["fast", "soft", "soft", ""]},
+  "c4-49a": {"bgm": "daily", "zone": "c4", "n": 49, "when": "開場", "bg": "c4", "title": "塔頂的門", "lines": [
+    ["h2", "這隻的顏色，沒看過。", "idle/surprised", "r"],
+    ["h0", "筆記裡也沒有！是新的！", "win/happy", "l"],
+    ["h3", "代表這裡，我們從來沒有走到過。", "win/happy", "r"],
+    ["", "青綠色的史萊姆，開心地彈了起來。", "shake"],
+    ["h0", "第一百次，走吧！", "attack/brave", "l"]
+   ], "en": [
+    "I've never seen one this color.",
+    "It's not in my notes, either! It's new!",
+    "That means we've never made it this far before.",
+    "The teal slime bounced happily.",
+    "Attempt one hundred, let's go!"
+   ], "mood": ["fast", "bright", "bright", "", "fast"]},
+  "c4-50a": {"bgm": "tension", "zone": "c4", "n": 50, "when": "開場", "bg": "c4", "title": "第一百次", "tone": "night", "lines": [
+    ["h10", "你來了。……一秒不差。", "idle/normal", "r"],
+    ["h0", "克洛。前面九十九次，我怎麼了？", "idle/serious", "l"],
+    ["h10", "你走到最深的地方，替大家擋下霧。然後，忘了我們。", "idle/sad", "r"],
+    ["h10", "所以，我把時間停在這裡。大家都在的最後一天。", "idle/sad", "r"],
+    ["h0", "可是這樣，永遠吃不到明天的早餐！", "attack/brave", "l"],
+    ["h10", "那就贏過我。贏了，我就相信有明天。", "attack/brave", "r", "white"]
+   ], "en": [
+    "You're here. ...Right on the second.",
+    "Chronos. What happened to me the other ninety-nine times?",
+    "You went to the deepest place and took the fog for everyone. Then you forgot us.",
+    "So I stopped time here. The last day we were all together.",
+    "But then we never get to eat tomorrow's breakfast!",
+    "Then beat me. If you win, I'll believe in tomorrow."
+   ], "mood": ["soft", "low", "soft", "soft", "fast", "fast"]},
+  "c4-50b": {"bgm": "warm", "zone": "c4", "n": 50, "when": "戰後", "bg": "c4", "title": "十二點", "lines": [
+    ["h10", "……輸了。這是，第一次。", "idle/tired", "r", "clear"],
+    ["h0", "這次不一樣喔。有筆記，還有大家！", "win/happy", "l"],
+    ["h1", "不准一個人走。寫在第一百頁了。", "attack/brave", "r"],
+    ["h10", "還有十秒。我的手……不敢放開。", "hurt/scared", "l"],
+    ["h0", "那一起放。三、二、一——", "win/happy", "r"],
+    ["", "時鐘，走過了十二點。", "", "", "white"],
+    ["h10", "……遲到了。", "idle/surprised", "l"],
+    ["h10", "真好。", "lose/cry", "l"]
+   ], "en": [
+    "...I lost. That's a first.",
+    "This time's different. We've got notes, and we've got everybody!",
+    "Nobody goes alone. It's on page one hundred.",
+    "Ten seconds left. My hand... won't let go.",
+    "Then let's do it together. Three, two, one--",
+    "The clock passed midnight.",
+    "...It's late.",
+    "How wonderful."
+   ], "mood": ["low", "bright", "fast", "shaky", "bright", "", "fast", "shaky"]},
+  "c4-50c": {"bgm": "hope", "zone": "c4", "n": 50, "when": "章末動畫", "bg": "c4", "title": "第四章完結", "lines": [
+    ["", "塔頂鋪著野餐墊。太陽，第一次從這裡升起來。"],
+    ["h10", "這個日出，我沒有看過。", "win/happy", "r"],
+    ["h3", "教授，早安。飯糰，鹹的跟更鹹的，選一個？", "win/happy", "l"],
+    ["h10", "懷錶……動了。以後，我不能再倒回去了。", "idle/surprised", "r"],
+    ["h0", "沒關係！那就一直往前！", "win/happy", "l"],
+    ["h3", "霧會聽人說話。答案，一定在它的最深處。", "idle/serious", "r"],
+    ["h7", "目的地：深淵殿。國王與洛倫的訊號，都在那裡。", "idle/normal", "l"],
+    ["h0", "先衝再說！……大家一起！", "attack/brave", "r"],
+    ["", "第四章　完", "", "", "dim"]
+   ], "en": [
+    "They spread the blanket on the tower top. For the first time, the sun rose there.",
+    "I've never seen this sunrise.",
+    "Good morning, Professor. Rice balls. Salty or saltier?",
+    "My watch... it's ticking. I can't turn it back anymore.",
+    "That's okay! Then we'll just keep going forward!",
+    "The fog listens to people. The answer must be at the very bottom of it.",
+    "Destination: the Abyss Hall. The King's and Loren's signals are both there.",
+    "Charge first, talk later! ...All together!",
+    "End of Chapter Four."
+   ], "mood": ["", "bright", "bright", "fast", "bright", "low", "soft", "fast", ""]}
+ }
+}
