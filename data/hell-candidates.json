@@ -1,0 +1,2407 @@
+{
+"_說明": "「地獄」難度候選字，給作者後台「🔥 地獄候選」分頁審查用；遊戲本身不讀這個檔。依使用頻率由低到高挑選（zipf 越小越少見），再剔除日常簡單字。審查結果存在 Supabase 的 word_overrides.lv：4＝通過、3＝維持極難。",
+"target": 4,
+"from": 3,
+"words": [
+{
+"w": "deafen",
+"zipf": 1.78
+},
+{
+"w": "administrate",
+"zipf": 1.95
+},
+{
+"w": "antonym",
+"zipf": 1.95
+},
+{
+"w": "industrialize",
+"zipf": 1.97
+},
+{
+"w": "accustom",
+"zipf": 2.06
+},
+{
+"w": "civilize",
+"zipf": 2.06
+},
+{
+"w": "flunk",
+"zipf": 2.17
+},
+{
+"w": "dispensable",
+"zipf": 2.19
+},
+{
+"w": "abbreviate",
+"zipf": 2.23
+},
+{
+"w": "broil",
+"zipf": 2.44
+},
+{
+"w": "astonish",
+"zipf": 2.47
+},
+{
+"w": "acquaint",
+"zipf": 2.51
+},
+{
+"w": "utensil",
+"zipf": 2.52
+},
+{
+"w": "privatize",
+"zipf": 2.55
+},
+{
+"w": "equalize",
+"zipf": 2.57
+},
+{
+"w": "shortcoming",
+"zipf": 2.57
+},
+{
+"w": "shortsighted",
+"zipf": 2.61
+},
+{
+"w": "emigrant",
+"zipf": 2.63
+},
+{
+"w": "fume",
+"zipf": 2.63
+},
+{
+"w": "doze",
+"zipf": 2.64
+},
+{
+"w": "deplete",
+"zipf": 2.65
+},
+{
+"w": "handicraft",
+"zipf": 2.65
+},
+{
+"w": "paralyze",
+"zipf": 2.65
+},
+{
+"w": "hoarse",
+"zipf": 2.66
+},
+{
+"w": "startle",
+"zipf": 2.69
+},
+{
+"w": "sorrowful",
+"zipf": 2.7
+},
+{
+"w": "condense",
+"zipf": 2.71
+},
+{
+"w": "entitle",
+"zipf": 2.71
+},
+{
+"w": "mournful",
+"zipf": 2.73
+},
+{
+"w": "obstinate",
+"zipf": 2.73
+},
+{
+"w": "monotony",
+"zipf": 2.75
+},
+{
+"w": "inhabitant",
+"zipf": 2.76
+},
+{
+"w": "shriek",
+"zipf": 2.76
+},
+{
+"w": "magnify",
+"zipf": 2.77
+},
+{
+"w": "nostril",
+"zipf": 2.77
+},
+{
+"w": "chirp",
+"zipf": 2.79
+},
+{
+"w": "narrate",
+"zipf": 2.79
+},
+{
+"w": "grumble",
+"zipf": 2.8
+},
+{
+"w": "intrude",
+"zipf": 2.81
+},
+{
+"w": "exclaim",
+"zipf": 2.82
+},
+{
+"w": "falter",
+"zipf": 2.82
+},
+{
+"w": "stagger",
+"zipf": 2.82
+},
+{
+"w": "contaminate",
+"zipf": 2.83
+},
+{
+"w": "punctual",
+"zipf": 2.83
+},
+{
+"w": "tropic",
+"zipf": 2.83
+},
+{
+"w": "bureaucrat",
+"zipf": 2.84
+},
+{
+"w": "heighten",
+"zipf": 2.84
+},
+{
+"w": "intonation",
+"zipf": 2.84
+},
+{
+"w": "overdo",
+"zipf": 2.84
+},
+{
+"w": "quiver",
+"zipf": 2.84
+},
+{
+"w": "astonishment",
+"zipf": 2.86
+},
+{
+"w": "indignant",
+"zipf": 2.86
+},
+{
+"w": "precede",
+"zipf": 2.86
+},
+{
+"w": "publicize",
+"zipf": 2.86
+},
+{
+"w": "suffocate",
+"zipf": 2.86
+},
+{
+"w": "imprison",
+"zipf": 2.87
+},
+{
+"w": "populate",
+"zipf": 2.87
+},
+{
+"w": "oppress",
+"zipf": 2.88
+},
+{
+"w": "emigrate",
+"zipf": 2.89
+},
+{
+"w": "retort",
+"zipf": 2.89
+},
+{
+"w": "arouse",
+"zipf": 2.9
+},
+{
+"w": "crutch",
+"zipf": 2.9
+},
+{
+"w": "fortify",
+"zipf": 2.9
+},
+{
+"w": "nourish",
+"zipf": 2.9
+},
+{
+"w": "obsess",
+"zipf": 2.9
+},
+{
+"w": "forsake",
+"zipf": 2.91
+},
+{
+"w": "mumble",
+"zipf": 2.91
+},
+{
+"w": "confine",
+"zipf": 2.92
+},
+{
+"w": "colloquial",
+"zipf": 2.93
+},
+{
+"w": "layman",
+"zipf": 2.93
+},
+{
+"w": "subsidize",
+"zipf": 2.93
+},
+{
+"w": "trifle",
+"zipf": 2.93
+},
+{
+"w": "communicative",
+"zipf": 2.94
+},
+{
+"w": "ratify",
+"zipf": 2.94
+},
+{
+"w": "rehearse",
+"zipf": 2.94
+},
+{
+"w": "airtight",
+"zipf": 2.95
+},
+{
+"w": "stutter",
+"zipf": 2.95
+},
+{
+"w": "hospitable",
+"zipf": 2.96
+},
+{
+"w": "persevere",
+"zipf": 2.96
+},
+{
+"w": "radiate",
+"zipf": 2.96
+},
+{
+"w": "erupt",
+"zipf": 2.97
+},
+{
+"w": "gleam",
+"zipf": 2.97
+},
+{
+"w": "pessimism",
+"zipf": 2.97
+},
+{
+"w": "sociable",
+"zipf": 2.97
+},
+{
+"w": "yearn",
+"zipf": 2.97
+},
+{
+"w": "outnumber",
+"zipf": 2.98
+},
+{
+"w": "detach",
+"zipf": 2.99
+},
+{
+"w": "extracurricular",
+"zipf": 2.99
+},
+{
+"w": "preside",
+"zipf": 2.99
+},
+{
+"w": "fowl",
+"zipf": 3.0
+},
+{
+"w": "rehabilitate",
+"zipf": 3.0
+},
+{
+"w": "dazzle",
+"zipf": 3.02
+},
+{
+"w": "fluency",
+"zipf": 3.02
+},
+{
+"w": "graze",
+"zipf": 3.02
+},
+{
+"w": "wither",
+"zipf": 3.02
+},
+{
+"w": "alienate",
+"zipf": 3.03
+},
+{
+"w": "blot",
+"zipf": 3.03
+},
+{
+"w": "gallop",
+"zipf": 3.03
+},
+{
+"w": "innumerable",
+"zipf": 3.03
+},
+{
+"w": "nourishment",
+"zipf": 3.03
+},
+{
+"w": "vigor",
+"zipf": 3.03
+},
+{
+"w": "widower",
+"zipf": 3.03
+},
+{
+"w": "convene",
+"zipf": 3.04
+},
+{
+"w": "cramp",
+"zipf": 3.04
+},
+{
+"w": "instinctive",
+"zipf": 3.04
+},
+{
+"w": "strangle",
+"zipf": 3.04
+},
+{
+"w": "bosom",
+"zipf": 3.05
+},
+{
+"w": "errand",
+"zipf": 3.05
+},
+{
+"w": "shiver",
+"zipf": 3.05
+},
+{
+"w": "splendor",
+"zipf": 3.05
+},
+{
+"w": "calligraphy",
+"zipf": 3.06
+},
+{
+"w": "purify",
+"zipf": 3.06
+},
+{
+"w": "sympathize",
+"zipf": 3.06
+},
+{
+"w": "vibrate",
+"zipf": 3.06
+},
+{
+"w": "hunch",
+"zipf": 3.07
+},
+{
+"w": "unify",
+"zipf": 3.07
+},
+{
+"w": "certify",
+"zipf": 3.08
+},
+{
+"w": "draught",
+"zipf": 3.08
+},
+{
+"w": "humiliate",
+"zipf": 3.08
+},
+{
+"w": "irritate",
+"zipf": 3.08
+},
+{
+"w": "lullaby",
+"zipf": 3.08
+},
+{
+"w": "tiresome",
+"zipf": 3.08
+},
+{
+"w": "consonant",
+"zipf": 3.09
+},
+{
+"w": "deduct",
+"zipf": 3.09
+},
+{
+"w": "irritable",
+"zipf": 3.09
+},
+{
+"w": "lonesome",
+"zipf": 3.09
+},
+{
+"w": "respondent",
+"zipf": 3.09
+},
+{
+"w": "clasp",
+"zipf": 3.1
+},
+{
+"w": "mow",
+"zipf": 3.1
+},
+{
+"w": "oblige",
+"zipf": 3.1
+},
+{
+"w": "pastime",
+"zipf": 3.1
+},
+{
+"w": "tangle",
+"zipf": 3.1
+},
+{
+"w": "dispense",
+"zipf": 3.11
+},
+{
+"w": "hijack",
+"zipf": 3.11
+},
+{
+"w": "smuggle",
+"zipf": 3.11
+},
+{
+"w": "disapprove",
+"zipf": 3.12
+},
+{
+"w": "groan",
+"zipf": 3.12
+},
+{
+"w": "wrinkle",
+"zipf": 3.12
+},
+{
+"w": "astray",
+"zipf": 3.13
+},
+{
+"w": "mediate",
+"zipf": 3.13
+},
+{
+"w": "scorn",
+"zipf": 3.13
+},
+{
+"w": "synonym",
+"zipf": 3.13
+},
+{
+"w": "animate",
+"zipf": 3.14
+},
+{
+"w": "avert",
+"zipf": 3.14
+},
+{
+"w": "cram",
+"zipf": 3.14
+},
+{
+"w": "growl",
+"zipf": 3.14
+},
+{
+"w": "proverb",
+"zipf": 3.14
+},
+{
+"w": "refute",
+"zipf": 3.14
+},
+{
+"w": "superstitious",
+"zipf": 3.14
+},
+{
+"w": "attainment",
+"zipf": 3.15
+},
+{
+"w": "chore",
+"zipf": 3.15
+},
+{
+"w": "incline",
+"zipf": 3.15
+},
+{
+"w": "mischievous",
+"zipf": 3.15
+},
+{
+"w": "overwhelm",
+"zipf": 3.15
+},
+{
+"w": "amplify",
+"zipf": 3.16
+},
+{
+"w": "astronomer",
+"zipf": 3.16
+},
+{
+"w": "diversify",
+"zipf": 3.16
+},
+{
+"w": "infer",
+"zipf": 3.16
+},
+{
+"w": "intensify",
+"zipf": 3.16
+},
+{
+"w": "propel",
+"zipf": 3.16
+},
+{
+"w": "devour",
+"zipf": 3.17
+},
+{
+"w": "envision",
+"zipf": 3.17
+},
+{
+"w": "skim",
+"zipf": 3.17
+},
+{
+"w": "twinkle",
+"zipf": 3.17
+},
+{
+"w": "allege",
+"zipf": 3.18
+},
+{
+"w": "howl",
+"zipf": 3.18
+},
+{
+"w": "mobilize",
+"zipf": 3.18
+},
+{
+"w": "nag",
+"zipf": 3.18
+},
+{
+"w": "soothe",
+"zipf": 3.18
+},
+{
+"w": "carefree",
+"zipf": 3.19
+},
+{
+"w": "deprive",
+"zipf": 3.19
+},
+{
+"w": "ragged",
+"zipf": 3.19
+},
+{
+"w": "shrub",
+"zipf": 3.19
+},
+{
+"w": "veterinarian",
+"zipf": 3.19
+},
+{
+"w": "affirm",
+"zipf": 3.2
+},
+{
+"w": "assassinate",
+"zipf": 3.2
+},
+{
+"w": "courteous",
+"zipf": 3.2
+},
+{
+"w": "detergent",
+"zipf": 3.2
+},
+{
+"w": "equate",
+"zipf": 3.2
+},
+{
+"w": "legislator",
+"zipf": 3.2
+},
+{
+"w": "permissible",
+"zipf": 3.2
+},
+{
+"w": "refinement",
+"zipf": 3.2
+},
+{
+"w": "unveil",
+"zipf": 3.2
+},
+{
+"w": "vocation",
+"zipf": 3.2
+},
+{
+"w": "detain",
+"zipf": 3.21
+},
+{
+"w": "eloquent",
+"zipf": 3.21
+},
+{
+"w": "feeble",
+"zipf": 3.21
+},
+{
+"w": "flake",
+"zipf": 3.21
+},
+{
+"w": "fragrant",
+"zipf": 3.21
+},
+{
+"w": "jingle",
+"zipf": 3.21
+},
+{
+"w": "mingle",
+"zipf": 3.21
+},
+{
+"w": "plow",
+"zipf": 3.21
+},
+{
+"w": "prolong",
+"zipf": 3.21
+},
+{
+"w": "superstition",
+"zipf": 3.21
+},
+{
+"w": "cripple",
+"zipf": 3.22
+},
+{
+"w": "enlighten",
+"zipf": 3.22
+},
+{
+"w": "envious",
+"zipf": 3.22
+},
+{
+"w": "fishery",
+"zipf": 3.22
+},
+{
+"w": "overturn",
+"zipf": 3.22
+},
+{
+"w": "shatter",
+"zipf": 3.22
+},
+{
+"w": "tempt",
+"zipf": 3.22
+},
+{
+"w": "formulate",
+"zipf": 3.23
+},
+{
+"w": "ascend",
+"zipf": 3.24
+},
+{
+"w": "conscientious",
+"zipf": 3.24
+},
+{
+"w": "liberate",
+"zipf": 3.24
+},
+{
+"w": "revolve",
+"zipf": 3.24
+},
+{
+"w": "seduce",
+"zipf": 3.24
+},
+{
+"w": "psychotherapy",
+"zipf": 3.25
+},
+{
+"w": "reptile",
+"zipf": 3.25
+},
+{
+"w": "slum",
+"zipf": 3.25
+},
+{
+"w": "dismay",
+"zipf": 3.26
+},
+{
+"w": "hamper",
+"zipf": 3.26
+},
+{
+"w": "hover",
+"zipf": 3.26
+},
+{
+"w": "longitude",
+"zipf": 3.26
+},
+{
+"w": "meditate",
+"zipf": 3.26
+},
+{
+"w": "abound",
+"zipf": 3.27
+},
+{
+"w": "evoke",
+"zipf": 3.27
+},
+{
+"w": "literate",
+"zipf": 3.27
+},
+{
+"w": "proclaim",
+"zipf": 3.27
+},
+{
+"w": "restrain",
+"zipf": 3.27
+},
+{
+"w": "serene",
+"zipf": 3.27
+},
+{
+"w": "sob",
+"zipf": 3.27
+},
+{
+"w": "compel",
+"zipf": 3.28
+},
+{
+"w": "constraint",
+"zipf": 3.28
+},
+{
+"w": "harass",
+"zipf": 3.28
+},
+{
+"w": "recite",
+"zipf": 3.28
+},
+{
+"w": "refine",
+"zipf": 3.28
+},
+{
+"w": "shabby",
+"zipf": 3.28
+},
+{
+"w": "specialize",
+"zipf": 3.28
+},
+{
+"w": "whine",
+"zipf": 3.28
+},
+{
+"w": "withhold",
+"zipf": 3.28
+},
+{
+"w": "acclaim",
+"zipf": 3.29
+},
+{
+"w": "complexion",
+"zipf": 3.29
+},
+{
+"w": "perch",
+"zipf": 3.29
+},
+{
+"w": "stationery",
+"zipf": 3.29
+},
+{
+"w": "abstraction",
+"zipf": 3.3
+},
+{
+"w": "broaden",
+"zipf": 3.3
+},
+{
+"w": "bulky",
+"zipf": 3.3
+},
+{
+"w": "considerate",
+"zipf": 3.3
+},
+{
+"w": "enrich",
+"zipf": 3.3
+},
+{
+"w": "exaggeration",
+"zipf": 3.3
+},
+{
+"w": "illuminate",
+"zipf": 3.3
+},
+{
+"w": "incur",
+"zipf": 3.3
+},
+{
+"w": "overtake",
+"zipf": 3.3
+},
+{
+"w": "reassure",
+"zipf": 3.3
+},
+{
+"w": "shrug",
+"zipf": 3.3
+},
+{
+"w": "allocate",
+"zipf": 3.31
+},
+{
+"w": "complication",
+"zipf": 3.31
+},
+{
+"w": "digestion",
+"zipf": 3.31
+},
+{
+"w": "gloom",
+"zipf": 3.31
+},
+{
+"w": "intimidate",
+"zipf": 3.31
+},
+{
+"w": "linger",
+"zipf": 3.31
+},
+{
+"w": "nurture",
+"zipf": 3.31
+},
+{
+"w": "woe",
+"zipf": 3.31
+},
+{
+"w": "acknowledgement",
+"zipf": 3.32
+},
+{
+"w": "characterize",
+"zipf": 3.32
+},
+{
+"w": "ornament",
+"zipf": 3.32
+},
+{
+"w": "perish",
+"zipf": 3.32
+},
+{
+"w": "redundancy",
+"zipf": 3.32
+},
+{
+"w": "shred",
+"zipf": 3.32
+},
+{
+"w": "supervise",
+"zipf": 3.32
+},
+{
+"w": "annoyance",
+"zipf": 3.33
+},
+{
+"w": "frantic",
+"zipf": 3.33
+},
+{
+"w": "glide",
+"zipf": 3.33
+},
+{
+"w": "grieve",
+"zipf": 3.33
+},
+{
+"w": "inhabit",
+"zipf": 3.33
+},
+{
+"w": "joyous",
+"zipf": 3.33
+},
+{
+"w": "vowel",
+"zipf": 3.33
+},
+{
+"w": "deem",
+"zipf": 3.34
+},
+{
+"w": "indifference",
+"zipf": 3.34
+},
+{
+"w": "indispensable",
+"zipf": 3.34
+},
+{
+"w": "inflict",
+"zipf": 3.34
+},
+{
+"w": "lofty",
+"zipf": 3.34
+},
+{
+"w": "originality",
+"zipf": 3.34
+},
+{
+"w": "pharmacist",
+"zipf": 3.34
+},
+{
+"w": "sculptor",
+"zipf": 3.34
+},
+{
+"w": "affectionate",
+"zipf": 3.35
+},
+{
+"w": "appliance",
+"zipf": 3.35
+},
+{
+"w": "contradict",
+"zipf": 3.35
+},
+{
+"w": "crackdown",
+"zipf": 3.35
+},
+{
+"w": "ponder",
+"zipf": 3.35
+},
+{
+"w": "rattle",
+"zipf": 3.35
+},
+{
+"w": "slay",
+"zipf": 3.35
+},
+{
+"w": "adolescence",
+"zipf": 3.36
+},
+{
+"w": "exert",
+"zipf": 3.36
+},
+{
+"w": "glare",
+"zipf": 3.36
+},
+{
+"w": "intrigue",
+"zipf": 3.36
+},
+{
+"w": "slump",
+"zipf": 3.36
+},
+{
+"w": "torment",
+"zipf": 3.36
+},
+{
+"w": "ambiguity",
+"zipf": 3.37
+},
+{
+"w": "brochure",
+"zipf": 3.37
+},
+{
+"w": "conserve",
+"zipf": 3.37
+},
+{
+"w": "curfew",
+"zipf": 3.37
+},
+{
+"w": "discard",
+"zipf": 3.37
+},
+{
+"w": "intruder",
+"zipf": 3.37
+},
+{
+"w": "lessen",
+"zipf": 3.37
+},
+{
+"w": "moan",
+"zipf": 3.37
+},
+{
+"w": "originate",
+"zipf": 3.37
+},
+{
+"w": "relic",
+"zipf": 3.37
+},
+{
+"w": "setback",
+"zipf": 3.37
+},
+{
+"w": "stun",
+"zipf": 3.37
+},
+{
+"w": "surpass",
+"zipf": 3.37
+},
+{
+"w": "abrupt",
+"zipf": 3.38
+},
+{
+"w": "authorize",
+"zipf": 3.38
+},
+{
+"w": "compile",
+"zipf": 3.38
+},
+{
+"w": "deceive",
+"zipf": 3.38
+},
+{
+"w": "disciple",
+"zipf": 3.38
+},
+{
+"w": "elevate",
+"zipf": 3.38
+},
+{
+"w": "hearty",
+"zipf": 3.38
+},
+{
+"w": "inquire",
+"zipf": 3.38
+},
+{
+"w": "lash",
+"zipf": 3.38
+},
+{
+"w": "pilgrim",
+"zipf": 3.38
+},
+{
+"w": "resent",
+"zipf": 3.38
+},
+{
+"w": "sow",
+"zipf": 3.38
+},
+{
+"w": "sparkle",
+"zipf": 3.38
+},
+{
+"w": "broth",
+"zipf": 3.39
+},
+{
+"w": "heterosexual",
+"zipf": 3.39
+},
+{
+"w": "melancholy",
+"zipf": 3.39
+},
+{
+"w": "overflow",
+"zipf": 3.39
+},
+{
+"w": "playwright",
+"zipf": 3.39
+},
+{
+"w": "prescribe",
+"zipf": 3.39
+},
+{
+"w": "scramble",
+"zipf": 3.39
+},
+{
+"w": "soar",
+"zipf": 3.39
+},
+{
+"w": "arithmetic",
+"zipf": 3.4
+},
+{
+"w": "barren",
+"zipf": 3.4
+},
+{
+"w": "conceive",
+"zipf": 3.4
+},
+{
+"w": "familiarity",
+"zipf": 3.4
+},
+{
+"w": "hypocrite",
+"zipf": 3.4
+},
+{
+"w": "peril",
+"zipf": 3.4
+},
+{
+"w": "precaution",
+"zipf": 3.4
+},
+{
+"w": "scrape",
+"zipf": 3.4
+},
+{
+"w": "sly",
+"zipf": 3.4
+},
+{
+"w": "commonplace",
+"zipf": 3.41
+},
+{
+"w": "compute",
+"zipf": 3.41
+},
+{
+"w": "contemplate",
+"zipf": 3.41
+},
+{
+"w": "depict",
+"zipf": 3.41
+},
+{
+"w": "diagnose",
+"zipf": 3.41
+},
+{
+"w": "evergreen",
+"zipf": 3.41
+},
+{
+"w": "hurdle",
+"zipf": 3.41
+},
+{
+"w": "monstrous",
+"zipf": 3.41
+},
+{
+"w": "novice",
+"zipf": 3.41
+},
+{
+"w": "reliant",
+"zipf": 3.41
+},
+{
+"w": "ripple",
+"zipf": 3.41
+},
+{
+"w": "solemn",
+"zipf": 3.41
+},
+{
+"w": "spacious",
+"zipf": 3.41
+},
+{
+"w": "vitality",
+"zipf": 3.41
+},
+{
+"w": "betray",
+"zipf": 3.42
+},
+{
+"w": "cowardly",
+"zipf": 3.42
+},
+{
+"w": "cultivate",
+"zipf": 3.42
+},
+{
+"w": "defy",
+"zipf": 3.42
+},
+{
+"w": "divert",
+"zipf": 3.42
+},
+{
+"w": "fertilizer",
+"zipf": 3.42
+},
+{
+"w": "lavish",
+"zipf": 3.42
+},
+{
+"w": "miscellaneous",
+"zipf": 3.42
+},
+{
+"w": "ozone",
+"zipf": 3.42
+},
+{
+"w": "prehistoric",
+"zipf": 3.42
+},
+{
+"w": "solitude",
+"zipf": 3.42
+},
+{
+"w": "stumble",
+"zipf": 3.42
+},
+{
+"w": "disbelief",
+"zipf": 3.43
+},
+{
+"w": "discreet",
+"zipf": 3.43
+},
+{
+"w": "limp",
+"zipf": 3.43
+},
+{
+"w": "miraculous",
+"zipf": 3.43
+},
+{
+"w": "mourn",
+"zipf": 3.43
+},
+{
+"w": "proficiency",
+"zipf": 3.43
+},
+{
+"w": "stereotype",
+"zipf": 3.43
+},
+{
+"w": "stride",
+"zipf": 3.43
+},
+{
+"w": "torrent",
+"zipf": 3.43
+},
+{
+"w": "commuter",
+"zipf": 3.44
+},
+{
+"w": "dusk",
+"zipf": 3.44
+},
+{
+"w": "indifferent",
+"zipf": 3.44
+},
+{
+"w": "inject",
+"zipf": 3.44
+},
+{
+"w": "insistence",
+"zipf": 3.44
+},
+{
+"w": "invariably",
+"zipf": 3.44
+},
+{
+"w": "orderly",
+"zipf": 3.44
+},
+{
+"w": "orient",
+"zipf": 3.44
+},
+{
+"w": "outset",
+"zipf": 3.44
+},
+{
+"w": "questionnaire",
+"zipf": 3.44
+},
+{
+"w": "sniff",
+"zipf": 3.44
+},
+{
+"w": "sturdy",
+"zipf": 3.44
+},
+{
+"w": "swarm",
+"zipf": 3.44
+},
+{
+"w": "confederation",
+"zipf": 3.45
+},
+{
+"w": "contradiction",
+"zipf": 3.45
+},
+{
+"w": "gasp",
+"zipf": 3.45
+},
+{
+"w": "implicit",
+"zipf": 3.45
+},
+{
+"w": "quake",
+"zipf": 3.45
+},
+{
+"w": "stature",
+"zipf": 3.45
+},
+{
+"w": "subordinate",
+"zipf": 3.45
+},
+{
+"w": "tentative",
+"zipf": 3.45
+},
+{
+"w": "unfold",
+"zipf": 3.45
+},
+{
+"w": "applaud",
+"zipf": 3.46
+},
+{
+"w": "concise",
+"zipf": 3.46
+},
+{
+"w": "criterion",
+"zipf": 3.46
+},
+{
+"w": "diminish",
+"zipf": 3.46
+},
+{
+"w": "rejoice",
+"zipf": 3.46
+},
+{
+"w": "roam",
+"zipf": 3.46
+},
+{
+"w": "stabilize",
+"zipf": 3.46
+},
+{
+"w": "statesman",
+"zipf": 3.46
+},
+{
+"w": "stink",
+"zipf": 3.46
+},
+{
+"w": "vigorous",
+"zipf": 3.46
+},
+{
+"w": "aspire",
+"zipf": 3.47
+},
+{
+"w": "breadth",
+"zipf": 3.47
+},
+{
+"w": "landslide",
+"zipf": 3.47
+},
+{
+"w": "ordeal",
+"zipf": 3.47
+},
+{
+"w": "abolish",
+"zipf": 3.48
+},
+{
+"w": "accumulate",
+"zipf": 3.48
+},
+{
+"w": "concede",
+"zipf": 3.48
+},
+{
+"w": "contestant",
+"zipf": 3.48
+},
+{
+"w": "defiance",
+"zipf": 3.48
+},
+{
+"w": "deter",
+"zipf": 3.48
+},
+{
+"w": "expiration",
+"zipf": 3.48
+},
+{
+"w": "fascination",
+"zipf": 3.48
+},
+{
+"w": "shutter",
+"zipf": 3.48
+},
+{
+"w": "speculate",
+"zipf": 3.48
+},
+{
+"w": "wharf",
+"zipf": 3.48
+},
+{
+"w": "wrestle",
+"zipf": 3.48
+},
+{
+"w": "cling",
+"zipf": 3.49
+},
+{
+"w": "dissolve",
+"zipf": 3.49
+},
+{
+"w": "dubious",
+"zipf": 3.49
+},
+{
+"w": "folklore",
+"zipf": 3.49
+},
+{
+"w": "intellect",
+"zipf": 3.49
+},
+{
+"w": "mimic",
+"zipf": 3.49
+},
+{
+"w": "odor",
+"zipf": 3.49
+},
+{
+"w": "paddle",
+"zipf": 3.49
+},
+{
+"w": "plunge",
+"zipf": 3.49
+},
+{
+"w": "radiant",
+"zipf": 3.49
+},
+{
+"w": "shuffle",
+"zipf": 3.49
+},
+{
+"w": "unconditional",
+"zipf": 3.49
+},
+{
+"w": "antibiotic",
+"zipf": 3.5
+},
+{
+"w": "bribe",
+"zipf": 3.5
+},
+{
+"w": "despise",
+"zipf": 3.5
+},
+{
+"w": "glamorous",
+"zipf": 3.5
+},
+{
+"w": "preventive",
+"zipf": 3.5
+},
+{
+"w": "provoke",
+"zipf": 3.5
+},
+{
+"w": "reconcile",
+"zipf": 3.5
+},
+{
+"w": "tedious",
+"zipf": 3.5
+},
+{
+"w": "auditorium",
+"zipf": 3.51
+},
+{
+"w": "bleach",
+"zipf": 3.51
+},
+{
+"w": "brink",
+"zipf": 3.51
+},
+{
+"w": "dedicate",
+"zipf": 3.51
+},
+{
+"w": "derive",
+"zipf": 3.51
+},
+{
+"w": "descend",
+"zipf": 3.51
+},
+{
+"w": "discriminate",
+"zipf": 3.51
+},
+{
+"w": "diversion",
+"zipf": 3.51
+},
+{
+"w": "excerpt",
+"zipf": 3.51
+},
+{
+"w": "foe",
+"zipf": 3.51
+},
+{
+"w": "glamour",
+"zipf": 3.51
+},
+{
+"w": "nutrient",
+"zipf": 3.51
+},
+{
+"w": "outlaw",
+"zipf": 3.51
+},
+{
+"w": "oversee",
+"zipf": 3.51
+},
+{
+"w": "persistence",
+"zipf": 3.51
+},
+{
+"w": "prohibit",
+"zipf": 3.51
+},
+{
+"w": "relentless",
+"zipf": 3.51
+},
+{
+"w": "spectator",
+"zipf": 3.51
+},
+{
+"w": "symmetry",
+"zipf": 3.51
+},
+{
+"w": "usher",
+"zipf": 3.51
+},
+{
+"w": "wholesome",
+"zipf": 3.51
+},
+{
+"w": "conceal",
+"zipf": 3.52
+},
+{
+"w": "disable",
+"zipf": 3.52
+},
+{
+"w": "encyclopedia",
+"zipf": 3.52
+},
+{
+"w": "endowment",
+"zipf": 3.52
+},
+{
+"w": "enrichment",
+"zipf": 3.52
+},
+{
+"w": "erect",
+"zipf": 3.52
+},
+{
+"w": "inherit",
+"zipf": 3.52
+},
+{
+"w": "outward",
+"zipf": 3.52
+},
+{
+"w": "starvation",
+"zipf": 3.52
+},
+{
+"w": "turmoil",
+"zipf": 3.52
+},
+{
+"w": "backbone",
+"zipf": 3.53
+},
+{
+"w": "conform",
+"zipf": 3.53
+},
+{
+"w": "customary",
+"zipf": 3.53
+},
+{
+"w": "dispose",
+"zipf": 3.53
+},
+{
+"w": "evacuate",
+"zipf": 3.53
+},
+{
+"w": "flourish",
+"zipf": 3.53
+},
+{
+"w": "fragrance",
+"zipf": 3.53
+},
+{
+"w": "knowledgeable",
+"zipf": 3.53
+},
+{
+"w": "persist",
+"zipf": 3.53
+},
+{
+"w": "quota",
+"zipf": 3.53
+},
+{
+"w": "reap",
+"zipf": 3.53
+},
+{
+"w": "sentimental",
+"zipf": 3.53
+},
+{
+"w": "simultaneous",
+"zipf": 3.53
+},
+{
+"w": "snatch",
+"zipf": 3.53
+},
+{
+"w": "suspense",
+"zipf": 3.53
+},
+{
+"w": "administer",
+"zipf": 3.54
+},
+{
+"w": "articulate",
+"zipf": 3.54
+},
+{
+"w": "consolation",
+"zipf": 3.54
+},
+{
+"w": "descriptive",
+"zipf": 3.54
+},
+{
+"w": "dialect",
+"zipf": 3.54
+},
+{
+"w": "ethic",
+"zipf": 3.54
+},
+{
+"w": "expire",
+"zipf": 3.54
+},
+{
+"w": "haunt",
+"zipf": 3.54
+},
+{
+"w": "indulge",
+"zipf": 3.54
+},
+{
+"w": "interpreter",
+"zipf": 3.54
+},
+{
+"w": "invaluable",
+"zipf": 3.54
+},
+{
+"w": "lest",
+"zipf": 3.54
+},
+{
+"w": "poultry",
+"zipf": 3.54
+},
+{
+"w": "prosecute",
+"zipf": 3.54
+},
+{
+"w": "stroll",
+"zipf": 3.54
+},
+{
+"w": "vineyard",
+"zipf": 3.54
+},
+{
+"w": "whereabouts",
+"zipf": 3.54
+},
+{
+"w": "amend",
+"zipf": 3.55
+},
+{
+"w": "blur",
+"zipf": 3.55
+},
+{
+"w": "bureaucracy",
+"zipf": 3.55
+},
+{
+"w": "cater",
+"zipf": 3.55
+},
+{
+"w": "compassionate",
+"zipf": 3.55
+},
+{
+"w": "comrade",
+"zipf": 3.55
+},
+{
+"w": "crater",
+"zipf": 3.55
+},
+{
+"w": "cumulative",
+"zipf": 3.55
+},
+{
+"w": "fragment",
+"zipf": 3.55
+},
+{
+"w": "longevity",
+"zipf": 3.55
+},
+{
+"w": "lush",
+"zipf": 3.55
+},
+{
+"w": "penetrate",
+"zipf": 3.55
+},
+{
+"w": "prevail",
+"zipf": 3.55
+},
+{
+"w": "puff",
+"zipf": 3.55
+},
+{
+"w": "summon",
+"zipf": 3.55
+},
+{
+"w": "tuck",
+"zipf": 3.55
+},
+{
+"w": "urgency",
+"zipf": 3.55
+},
+{
+"w": "amidst",
+"zipf": 3.56
+},
+{
+"w": "batter",
+"zipf": 3.56
+},
+{
+"w": "blush",
+"zipf": 3.56
+},
+{
+"w": "captivity",
+"zipf": 3.56
+},
+{
+"w": "catastrophe",
+"zipf": 3.56
+},
+{
+"w": "commute",
+"zipf": 3.56
+},
+{
+"w": "contend",
+"zipf": 3.56
+},
+{
+"w": "convict",
+"zipf": 3.56
+},
+{
+"w": "dissent",
+"zipf": 3.56
+},
+{
+"w": "endeavor",
+"zipf": 3.56
+},
+{
+"w": "glitter",
+"zipf": 3.56
+},
+{
+"w": "implication",
+"zipf": 3.56
+},
+{
+"w": "induce",
+"zipf": 3.56
+},
+{
+"w": "lucrative",
+"zipf": 3.56
+},
+{
+"w": "oasis",
+"zipf": 3.56
+},
+{
+"w": "outskirts",
+"zipf": 3.56
+},
+{
+"w": "psychiatry",
+"zipf": 3.56
+},
+{
+"w": "subsidy",
+"zipf": 3.56
+},
+{
+"w": "superficial",
+"zipf": 3.56
+},
+{
+"w": "vapor",
+"zipf": 3.56
+},
+{
+"w": "vow",
+"zipf": 3.56
+},
+{
+"w": "witty",
+"zipf": 3.56
+},
+{
+"w": "archaeology",
+"zipf": 3.57
+},
+{
+"w": "comprehension",
+"zipf": 3.57
+},
+{
+"w": "concession",
+"zipf": 3.57
+},
+{
+"w": "disposable",
+"zipf": 3.57
+},
+{
+"w": "dwell",
+"zipf": 3.57
+},
+{
+"w": "jockey",
+"zipf": 3.57
+},
+{
+"w": "latitude",
+"zipf": 3.57
+},
+{
+"w": "majestic",
+"zipf": 3.57
+},
+{
+"w": "mastery",
+"zipf": 3.57
+},
+{
+"w": "nominate",
+"zipf": 3.57
+},
+{
+"w": "orchard",
+"zipf": 3.57
+},
+{
+"w": "organizer",
+"zipf": 3.57
+},
+{
+"w": "procession",
+"zipf": 3.57
+},
+{
+"w": "sanitation",
+"zipf": 3.57
+},
+{
+"w": "wary",
+"zipf": 3.57
+},
+{
+"w": "adolescent",
+"zipf": 3.58
+},
+{
+"w": "columnist",
+"zipf": 3.58
+},
+{
+"w": "competence",
+"zipf": 3.58
+},
+{
+"w": "contagious",
+"zipf": 3.58
+},
+{
+"w": "dictate",
+"zipf": 3.58
+},
+{
+"w": "eccentric",
+"zipf": 3.58
+},
+{
+"w": "glacier",
+"zipf": 3.58
+},
+{
+"w": "priceless",
+"zipf": 3.58
+},
+{
+"w": "reflective",
+"zipf": 3.58
+},
+{
+"w": "rotate",
+"zipf": 3.58
+},
+{
+"w": "abide",
+"zipf": 3.59
+},
+{
+"w": "accumulation",
+"zipf": 3.59
+},
+{
+"w": "banquet",
+"zipf": 3.59
+},
+{
+"w": "browse",
+"zipf": 3.59
+},
+{
+"w": "cynical",
+"zipf": 3.59
+},
+{
+"w": "disrupt",
+"zipf": 3.59
+},
+{
+"w": "garment",
+"zipf": 3.59
+},
+{
+"w": "muse",
+"zipf": 3.59
+},
+{
+"w": "nucleus",
+"zipf": 3.59
+},
+{
+"w": "organism",
+"zipf": 3.59
+},
+{
+"w": "outgoing",
+"zipf": 3.59
+},
+{
+"w": "resemblance",
+"zipf": 3.59
+},
+{
+"w": "sermon",
+"zipf": 3.59
+},
+{
+"w": "sloppy",
+"zipf": 3.59
+},
+{
+"w": "superiority",
+"zipf": 3.59
+},
+{
+"w": "vibration",
+"zipf": 3.59
+},
+{
+"w": "accusation",
+"zipf": 3.6
+},
+{
+"w": "agony",
+"zipf": 3.6
+},
+{
+"w": "attain",
+"zipf": 3.6
+},
+{
+"w": "chant",
+"zipf": 3.6
+},
+{
+"w": "climax",
+"zipf": 3.6
+},
+{
+"w": "flaw",
+"zipf": 3.6
+},
+{
+"w": "mound",
+"zipf": 3.6
+},
+{
+"w": "poke",
+"zipf": 3.6
+},
+{
+"w": "rugged",
+"zipf": 3.6
+},
+{
+"w": "strait",
+"zipf": 3.6
+},
+{
+"w": "casualty",
+"zipf": 3.61
+},
+{
+"w": "cavity",
+"zipf": 3.61
+},
+{
+"w": "disturbance",
+"zipf": 3.61
+},
+{
+"w": "handicap",
+"zipf": 3.61
+},
+{
+"w": "hostility",
+"zipf": 3.61
+},
+{
+"w": "jasmine",
+"zipf": 3.61
+},
+{
+"w": "reminiscent",
+"zipf": 3.61
+},
+{
+"w": "resentment",
+"zipf": 3.61
+},
+{
+"w": "sibling",
+"zipf": 3.61
+},
+{
+"w": "soak",
+"zipf": 3.61
+},
+{
+"w": "spectacle",
+"zipf": 3.61
+},
+{
+"w": "weary",
+"zipf": 3.61
+}
+]
+}
