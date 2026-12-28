@@ -76,12 +76,12 @@ function gateH(){
   return null;
 }
 function shellH(){
-  const t=[['ann','📢 公告管理'],['fb','💬 回報／投訴'],['dia','💎 發送鑽石'],['wo','📝 修改單字'+(WR&&WR.rows.length?`（${wrGroups().length}）`:'')],['woq','⏳ 待審單字修改'],['hero','📦 角色上／下架'],['test','🧪 測試版']/* 角色編輯器暫時隱藏：要恢復就加回 ['hs','🎨 角色編輯器'] */];
+  const t=[['ann','📢 公告管理'],['fb','💬 回報／投訴'],['dia','💎 發送鑽石'],['wo','📝 修改單字'+(WR&&WR.rows.length?`（${wrGroups().length}）`:'')],['woq','⏳ 待審單字修改'],['hell','🔥 地獄候選'],['hero','📦 角色上／下架'],['test','🧪 測試版']/* 角色編輯器暫時隱藏：要恢復就加回 ['hs','🎨 角色編輯器'] */];
   return `<div class="tabs">${t.map(([k,l])=>`<button data-tab="${k}" class="${ST.tab===k?'on':''}">${l}</button>`).join('')}</div><div id="tab">${tabH()}</div>`;
 }
 const hsH=()=>`<div class="card"><h3>🎨 角色視覺化編輯器</h3><p class="note">編輯角色外觀、數值、技能與台詞，按「匯出 heroes.json」下載結果。修改會自動暫存並同步到 Supabase（換手機或電腦也能載入）；按「匯出遊戲用 heroes.json」可下載遊戲要用的資料。僅管理員可開啟。</p><div class="row" style="margin-top:0"><a class="btn pri" href="hero-studio.html" target="_blank" rel="noopener">全螢幕開啟</a></div><iframe src="hero-studio.html" title="角色編輯器" style="width:100%;height:80vh;min-height:520px;margin-top:10px;border:1px solid var(--line);border-radius:10px;background:#fff"></iframe></div>`;
 const testH=()=>`<div class="card"><h3>🧪 測試版</h3><p class="note">每次按下去都是全新的新手帳號：💎100,000、🎟️100。和你的正式存檔分開，不寫雲端、不上排行榜。</p><div class="row" style="margin-top:0"><a class="btn pri" href="./?stage=1&amp;new=1">進入測試版（新手帳號）</a></div></div>`;
-const tabH=()=>({test:testH,ann:annH,fb:fbH,dia:diaH,wo:woH,woq:woqH,hero:heroH,hs:hsH})[ST.tab]();
+const tabH=()=>({test:testH,ann:annH,fb:fbH,dia:diaH,wo:woH,woq:woqH,hell:hellH,hero:heroH,hs:hsH})[ST.tab]();
 function paint(){const g=gateH();$('app').innerHTML=g||shellH();bind()}
 function bind(){
   const on=(id,ev,fn)=>{const e=$(id);if(e)e.addEventListener(ev,fn)};
@@ -111,6 +111,9 @@ function bind(){
   document.querySelectorAll('[data-wo-load]').forEach(b=>b.onclick=()=>{const o=WO_CACHE[String(b.dataset.woLoad).toLowerCase()]||{};ST.woEdit={w:b.dataset.woLoad,wDisp:o.w_display||b.dataset.woLoad,pos:o.pos??null,zh:o.zh??null,ex:o.ex??null,exz:o.exz??null,tags:(o.tags||[]).join('，'),disabled:!!o.disabled,has:!!o.w};renderTab()});
   document.querySelectorAll('[data-hero-pub]').forEach(b=>b.onclick=()=>heroSet(b.dataset.heroPub,b.dataset.heroOn==='1'));
   document.querySelectorAll('[data-hero-rm]').forEach(b=>b.onclick=()=>heroRemove(b.dataset.heroRm));
+  on('hlF','change',e=>{HL.f=e.target.value;HL.n=50;renderTab()});on('hlMore','click',()=>{HL.n+=50;renderTab()});on('hlReload','click',()=>{HL.d=null;HL.err='';renderTab()});
+  document.querySelectorAll('[data-hl]').forEach(b=>b.onclick=()=>hlSet([b.dataset.w],b.dataset.hl===''?null:+b.dataset.hl));
+  on('hlPage','click',()=>{const L=hlList().slice(0,HL.n).map(x=>x.k);if(L.length&&confirm(`確定把畫面上這 ${L.length} 個字全部改成「地獄」？玩家重整後就會生效。`))hlSet(L,4)});
   on('heroReload','click',()=>{HERO=null;renderTab()});
 }
 function renderTab(keep){const g=gateH();if(g){$('app').innerHTML=g;bind();return}
@@ -179,7 +182,7 @@ const FILES=['words_basic.json','words_exam.json','words_adv.json','idioms.json'
 async function loadWords(){if(ST.words){woSearch();renderTab();return}ST.wordErr='';const out=[],seen=new Set();
   for(const f of FILES){try{const r=await fetch('data/'+f,{cache:'no-cache'});if(!r.ok)continue;const j=await r.json();for(const w of j.words||[]){const k=String(w.w).toLowerCase();if(!k||seen.has(k))continue;seen.add(k);out.push(w)}}catch(e){}}
   ST.words=out;if(!out.length)ST.wordErr='讀不到 data/*.json 字庫';await woLoadOv();woSearch();renderTab()}
-async function woLoadOv(){const {data,error}=await sb.from('word_overrides').select('*').limit(5000);if(error){ST.wordErr='讀取覆寫失敗：'+error.message;return}WO_CACHE={};WO_DIS={};for(const o of data||[]){WO_CACHE[String(o.w).toLowerCase()]=o;WO_DIS[String(o.w).toLowerCase()]=o.disabled}}
+async function woLoadOv(){let data=[],error=null;for(let i=0;i<20000;i+=1000){/* 資料庫一次最多回 1000 筆 */const r=await sb.from('word_overrides').select('*').order('w').range(i,i+999);if(r.error){error=r.error;break}data.push(...(r.data||[]));if((r.data||[]).length<1000)break}if(error){ST.wordErr='讀取覆寫失敗：'+error.message;return}WO_CACHE={};WO_DIS={};for(const o of data||[]){WO_CACHE[String(o.w).toLowerCase()]=o;WO_DIS[String(o.w).toLowerCase()]=o.disabled}}
 function woSearch(){const q=ST.woQ.trim().toLowerCase();if(!q){WIDX=[];return}
   const a=[];for(const w of ST.words){if(a.length>=30)break;if(String(w.w).toLowerCase().includes(q)||String(w.zh||'').includes(ST.woQ.trim()))a.push(w)}WIDX=a}
 function woH(){if(!ST.words&&!ST.wordErr&&!loadWords.on){loadWords.on=1;setTimeout(()=>{loadWords.on=0;loadWords()},0)}
@@ -253,6 +256,27 @@ async function wrLevel(w,lv){const {data,error}=await sb.from('word_overrides').
 async function wrResolve(w,act){if(ST.busy)return;if(act==='removed'&&!confirm(`確定把「${w}」全服下架？所有玩家重整後都不會再抽到。`))return;
   ST.busy=true;try{await wrClose(w,act);ST.msg=act==='removed'?`✓ 已全服下架「${w}」並結案（要恢復：搜尋這個字，取消勾選「停用」）`:`✓ 「${w}」已結案，單字沒有改`}catch(e){ST.msg='✗ '+(e.message||e)}
   ST.busy=false;await woLoadOv();wrTab()}
+
+/* ---------- 地獄候選：data/hell-candidates.json 是名單，結果直接寫進 word_overrides.lv（4＝通過、3＝維持極難、空＝還沒審） ---------- */
+const HL={d:null,f:'todo',n:50,err:''};
+async function hlLoad(){try{if(!ST.words)await loadWords();const r=await fetch('data/hell-candidates.json',{cache:'no-cache'});if(!r.ok)throw new Error('讀不到候選名單');HL.d=(await r.json()).words||[];HL.err=ST.wordErr||''}catch(e){HL.err=e.message||String(e)}renderTab()}
+const hlSt=k=>{const l=(WO_CACHE[k]||{}).lv;return l===4?'ok':l==null?'todo':'no'};
+const hlRows=()=>(HL.d||[]).map(c=>{const k=c.w.toLowerCase(),x=wrWord(c.w)||{},o=WO_CACHE[k]||{};return {k,w:o.w_display||c.w,pos:o.pos||x.pos,zh:o.zh||x.zh,ex:o.ex||x.ex,exz:o.exz||x.exz,s:hlSt(k),off:o.disabled}});
+const hlList=()=>hlRows().filter(x=>HL.f==='all'||x.s===HL.f);
+function hellH(){if((!HL.d||!ST.words)&&!HL.err&&!hlLoad.on){hlLoad.on=1;setTimeout(()=>{hlLoad.on=0;hlLoad()},0)}
+  if(HL.err)return `<div class="card"><h3>🔥 地獄候選</h3><p class="bad">讀取失敗：${esc(HL.err)}</p><button class="btn" type="button" id="hlReload">重新讀取</button></div>`;
+  if(!HL.d||!ST.words)return '<div class="card"><h3>🔥 地獄候選</h3><p class="note">讀取中…</p></div>';
+  const A=hlRows(),n=s=>A.filter(x=>x.s===s).length,L=hlList(),hell=ST.words.filter(x=>{const o=WO_CACHE[String(x.w).toLowerCase()]||{};return !o.disabled&&(o.lv??x.lv)===4}).length;
+  return `<div class="card"><h3>🔥 地獄候選（${A.length} 個字）</h3><p>目前「地獄」共 <b>${hell}</b> 個字${hell<500?`，再通過 <b>${500-hell}</b> 個就到 500`:'，已達 500 ✓'}</p><p class="note">從「極難」挑出比較少見的字。按「通過」就改成「地獄」，玩家重整後生效；按「不要」就維持「極難」。按錯可以復原。</p>
+  <label for="hlF">顯示</label><select id="hlF">${[['todo','還沒審'],['ok','已通過'],['no','不要'],['all','全部']].map(([k,t])=>`<option value="${k}"${HL.f===k?' selected':''}>${t}（${k==='all'?A.length:n(k)}）</option>`).join('')}</select>
+  ${HL.f==='todo'&&L.length?`<div class="row"><button class="btn pri" type="button" id="hlPage"${ST.busy?' disabled':''}>畫面上 ${Math.min(HL.n,L.length)} 個全部通過</button></div>`:''}
+  ${L.slice(0,HL.n).map(x=>`<div class="it"><b style="font-size:18px">${esc(x.w)}</b> <span class="note">${esc(x.pos||'')}</span> ${esc(x.zh||'')}${x.off?' <span class="pill new">已停用</span>':''}${x.ex?`<p class="note" style="margin:4px 0">${esc(x.ex)}<br>${esc(x.exz||'')}</p>`:''}<div class="row">${x.s==='todo'?`<button class="btn pri" type="button" data-hl="4" data-w="${esc(x.k)}"${ST.busy?' disabled':''}>✓ 通過</button><button class="btn" type="button" data-hl="3" data-w="${esc(x.k)}"${ST.busy?' disabled':''}>✗ 不要</button>`:`<span class="pill ${x.s==='ok'?'replied':'done'}">${x.s==='ok'?'已改成地獄':'維持原難度'}</span><button class="btn" type="button" data-hl="" data-w="${esc(x.k)}"${ST.busy?' disabled':''}>復原</button>`}</div></div>`).join('')||'<p class="note">這裡沒有字。</p>'}
+  ${L.length>HL.n?`<div class="row"><button class="btn" type="button" id="hlMore">再顯示 50 個（還有 ${L.length-HL.n} 個）</button></div>`:''}</div>`}
+/* 只寫難度，不碰已經改過的中文、例句 */
+async function hlSet(ks,lv){if(ST.busy)return;ST.busy=true;ST.msg='';
+  try{const t=new Date().toISOString(),{data,error}=await sb.from('word_overrides').upsert(ks.map(w=>({w,lv,updated_at:t})),{onConflict:'w'}).select('*');if(error)throw error;if((data||[]).length!==ks.length)throw new Error('資料庫沒有寫入（請確認用管理員帳號登入）');
+    for(const o of data){WO_CACHE[o.w]=o;WO_DIS[o.w]=o.disabled}if(ks.length>1)ST.msg=`✓ 已把 ${ks.length} 個字改成「地獄」`}
+  catch(e){ST.msg='✗ 沒有存到：'+woErr(e)}ST.busy=false;const y=scrollY;renderTab();scrollTo(0,y)}
 
 /* ---------- 角色上／下架（hero_overrides：所有人可讀、僅 admin 可寫；走 SECURITY DEFINER 函式） ---------- */
 let HERO=null;
