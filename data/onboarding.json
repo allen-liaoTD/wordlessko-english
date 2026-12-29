@@ -99,8 +99,6 @@
    "fixed2": ["h7", "normal", "修復完成。記憶只剩一個字找不到。", "Fixed. Only one word is still missing.", "low"],
    "again": ["h2", "normal", "沒關係，再一次。", "It's okay. Try again.", "soft"],
    "gem": ["h1", "happy", "答錯不丟臉，還能賺鑽石。", "Mistakes are nothing to be ashamed of. They even earn gems.", "bright"],
-   "spin": ["h0", "scared", "拜託拜託！不要是洗碗券！", "Please, please! Not the dishwashing ticket!", "shaky"],
-   "prize": ["h2", "happy", "運氣不錯。分我一點。", "Lucky you. Share some with me.", "bright"],
    "go": ["h1", "normal", "{HERO}，記得，鞋帶。", "{HERO}. Remember, your shoelaces.", "soft"]
   },
   "quiz": [
@@ -234,8 +232,6 @@
    "fixed2": ["h7", "normal", "修復完成。老虎那邊，請親自去道歉。", "修復完了。トラには、ご自分であやまってください。", "low"],
    "again": ["h0", "happy", "沒關係！再一次！", "だいじょうぶ！もう一回！", "bright"],
    "gem": ["h2", "happy", "答錯不丟臉，還能賺鑽石。", "まちがいは恥じゃないわ。宝石までもらえるんだから。", "soft"],
-   "spin": ["h0", "scared", "拜託拜託！不要是洗碗券！", "お願いお願い！皿洗い券だけはやめて！", "shaky"],
-   "prize": ["h1", "happy", "太好了。這個，大家一起分吧。", "よかった。これは、みんなで分けましょう。", "bright"],
    "go": ["h1", "normal", "梅拉，出門前先綁好鞋帶。", "メラ、出かける前に靴ひもを結んでください。", "soft"]
   },
   "quiz": [
