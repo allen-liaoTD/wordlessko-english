@@ -43,6 +43,10 @@ button{font:inherit;cursor:pointer}
 .tags label{display:inline-flex;align-items:center;gap:4px;margin:0;padding:4px 10px;border:1px solid var(--line);border-radius:999px;font-weight:500;font-size:14px;background:#fff}
 .tags input{width:16px;min-height:16px}
 .muted{opacity:.55}
+.dq{font-size:17px;font-weight:700;margin:6px 0 2px;overflow-wrap:anywhere}
+.dop{display:flex;gap:8px;align-items:flex-start;width:100%;min-height:50px;margin-top:8px;text-align:left;overflow-wrap:anywhere}
+.dop[aria-pressed=true]{border:2px solid var(--pri);font-weight:700;background:#fff1e6}.dop .st{margin-left:auto;flex:0 0 auto;font-size:12px;color:var(--pri);font-weight:700}
+.dcm{min-height:44px;margin-top:8px}
 .gate{max-width:420px;margin:12vh auto 0;text-align:center}
 .gate .card{padding:22px}
 </style>
@@ -61,12 +65,13 @@ const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSe
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const TAGS=['統測','學測','全民英檢初級','全民英檢中級','多益','雅思','托福','日常高頻','片語','文法'];
-const ST={user:null,isAdmin:false,tab:'ann',words:null,wordErr:'',otp:false,email:'',msg:'',busy:false,woQ:'',woEdit:null,fbF:'new'};
+const ST={user:null,isAdmin:false,tab:'ann',words:null,wordErr:'',otp:false,email:'',msg:'',busy:false,woQ:'',woEdit:null,fbF:'new',own:false};
 
 /* ---------- 登入／權限閘門 ---------- */
 async function refreshUser(){
   const {data}=await sb.auth.getSession();ST.user=data&&data.session?data.session.user:null;ST.isAdmin=false;
   if(ST.user){const {data:r,error}=await sb.from('admins').select('user_id').eq('user_id',ST.user.id).maybeSingle();ST.isAdmin=!error&&!!r;}
+  ST.own=false;if(ST.isAdmin){const {data,error}=await sb.rpc('is_decision_owner');ST.own=error?(/PGRST202|does not exist|schema cache/i.test(error.code+' '+error.message)?'nosql':false):!!data;if(ST.own&&location.hash==='#dec')ST.tab='dec'}
 }
 function gateH(){
   if(!ST.user)return `<div class="gate"><div class="card"><h3>管理後台</h3><p class="note">請用管理員帳號的 Email 登入（會收到 8 位數驗證碼）。</p>
@@ -80,17 +85,19 @@ function gateH(){
 }
 function shellH(){
   const t=[['ann','📢 公告管理'],['fb','💬 回報／投訴'],['dia','💎 發送鑽石'],['wo','📝 修改單字'+(WR&&WR.rows.length?`（${wrGroups().length}）`:'')],['woq','⏳ 待審單字修改'],['hell','🔥 地獄候選'],['hero','📦 角色上／下架'],['test','🧪 測試版']/* 角色編輯器暫時隱藏：要恢復就加回 ['hs','🎨 角色編輯器'] */];
+  if(ST.own)t.unshift(['dec','🗳️ 決策收件匣']);
   return `<div class="tabs">${t.map(([k,l])=>`<button data-tab="${k}" class="${ST.tab===k?'on':''}">${l}</button>`).join('')}</div><div id="tab">${tabH()}</div>`;
 }
 const hsH=()=>`<div class="card"><h3>🎨 角色視覺化編輯器</h3><p class="note">編輯角色外觀、數值、技能與台詞，按「匯出 heroes.json」下載結果。修改會自動暫存並同步到 Supabase（換手機或電腦也能載入）；按「匯出遊戲用 heroes.json」可下載遊戲要用的資料。僅管理員可開啟。</p><div class="row" style="margin-top:0"><a class="btn pri" href="hero-studio.html" target="_blank" rel="noopener">全螢幕開啟</a></div><iframe src="hero-studio.html" title="角色編輯器" style="width:100%;height:80vh;min-height:520px;margin-top:10px;border:1px solid var(--line);border-radius:10px;background:#fff"></iframe></div>`;
 const testH=()=>`<div class="card"><h3>🧪 測試版</h3><p class="note">每次按下去都是全新的新手帳號：💎100,000、🎟️100。和你的正式存檔分開，不寫雲端、不上排行榜。</p><div class="row" style="margin-top:0"><a class="btn pri" href="./?stage=1&amp;new=1">進入測試版（新手帳號）</a></div></div>`;
-const tabH=()=>({test:testH,ann:annH,fb:fbH,dia:diaH,wo:woH,woq:woqH,hell:hellH,hero:heroH,hs:hsH})[ST.tab]();
+const tabH=()=>({dec:decH,test:testH,ann:annH,fb:fbH,dia:diaH,wo:woH,woq:woqH,hell:hellH,hero:heroH,hs:hsH})[ST.tab]();
 function paint(){const g=gateH();$('app').innerHTML=g||shellH();bind()}
 function bind(){
   const on=(id,ev,fn)=>{const e=$(id);if(e)e.addEventListener(ev,fn)};
   on('send','click',sendOtp);on('again','click',sendOtp);on('verify','click',verifyOtp);on('logout','click',logout);
-  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{ST.tab=b.dataset.tab;ST.msg='';ST.woEdit=null;if(ST.tab==='woq')WOQ=null;if(ST.tab==='wo')WR=null;if(ST.tab==='hero')HERO=null;renderTab()});
+  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{ST.tab=b.dataset.tab;ST.msg='';ST.woEdit=null;if(ST.tab==='dec')DEC.rows=null;if(ST.tab==='woq')WOQ=null;if(ST.tab==='wo')WR=null;if(ST.tab==='hero')HERO=null;renderTab()});
   if(!ST.isAdmin||!ST.user)return;
+  decBind();
   document.querySelectorAll('[data-ann-del]').forEach(b=>b.onclick=()=>annDel(+b.dataset.annDel));
   on('annForm','submit',e=>{e.preventDefault();annSave(+e.target.dataset.id||null)});
   document.querySelectorAll('[data-ann-edit]').forEach(b=>b.onclick=()=>{const a=ANN.find(x=>String(x.id)===b.dataset.annEdit);if(a){ST.annEdit={id:a.id,title:a.title,body:a.body,active:a.active};renderTab()}});
@@ -231,6 +238,49 @@ async function woSave(){const e=ST.woEdit,key=String(e.w).toLowerCase();const ta
   }catch(err){ST.msg='✗ 儲存失敗：'+woErr(err)}
   ST.busy=false;await woLoadOv();renderTab()}
 async function woDelete(){const w=String(ST.woEdit.w).toLowerCase();if(!confirm('確定刪除 '+w+' 的覆寫？'))return;const {error}=await sb.from('word_overrides').delete().eq('w',w);ST.msg=error?'✗ '+error.message:'✓ 已刪除覆寫';ST.woEdit=null;await woLoadOv();renderTab()}
+
+/* ---------- 決策收件匣（ai_decisions；只有擁有者讀寫得到，SQL：supabase-decision-inbox.sql）。
+   題目內容只放資料庫，不寫在這個公開的檔案裡 ---------- */
+const DEC={rows:null,f:'open',err:'',draft:{},paste:'',busy:false};
+async function decLoad(){const {data,error}=await sb.from('ai_decisions').select('*').order('qdate').order('id').limit(1000);DEC.err=error?error.message:'';DEC.rows=error?[]:data||[];if(ST.tab==='dec')renderTab()}
+const decShort=id=>String(id).replace(/^\d{4}-\d\d-\d\d-([A-Z]+)-Q?/,'$1');
+function decH(){if(ST.own==='nosql')return `<div class="card"><h3>🗳️ 決策收件匣</h3><p>還差一步：到 Supabase → SQL Editor 執行 <b>wordlessko-english → main → supabase-decision-inbox.sql</b>，回來重新整理這一頁。</p></div>`;
+  if(!DEC.rows&&!decLoad.on){decLoad.on=1;setTimeout(()=>{decLoad.on=0;decLoad()},0)}
+  if(!DEC.rows)return '<div class="card"><h3>🗳️ 決策收件匣</h3><p class="note">讀取中…</p></div>';
+  if(DEC.err)return `<div class="card"><h3>🗳️ 決策收件匣</h3><p class="bad">讀取失敗：${esc(DEC.err)}</p><button class="btn" type="button" data-dec="reload">重新讀取</button></div>`;
+  const O=DEC.rows.filter(x=>x.status==='open'),D=DEC.rows.filter(x=>x.status!=='open'),L=DEC.f==='open'?O:D;
+  return `<div class="card"><h3>🗳️ 決策收件匣</h3><div class="row" style="margin-top:0"><button class="btn${DEC.f==='open'?' pri':''}" type="button" data-dec="f-open">待決定（${O.length}）</button><button class="btn${DEC.f==='done'?' pri':''}" type="button" data-dec="f-done">已決定（${D.length}）</button></div>
+    <div class="row"><button class="btn" type="button" data-dec="copy"${D.length?'':' disabled'}>📋 一鍵複製已決策清單</button><button class="btn" type="button" data-dec="reload">重新讀取</button></div><p class="note">點一個選項就存好。★ 是 AI 的建議。備註可不填。</p></div>
+  ${L.map(x=>{const i=DEC.rows.indexOf(x),cm=DEC.draft[x.id]??x.comment;return `<div class="card" data-q="${i}"><span class="pill new">${esc(x.agent)}</span> <span class="note">${esc(x.id)}</span><p class="dq">${esc(decShort(x.id))}　${esc(x.title)}</p>${x.note?`<p class="note">${esc(x.note)}</p>`:''}
+    ${(x.options||[]).map((o,j)=>`<button class="btn dop" type="button" data-dec="pick" data-i="${i}" data-j="${j}" aria-pressed="${x.choice===o.key}"${DEC.busy?' disabled':''}><b>(${esc(o.key)})</b><span>${esc(o.label)}</span>${o.recommended?'<span class="st">★ 建議</span>':''}</button>`).join('')}
+    <textarea class="dcm" data-cm="${i}" maxlength="1000" placeholder="備註（選填）" aria-label="備註">${esc(cm)}</textarea>
+    ${x.status!=='open'?`<div class="row"><button class="btn" type="button" data-dec="note" data-i="${i}">儲存備註</button><button class="btn" type="button" data-dec="undo" data-i="${i}">改回待決定</button></div>`:''}</div>`}).join('')||`<div class="card"><p class="note">${DEC.f==='open'?'沒有待決定的題目。':'還沒有決定過的題目。'}</p></div>`}
+  <div class="card"><h3>📥 貼上 open.json 匯入</h3><p class="note">把 wordlessko-hub/decisions/open.json 整份貼進來。只會新增還沒有的題目，已經存在的（包含你選過的）不會被改。</p><textarea id="decPaste" placeholder='[ { "id": "...", "title": "...", "options": [...] } ]'>${esc(DEC.paste)}</textarea><div class="row"><button class="btn pri" type="button" data-dec="import"${DEC.busy?' disabled':''}>一鍵匯入</button></div></div>`}
+function decBind(){document.querySelectorAll('[data-dec]').forEach(b=>b.onclick=()=>decAct(b.dataset.dec,+b.dataset.i,+b.dataset.j));
+  document.querySelectorAll('[data-cm]').forEach(t=>t.oninput=()=>{DEC.draft[DEC.rows[+t.dataset.cm].id]=t.value});
+  const p=$('decPaste');if(p)p.oninput=()=>{DEC.paste=p.value}}
+function decRedraw(){const y=scrollY;renderTab();scrollTo(0,y)}
+async function decSave(x,patch){const {data,error}=await sb.from('ai_decisions').update({...patch,updated_at:new Date().toISOString()}).eq('id',x.id).select('*').maybeSingle();
+  if(error)throw error;if(!data)throw new Error('沒有存到（請確認用擁有者帳號登入）');Object.assign(x,data);if('comment' in patch)delete DEC.draft[x.id]}
+async function decAct(a,i,j){if(a==='reload'){DEC.rows=null;renderTab();return}if(a.startsWith('f-')){DEC.f=a.slice(2);renderTab();return}
+  if(a==='copy'){decCopy();return}if(DEC.busy)return;if(a==='import'){decImport();return}
+  const x=DEC.rows[i];if(!x)return;DEC.busy=true;const old={status:x.status,choice:x.choice,comment:x.comment,decided_by:x.decided_by},cm=(DEC.draft[x.id]??x.comment).trim().slice(0,1000);let m,un;
+  try{if(a==='pick'){const o=x.options[j];await decSave(x,{status:'decided',choice:o.key,comment:cm,decided_by:'owner'});m=`✓ ${decShort(x.id)} 選 (${o.key})`;un=async()=>{try{await decSave(x,old);decRedraw();tip('✓ 已復原')}catch(e){tip('✗ '+(e.message||e))}}}
+    else if(a==='undo'){await decSave(x,{status:'open',choice:null,decided_by:''});m=`✓ ${decShort(x.id)} 改回待決定`}
+    else{await decSave(x,{comment:cm});m='✓ 備註已儲存'}}
+  catch(e){m='✗ 沒有存到：'+(e.message||e)}
+  DEC.busy=false;decRedraw();tip(m,un)}
+function decParse(t){let j;try{j=JSON.parse(t)}catch(e){throw new Error('不是正確的 JSON')}
+  const L=Array.isArray(j)?j:j&&Array.isArray(j.questions)?j.questions:null;if(!L)throw new Error('找不到題目陣列');
+  return L.map((q,n)=>{if(!q||!q.id||!q.title||!Array.isArray(q.options)||!q.options.length||q.options.some(o=>!o||!o.key||!o.label))throw new Error(`第 ${n+1} 題缺 id、title 或 options`);
+    return {id:String(q.id).slice(0,60),agent:String(q.agent||'').slice(0,10),qdate:/^\d{4}-\d\d-\d\d$/.test(q.date)?q.date:null,title:String(q.title).slice(0,200),note:String(q.note||q.desc||'').slice(0,1000),options:q.options.map(o=>({key:String(o.key),label:String(o.label),recommended:!!o.recommended})),done:!!q.status&&q.status!=='open'}})}
+async function decImport(){let L;try{L=decParse(DEC.paste.trim())}catch(e){tip('✗ '+e.message);return}
+  const have=new Set(DEC.rows.map(x=>x.id)),add=[...new Map(L.filter(q=>!q.done&&!have.has(q.id)).map(q=>{const {done,...row}=q;return [row.id,row]})).values()],dn=L.filter(q=>q.done).length;
+  DEC.busy=true;let m;try{if(add.length){const {data,error}=await sb.from('ai_decisions').upsert(add,{onConflict:'id',ignoreDuplicates:true}).select('id');if(error)throw error;if(!data||!data.length)throw new Error('資料庫沒有寫入（請確認用擁有者帳號登入）')}
+    m=`✓ 新增 ${add.length} 題，略過已存在 ${L.length-dn-add.length} 題、已拍板 ${dn} 題`;DEC.paste='';DEC.f='open'}catch(e){m='✗ 匯入失敗：'+(e.message||e)}
+  DEC.busy=false;await decLoad();tip(m)}
+function decText(){return '已決策清單（詞窮必敗）\n'+DEC.rows.filter(x=>x.status!=='open').map(x=>{const o=(x.options||[]).find(o=>o.key===x.choice);return `- ${decShort(x.id)}（${x.id}）${x.title} → (${x.choice||'?'}) ${o?o.label:''}${x.comment?`｜備註：${x.comment.replace(/\s*\n\s*/g,' ')}`:''}`}).join('\n')}
+async function decCopy(){const t=decText();try{await navigator.clipboard.writeText(t);tip('✓ 已複製')}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(x){}a.remove();if(ok)tip('✓ 已複製');else{prompt('複製失敗，請手動全選複製',t)}}}
 
 /* ---------- 玩家回報（word_reports；同一個字的回報合併成一列） ---------- */
 const WR_LANG='en',WLV=['簡單','普通','困難','極難','地獄'],WRK={content:'單字問題',level:'難度問題',other:'其他'};let WR=null;
