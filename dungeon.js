@@ -166,7 +166,17 @@ function start(id, n) {
   if (bl(id).q) { A().toast('先選一個祝福再出發'); A().go('dungeon'); return; }
   n = Math.max(1, Math.min(n, next1(id))); sv().z = id; sel = 0;
   /* 上一關的戰後劇情如果還沒看到（按太快、重新整理）先補播，再播這一關的開場；播完才開打，不佔答題時間 */
-  const a = `${id}-${n}a`, L = todo([...(star(id, n - 1) ? after(id, n - 1) : []), a]); tell(L, () => fight(id, n, L.some(x => x.id === a)));
+  const a = `${id}-${n}a`, L = todo([...(star(id, n - 1) ? after(id, n - 1) : []), a]); tell(L, () => preview(id, n, L.some(x => x.id === a)));
+}
+/* 考前單字預覽：只有一般關（非 Boss）開打前出現；Boss 關本來就是複習，直接開打。預覽期間還沒建立對戰，不計時 */
+let pv = null;
+const pvShut = () => { pv = null; const x = document.getElementById('dgPv'); if (x) x.remove(); };
+function preview(id, n, told) {
+  pvShut(); if (foe(id, n).k !== 'mob') return fight(id, n, told);
+  const W = words(id, n), d = document.createElement('div'); pv = { id, n, told, W };
+  d.id = 'dgPv'; d.className = 'dgPr'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-modal', 'true'); d.setAttribute('aria-label', '考前單字預覽');
+  d.innerHTML = `<div class="dgPc"><div class="dgPvH"><h3>考前單字預覽<small>${e(zone(id).label)} 第 ${n} 關・這次考的 ${W.length} 個字（點一下聽發音）</small></h3><button type="button" data-dgpv="x" aria-label="回地圖">✕</button></div><div class="dgPb">${W.map((x, i) => `<button type="button" class="dgPvW" data-dgpv="${i}"><b>${e(A().full(x.w))}</b><small>${e(A().pos(x.pos))}</small><span>${e(x.zh)}</span><i aria-hidden="true">🔊</i></button>`).join('')}</div><div class="row"><button type="button" data-dgpv="skip">跳過</button><button type="button" class="pri" data-dgpv="go">開始挑戰</button></div></div>`;
+  document.body.append(d); d.querySelector('[data-dgpv="go"]').focus({ preventScroll: true });
 }
 function fight(id, n, told) {
   const f = foe(id, n), own = words(id, n); let deck = own;
@@ -284,7 +294,8 @@ function entry() {
 }
 const zoneTo = id => { sv().z = id; sel = 0; page = -1; re = false; A().save(); A().render(); };
 document.addEventListener('click', ev => {
-  const b = ev.target.closest && ev.target.closest('[data-dgz],[data-dgf],[data-dggo],[data-dgpg],[data-dgbl],[data-dgmap],[data-dgw],[data-dgre],[data-dgtk]'); if (!b || b.disabled) return; const D = b.dataset;
+  const b = ev.target.closest && ev.target.closest('[data-dgz],[data-dgf],[data-dggo],[data-dgpg],[data-dgbl],[data-dgmap],[data-dgw],[data-dgre],[data-dgtk],[data-dgpv]'); if (!b || b.disabled) return; const D = b.dataset;
+  if (D.dgpv != null) { const p = pv; if (!p) return pvShut(); if (D.dgpv === 'go' || D.dgpv === 'skip') { pvShut(); fight(p.id, p.n, p.told); } else if (D.dgpv === 'x') { pvShut(); A().leave(); A().go('dungeon'); } else A().speak(p.W[+D.dgpv].w); return; }
   if (D.dgtk) { const g = A().bt(); if (g && g.dg && g.dg.talk) talkNext(g, D.dgtk === 'x'); return; }
   if (D.dgre) { const L = reList(zone(sv().z).id), one = D.dgre === 'r' && L.length === 1 && !L[0][2] ? L[0] : L[D.dgre]; if (one && one[2]) return; re = D.dgre === 'r' && !one; A().render(); if (one) tell(one[1].map(sc).filter(Boolean)); return; }
   if (D.dgmap) { warn = ''; sel = 0; page = -1; A().leave(); A().go('dungeon'); return; }
