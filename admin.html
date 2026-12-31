@@ -47,6 +47,12 @@ button{font:inherit;cursor:pointer}
 .dop{display:flex;gap:8px;align-items:flex-start;width:100%;min-height:50px;margin-top:8px;text-align:left;overflow-wrap:anywhere}
 .dop[aria-pressed=true]{border:2px solid var(--pri);font-weight:700;background:#fff1e6}.dop .st{margin-left:auto;flex:0 0 auto;font-size:12px;color:var(--pri);font-weight:700}
 .dcm{min-height:44px;margin-top:8px}
+.vh{display:flex;gap:10px;align-items:flex-start}.vh .cv{flex:0 0 72px;width:72px;height:128px;border-radius:8px;background:#eee3d0;display:grid;place-items:center;overflow:hidden;font-size:24px}.vh .cv img{width:100%;height:100%;object-fit:cover}
+.vh>div:last-child{min-width:0;flex:1}.vt{font-weight:700;margin:4px 0;overflow-wrap:anywhere}
+.vseg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}.vseg.f4{grid-template-columns:repeat(4,1fr)}.vseg .btn{padding:6px 2px;min-width:0;line-height:1.25}.vseg .btn[aria-pressed=true]{border:2px solid var(--pri);color:var(--pri);font-weight:700}
+details.vd{margin-top:8px;border:1px solid var(--line);border-radius:10px;padding:0 10px}details.vd summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
+.vtx{white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 8px;font-size:14px;background:var(--bg);border-radius:8px;padding:8px}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
 .gate{max-width:420px;margin:12vh auto 0;text-align:center}
 .gate .card{padding:22px}
 </style>
@@ -64,14 +70,14 @@ const SUPABASE_KEY='sb_publishable_WEitiM-WiYmw72wULbiUjA_dnVGbsXN';
 const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true}});
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const TAGS=['統測','學測','全民英檢初級','全民英檢中級','多益','雅思','托福','日常高頻','片語','文法'];
+const TAGS=['統測','學測','全民英檢初級','全民英檢中級','多益','雅思','托福','GRE','日常高頻','片語','文法'];
 const ST={user:null,isAdmin:false,tab:'ann',words:null,wordErr:'',otp:false,email:'',msg:'',busy:false,woQ:'',woEdit:null,fbF:'new',own:false};
 
 /* ---------- 登入／權限閘門 ---------- */
 async function refreshUser(){
   const {data}=await sb.auth.getSession();ST.user=data&&data.session?data.session.user:null;ST.isAdmin=false;
   if(ST.user){const {data:r,error}=await sb.from('admins').select('user_id').eq('user_id',ST.user.id).maybeSingle();ST.isAdmin=!error&&!!r;}
-  ST.own=false;if(ST.isAdmin){const {data,error}=await sb.rpc('is_decision_owner');ST.own=error?(/PGRST202|does not exist|schema cache/i.test(error.code+' '+error.message)?'nosql':false):!!data;if(ST.own&&location.hash==='#dec')ST.tab='dec'}
+  ST.own=false;if(ST.isAdmin){const {data,error}=await sb.rpc('is_decision_owner');ST.own=error?(/PGRST202|does not exist|schema cache/i.test(error.code+' '+error.message)?'nosql':false):!!data;if(ST.own&&location.hash==='#dec')ST.tab='dec';if(ST.own&&location.hash==='#videos')ST.tab='vid'}
 }
 function gateH(){
   if(!ST.user)return `<div class="gate"><div class="card"><h3>管理後台</h3><p class="note">請用管理員帳號的 Email 登入（會收到 8 位數驗證碼）。</p>
@@ -85,19 +91,19 @@ function gateH(){
 }
 function shellH(){
   const t=[['ann','📢 公告管理'],['fb','💬 回報／投訴'],['dia','💎 發送鑽石'],['wo','📝 修改單字'+(WR&&WR.rows.length?`（${wrGroups().length}）`:'')],['woq','⏳ 待審單字修改'],['hell','🔥 地獄候選'],['hero','📦 角色上／下架'],['test','🧪 測試版']/* 角色編輯器暫時隱藏：要恢復就加回 ['hs','🎨 角色編輯器'] */];
-  if(ST.own)t.unshift(['dec','🗳️ 決策收件匣']);
+  if(ST.own)t.unshift(['vid','🎬 影片庫'],['dec','🗳️ 決策收件匣']);
   return `<div class="tabs">${t.map(([k,l])=>`<button data-tab="${k}" class="${ST.tab===k?'on':''}">${l}</button>`).join('')}</div><div id="tab">${tabH()}</div>`;
 }
 const hsH=()=>`<div class="card"><h3>🎨 角色視覺化編輯器</h3><p class="note">編輯角色外觀、數值、技能與台詞，按「匯出 heroes.json」下載結果。修改會自動暫存並同步到 Supabase（換手機或電腦也能載入）；按「匯出遊戲用 heroes.json」可下載遊戲要用的資料。僅管理員可開啟。</p><div class="row" style="margin-top:0"><a class="btn pri" href="hero-studio.html" target="_blank" rel="noopener">全螢幕開啟</a></div><iframe src="hero-studio.html" title="角色編輯器" style="width:100%;height:80vh;min-height:520px;margin-top:10px;border:1px solid var(--line);border-radius:10px;background:#fff"></iframe></div>`;
 const testH=()=>`<div class="card"><h3>🧪 測試版</h3><p class="note">每次按下去都是全新的新手帳號：💎100,000、🎟️100。和你的正式存檔分開，不寫雲端、不上排行榜。</p><div class="row" style="margin-top:0"><a class="btn pri" href="./?stage=1&amp;new=1">進入測試版（新手帳號）</a></div></div>`;
-const tabH=()=>({dec:decH,test:testH,ann:annH,fb:fbH,dia:diaH,wo:woH,woq:woqH,hell:hellH,hero:heroH,hs:hsH})[ST.tab]();
+const tabH=()=>({vid:vidH,dec:decH,test:testH,ann:annH,fb:fbH,dia:diaH,wo:woH,woq:woqH,hell:hellH,hero:heroH,hs:hsH})[ST.tab]();
 function paint(){const g=gateH();$('app').innerHTML=g||shellH();bind()}
 function bind(){
   const on=(id,ev,fn)=>{const e=$(id);if(e)e.addEventListener(ev,fn)};
   on('send','click',sendOtp);on('again','click',sendOtp);on('verify','click',verifyOtp);on('logout','click',logout);
-  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{ST.tab=b.dataset.tab;ST.msg='';ST.woEdit=null;if(ST.tab==='dec')DEC.rows=null;if(ST.tab==='woq')WOQ=null;if(ST.tab==='wo')WR=null;if(ST.tab==='hero')HERO=null;renderTab()});
+  document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{ST.tab=b.dataset.tab;ST.msg='';ST.woEdit=null;if(ST.tab==='dec')DEC.rows=null;if(ST.tab==='vid')VID.rows=null;if(ST.tab==='woq')WOQ=null;if(ST.tab==='wo')WR=null;if(ST.tab==='hero')HERO=null;renderTab()});
   if(!ST.isAdmin||!ST.user)return;
-  decBind();
+  decBind();vidBind();
   document.querySelectorAll('[data-ann-del]').forEach(b=>b.onclick=()=>annDel(+b.dataset.annDel));
   on('annForm','submit',e=>{e.preventDefault();annSave(+e.target.dataset.id||null)});
   document.querySelectorAll('[data-ann-edit]').forEach(b=>b.onclick=()=>{const a=ANN.find(x=>String(x.id)===b.dataset.annEdit);if(a){ST.annEdit={id:a.id,title:a.title,body:a.body,active:a.active};renderTab()}});
@@ -281,6 +287,73 @@ async function decImport(){let L;try{L=decParse(DEC.paste.trim())}catch(e){tip('
   DEC.busy=false;await decLoad();tip(m)}
 function decText(){return '已決策清單（詞窮必敗）\n'+DEC.rows.filter(x=>x.status!=='open').map(x=>{const o=(x.options||[]).find(o=>o.key===x.choice);return `- ${decShort(x.id)}（${x.id}）${x.title} → (${x.choice||'?'}) ${o?o.label:''}${x.comment?`｜備註：${x.comment.replace(/\s*\n\s*/g,' ')}`:''}`}).join('\n')}
 async function decCopy(){const t=decText();try{await navigator.clipboard.writeText(t);tip('✓ 已複製')}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(x){}a.remove();if(ok)tip('✓ 已複製');else{prompt('複製失敗，請手動全選複製',t)}}}
+
+/* ---------- 影片庫（content_videos；只有擁有者讀寫得到，SQL：supabase-content-videos.sql）。
+   影片內容只放資料庫，不寫在這個公開的檔案裡 ---------- */
+const VID={rows:null,f:'pending',light:'all',err:'',draft:{},open:{},paste:'',busy:false};
+const VST=[['pending','待審'],['reviewed','審完'],['published','已發佈']],VLT={green:'🟢',yellow:'🟡',red:'🔴'};
+const VTX=[['reels_caption','Reels 文案＋Hashtag'],['story_text','限動文字與貼圖位置'],['threads_post','Threads 貼文']];
+const VMT=[['views','觀看數'],['avg_watch_sec','平均觀看秒數'],['profile_visits','主頁造訪'],['link_clicks','連結點擊']];
+async function vidLoad(){const {data,error}=await sb.from('content_videos').select('*').limit(1000);VID.err=error?error.message:'';VID.rows=error?[]:(data||[]).sort((a,b)=>String(a.publish_date||'9999').localeCompare(String(b.publish_date||'9999'))||a.id.localeCompare(b.id,'zh-Hant',{numeric:true}));if(ST.tab==='vid')renderTab()}
+const vidUrl=u=>/^https:\/\//i.test(u||'')?u:'';
+/* 封面網址換成能直接當圖片的位址；私人的來源讀不到，就顯示佔位圖 */
+const vidCover=u=>{u=vidUrl(u);let m=u.match(/^https:\/\/github\.com\/([^/]+)\/([^/]+)\/blob\/(.+)$/);if(m)return `https://raw.githubusercontent.com/${m[1]}/${m[2]}/${m[3]}`;
+  m=u.match(/^https:\/\/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?(?:export=\w+&)?id=)([\w-]+)/);return m?`https://drive.google.com/thumbnail?id=${m[1]}&sz=w240`:u};
+function vidCard(x){const i=VID.rows.indexOf(x),d=VID.draft[x.id]||{},val=k=>esc(d[k]??x[k]??''),v=vidUrl(x.video_url),c=vidCover(x.cover_url),dis=VID.busy?' disabled':'';
+  const det=(k,title,body)=>`<details class="vd" data-od="${esc(x.id+'|'+k)}"${VID.open[x.id+'|'+k]?' open':''}><summary>${title}</summary>${body}</details>`;
+  return `<div class="card" data-v="${i}"><div class="vh"><div class="cv" aria-hidden="true">${c?`<img src="${esc(c)}" alt="" loading="lazy" referrerpolicy="no-referrer">`:'🎬'}</div><div>
+    <span class="pill new">${esc(x.lang||'—')}</span> <span class="note">${x.publish_date?'預計 '+esc(x.publish_date):'未排日期'}</span>
+    <p class="vt">#${esc(x.id)} ${esc(x.title)}</p>${v?`<a class="btn pri" style="display:inline-flex;align-items:center;text-decoration:none" href="${esc(v)}" target="_blank" rel="noopener noreferrer">▶ 打開影片</a>`:'<span class="note">還沒有影片網址</span>'}</div></div>
+    <p style="margin:8px 0 0"><b>G 審核：${VLT[x.g_light]||'⚪ 未審'}</b>${x.g_note?` ${esc(x.g_note)}`:''}</p>
+    ${det('copy','📋 文案（複製）',VTX.map(([k,t])=>`<div class="row" style="justify-content:space-between;margin-top:0"><b>${t}</b><button class="btn" type="button" data-vid="copy" data-i="${i}" data-k="${k}"${x[k]?'':' disabled'}>複製</button></div><p class="vtx">${esc(x[k]||'（沒有內容）')}</p>`).join(''))}
+    <div class="vseg" role="group" aria-label="狀態">${VST.map(([k,t])=>`<button class="btn" type="button" data-vid="st" data-i="${i}" data-k="${k}" aria-pressed="${x.status===k}"${dis}>${t}</button>`).join('')}</div>
+    ${det('mine',x.status==='published'?'✍️ 備註與成效數據':'✍️ 我的備註',`<textarea data-vf="my_note" data-i="${i}" maxlength="2000" aria-label="我的備註" placeholder="備註">${val('my_note')}</textarea>${x.status==='published'?`<div class="vm">${VMT.map(([k,t])=>`<label>${t}<input type="number" inputmode="decimal" min="0" step="${k==='avg_watch_sec'?'0.1':'1'}" data-vf="${k}" data-i="${i}" value="${val(k)}"></label>`).join('')}</div>`:''}<div class="row" style="margin-bottom:10px"><button class="btn pri" type="button" data-vid="save" data-i="${i}"${dis}>儲存</button></div>`)}</div>`}
+function vidH(){const head='<div class="card"><h3>🎬 影片庫</h3>';
+  if(ST.own==='nosql'||/content_videos|schema cache|does not exist/i.test(VID.err))return head+'<p>還差一步：到 Supabase → SQL Editor 執行 <b>wordlessko-english → main → supabase-content-videos.sql</b>，回來重新整理這一頁。</p></div>';
+  if(!VID.rows&&!vidLoad.on){vidLoad.on=1;setTimeout(()=>{vidLoad.on=0;vidLoad()},0)}
+  if(!VID.rows)return head+'<p class="note">讀取中…</p></div>';
+  if(VID.err)return head+`<p class="bad">讀取失敗：${esc(VID.err)}</p><button class="btn" type="button" data-vid="reload">重新讀取</button></div>`;
+  const n=k=>VID.rows.filter(x=>x.status===k).length,S=VID.rows.filter(x=>x.status===VID.f),L=S.filter(x=>VID.light==='all'||x.g_light===VID.light);
+  return head+`<div class="vseg" role="group" aria-label="狀態分頁">${VST.map(([k,t])=>`<button class="btn" type="button" data-vid="f" data-k="${k}" aria-pressed="${VID.f===k}">${t}（${n(k)}）</button>`).join('')}</div>
+    <div class="vseg f4" role="group" aria-label="燈號篩選">${[['all','全部'],['green','🟢'],['yellow','🟡'],['red','🔴 暫緩']].map(([k,t])=>`<button class="btn" type="button" data-vid="light" data-k="${k}" aria-pressed="${VID.light===k}">${t}</button>`).join('')}</div>
+    <div class="row"><button class="btn" type="button" data-vid="list" data-k="fix">📋 複製待修改清單</button><button class="btn" type="button" data-vid="list" data-k="done">📋 複製已審清單</button><button class="btn" type="button" data-vid="reload">重新讀取</button></div></div>
+  ${L.map(vidCard).join('')||'<div class="card"><p class="note">這裡沒有影片。</p></div>'}
+  <div class="card"><h3>📥 貼上 videos.json 匯入</h3><p class="note">把 wordlessko-hub/content/videos.json 整份貼進來。新影片會新增；還沒發佈的只更新標題、日期、文案和 G 審核。你改過的狀態、備註、數據不會被蓋掉，已發佈的整筆不動。</p><textarea id="vidPaste" aria-label="videos.json" placeholder='[ { "id": "01", "title": "..." } ]'>${esc(VID.paste)}</textarea><div class="row"><button class="btn pri" type="button" data-vid="import"${VID.busy?' disabled':''}>一鍵匯入</button></div></div>`}
+function vidBind(){document.querySelectorAll('[data-vid]').forEach(b=>b.onclick=()=>vidAct(b.dataset.vid,+b.dataset.i,b.dataset.k));
+  document.querySelectorAll('[data-vf]').forEach(e=>e.oninput=()=>{const id=VID.rows[+e.dataset.i].id;(VID.draft[id]=VID.draft[id]||{})[e.dataset.vf]=e.value});
+  document.querySelectorAll('[data-od]').forEach(d=>d.ontoggle=()=>{VID.open[d.dataset.od]=d.open});
+  document.querySelectorAll('.cv img').forEach(m=>m.onerror=()=>{m.parentNode.textContent='🎬'});
+  const p=$('vidPaste');if(p)p.oninput=()=>{VID.paste=p.value}}
+const vidRedraw=()=>{const y=scrollY;renderTab();scrollTo(0,y)};
+async function vidSave(x,patch){const {data,error}=await sb.from('content_videos').update({...patch,updated_at:new Date().toISOString()}).eq('id',x.id).select('*').maybeSingle();
+  if(error)throw error;if(!data)throw new Error('沒有存到（請確認用擁有者帳號登入）');Object.assign(x,data)}
+async function copyText(t){try{await navigator.clipboard.writeText(t);tip('✓ 已複製')}catch(e){const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch(x){}a.remove();if(ok)tip('✓ 已複製');else prompt('複製失敗，請手動全選複製',t)}}
+function vidList(k){const L=VID.rows.filter(x=>k==='done'?x.status==='reviewed':x.status!=='published'&&(x.g_light==='yellow'||x.g_light==='red')),line=s=>String(s||'').replace(/\s*\n\s*/g,' ');
+  return L.length?`${k==='done'?'已審清單':'待修改清單'}（${L.length} 支）\n`+L.map(x=>`- #${x.id} ${VLT[x.g_light]||'⚪'} ${x.title}${x.publish_date?`（${x.publish_date}）`:''}${x.g_note?`｜G：${line(x.g_note)}`:''}${x.my_note?`｜我：${line(x.my_note)}`:''}`).join('\n'):''}
+async function vidAct(a,i,k){if(a==='reload'){VID.rows=null;VID.err='';renderTab();return}if(a==='f'){VID.f=k;renderTab();return}if(a==='light'){VID.light=k;renderTab();return}
+  if(a==='list'){const t=vidList(k);if(t)copyText(t);else tip(k==='done'?'沒有「審完」的影片':'沒有 🟡／🔴 的影片');return}
+  if(a==='copy'){copyText(VID.rows[i][k]);return}if(VID.busy)return;if(a==='import'){vidImport();return}
+  const x=VID.rows[i];if(!x)return;VID.busy=true;let m,un;
+  try{if(a==='st'){const old=x.status;if(old===k){VID.busy=false;return}await vidSave(x,{status:k});const nm=VST.find(s=>s[0]===k)[1];m=`✓ #${x.id} → ${nm}`;un=async()=>{try{await vidSave(x,{status:old});vidRedraw();tip('✓ 已復原')}catch(e){tip('✗ '+(e.message||e))}}}
+    else{const d=VID.draft[x.id]||{},patch={};for(const [f,v] of Object.entries(d)){if(f==='my_note')patch[f]=v.trim().slice(0,2000);else{const t=v.trim(),n=t===''?null:Number(t);if(n!==null&&!(n>=0&&n<1e9&&(f==='avg_watch_sec'?n<1e5:Number.isInteger(n))))throw new Error(VMT.find(q=>q[0]===f)[1]+'要填正確的數字');patch[f]=n}}
+      await vidSave(x,patch);delete VID.draft[x.id];m=`✓ #${x.id} 已儲存`}}
+  catch(e){m='✗ 沒有存到：'+(e.message||e)}
+  VID.busy=false;vidRedraw();tip(m,un)}
+const VIN=['title','lang','publish_date','video_url','cover_url','reels_caption','story_text','threads_post','g_light','g_note'];
+function vidParse(t){let j;try{j=JSON.parse(t)}catch(e){throw new Error('不是正確的 JSON')}
+  const L=Array.isArray(j)?j:j&&Array.isArray(j.videos)?j.videos:null;if(!L)throw new Error('找不到影片陣列');const M=new Map();
+  L.forEach((q,n)=>{if(!q||!q.id||!q.title)throw new Error(`第 ${n+1} 筆缺 id 或 title`);const s=(k,max)=>String(q[k]??'').slice(0,max);
+    M.set(s('id',40),{id:s('id',40),title:s('title',200),lang:s('lang',8),publish_date:/^\d{4}-\d\d-\d\d$/.test(q.publish_date)?q.publish_date:null,video_url:s('video_url',600),cover_url:s('cover_url',600),reels_caption:s('reels_caption',4000),story_text:s('story_text',2000),threads_post:s('threads_post',2000),g_light:['green','yellow','red'].includes(q.g_light)?q.g_light:'',g_note:s('g_note',2000),
+      status:VST.some(v=>v[0]===q.status)?q.status:'pending',my_note:s('my_note',2000)})});return [...M.values()]}
+async function vidImport(){let L;try{L=vidParse(VID.paste.trim())}catch(e){tip('✗ '+e.message);return}
+  VID.busy=true;let m;try{const cur=await sb.from('content_videos').select('*').limit(1000);if(cur.error)throw cur.error;/* 用最新的資料比對 */
+    const have=new Map(cur.data.map(x=>[x.id,x])),add=L.filter(q=>!have.has(q.id)),up=[];let pub=0;
+    for(const q of L){const o=have.get(q.id);if(!o)continue;if(o.status==='published'){pub++;continue}
+      const row={id:q.id};for(const k of VIN)row[k]=(q[k]===''||q[k]==null)?o[k]:q[k];/* json 裡空白的欄位不把原本的內容清掉 */
+      if(VIN.some(k=>String(row[k]??'')!==String(o[k]??'')))up.push({...row,updated_at:new Date().toISOString()})}
+    for(const [rows,opt] of [[add,{onConflict:'id',ignoreDuplicates:true}],[up,{onConflict:'id'}]]){if(!rows.length)continue;const {data,error}=await sb.from('content_videos').upsert(rows,opt).select('id');if(error)throw error;if(!data||!data.length)throw new Error('資料庫沒有寫入（請確認用擁有者帳號登入）')}
+    m=`✓ 新增 ${add.length} 支、更新 ${up.length} 支${pub?`、已發佈 ${pub} 支不動`:''}`;VID.paste=''}catch(e){m='✗ 匯入失敗：'+(e.message||e)}
+  VID.busy=false;await vidLoad();tip(m)}
 
 /* ---------- 玩家回報（word_reports；同一個字的回報合併成一列） ---------- */
 const WR_LANG='en',WLV=['簡單','普通','困難','極難','地獄'],WRK={content:'單字問題',level:'難度問題',other:'其他'};let WR=null;
