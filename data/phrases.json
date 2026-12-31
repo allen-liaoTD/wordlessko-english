@@ -1,0 +1,2676 @@
+{
+ "v": 1,
+ "category": "phrase",
+ "note": "樣本（未上線、待人工審稿）",
+ "count": 116,
+ "words": [
+  {
+   "w": "used to V",
+   "pos": "phr.",
+   "zh": "過去常常",
+   "ex": "I used to walk to school.",
+   "exz": "我以前都走路上學。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "I ___ walk to school.",
+    "a": "used to",
+    "d": [
+     "use to",
+     "am used to",
+     "was used"
+    ]
+   }
+  },
+  {
+   "w": "be used to V-ing",
+   "pos": "phr.",
+   "zh": "習慣做",
+   "ex": "She is used to waking up early.",
+   "exz": "她習慣早起。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "She is used ___ waking up early.",
+    "a": "to",
+    "d": [
+     "for",
+     "with",
+     "at"
+    ]
+   }
+  },
+  {
+   "w": "look forward to V-ing",
+   "pos": "phr.",
+   "zh": "期待做",
+   "ex": "I look forward to seeing you.",
+   "exz": "我期待見到你。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "I look forward ___ seeing you.",
+    "a": "to",
+    "d": [
+     "for",
+     "on",
+     "at"
+    ]
+   }
+  },
+  {
+   "w": "despite + N",
+   "pos": "phr.",
+   "zh": "儘管",
+   "ex": "Despite the rain, we played.",
+   "exz": "儘管下雨，我們還是打球。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "___ the rain, we played.",
+    "a": "Despite",
+    "d": [
+     "Although",
+     "Because",
+     "Even"
+    ]
+   }
+  },
+  {
+   "w": "result in",
+   "pos": "phr.",
+   "zh": "導致",
+   "ex": "Carelessness may result in accidents.",
+   "exz": "粗心可能導致意外。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Carelessness may result ___ accidents.",
+    "a": "in",
+    "d": [
+     "from",
+     "to",
+     "of"
+    ]
+   }
+  },
+  {
+   "w": "result from",
+   "pos": "phr.",
+   "zh": "起因於",
+   "ex": "The fire resulted from a short circuit.",
+   "exz": "火災起因於電線短路。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "The fire resulted ___ a short circuit.",
+    "a": "from",
+    "d": [
+     "in",
+     "to",
+     "of"
+    ]
+   }
+  },
+  {
+   "w": "prevent A from V-ing",
+   "pos": "phr.",
+   "zh": "阻止…做",
+   "ex": "Rain prevented us from going out.",
+   "exz": "下雨讓我們無法出門。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Rain prevented us ___ going out.",
+    "a": "from",
+    "d": [
+     "to",
+     "of",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "be interested in",
+   "pos": "phr.",
+   "zh": "對…有興趣",
+   "ex": "He is interested in science.",
+   "exz": "他對科學有興趣。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "He is interested ___ science.",
+    "a": "in",
+    "d": [
+     "on",
+     "for",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "be good at",
+   "pos": "phr.",
+   "zh": "擅長",
+   "ex": "Amy is good at drawing.",
+   "exz": "艾咪擅長畫畫。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "Amy is good ___ drawing.",
+    "a": "at",
+    "d": [
+     "in",
+     "on",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "be afraid of",
+   "pos": "phr.",
+   "zh": "害怕",
+   "ex": "My dog is afraid of thunder.",
+   "exz": "我的狗怕打雷。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "My dog is afraid ___ thunder.",
+    "a": "of",
+    "d": [
+     "for",
+     "at",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "be proud of",
+   "pos": "phr.",
+   "zh": "以…為榮",
+   "ex": "We are proud of you.",
+   "exz": "我們以你為榮。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "We are proud ___ you.",
+    "a": "of",
+    "d": [
+     "for",
+     "at",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "be famous for",
+   "pos": "phr.",
+   "zh": "以…聞名",
+   "ex": "Tainan is famous for its food.",
+   "exz": "台南以美食聞名。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "Tainan is famous ___ its food.",
+    "a": "for",
+    "d": [
+     "as",
+     "at",
+     "to"
+    ]
+   }
+  },
+  {
+   "w": "be responsible for",
+   "pos": "phr.",
+   "zh": "負責",
+   "ex": "Who is responsible for this?",
+   "exz": "這是誰負責的？",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Who is responsible ___ this?",
+    "a": "for",
+    "d": [
+     "of",
+     "to",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "be capable of",
+   "pos": "phr.",
+   "zh": "有能力做",
+   "ex": "He is capable of leading us.",
+   "exz": "他有能力帶領我們。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "He is capable ___ leading us.",
+    "a": "of",
+    "d": [
+     "to",
+     "for",
+     "at"
+    ]
+   }
+  },
+  {
+   "w": "be aware of",
+   "pos": "phr.",
+   "zh": "察覺到",
+   "ex": "Are you aware of the risk?",
+   "exz": "你知道有風險嗎？",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Are you aware ___ the risk?",
+    "a": "of",
+    "d": [
+     "to",
+     "for",
+     "at"
+    ]
+   }
+  },
+  {
+   "w": "be similar to",
+   "pos": "phr.",
+   "zh": "和…相似",
+   "ex": "Your bag is similar to mine.",
+   "exz": "你的包包和我的很像。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Your bag is similar ___ mine.",
+    "a": "to",
+    "d": [
+     "with",
+     "as",
+     "of"
+    ]
+   }
+  },
+  {
+   "w": "be different from",
+   "pos": "phr.",
+   "zh": "和…不同",
+   "ex": "This plan is different from that one.",
+   "exz": "這個計畫和那個不同。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "This plan is different ___ that one.",
+    "a": "from",
+    "d": [
+     "with",
+     "of",
+     "at"
+    ]
+   }
+  },
+  {
+   "w": "be full of",
+   "pos": "phr.",
+   "zh": "充滿",
+   "ex": "The box is full of toys.",
+   "exz": "箱子裡裝滿玩具。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "The box is full ___ toys.",
+    "a": "of",
+    "d": [
+     "with",
+     "in",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "be filled with",
+   "pos": "phr.",
+   "zh": "裝滿",
+   "ex": "Her eyes were filled with tears.",
+   "exz": "她眼裡滿是淚水。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Her eyes were filled ___ tears.",
+    "a": "with",
+    "d": [
+     "of",
+     "in",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "be covered with",
+   "pos": "phr.",
+   "zh": "覆蓋著",
+   "ex": "The hill is covered with snow.",
+   "exz": "山丘覆蓋著雪。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "The hill is covered ___ snow.",
+    "a": "with",
+    "d": [
+     "of",
+     "at",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "be satisfied with",
+   "pos": "phr.",
+   "zh": "對…滿意",
+   "ex": "I am satisfied with the result.",
+   "exz": "我對結果很滿意。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "I am satisfied ___ the result.",
+    "a": "with",
+    "d": [
+     "of",
+     "at",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "be worried about",
+   "pos": "phr.",
+   "zh": "擔心",
+   "ex": "Mom is worried about me.",
+   "exz": "媽媽擔心我。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "Mom is worried ___ me.",
+    "a": "about",
+    "d": [
+     "at",
+     "of",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "be excited about",
+   "pos": "phr.",
+   "zh": "對…興奮",
+   "ex": "Kids are excited about the trip.",
+   "exz": "孩子們很期待旅行。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "Kids are excited ___ the trip.",
+    "a": "about",
+    "d": [
+     "of",
+     "for",
+     "to"
+    ]
+   }
+  },
+  {
+   "w": "be tired of",
+   "pos": "phr.",
+   "zh": "厭倦",
+   "ex": "I am tired of waiting.",
+   "exz": "我等煩了。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "I am tired ___ waiting.",
+    "a": "of",
+    "d": [
+     "at",
+     "for",
+     "to"
+    ]
+   }
+  },
+  {
+   "w": "be known as",
+   "pos": "phr.",
+   "zh": "以…身分知名",
+   "ex": "He is known as a great chef.",
+   "exz": "他以名廚聞名。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "He is known ___ a great chef.",
+    "a": "as",
+    "d": [
+     "to",
+     "at",
+     "in"
+    ]
+   }
+  },
+  {
+   "w": "be made of",
+   "pos": "phr.",
+   "zh": "由…製成",
+   "ex": "The table is made of wood.",
+   "exz": "桌子是木頭做的。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "The table is made ___ wood.",
+    "a": "of",
+    "d": [
+     "by",
+     "at",
+     "in"
+    ]
+   }
+  },
+  {
+   "w": "be made from",
+   "pos": "phr.",
+   "zh": "由…提煉成",
+   "ex": "Wine is made from grapes.",
+   "exz": "葡萄酒由葡萄製成。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Wine is made ___ grapes.",
+    "a": "from",
+    "d": [
+     "by",
+     "at",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "be composed of",
+   "pos": "phr.",
+   "zh": "由…組成",
+   "ex": "Water is composed of two elements.",
+   "exz": "水由兩種元素組成。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "Water is composed ___ two elements.",
+    "a": "of",
+    "d": [
+     "in",
+     "with",
+     "from"
+    ]
+   }
+  },
+  {
+   "w": "consist of",
+   "pos": "phr.",
+   "zh": "包含…部分",
+   "ex": "The team consists of five people.",
+   "exz": "這隊由五人組成。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "The team consists ___ five people.",
+    "a": "of",
+    "d": [
+     "in",
+     "with",
+     "from"
+    ]
+   }
+  },
+  {
+   "w": "depend on",
+   "pos": "phr.",
+   "zh": "取決於",
+   "ex": "It depends on the weather.",
+   "exz": "要看天氣。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "It depends ___ the weather.",
+    "a": "on",
+    "d": [
+     "in",
+     "of",
+     "at"
+    ]
+   }
+  },
+  {
+   "w": "rely on",
+   "pos": "phr.",
+   "zh": "依靠",
+   "ex": "We rely on our teacher.",
+   "exz": "我們依靠老師。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "We rely ___ our teacher.",
+    "a": "on",
+    "d": [
+     "in",
+     "of",
+     "at"
+    ]
+   }
+  },
+  {
+   "w": "focus on",
+   "pos": "phr.",
+   "zh": "專注於",
+   "ex": "Please focus on your work.",
+   "exz": "請專心工作。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Please focus ___ your work.",
+    "a": "on",
+    "d": [
+     "in",
+     "at",
+     "to"
+    ]
+   }
+  },
+  {
+   "w": "insist on",
+   "pos": "phr.",
+   "zh": "堅持",
+   "ex": "He insisted on paying.",
+   "exz": "他堅持要付錢。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "He insisted ___ paying.",
+    "a": "on",
+    "d": [
+     "in",
+     "at",
+     "to"
+    ]
+   }
+  },
+  {
+   "w": "apply for",
+   "pos": "phr.",
+   "zh": "申請",
+   "ex": "I will apply for the job.",
+   "exz": "我要應徵這份工作。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "I will apply ___ the job.",
+    "a": "for",
+    "d": [
+     "to",
+     "at",
+     "of"
+    ]
+   }
+  },
+  {
+   "w": "apologize to A for B",
+   "pos": "phr.",
+   "zh": "為…道歉",
+   "ex": "She apologized to me for being late.",
+   "exz": "她為遲到向我道歉。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "She apologized to me ___ being late.",
+    "a": "for",
+    "d": [
+     "of",
+     "at",
+     "to"
+    ]
+   }
+  },
+  {
+   "w": "belong to",
+   "pos": "phr.",
+   "zh": "屬於",
+   "ex": "This pen belongs to Ken.",
+   "exz": "這支筆是 Ken 的。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "This pen belongs ___ Ken.",
+    "a": "to",
+    "d": [
+     "of",
+     "for",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "contribute to",
+   "pos": "phr.",
+   "zh": "有助於",
+   "ex": "Exercise contributes to good health.",
+   "exz": "運動有助健康。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Exercise contributes ___ good health.",
+    "a": "to",
+    "d": [
+     "for",
+     "in",
+     "on"
+    ]
+   }
+  },
+  {
+   "w": "lead to",
+   "pos": "phr.",
+   "zh": "導致",
+   "ex": "Smoking can lead to cancer.",
+   "exz": "抽菸可能導致癌症。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Smoking can lead ___ cancer.",
+    "a": "to",
+    "d": [
+     "in",
+     "of",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "object to V-ing",
+   "pos": "phr.",
+   "zh": "反對做",
+   "ex": "They object to building it here.",
+   "exz": "他們反對蓋在這裡。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "They object to ___ it here.",
+    "a": "building",
+    "d": [
+     "build",
+     "built",
+     "builds"
+    ]
+   }
+  },
+  {
+   "w": "be committed to V-ing",
+   "pos": "phr.",
+   "zh": "致力於",
+   "ex": "We are committed to protecting nature.",
+   "exz": "我們致力保護自然。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "We are committed to ___ nature.",
+    "a": "protecting",
+    "d": [
+     "protect",
+     "protected",
+     "protects"
+    ]
+   }
+  },
+  {
+   "w": "when it comes to",
+   "pos": "phr.",
+   "zh": "一談到",
+   "ex": "When it comes to math, ask Amy.",
+   "exz": "數學的事問艾咪。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "When it comes ___ math, ask Amy.",
+    "a": "to",
+    "d": [
+     "for",
+     "in",
+     "on"
+    ]
+   }
+  },
+  {
+   "w": "in spite of",
+   "pos": "phr.",
+   "zh": "儘管",
+   "ex": "In spite of the noise, he slept.",
+   "exz": "儘管很吵，他還是睡了。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "In spite ___ the noise, he slept.",
+    "a": "of",
+    "d": [
+     "to",
+     "for",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "because of",
+   "pos": "phr.",
+   "zh": "因為",
+   "ex": "School closed because of the typhoon.",
+   "exz": "因颱風停課。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "School closed because ___ the typhoon.",
+    "a": "of",
+    "d": [
+     "for",
+     "to",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "due to",
+   "pos": "phr.",
+   "zh": "由於",
+   "ex": "The game was canceled due to rain.",
+   "exz": "比賽因雨取消。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "The game was canceled due ___ rain.",
+    "a": "to",
+    "d": [
+     "of",
+     "for",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "thanks to",
+   "pos": "phr.",
+   "zh": "多虧",
+   "ex": "Thanks to you, I passed.",
+   "exz": "多虧你，我及格了。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Thanks ___ you, I passed.",
+    "a": "to",
+    "d": [
+     "for",
+     "of",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "instead of",
+   "pos": "phr.",
+   "zh": "而不是",
+   "ex": "Have tea instead of coffee.",
+   "exz": "喝茶代替咖啡吧。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Have tea instead ___ coffee.",
+    "a": "of",
+    "d": [
+     "for",
+     "to",
+     "from"
+    ]
+   }
+  },
+  {
+   "w": "in addition to",
+   "pos": "phr.",
+   "zh": "除了…還",
+   "ex": "In addition to English, he speaks Thai.",
+   "exz": "除了英語他還會泰語。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "In addition ___ English, he speaks Thai.",
+    "a": "to",
+    "d": [
+     "of",
+     "for",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "in terms of",
+   "pos": "phr.",
+   "zh": "就…而言",
+   "ex": "In terms of price, it is fair.",
+   "exz": "就價格來說很合理。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "In terms ___ price, it is fair.",
+    "a": "of",
+    "d": [
+     "to",
+     "on",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "on behalf of",
+   "pos": "phr.",
+   "zh": "代表",
+   "ex": "I am here on behalf of my boss.",
+   "exz": "我代表老闆出席。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "I am here on behalf ___ my boss.",
+    "a": "of",
+    "d": [
+     "for",
+     "to",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "according to",
+   "pos": "phr.",
+   "zh": "根據",
+   "ex": "According to the news, it will rain.",
+   "exz": "新聞說會下雨。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "According ___ the news, it will rain.",
+    "a": "to",
+    "d": [
+     "with",
+     "by",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "regardless of",
+   "pos": "phr.",
+   "zh": "不管",
+   "ex": "Everyone can join, regardless of age.",
+   "exz": "不分年齡都能參加。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "Everyone can join, regardless ___ age.",
+    "a": "of",
+    "d": [
+     "to",
+     "for",
+     "from"
+    ]
+   }
+  },
+  {
+   "w": "in charge of",
+   "pos": "phr.",
+   "zh": "負責管理",
+   "ex": "She is in charge of sales.",
+   "exz": "她負責業務。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "She is in charge ___ sales.",
+    "a": "of",
+    "d": [
+     "for",
+     "to",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "in need of",
+   "pos": "phr.",
+   "zh": "需要",
+   "ex": "The house is in need of repair.",
+   "exz": "房子需要修理。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "The house is in need ___ repair.",
+    "a": "of",
+    "d": [
+     "for",
+     "to",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "in favor of",
+   "pos": "phr.",
+   "zh": "贊成",
+   "ex": "Most are in favor of the plan.",
+   "exz": "多數人贊成。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "Most are in favor ___ the plan.",
+    "a": "of",
+    "d": [
+     "to",
+     "for",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "at least",
+   "pos": "phr.",
+   "zh": "至少",
+   "ex": "Sleep at least seven hours.",
+   "exz": "至少睡七小時。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "Sleep at ___ seven hours.",
+    "a": "least",
+    "d": [
+     "less",
+     "last",
+     "little"
+    ]
+   }
+  },
+  {
+   "w": "so far",
+   "pos": "phr.",
+   "zh": "到目前為止",
+   "ex": "So far, so good.",
+   "exz": "目前一切順利。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "So ___, so good.",
+    "a": "far",
+    "d": [
+     "long",
+     "much",
+     "many"
+    ]
+   }
+  },
+  {
+   "w": "as well as",
+   "pos": "phr.",
+   "zh": "以及",
+   "ex": "He sings as well as dances.",
+   "exz": "他又唱又跳。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "He sings as well ___ dances.",
+    "a": "as",
+    "d": [
+     "like",
+     "with",
+     "than"
+    ]
+   }
+  },
+  {
+   "w": "not only A but also B",
+   "pos": "phr.",
+   "zh": "不但…而且",
+   "ex": "Not only Tom but also Amy came.",
+   "exz": "不只湯姆，艾咪也來了。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Not only Tom but ___ Amy came.",
+    "a": "also",
+    "d": [
+     "even",
+     "too",
+     "as"
+    ]
+   }
+  },
+  {
+   "w": "either A or B",
+   "pos": "phr.",
+   "zh": "不是A就是B",
+   "ex": "Either you or I must go.",
+   "exz": "你我必須去一個。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Either you ___ I must go.",
+    "a": "or",
+    "d": [
+     "and",
+     "nor",
+     "but"
+    ]
+   }
+  },
+  {
+   "w": "neither A nor B",
+   "pos": "phr.",
+   "zh": "兩者皆非",
+   "ex": "Neither Tom nor Jim knows.",
+   "exz": "湯姆和吉姆都不知道。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Neither Tom ___ Jim knows.",
+    "a": "nor",
+    "d": [
+     "or",
+     "and",
+     "not"
+    ]
+   }
+  },
+  {
+   "w": "both A and B",
+   "pos": "phr.",
+   "zh": "兩者都",
+   "ex": "Both my mom and dad cook.",
+   "exz": "爸媽都會煮飯。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "Both my mom ___ dad cook.",
+    "a": "and",
+    "d": [
+     "or",
+     "nor",
+     "but"
+    ]
+   }
+  },
+  {
+   "w": "so ... that",
+   "pos": "phr.",
+   "zh": "如此…以致",
+   "ex": "It was so hot that I fainted.",
+   "exz": "熱到我昏倒。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "It was so hot ___ I fainted.",
+    "a": "that",
+    "d": [
+     "as",
+     "than",
+     "which"
+    ]
+   }
+  },
+  {
+   "w": "too ... to V",
+   "pos": "phr.",
+   "zh": "太…而不能",
+   "ex": "The tea is too hot to drink.",
+   "exz": "茶燙得不能喝。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "The tea is too hot ___ drink.",
+    "a": "to",
+    "d": [
+     "for",
+     "that",
+     "and"
+    ]
+   }
+  },
+  {
+   "w": "enough to V",
+   "pos": "phr.",
+   "zh": "足以",
+   "ex": "He is old enough to drive.",
+   "exz": "他夠大可以開車了。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "He is old enough ___ drive.",
+    "a": "to",
+    "d": [
+     "for",
+     "that",
+     "of"
+    ]
+   }
+  },
+  {
+   "w": "so as to V",
+   "pos": "phr.",
+   "zh": "為了要",
+   "ex": "He left early so as to catch the bus.",
+   "exz": "他早走好趕公車。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "He left early so as ___ catch the bus.",
+    "a": "to",
+    "d": [
+     "for",
+     "that",
+     "of"
+    ]
+   }
+  },
+  {
+   "w": "in order to V",
+   "pos": "phr.",
+   "zh": "為了",
+   "ex": "She studies in order to pass.",
+   "exz": "她為了及格而讀書。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "She studies in order ___ pass.",
+    "a": "to",
+    "d": [
+     "for",
+     "that",
+     "of"
+    ]
+   }
+  },
+  {
+   "w": "as soon as",
+   "pos": "phr.",
+   "zh": "一…就",
+   "ex": "Call me as soon as you arrive.",
+   "exz": "一到就打給我。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Call me as soon ___ you arrive.",
+    "a": "as",
+    "d": [
+     "than",
+     "when",
+     "so"
+    ]
+   }
+  },
+  {
+   "w": "as long as",
+   "pos": "phr.",
+   "zh": "只要",
+   "ex": "You can stay as long as you like.",
+   "exz": "想待多久都行。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "You can stay as ___ as you like.",
+    "a": "long",
+    "d": [
+     "far",
+     "much",
+     "soon"
+    ]
+   }
+  },
+  {
+   "w": "unless",
+   "pos": "phr.",
+   "zh": "除非",
+   "ex": "I won't go unless you go.",
+   "exz": "除非你去，否則我不去。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "I won't go ___ you go.",
+    "a": "unless",
+    "d": [
+     "if",
+     "because",
+     "since"
+    ]
+   }
+  },
+  {
+   "w": "in case",
+   "pos": "phr.",
+   "zh": "以防",
+   "ex": "Take an umbrella in case it rains.",
+   "exz": "帶傘以防下雨。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Take an umbrella in ___ it rains.",
+    "a": "case",
+    "d": [
+     "order",
+     "time",
+     "fact"
+    ]
+   }
+  },
+  {
+   "w": "would rather V",
+   "pos": "phr.",
+   "zh": "寧願",
+   "ex": "I would rather stay home.",
+   "exz": "我寧願待在家。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "I would rather ___ home.",
+    "a": "stay",
+    "d": [
+     "to stay",
+     "staying",
+     "stayed"
+    ]
+   }
+  },
+  {
+   "w": "had better V",
+   "pos": "phr.",
+   "zh": "最好",
+   "ex": "You had better see a doctor.",
+   "exz": "你最好去看醫生。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "You had better ___ a doctor.",
+    "a": "see",
+    "d": [
+     "to see",
+     "seeing",
+     "saw"
+    ]
+   }
+  },
+  {
+   "w": "can't help V-ing",
+   "pos": "phr.",
+   "zh": "忍不住",
+   "ex": "I can't help laughing.",
+   "exz": "我忍不住笑。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "I can't help ___.",
+    "a": "laughing",
+    "d": [
+     "laugh",
+     "to laugh",
+     "laughed"
+    ]
+   }
+  },
+  {
+   "w": "be worth V-ing",
+   "pos": "phr.",
+   "zh": "值得",
+   "ex": "The book is worth reading.",
+   "exz": "這本書值得讀。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "The book is worth ___.",
+    "a": "reading",
+    "d": [
+     "read",
+     "to read",
+     "reads"
+    ]
+   }
+  },
+  {
+   "w": "have trouble V-ing",
+   "pos": "phr.",
+   "zh": "做…有困難",
+   "ex": "I have trouble sleeping.",
+   "exz": "我睡不好。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "I have trouble ___.",
+    "a": "sleeping",
+    "d": [
+     "sleep",
+     "to sleep",
+     "slept"
+    ]
+   }
+  },
+  {
+   "w": "spend time V-ing",
+   "pos": "phr.",
+   "zh": "花時間做",
+   "ex": "He spent an hour cleaning.",
+   "exz": "他花一小時打掃。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "He spent an hour ___.",
+    "a": "cleaning",
+    "d": [
+     "to clean",
+     "clean",
+     "cleaned"
+    ]
+   }
+  },
+  {
+   "w": "keep on V-ing",
+   "pos": "phr.",
+   "zh": "持續做",
+   "ex": "Keep on trying.",
+   "exz": "繼續試。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Keep on ___.",
+    "a": "trying",
+    "d": [
+     "try",
+     "to try",
+     "tried"
+    ]
+   }
+  },
+  {
+   "w": "give up V-ing",
+   "pos": "phr.",
+   "zh": "放棄做",
+   "ex": "He gave up smoking.",
+   "exz": "他戒菸了。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "He gave up ___.",
+    "a": "smoking",
+    "d": [
+     "smoke",
+     "to smoke",
+     "smoked"
+    ]
+   }
+  },
+  {
+   "w": "enjoy V-ing",
+   "pos": "phr.",
+   "zh": "喜歡做",
+   "ex": "We enjoy camping.",
+   "exz": "我們喜歡露營。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "We enjoy ___.",
+    "a": "camping",
+    "d": [
+     "camp",
+     "to camp",
+     "camped"
+    ]
+   }
+  },
+  {
+   "w": "avoid V-ing",
+   "pos": "phr.",
+   "zh": "避免做",
+   "ex": "Avoid eating late.",
+   "exz": "避免太晚吃東西。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Avoid ___ late.",
+    "a": "eating",
+    "d": [
+     "eat",
+     "to eat",
+     "ate"
+    ]
+   }
+  },
+  {
+   "w": "consider V-ing",
+   "pos": "phr.",
+   "zh": "考慮做",
+   "ex": "I am considering moving.",
+   "exz": "我考慮搬家。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "I am considering ___.",
+    "a": "moving",
+    "d": [
+     "move",
+     "to move",
+     "moved"
+    ]
+   }
+  },
+  {
+   "w": "decide to V",
+   "pos": "phr.",
+   "zh": "決定要",
+   "ex": "She decided to study abroad.",
+   "exz": "她決定出國念書。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "She decided ___ abroad.",
+    "a": "to study",
+    "d": [
+     "studying",
+     "study",
+     "studied"
+    ]
+   }
+  },
+  {
+   "w": "afford to V",
+   "pos": "phr.",
+   "zh": "負擔得起",
+   "ex": "We can't afford to buy it.",
+   "exz": "我們買不起。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "We can't afford ___ it.",
+    "a": "to buy",
+    "d": [
+     "buying",
+     "buy",
+     "bought"
+    ]
+   }
+  },
+  {
+   "w": "manage to V",
+   "pos": "phr.",
+   "zh": "設法做到",
+   "ex": "He managed to escape.",
+   "exz": "他設法逃脫了。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "He managed ___.",
+    "a": "to escape",
+    "d": [
+     "escaping",
+     "escape",
+     "escaped"
+    ]
+   }
+  },
+  {
+   "w": "tend to V",
+   "pos": "phr.",
+   "zh": "往往會",
+   "ex": "Men tend to talk less.",
+   "exz": "男生往往話較少。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Men tend ___ less.",
+    "a": "to talk",
+    "d": [
+     "talking",
+     "talk",
+     "talked"
+    ]
+   }
+  },
+  {
+   "w": "take care of",
+   "pos": "phr.",
+   "zh": "照顧",
+   "ex": "Please take care of my cat.",
+   "exz": "請照顧我的貓。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "Please take care ___ my cat.",
+    "a": "of",
+    "d": [
+     "for",
+     "to",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "take part in",
+   "pos": "phr.",
+   "zh": "參加",
+   "ex": "Will you take part in the race?",
+   "exz": "你要參加比賽嗎？",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Will you take part ___ the race?",
+    "a": "in",
+    "d": [
+     "on",
+     "at",
+     "of"
+    ]
+   }
+  },
+  {
+   "w": "take advantage of",
+   "pos": "phr.",
+   "zh": "善用；利用",
+   "ex": "Take advantage of the sale.",
+   "exz": "好好利用特價。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Take advantage ___ the sale.",
+    "a": "of",
+    "d": [
+     "for",
+     "to",
+     "from"
+    ]
+   }
+  },
+  {
+   "w": "take ... into account",
+   "pos": "phr.",
+   "zh": "列入考量",
+   "ex": "Take cost into account.",
+   "exz": "把成本考慮進去。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "Take cost into ___.",
+    "a": "account",
+    "d": [
+     "count",
+     "amount",
+     "accountant"
+    ]
+   }
+  },
+  {
+   "w": "pay attention to",
+   "pos": "phr.",
+   "zh": "注意",
+   "ex": "Pay attention to the signs.",
+   "exz": "注意標誌。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Pay attention ___ the signs.",
+    "a": "to",
+    "d": [
+     "on",
+     "at",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "make use of",
+   "pos": "phr.",
+   "zh": "利用",
+   "ex": "Make good use of your time.",
+   "exz": "善用時間。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Make good use ___ your time.",
+    "a": "of",
+    "d": [
+     "for",
+     "to",
+     "in"
+    ]
+   }
+  },
+  {
+   "w": "make up for",
+   "pos": "phr.",
+   "zh": "彌補",
+   "ex": "He worked hard to make up for lost time.",
+   "exz": "他努力彌補時間。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "He worked hard to make up ___ lost time.",
+    "a": "for",
+    "d": [
+     "to",
+     "of",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "catch up with",
+   "pos": "phr.",
+   "zh": "趕上",
+   "ex": "I need to catch up with the class.",
+   "exz": "我得趕上進度。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "I need to catch up ___ the class.",
+    "a": "with",
+    "d": [
+     "to",
+     "at",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "keep up with",
+   "pos": "phr.",
+   "zh": "跟得上",
+   "ex": "It's hard to keep up with him.",
+   "exz": "很難跟上他。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "It's hard to keep up ___ him.",
+    "a": "with",
+    "d": [
+     "to",
+     "at",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "come up with",
+   "pos": "phr.",
+   "zh": "想出",
+   "ex": "She came up with an idea.",
+   "exz": "她想出一個點子。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "She came up ___ an idea.",
+    "a": "with",
+    "d": [
+     "to",
+     "at",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "put up with",
+   "pos": "phr.",
+   "zh": "忍受",
+   "ex": "I can't put up with the noise.",
+   "exz": "我受不了噪音。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "I can't put up ___ the noise.",
+    "a": "with",
+    "d": [
+     "to",
+     "at",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "get along with",
+   "pos": "phr.",
+   "zh": "和…相處",
+   "ex": "He gets along with everyone.",
+   "exz": "他和大家都處得好。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "He gets along ___ everyone.",
+    "a": "with",
+    "d": [
+     "to",
+     "at",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "run out of",
+   "pos": "phr.",
+   "zh": "用完",
+   "ex": "We ran out of milk.",
+   "exz": "牛奶喝完了。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "We ran out ___ milk.",
+    "a": "of",
+    "d": [
+     "from",
+     "off",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "look after",
+   "pos": "phr.",
+   "zh": "照料",
+   "ex": "I look after my sister.",
+   "exz": "我照顧妹妹。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "I look ___ my sister.",
+    "a": "after",
+    "d": [
+     "of",
+     "to",
+     "into"
+    ]
+   }
+  },
+  {
+   "w": "look into",
+   "pos": "phr.",
+   "zh": "調查",
+   "ex": "The police will look into it.",
+   "exz": "警方會調查。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "The police will look ___ it.",
+    "a": "into",
+    "d": [
+     "over to",
+     "upon to",
+     "onto"
+    ]
+   }
+  },
+  {
+   "w": "look up to",
+   "pos": "phr.",
+   "zh": "尊敬",
+   "ex": "I look up to my coach.",
+   "exz": "我敬佩教練。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "I look up ___ my coach.",
+    "a": "to",
+    "d": [
+     "at",
+     "for",
+     "on"
+    ]
+   }
+  },
+  {
+   "w": "put off",
+   "pos": "phr.",
+   "zh": "延後",
+   "ex": "Don't put off your homework.",
+   "exz": "別拖延功課。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "Don't put ___ your homework.",
+    "a": "off",
+    "d": [
+     "on",
+     "up",
+     "out"
+    ]
+   }
+  },
+  {
+   "w": "call off",
+   "pos": "phr.",
+   "zh": "取消",
+   "ex": "They called off the game.",
+   "exz": "他們取消比賽。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "They called ___ the game.",
+    "a": "off",
+    "d": [
+     "on",
+     "up",
+     "at"
+    ]
+   }
+  },
+  {
+   "w": "turn down",
+   "pos": "phr.",
+   "zh": "拒絕；調低",
+   "ex": "Please turn down the music.",
+   "exz": "請把音樂調小聲。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "Please turn ___ the music.",
+    "a": "down",
+    "d": [
+     "in",
+     "out",
+     "over"
+    ]
+   }
+  },
+  {
+   "w": "find out",
+   "pos": "phr.",
+   "zh": "查明",
+   "ex": "I want to find out the truth.",
+   "exz": "我想查出真相。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "I want to find ___ the truth.",
+    "a": "out",
+    "d": [
+     "up",
+     "off",
+     "over"
+    ]
+   }
+  },
+  {
+   "w": "figure out",
+   "pos": "phr.",
+   "zh": "弄懂",
+   "ex": "I can't figure out this question.",
+   "exz": "這題我想不通。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "I can't figure ___ this question.",
+    "a": "out",
+    "d": [
+     "up",
+     "off",
+     "over"
+    ]
+   }
+  },
+  {
+   "w": "show up",
+   "pos": "phr.",
+   "zh": "出現",
+   "ex": "He didn't show up.",
+   "exz": "他沒出現。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "He didn't show ___.",
+    "a": "up",
+    "d": [
+     "out",
+     "off",
+     "in"
+    ]
+   }
+  },
+  {
+   "w": "set up",
+   "pos": "phr.",
+   "zh": "設立",
+   "ex": "They set up a new company.",
+   "exz": "他們成立新公司。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "They set ___ a new company.",
+    "a": "up",
+    "d": [
+     "off",
+     "out",
+     "in"
+    ]
+   }
+  },
+  {
+   "w": "carry out",
+   "pos": "phr.",
+   "zh": "執行",
+   "ex": "We will carry out the plan.",
+   "exz": "我們會執行計畫。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "We will carry ___ the plan.",
+    "a": "out",
+    "d": [
+     "up",
+     "off",
+     "in"
+    ]
+   }
+  },
+  {
+   "w": "give away",
+   "pos": "phr.",
+   "zh": "贈送",
+   "ex": "She gave away her old books.",
+   "exz": "她把舊書送人。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "She gave ___ her old books.",
+    "a": "away",
+    "d": [
+     "off",
+     "out of",
+     "in"
+    ]
+   }
+  },
+  {
+   "w": "break down",
+   "pos": "phr.",
+   "zh": "故障",
+   "ex": "My car broke down.",
+   "exz": "我的車拋錨了。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "My car broke ___.",
+    "a": "down",
+    "d": [
+     "off",
+     "up",
+     "in"
+    ]
+   }
+  },
+  {
+   "w": "on time",
+   "pos": "phr.",
+   "zh": "準時",
+   "ex": "The train came on time.",
+   "exz": "火車準時到站。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 0,
+   "cloze": {
+    "q": "The train came ___ time.",
+    "a": "on",
+    "d": [
+     "at",
+     "by",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "in time",
+   "pos": "phr.",
+   "zh": "及時",
+   "ex": "We arrived just in time.",
+   "exz": "我們剛好趕上。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 1,
+   "cloze": {
+    "q": "We arrived just ___ time.",
+    "a": "in",
+    "d": [
+     "at",
+     "by",
+     "for"
+    ]
+   }
+  },
+  {
+   "w": "by accident",
+   "pos": "phr.",
+   "zh": "意外地",
+   "ex": "I found it by accident.",
+   "exz": "我無意間發現的。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "I found it ___ accident.",
+    "a": "by",
+    "d": [
+     "on",
+     "in",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "on purpose",
+   "pos": "phr.",
+   "zh": "故意地",
+   "ex": "He did it on purpose.",
+   "exz": "他是故意的。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 2,
+   "cloze": {
+    "q": "He did it ___ purpose.",
+    "a": "on",
+    "d": [
+     "by",
+     "in",
+     "with"
+    ]
+   }
+  },
+  {
+   "w": "for good",
+   "pos": "phr.",
+   "zh": "永久地",
+   "ex": "She left the city for good.",
+   "exz": "她永遠離開了。",
+   "tags": [
+    "phrase",
+    "統測",
+    "學測",
+    "多益"
+   ],
+   "lv": 3,
+   "cloze": {
+    "q": "She left the city ___ good.",
+    "a": "for",
+    "d": [
+     "in",
+     "on",
+     "at"
+    ]
+   }
+  }
+ ]
+}
